@@ -130,18 +130,37 @@ def normalize_channel_name(raw: str) -> str:
     return s.lower() if re.fullmatch(r"[A-Za-z0-9_]{4,64}", s) else ""
 
 
-def load_channels(path: Path = CHANNELS_FILE) -> list[str]:
+def load_channel_routes(
+    path: Path = CHANNELS_FILE,
+    default_chat_id: str = TARGET_CHAT_ID,
+) -> list[tuple[str, str]]:
+    """
+    Parse channels.txt into a list of (channel_username, target_chat_id).
+    Supports optional section headers like [-1001234567890] to route
+    different channels to separate private Telegram channels.
+    """
     if not path.exists():
         logger.warning("Channels file not found: %s", path)
         return []
-    channels: list[str] = []
-    seen: set[str] = set()
-    for line in path.read_text(encoding="utf-8").splitlines():
+    routes: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    current_target = default_chat_id.strip()
+
+    for raw_line in path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        header_match = re.fullmatch(r"\[\s*(-?\d+|@[A-Za-z0-9_]{4,64})\s*\]", line)
+        if header_match:
+            current_target = header_match.group(1).strip()
+            continue
         name = normalize_channel_name(line)
-        if name and name not in seen:
-            seen.add(name)
-            channels.append(name)
-    return channels
+        if name and current_target:
+            key = (name, current_target)
+            if key not in seen:
+                seen.add(key)
+                routes.append(key)
+    return routes
 
 
 def load_state(path: Path = STATE_FILE) -> dict[str, Any]:
@@ -442,7 +461,7 @@ def _build_footer(post: Post) -> str:
     return f"\n\n📌 منبع: @{post.channel}\n🔗 {post.post_url}"
 
 
-def _send_text_chunks(session: requests.Session, text: str) -> bool:
+def _send_text_chunks(session: requests.Session, target_chat_id: str, text: str) -> bool:
     limit = 4000
     chunks = [text[i : i + limit] for i in range(0, len(text), limit)] or [""]
     ok = True
@@ -451,7 +470,7 @@ def _send_text_chunks(session: requests.Session, text: str) -> bool:
             session,
             "sendMessage",
             {
-                "chat_id": TARGET_CHAT_ID,
+                "chat_id": target_chat_id,
                 "text": chunk,
                 "disable_web_page_preview": False,
             },
@@ -462,7 +481,7 @@ def _send_text_chunks(session: requests.Session, text: str) -> bool:
     return ok
 
 
-def send_post(session: requests.Session, post: Post) -> bool:
+def send_post(session: requests.Session, post: Post, target_chat_id: str) -> bool:
     footer = _build_footer(post)
     full_text = f"{post.text}{footer}" if post.text else f"📌 منبع: @{post.channel}\n🔗 {post.post_url}"
 
@@ -475,53 +494,51 @@ def send_post(session: requests.Session, post: Post) -> bool:
             if idx == 0 and caption:
                 item["caption"] = caption
             media.append(item)
-        res = tg_api_call(session, "sendMediaGroup", {"chat_id": TARGET_CHAT_ID, "media": media})
+        res = tg_api_call(session, "sendMediaGroup", {"chat_id": target_chat_id, "media": media})
         if res:
             if not caption:
-                return _send_text_chunks(session, full_text)
+                return _send_text_chunks(session, target_chat_id, full_text)
             return True
         # Fallback to text message if Telegram rejects media URLs
-        return _send_text_chunks(session, full_text)
+        return _send_text_chunks(session, target_chat_id, full_text)
 
     # Case 2: Single photo
     if len(post.photos) == 1:
         caption = full_text if len(full_text) <= 1024 else ""
-        payload: dict[str, Any] = {"chat_id": TARGET_CHAT_ID, "photo": post.photos[0]}
+        payload: dict[str, Any] = {"chat_id": target_chat_id, "photo": post.photos[0]}
         if caption:
             payload["caption"] = caption
         res = tg_api_call(session, "sendPhoto", payload)
         if res:
             if not caption:
-                return _send_text_chunks(session, full_text)
+                return _send_text_chunks(session, target_chat_id, full_text)
             return True
-        return _send_text_chunks(session, full_text)
+        return _send_text_chunks(session, target_chat_id, full_text)
 
     # Case 3: Video
     if post.videos:
         caption = full_text if len(full_text) <= 1024 else ""
-        payload = {"chat_id": TARGET_CHAT_ID, "video": post.videos[0]}
+        payload = {"chat_id": target_chat_id, "video": post.videos[0]}
         if caption:
             payload["caption"] = caption
         res = tg_api_call(session, "sendVideo", payload)
         if res:
             if not caption:
-                return _send_text_chunks(session, full_text)
+                return _send_text_chunks(session, target_chat_id, full_text)
             return True
-        return _send_text_chunks(session, full_text)
+        return _send_text_chunks(session, target_chat_id, full_text)
 
     # Case 4: Text only
-    return _send_text_chunks(session, full_text)
+    return _send_text_chunks(session, target_chat_id, full_text)
 
 
 def main() -> None:
-    if not BOT_TOKEN or not TARGET_CHAT_ID:
-        raise SystemExit(
-            "Missing TELEGRAM_BOT_TOKEN or TELEGRAM_TARGET_CHAT_ID environment variables."
-        )
+    if not BOT_TOKEN:
+        raise SystemExit("Missing TELEGRAM_BOT_TOKEN environment variable.")
 
-    channels = load_channels()
-    if not channels:
-        logger.info("No channels configured in channels.txt. Exiting.")
+    routes = load_channel_routes(default_chat_id=TARGET_CHAT_ID)
+    if not routes:
+        logger.info("No channels with target chat IDs configured in channels.txt. Exiting.")
         return
 
     state = load_state()
@@ -531,44 +548,49 @@ def main() -> None:
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
 
-    new_posts: list[Post] = []
-    for channel in channels:
-        posts = fetch_channel_posts(channel, session)
+    # Fetch each unique source channel once, even if routed to multiple targets
+    cache: dict[str, list[Post]] = {}
+    new_items: list[tuple[Post, str]] = []
+    for channel, target_chat_id in routes:
+        if channel not in cache:
+            cache[channel] = fetch_channel_posts(channel, session)
+        posts = cache[channel]
         if not posts:
             continue
 
         last_id = int(last_ids.get(channel, 0))
         if last_id == 0:
-            # First time seeing this channel: take only latest N posts to avoid flooding
             candidates = posts[-INITIAL_POSTS_PER_CHANNEL:] if INITIAL_POSTS_PER_CHANNEL > 0 else []
-            # If INITIAL_POSTS_PER_CHANNEL == 0, just bookmark latest ID
             if not candidates:
-                last_ids[channel] = max(p.msg_id for p in posts)
-                logger.info("Bookmarked @%s at message %d.", channel, last_ids[channel])
                 continue
         else:
             candidates = [p for p in posts if p.msg_id > last_id]
 
         if candidates:
-            logger.info("Found %d new post(s) in @%s", len(candidates), channel)
-            new_posts.extend(candidates)
+            logger.info("Found %d new post(s) in @%s -> %s", len(candidates), channel, target_chat_id)
+            for p in candidates:
+                new_items.append((p, target_chat_id))
 
-        # Update last seen ID regardless of duplicates so we don't re-scan forever
+    # Update last seen ID for every fetched channel
+    for channel, posts in cache.items():
+        if not posts:
+            continue
         max_seen = max(p.msg_id for p in posts)
+        last_id = int(last_ids.get(channel, 0))
         if max_seen > last_id:
             last_ids[channel] = max_seen
 
-    if not new_posts:
-        logger.info("No new posts across %d channel(s).", len(channels))
+    if not new_items:
+        logger.info("No new posts across %d route(s).", len(routes))
         save_state(state)
         return
 
-    # Sort all new posts across all channels strictly by publication time
-    new_posts.sort(key=lambda p: (p.timestamp, p.channel, p.msg_id))
+    # Sort all new posts strictly by publication time
+    new_items.sort(key=lambda item: (item[0].timestamp, item[0].channel, item[0].msg_id))
 
     sent_count = 0
     dup_count = 0
-    for post in new_posts:
+    for post, target_chat_id in new_items:
         norm = normalize_text(post.text)
         is_dup, reason_or_hash = check_duplicate(post, norm, recent_posts)
         if is_dup:
@@ -576,7 +598,7 @@ def main() -> None:
             logger.info("Skipped duplicate @%s/%d (%s)", post.channel, post.msg_id, reason_or_hash)
             continue
 
-        ok = send_post(session, post)
+        ok = send_post(session, post, target_chat_id)
         if ok:
             sent_count += 1
             recent_posts.append(
@@ -586,12 +608,13 @@ def main() -> None:
                     "norm_text": norm[:600],
                     "channel": post.channel,
                     "msg_id": post.msg_id,
+                    "target": target_chat_id,
                 }
             )
-            logger.info("Sent @%s/%d", post.channel, post.msg_id)
+            logger.info("Sent @%s/%d -> %s", post.channel, post.msg_id, target_chat_id)
             time.sleep(1.0)  # Gentle pacing to avoid Telegram flood limits
         else:
-            logger.error("Failed to send @%s/%d", post.channel, post.msg_id)
+            logger.error("Failed to send @%s/%d -> %s", post.channel, post.msg_id, target_chat_id)
 
     save_state(state)
     logger.info("Done. Sent: %d | Duplicates skipped: %d", sent_count, dup_count)
