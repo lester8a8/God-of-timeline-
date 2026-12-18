@@ -13,12 +13,12 @@
     "insiderpaper": 46601,
     "disclosetv": 22455,
     "mohem_mat": 147914,
-    "persiannbloomberg": 73986,
+    "persiannbloomberg": 73987,
     "mazene": 125065,
     "negaaraan_ac": 13075,
     "aqvalanam": 35272,
     "factnameh": 6654,
-    "hooshvand": 796,
+    "hooshvand": 797,
     "masoudsharings": 1292,
     "codecloude": 2704,
     "caulfild": 12718,
@@ -43,9 +43,9 @@
     "sut_tw": 156761,
     "dirty_kids": 409497,
     "jebhe_parsi": 44093,
-    "futballbadtv": 275793,
+    "futballbadtv": 275794,
     "rapkiingnews": 105316,
-    "koz_lism": 31699,
+    "koz_lism": 31700,
     "comentive": 45017,
     "dailyofethnicjokes": 8269,
     "chehreye_shahrestan": 44338,
@@ -3874,6 +3874,38 @@
       "norm_text": "بونوس اندوبت حسابت شارژ کن و پولت 0 0 3 درصد بیشتر شه دنبال یه سایت معتبر با واریز و برداشت سریع هستی؟ درگاه مستقیم و تسویه آنی همین امروز به جمع برنده های اندوبت اضافه شو undo20248autto click کانال اندوبت",
       "channel": "dirty_kids",
       "msg_id": 409497,
+      "target": "-1005939504325"
+    },
+    {
+      "ts": 1797633513.0,
+      "hash": "891c0ce6fd1558804ad2519f",
+      "norm_text": "خوشحالی عراقی ها از سقوط کتایب حزب الله بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 73987,
+      "target": "-1005935478040"
+    },
+    {
+      "ts": 1797633563.0,
+      "hash": "49b41a55b474f9178a3186b6",
+      "norm_text": "anthropic captures washington regulatory panic open source targeted fed hikes recession risk هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 797,
+      "target": "-1005662011798"
+    },
+    {
+      "ts": 1797633605.0,
+      "hash": "6ddb01d66872a6611875363c",
+      "norm_text": "مشاهده گلبخودی شاهکاری که امشب گلر نانت ثبت کرد",
+      "channel": "futballbadtv",
+      "msg_id": 275794,
+      "target": "-1005939504325"
+    },
+    {
+      "ts": 1797634246.0,
+      "hash": "a26649caaeab4eb0415e1703",
+      "norm_text": "شما با دیدن این ویدیو حس میکنید موبایل یه شخص دیگه تو دست شماست و رفتید داخل گالریش",
+      "channel": "koz_lism",
+      "msg_id": 31700,
       "target": "-1005939504325"
     }
   ]
