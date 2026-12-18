@@ -2,7 +2,10 @@ name: Telegram Dedup Bot
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # ۸:۳۰ صبح تا ۱۱:۳۰ شب ایران (۰۵:۰۰ تا ۱۹:۵۹ UTC): هر ۲۰ دقیقه
+    - cron: "*/20 5-19 * * *"
+    # ۱۱:۳۰ شب تا ۸:۳۰ صبح ایران (۲۰:۰۰ تا ۰۴:۰۰ UTC): هر ۲ ساعت
+    - cron: "0 20,22,0,2,4 * * *"
   workflow_dispatch:
 
 permissions:
