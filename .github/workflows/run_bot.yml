@@ -18,7 +18,7 @@ concurrency:
 jobs:
   fetch-and-forward:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -40,7 +40,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SIMILARITY_THRESHOLD: "0.78"
           DEDUP_WINDOW_HOURS: "72"
-          INITIAL_POSTS_PER_CHANNEL: "2"
+          INITIAL_POSTS_PER_CHANNEL: "1"
         run: python bot.py
 
       - name: Save updated state
