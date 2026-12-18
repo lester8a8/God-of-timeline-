@@ -1,6 +1,17 @@
 # Got news
 [-1005935478040]
-@channel1
+@iliaen
+@IR_Breakingnews
+@geopoliticintel
+@BBToday
+@VahidOnline
+@mamlekate
+@Twitter_neviss
+@insiderpaper
+@disclosetv
+@mohem_mat
+@persiannbloomberg
+@mazene
 
 # Got etc
 [-1005662011798]
