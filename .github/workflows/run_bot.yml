@@ -2,9 +2,9 @@ name: Telegram Dedup Bot
 
 on:
   schedule:
-    # هر ۵ دقیقه یک بار (نامحدود و رایگان روی ریپوی Public)
+    # هر ۵ دقیقه یک بار اجرا می‌شود (رایگان و نامحدود روی مخزن Public)
     - cron: "*/5 * * * *"
-  workflow_dispatch:
+  workflow_dispatch: # امکان اجرای دستی در هر زمان از تب Actions
 
 permissions:
   contents: write
@@ -35,7 +35,9 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_TARGET_CHAT_ID: ${{ secrets.TELEGRAM_TARGET_CHAT_ID }}
+          # سطح ۳ (تشخیص بازنویسی خبری و تبلیغات با هوش مصنوعی رایگان Gemini):
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # تنظیمات اختیاری:
           SIMILARITY_THRESHOLD: "0.78"
           DEDUP_WINDOW_HOURS: "72"
           INITIAL_POSTS_PER_CHANNEL: "1"
@@ -49,6 +51,7 @@ jobs:
             git add state.json
             if ! git diff --cached --quiet; then
               git commit -m "chore: update state.json [skip ci]"
+              git pull --rebase --autostash
               git push
             fi
           fi
