@@ -6,14 +6,14 @@
     "iliaen": 4760,
     "ir_breakingnews": 40462,
     "geopoliticintel": 13606,
-    "bbtoday": 99870,
+    "bbtoday": 99873,
     "vahidonline": 79514,
-    "mamlekate": 105665,
+    "mamlekate": 105666,
     "twitter_neviss": 62495,
     "insiderpaper": 46604,
     "disclosetv": 22457,
     "mohem_mat": 147989,
-    "persiannbloomberg": 74040,
+    "persiannbloomberg": 74043,
     "mazene": 125087,
     "negaaraan_ac": 13087,
     "aqvalanam": 35313,
@@ -44,10 +44,10 @@
     "dirty_kids": 409576,
     "jebhe_parsi": 44109,
     "futballbadtv": 275798,
-    "rapkiingnews": 105361,
+    "rapkiingnews": 105365,
     "koz_lism": 31709,
     "comentive": 45035,
-    "dailyofethnicjokes": 8277,
+    "dailyofethnicjokes": 8324,
     "chehreye_shahrestan": 44356,
     "shaantaazhgar": 12261,
     "gamenei": 459,
@@ -57,297 +57,9 @@
     "watchyoutubefa": 8372,
     "uttweet": 133316,
     "officialpersiatwiter": 540299,
-    "footfun2020": 202071
+    "footfun2020": 202076
   },
   "recent_posts": [
-    {
-      "ts": 1797663134.0,
-      "hash": "786d2e76617395f7425134e3",
-      "norm_text": "صنعت خودرو چین ظرفیت تولید 60 میلیون دستگاه ماشین در سال رو داره، اما داره 30 میلیون دستگاه تولید می کنه، که بیشترش رو داره میریزه تو بازار جهانی، که صدای همه رو درآورده بعد میگفتن سرمایه داری دولتی بهتر جواب میده سرمایه داری گفت کارخونه بزنی که با 50 درصد ظرفیت کار کنه؟ نظر سرمایه داری اینه که این صنعت ورشکسته ست و باید بیشترش جمع بشه کسشرهای فنی زیادی بود که در این ده پونزده سال اخیر شنیدیم و باید به همشون اینطور جواب میدادیم که حالا یکم صبر کن",
-      "channel": "aqvalanam",
-      "msg_id": 35279,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        118
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797663175.0,
-      "hash": "e43479122c6f034e25fa3515",
-      "norm_text": "نمیدونم کسی خبر داره یا نه خواستم بگم کوبا 6 ماهه توی محاصره دریاییه کاری که ونزویلا هم کردن فقط خواستم بدونید کوبا تصمیم یک شبه نبود",
-      "channel": "twitter_neviss",
-      "msg_id": 62483,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        162
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797663246.0,
-      "hash": "a73540cc1f46c475f15ff6c3",
-      "norm_text": "و ناگهان، دیگر برایم مهم نبود که دیده شوم، درک شوم، با من صحبت شود، جواب پیامم را بدهند، دوستم داشته باشند یا نه، دعوت شوم یا درباره ام صحبت کنند حالا همه جا آرام است آقای خط",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540127,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        480
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797663286.0,
-      "hash": "18c78dbc3a00cced0474d95f",
-      "norm_text": "اگه میخواستی به فال گرفتن از قرآن اتکا کنی که همون اولی رو که گرفتی باید استعفا میدادی، ولی هرجور صلاحه",
-      "channel": "aqvalanam",
-      "msg_id": 35280,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        119
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797663311.0,
-      "hash": "15743e3870338a7aa95e6e77",
-      "norm_text": "توانایی های استفاده نشده، سنگین ترین باریه که آدم روی وجدانش حمل می کنه",
-      "channel": "sut_tw",
-      "msg_id": 156777,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        481
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797679246.0,
-      "hash": "3309406cace5f8ec95ac4076",
-      "norm_text": "این فرد ژنرال بازنشسته و فرمانده سابق پدافند و نیروی هوایی امارات، خالد عبدالله المزروعی است یکی از برجسته ترین چهره های نظامی و راهبردی امارات او می گوید با شروع جنگ، امارات به احترام مردم ایران اولتیماتومی 3 روزه به جمهوری اسلامی برای توقف حملات به امارات داد و از روز چهارم بمباران ایران از جمله تهران توسط نیروی هوایی امارات شروع شد ، با روزانه 20 25 سورتی به طوری که ایران از قطر خواسته نزد امریکا میانجیگری کند تا امارات حملاتش را متوقف کند جالب اینکه او می گوید ما بخشی از آتش بس فعلی نیستیم jcp_dude",
-      "channel": "mamlekate",
-      "msg_id": 105664,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        201
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797663542.0,
-      "hash": "684d65926f0323a624cb5aea",
-      "norm_text": "فلیک در حال بستن بند کفش گاوی 22 ساله",
-      "channel": "futballbadtv",
-      "msg_id": 275798,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        482
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797663622.0,
-      "hash": "1031cb7c59a11561b5550448",
-      "norm_text": "روانپزشکم بهم گفت این مغز دیگه دوپامین برات تولید نمی کنه اینایی که داری همش تو قلعه عصب خان پر میشه",
-      "channel": "sut_tw",
-      "msg_id": 156779,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        483
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797663666.0,
-      "hash": "cf779ddf63d64675c0317d75",
-      "norm_text": "آدم پشماش میریزه بی شرفا زیر دو دقیقه بعد ثبت خودر توی دیوار، پیام فیشینگ می فرستند moūārā",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540128,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        484
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797663713.0,
-      "hash": "2058f25884c42712c5dea967",
-      "norm_text": "زیبایی ماسوله در برف دوچندان می شود _روزنامه هفت صبح_",
-      "channel": "uttweet",
-      "msg_id": 133250,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        485
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797663910.0,
-      "hash": "dc5f05a5f189cd7ed1809fe3",
-      "norm_text": "خودمونیم ولی ویدانچی",
-      "channel": "sut_tw",
-      "msg_id": 156780,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        486
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797663946.0,
-      "hash": "ed58e7a9f9eed90856cb0ee1",
-      "norm_text": "روزی دو تا ویدیوی متلاشی شدن سربازان مون رو ببینید کافیه",
-      "channel": "aqvalanam",
-      "msg_id": 35282,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        120
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664026.0,
-      "hash": "6bbc3515163691570210c82c",
-      "norm_text": "شما فرش بشوری ببری پهن کنی، حموم دستشویی رو با چندجور شوینده بشوری، زمین رو بسابی، گوه بچه رو بشوری، دو سال یه لنگه پا بالا سر نوزاد نخوابی اینا تداخلی با انرژی زنانه نداره ولی دست فرمونت خوب باشه، از ماشین سردربیاری، رییس جایی باشی اینا انرژی زنانه رو از بین می بره آستاریه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540129,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        487
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797664061.0,
-      "hash": "5302d4b9955f9c74d9c51ce3",
-      "norm_text": "تصویری زیبا از آرامگاه بوعلی سینا همدان پس از بارش برف",
-      "channel": "mohem_mat",
-      "msg_id": 147947,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        164
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664210.0,
-      "hash": "22c12c088e34c0e01f893b67",
-      "norm_text": "هیچ منطقی نداره",
-      "channel": "sut_tw",
-      "msg_id": 156781,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        488
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664261.0,
-      "hash": "ac99caec2cca75cd83eb6115",
-      "norm_text": "وقتی بهم گفته بالا چشمت ابروعه این بازیکن",
-      "channel": "uttweet",
-      "msg_id": 133251,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        489
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664263.0,
-      "hash": "43559ca18da3b97624467afa",
-      "norm_text": "استقلال بدون آزادی؛ مغالطه بیژن عبدالکریمی درباره قدرت و حاکمیت ملت حمید آصفی بیژن عبدالکریمی می گوید صرف نظر از اینکه مسلمان باشیم یا نباشیم و نظریه ولایت فقیه را بپذیریم یا نه، کارکرد آن در ایران درست بوده است این ساختار توانسته برای کشور استقلال سیاسی ایجاد کند و در برابر قدرت های سلطه گر مقاومت نماید در نتیجه همین کارکرد، ایران ضعیف و ذلیل دوران شاه به یک قدرت منطقه ای و کنشگری فعال در عرصه بین الملل تبدیل شده است این استدلال بر یک خلط بنیادی بنا شده است خلط میان قدرت حکومت و حق حاکمیت، میان استقلال خارجی دولت و آزادی سیاسی ملت عبدالکریمی از توانایی یک ساختار سیاسی در مقاومت خارجی، به درست",
-      "channel": "mohem_mat",
-      "msg_id": 147948,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        165
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797664446.0,
-      "hash": "d4ebb8e7601f24741358a1c1",
-      "norm_text": "تو تهران اگه بگی داره برف میاد یا بارون، طبقه اجتماعیت مشخص می شه فرانی همیشگی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540130,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        490
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797664501.0,
-      "hash": "262b4c77e18cc0325b01212e",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45018,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        491
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664510.0,
-      "hash": "adef3550b07369d797a24885",
-      "norm_text": "پدر و مادرم بعد از طلاق سریع و راحت تر مووآن کردن تا من از سیکیم شیپ های دوزاری دو سه روزه نعنا",
-      "channel": "sut_tw",
-      "msg_id": 156782,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        492
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797664511.0,
-      "hash": "bed5d6645d9a99595280aecf",
-      "norm_text": "پوچتینو منچستریونایتد تو این شرایط هم از 90 درصد باشگاه های جهان جذاب تره rgh",
-      "channel": "footfun2020",
-      "msg_id": 202027,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        493
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664673.0,
-      "hash": "0ba38a7fa5279ca950222b57",
-      "norm_text": "منو باش، اون موقع که صحبت تحریم خودروسازها بود و دولت روحانی یه تریک زد و صف طولانی ثبت نام درست شد، داشتم می گفتم بابا این چیزهارو نباید مردم حساب کرد، با اینکه این ملت مقاومت مدنی نمیدونه چیه بعد تحریم استادیوم وا رفت، و داشتم می گفتم بابا حتی اگه ملتی که مقا مت مدنی نمیدونه چیه یه شبه عوض بشه و مقا ومت بکنه و هشتاد میلیون نفر هم همراهی کنند هم باز کاری نداره یه ورزشگاه رو پر کردن حالا دارند به مشتریان یک عدد کافه در یک عدد شهر که قیمتاش بالاتر از بقیه ست میگن مردم کام آن",
-      "channel": "aqvalanam",
-      "msg_id": 35283,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        121
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664811.0,
-      "hash": "6874d06188011b114c73ea44",
-      "norm_text": "چرا به تخت جمشید میگن تخت جمشید؟ aminr",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540131,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        494
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797664811.0,
-      "hash": "877592f37d2658c4c6567107",
-      "norm_text": "بیشتر مشکلات من بخاطر اینه که حرف زور تو کتم نمیره و پاچه خواری و چاپلوسی رو نه بلدم نه زیربارش میرم a amir",
-      "channel": "sut_tw",
-      "msg_id": 156783,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        495
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797664999.0,
       "hash": "cd153fd2afbe07013d358778",
@@ -6091,6 +5803,296 @@
         822
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797716585.0,
+      "hash": "75ec70b97290ae6402c263f9",
+      "norm_text": "خوان گارسیا بعد از برخورد با زانوی کوبارسی مصدوم شد و جاشو به لیواکوویچ داد nas",
+      "channel": "footfun2020",
+      "msg_id": 202072,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        823,
+        824
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797716633.0,
+      "hash": "7ba6f0e817d3999ad8226dc8",
+      "norm_text": "پوتک میخواد از کوروش و آرتا بخاطر اینکه به خانوادش توهین کردن شکایت کنه",
+      "channel": "rapkiingnews",
+      "msg_id": 105362,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        825
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797716668.0,
+      "hash": "5fdb83872c51707b3727a640",
+      "norm_text": "توی بازی امشب استقلال یه دختر خانوم جیمی جامپ پرید وسط بازی رفت یاسر آسانی بازیکن استقلال رو بغل کرد",
+      "channel": "rapkiingnews",
+      "msg_id": 105363,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        826
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717151.0,
+      "hash": "e83b432c3004cdf83ae49317",
+      "norm_text": "صعود بدون زحمت پی اس جی در مرحله بعدی جام حذفی پی اس جی 6__0 میلیزاک آکلیوش انجانتو تورس ایدر مایولو nas",
+      "channel": "footfun2020",
+      "msg_id": 202074,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        827,
+        828
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797717225.0,
+      "hash": "70cc80679be9a36e3c89fb4f",
+      "norm_text": "اصفهان 29 آذر الان ساعت 1 بامداد ما از ساعت 9 شب برق نداریم معلوم هم نیست کی وصل بشه تو مغازه مون هم از ساعت 3 ظهر که برق رفت تا ساعت 8 شب برق نداشتیم این وضعیتی که آخوند بی پدر برامون ساخته واقعا فرسوده شدیم دیگه اصفهان برق شهرک نگین از 3 ظهر تا 11 شب قطع بود آب نداشتیم، برف شدید و سرمای شدید تر، خونه ها یخ زده بود، و اصلا پاسخگویی هم نبود 28 آذر منطقه ناژوان و میرزاطاهر اصفهان، از ساعت 15 30 به بعد برق قطع شده و تا یازده شب هم وصل نشده بود این حکومت و عواملش فشل تر از این حرفان، 10 سانت برف اومده تو اصفهان، یه منطقه ش کلا برق نداره، من سه راه سیمین و ارتش و حکیم نظامی و توحید و انقلاب و دور ",
+      "channel": "mamlekate",
+      "msg_id": 105666,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        292
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717351.0,
+      "hash": "2e7d772b2d78fbfccacb7cac",
+      "norm_text": "ارتفاع برف در گردنۀ گله بادوش به 5 متر رسید الیگودرز، لرستان",
+      "channel": "bbtoday",
+      "msg_id": 99871,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        293
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797717351.0,
+      "hash": "17ad2f786d3bf37467af7308",
+      "norm_text": "اصفهان برفی امروز",
+      "channel": "bbtoday",
+      "msg_id": 99872,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        294
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797717493.0,
+      "hash": "ab919c82637428b07027c5b2",
+      "norm_text": "طرفدارهای نتانیاهو با فراخوان بنیامین نتانیاهو بیرون آمدند و اعتراضات را شروع کردند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74041,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        295
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797717493.0,
+      "hash": "13f94708c9a7418f4ed871ca",
+      "norm_text": "در اعتراضات طرفدارهای نتانیاهو، سر یک پلیس شکست بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74042,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        296
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797717493.0,
+      "hash": "09daa3ac735f63471ef0f31a",
+      "norm_text": "وضعیت اسراییل بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74043,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        297
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797717511.0,
+      "hash": "be0fb62aa642f37f5a35010d",
+      "norm_text": "زاویه ام با مشهد بخاطر اینه که arctan y x مقدار داره",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8305,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        829
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717574.0,
+      "hash": "8fe18fa5b0ad4bd95126f5ef",
+      "norm_text": "مشهد مگه پولتو نداده انقدر باهاش زاویه داری",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8307,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        830
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717598.0,
+      "hash": "a9e4e93c2fe3e9bd6ab4a193",
+      "norm_text": "من با مشهد زاویه ی خاصی ندارم؛ کیرم خیلی عمود و مستقیم توشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8308,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        831
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717612.0,
+      "hash": "3a3b4e0376ac19049979b76d",
+      "norm_text": "چقدر میگیری دیگه کیرتو نکنی تو مشهد؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8309,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        832
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717637.0,
+      "hash": "225f51e3e941ef5e39560985",
+      "norm_text": "جوک منطقه ای نمیگی؟ مثلا راجب اسلام ابادیا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8311,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        833
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717708.0,
+      "hash": "a9a9405b089efd75ff9bc7ab",
+      "norm_text": "مثلا جوک همدان محله سنگ سفید بذارم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8313,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        834
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717757.0,
+      "hash": "362d18cab5d56ac3f9143a0c",
+      "norm_text": "من نه عاصم نه خاصم یه لک باکلاسم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8314,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        835
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717828.0,
+      "hash": "22df14445049209560ac9812",
+      "norm_text": "پایان سال با برد درخشان هر روز در بارسلونا مهمانی است nas",
+      "channel": "footfun2020",
+      "msg_id": 202076,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        836
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797717843.0,
+      "hash": "2170cf8afcf66694a79ba2c2",
+      "norm_text": "توی یزد به سگ بعنوان رقیب غذایی نگاه میکنن یا حیوون خونگی؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8316,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        837
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717917.0,
+      "hash": "0e8a98f1be66947cf85a406f",
+      "norm_text": "بعد جوکا رو ساختمونی کن داخل جوک پلاک ساختمون بگو دوست داشتی واحدم بگو",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8318,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        838
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717935.0,
+      "hash": "2f148be4042a89232a60d5ab",
+      "norm_text": "لک یعنی چی ؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8319,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        839
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797717972.0,
+      "hash": "ea70791d440b2f9999044759",
+      "norm_text": "آخ پسر چه گوهی خوردم دوست پسرم مشهدیه امروز باهاش حرف میزدم یهو وسط حرفاش بهم گفت یره دلم میخواست تو صورتش بالا بیارم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8321,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        840
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797718151.0,
+      "hash": "e98f99c821266906e9faadd8",
+      "norm_text": "اکس من مشهدی بود ولی هیچوقت مشهدی حرف نزد من امتیاز اون مرحله رو از دست دادم؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8323,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        841
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797718162.0,
+      "hash": "4bc328b316e9830f5e4873b4",
+      "norm_text": "امتیاز اون مرحله رو تو فقط گرفتی تا اینجا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8324,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        842
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
@@ -6914,6 +6916,39 @@
     "dailyofethnicjokes/8275",
     "dailyofethnicjokes/8276",
     "rapkiingnews/105361",
-    "dailyofethnicjokes/8277"
+    "dailyofethnicjokes/8277",
+    "footfun2020/202072",
+    "rapkiingnews/105362",
+    "rapkiingnews/105363",
+    "footfun2020/202074",
+    "mamlekate/105666",
+    "bbtoday/99871",
+    "bbtoday/99872",
+    "persiannbloomberg/74041",
+    "persiannbloomberg/74042",
+    "persiannbloomberg/74043",
+    "dailyofethnicjokes/8305",
+    "dailyofethnicjokes/8306",
+    "dailyofethnicjokes/8307",
+    "dailyofethnicjokes/8308",
+    "rapkiingnews/105365",
+    "dailyofethnicjokes/8309",
+    "dailyofethnicjokes/8310",
+    "dailyofethnicjokes/8311",
+    "dailyofethnicjokes/8312",
+    "dailyofethnicjokes/8313",
+    "dailyofethnicjokes/8314",
+    "dailyofethnicjokes/8315",
+    "footfun2020/202076",
+    "dailyofethnicjokes/8316",
+    "dailyofethnicjokes/8317",
+    "dailyofethnicjokes/8318",
+    "dailyofethnicjokes/8319",
+    "dailyofethnicjokes/8320",
+    "dailyofethnicjokes/8321",
+    "dailyofethnicjokes/8322",
+    "bbtoday/99873",
+    "dailyofethnicjokes/8323",
+    "dailyofethnicjokes/8324"
   ]
 }
