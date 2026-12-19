@@ -4,16 +4,16 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40457,
+    "ir_breakingnews": 40460,
     "geopoliticintel": 13606,
     "bbtoday": 99870,
     "vahidonline": 79514,
     "mamlekate": 105664,
-    "twitter_neviss": 62493,
+    "twitter_neviss": 62495,
     "insiderpaper": 46604,
     "disclosetv": 22457,
-    "mohem_mat": 147987,
-    "persiannbloomberg": 74030,
+    "mohem_mat": 147989,
+    "persiannbloomberg": 74031,
     "mazene": 125087,
     "negaaraan_ac": 13087,
     "aqvalanam": 35305,
@@ -21,7 +21,7 @@
     "hooshvand": 798,
     "masoudsharings": 1293,
     "codecloude": 2707,
-    "caulfild": 12720,
+    "caulfild": 12721,
     "geekalerts": 4144,
     "kalamebazi": 1586,
     "gamaanresearch": 277,
@@ -41,10 +41,10 @@
     "wbnet": 108128,
     "nooshdaroo_web": 1788,
     "sut_tw": 156871,
-    "dirty_kids": 409568,
+    "dirty_kids": 409570,
     "jebhe_parsi": 44109,
     "futballbadtv": 275798,
-    "rapkiingnews": 105357,
+    "rapkiingnews": 105358,
     "koz_lism": 31709,
     "comentive": 45035,
     "dailyofethnicjokes": 8273,
@@ -56,178 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133316,
-    "officialpersiatwiter": 540285,
-    "footfun2020": 202062
+    "officialpersiatwiter": 540293,
+    "footfun2020": 202065
   },
   "recent_posts": [
-    {
-      "ts": 1797659104.0,
-      "hash": "c73498cd68abfa3a0f2b6aa7",
-      "norm_text": "آدم کمال گرا نمی تونه پایان نامه بنویسه عط",
-      "channel": "uttweet",
-      "msg_id": 133238,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        431
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797659115.0,
-      "hash": "03a59048ca603d5a032e2928",
-      "norm_text": "خانواده بابام دیشب اومدن خونمون واسه خدافظی با من که دارم میرم سربازی شوهر عمم تا اومد داخل گفت یاس منم الماس منم، شوهر عمه ی سرباز منم محمد علی",
-      "channel": "sut_tw",
-      "msg_id": 156764,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        432
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797659161.0,
-      "hash": "d8a2278a28bedcad7742f9a5",
-      "norm_text": "مهلت انتخاب رشته تکمیل ظرفیت آزمون دستیاری امروز به پایان می رسد بر اساس اعلام مرکز سنجش آموزش پزشکی، مهلت انتخاب رشته محل مرحله تکمیل ظرفیت آزمون دستیاری تخصصی پزشکی امروز، 28 آذر پایان می یابد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540106,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        433
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797659281.0,
-      "hash": "1d6fd4e3e007647d41bdead8",
-      "norm_text": "تنبیه مشابه کمیته انضباطی رای بازی جنجالی تراکتور و فجر اعلام شد با رای کمیته انضباطی فدراسیون فوتبال، به واسطه جنجال صورت گرفته در بازی تراکتور و فجر سپاسی، دو امتیاز از میزبان مسابقه یعنی، باشگاه فجر سپاسی کسر گردید opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540107,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        434
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797659411.0,
-      "hash": "3e818a6a1661713c0cffb57d",
-      "norm_text": "کیاداوود اسفندیاری ساده درباره کاسبان جنگ توضیح میده rada",
-      "channel": "uttweet",
-      "msg_id": 133239,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        435
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797659646.0,
-      "hash": "2d238cc4bd198fc591d929c3",
-      "norm_text": "7 صبح گوشیم زنگ خورد خانمی پشت گوشی گفت همسرمو به اتهام 7 گرم شیشه گرفتند تو رو خدا کمک کنید ادرس دادسرا پرسیدم اتفاقا تو مسیرم بود رسیدم دادسرا دیدم یک کارمند ادره پست و ادم موجه که روحش از هیچ جا خبر نداره یکم گذشت فهمیدم همسر خودش شیشه خریده گذاشته ماشین زنگ زده پلیس مرد بیچاره همش همسرشو دلداری میداد زنه به شوهرش گفته بود مادرت مواد گذاشته ماشینت گفتم چرا اینکارو کردی گفت فکر کردم دو سه روز بازداشت میشه منم به چند تا کاری که داشتم می رسیدم نمی دونستم اینجور میشه یه بی عقلی تا ده سال حبس داشت سعید نقدی وکیل دادگستری",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540108,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        436
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797659709.0,
-      "hash": "2c0d9fd75412736f4684094e",
-      "norm_text": "از اون عکساست که چند سال بعد به بچت نشون می دی و می گی اینجا با بابات دوست بودم بوی بهشت",
-      "channel": "sut_tw",
-      "msg_id": 156765,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        437
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797659717.0,
-      "hash": "9774e77b97fc27fe6367b34e",
-      "norm_text": "دوستان دقت بفرمایید فرق دارن",
-      "channel": "sut_tw",
-      "msg_id": 156766,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        438
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797659773.0,
-      "hash": "3857c284a09b8f5e77bf280c",
-      "norm_text": "پسر رشتیه میفهمه باباش خیانت کرده، میره به مامانش میگه شب سر سفره شام مامانش میگه پسرم بگو بابایی و فریده خانم چیکار میکنن پسرش میگه از همون کارایی که تو و اصغر آقا میکردین",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8270,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        439
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797660060.0,
-      "hash": "aaca9d3e4a0c1f3dc153e6b7",
-      "norm_text": "ما ملت ایرانیم؛ یکی از کهن ترین ملت های جهان، با هزاران سال تاریخ، فرهنگ و هویت مشترک آب که سربالا رود، قورباغه ابوعطا خواند _فلات ایران_",
-      "channel": "uttweet",
-      "msg_id": 133240,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        440
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797660310.0,
-      "hash": "d63eae8003a27e0a1ed850d9",
-      "norm_text": "",
-      "channel": "sut_tw",
-      "msg_id": 156768,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        451
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797660430.0,
-      "hash": "5ce938227ae2a285ac61bec8",
-      "norm_text": "کیارستمی این دیالوگ رو عصبانی نگو با دلخوری بگو ژولیت بینوش فرق شون چیه؟ کیارستمی دلخوری توش عشق داره samnak aghaei",
-      "channel": "mohem_mat",
-      "msg_id": 147935,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        151
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797660610.0,
-      "hash": "76925cfb48b1758e1c51418a",
-      "norm_text": "اون چیزی که از کتاب خوندن مهم تره، قدرت تحلیل داده هاست تا خودت و بقیه رو بدبخت نکنی",
-      "channel": "sut_tw",
-      "msg_id": 156769,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        452
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797660846.0,
-      "hash": "67bb412cf70d0da2e53ff703",
-      "norm_text": "پنج هزار تومان گذاشتم رو سود سهام عدالتم و باهاش یه پرس چلو کباب وزیری گرفتم با یه کوکای اضافه گور بابای مال دنیا بذارم واسه کی؟ واسه وارث؟ چند ساله از تهران",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540120,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        453
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797660908.0,
       "hash": "816cd87577107ef0a590510f",
@@ -6093,6 +5925,174 @@
         799
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797711510.0,
+      "hash": "3a6bca43697f1c778666206d",
+      "norm_text": "جی دی ونس، معاون رییس جمهور آمریکا بعضی از این چهره های عهدبوق تشکیلات سنتی حزب جمهوری خواه را دیده ام که به من برچسب کمونیست می زنند؛ صرفا به این دلیل که به یک اصل اساسی باور دارم هر مرد، زن و کودکی باید بتواند در کشوری که همه ما دوستش داریم، از پس تامین هزینه های یک زندگی خوب و آبرومندانه بربیاید",
+      "channel": "mohem_mat",
+      "msg_id": 147988,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        277
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797711661.0,
+      "hash": "fb59b2a92aed880801cf3cb8",
+      "norm_text": "مردا چرا پول ندارن اونا که پول کرم پودر و کانسیلر و ترمیم ناخن و مژه و لیزر و کرم زیر چشم و فیس واش و ماسک مو و هایلایت و سوتین نمیدن xanny",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540286,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        800
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797711793.0,
+      "hash": "36c99a327f3be04e98c78a8c",
+      "norm_text": "نام اش برف بود تن اش برفی قلب اش از برف و تپش اش صدای چکیدن برف بر بام های کاه گلی، و من او را چون شاخه ای که زیر بهمن شکسته باشد دوست می داشتم بیژن الهی",
+      "channel": "mohem_mat",
+      "msg_id": 147989,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        278
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797712144.0,
+      "hash": "7b625ff4fbcab67079b4d54c",
+      "norm_text": "نمای کامل",
+      "channel": "caulfild",
+      "msg_id": 12721,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        174
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797712243.0,
+      "hash": "b5f8aea81545fc3b9178fc16",
+      "norm_text": "2 سال پیش با یکی رفتم دیت و کافی سفارش دادم 1 ساعت بعد، خواهرم زنگ زد و گفت کی میای می خوام شام بخورم گفتم معلوم نیست تو منتظر من نباش شامتو بخور خیلی آروم قطع که کردم، دراومد گفت چیه؟ دنبال شامی؟ بعد 2 سال هنوز تو شوکم عرفان بیچاره، امیدوارم تا آخر عمرت، شام سوپ بخوری پیرنسس",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540290,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        801
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797712330.0,
+      "hash": "30adc1d289a6b9a9ab8db7a2",
+      "norm_text": "بخاطر سنی عیدفطر 3روز تعطیل رسمی بخاطر شیعه 20روز شهادت تولد تعطیل رسمی بخاطر مسلمان شب قدر کل کشور چند ساعت دیرتر بیدار می شه ولی بخاطر خود مردم ایران شب یلدا 4شنبه سوری ن تعطیله ن تغیر آغاز کار بعضی وقتا هم امتحان میانترم می ذارن ک حال کنی",
+      "channel": "twitter_neviss",
+      "msg_id": 62494,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        279
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797712334.0,
+      "hash": "569855459e9a2b35dd519dec",
+      "norm_text": "ارزش بازار استیبل کوین ها از اوج خود در ماه مه 2206 بیش از 33 میلیارد دلار کاهش یافته است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40458,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        280
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797712370.0,
+      "hash": "69104f69094ac07d7fbfe69a",
+      "norm_text": "پیشاپیش اولین یلدای بدون خامنه ای بر تمام هلهله کنندگان نهم اسفند مبارک و میمون باد",
+      "channel": "twitter_neviss",
+      "msg_id": 62495,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        281
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797712478.0,
+      "hash": "3d82083cea4981e73dd8cae9",
+      "norm_text": "برپا کردن آتش در بزرگراه آیالون توسط مخالفان دولت اسراییل",
+      "channel": "ir_breakingnews",
+      "msg_id": 40459,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        282
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797712694.0,
+      "hash": "2d4e20bfd15b3f631d83edb1",
+      "norm_text": "دستگاه اسپرسو رو چطوری تو پراید طراحی کردی آخه؟ payam",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540291,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        802
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797712737.0,
+      "hash": "40c6ebaff0fdc009c7c3049a",
+      "norm_text": "عراق با افزایش تنش ها بر سر محدودیت های تولید اوپک، با شرکت های اکسون موبیل و شورون برای توسعه میادین نفتی بزرگ جنوب و زیرساخت های صادراتی، با استفاده از شرایط مشارکت در سود مرتبط با قیمت نفت، قراردادهای اولیه مورد تایید کابینه را امضا کرده است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40460,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        283
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797712967.0,
+      "hash": "877a721231aec330332a835a",
+      "norm_text": "خیلی نت ارز ونه پسرا هم ویدیو لباس پوشیدن و عقب عقبکی رفتن و عکس آینه ای استوری میکنن نیستراداموس",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540292,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        803
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797713101.0,
+      "hash": "64806143f16b062b07d534ed",
+      "norm_text": "رفتم سایت، قیمت تشکی که دو سه ماه پیش خریدمو چک کنم چون حتما زیاد شده و میتونم کمی حس موفقیت کاذب پیدا کنم؛ نه تنها زیاد نشده بلکه تخفیف یلدایی خورده 3 4 تومن هم ارزون تر شده پری فضایی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540293,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        804
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797713129.0,
+      "hash": "2a2a2e9091180400a6606001",
+      "norm_text": "کاشته رافینیا رو از این زاویه ببینید nas",
+      "channel": "footfun2020",
+      "msg_id": 202065,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        805
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
@@ -6850,6 +6850,26 @@
     "chehreye_shahrestan/44356",
     "officialpersiatwiter/540283",
     "officialpersiatwiter/540284",
-    "officialpersiatwiter/540285"
+    "officialpersiatwiter/540285",
+    "mohem_mat/147988",
+    "officialpersiatwiter/540286",
+    "mohem_mat/147989",
+    "officialpersiatwiter/540287",
+    "persiannbloomberg/74031",
+    "dirty_kids/409569",
+    "dirty_kids/409570",
+    "caulfild/12721",
+    "officialpersiatwiter/540290",
+    "twitter_neviss/62494",
+    "ir_breakingnews/40458",
+    "twitter_neviss/62495",
+    "footfun2020/202063",
+    "ir_breakingnews/40459",
+    "officialpersiatwiter/540291",
+    "rapkiingnews/105358",
+    "ir_breakingnews/40460",
+    "officialpersiatwiter/540292",
+    "officialpersiatwiter/540293",
+    "footfun2020/202065"
   ]
 }
