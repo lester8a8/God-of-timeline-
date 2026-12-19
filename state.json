@@ -41,14 +41,14 @@
     "wbnet": 108128,
     "nooshdaroo_web": 1788,
     "sut_tw": 156871,
-    "dirty_kids": 409576,
+    "dirty_kids": 409581,
     "jebhe_parsi": 44109,
     "futballbadtv": 275798,
     "rapkiingnews": 105366,
-    "koz_lism": 31709,
+    "koz_lism": 31710,
     "comentive": 45035,
     "dailyofethnicjokes": 8354,
-    "chehreye_shahrestan": 44356,
+    "chehreye_shahrestan": 44358,
     "shaantaazhgar": 12261,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,78 +60,6 @@
     "footfun2020": 202077
   },
   "recent_posts": [
-    {
-      "ts": 1797666611.0,
-      "hash": "6ed4effbb529e1896b49faa3",
-      "norm_text": "بنده اخیرا در زندگی",
-      "channel": "sut_tw",
-      "msg_id": 156790,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        512
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797666766.0,
-      "hash": "f53976a1ac6da333ab0a9b0e",
-      "norm_text": "پلاکاردبازی از چرا نیویورک را نمی زنید؟ رسید به چرا آنتن ندارم؟",
-      "channel": "aqvalanam",
-      "msg_id": 35286,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        123
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797666781.0,
-      "hash": "7d342bd24c8fb429d1bf2c04",
-      "norm_text": "ناراحت نشین ولی این نسل به نظرم ژن پیری زودرس داره چطور ممکنه متولدین هشتاد شبیه زنان بالغی باشن که انگار یک بار ازدواج کردن و یه زایمان هم داشتن چرا هیچ طراوت و تازگی و شادابی یه دختر نوجوان یا جوان رو ندارن به نظرم باید مورد آزمایش قرار بگیرن خیلی جدی ش مثل شری",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540136,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        513
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797666815.0,
-      "hash": "2de016a6ec398da3e84148bd",
-      "norm_text": "طبق این توییت مهندس مادرکونیان از مهرماه 1402 الی خرداد 1404 دولت دموکراتیک رضا پهلوی سر کار بوده که با عملی کردن شعار براندازانه ی نه غزه نه لبنان جانم فدای ایران و قطع کمک ها از نیروهای نیابتی، سقوط سوریه و گهادت نصرالله و سرداران ارشد سپاه رو باعث شده خب مادرت ریده شه اگر بخوای بحث دولت و اصلاحات رو هم پیش بکشی که نصف بیشتر این مدت زمان دولت انقلابی رییسی سر کار بوده پزشکیان مادر مرده اصلا مگه فرصت کرد که تغییری در این سیاست ها ایجاد کنه؟ کاری به جوک بودن اختیاراتش در این حوزه و این مسایل ندارم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44340,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        514
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797667210.0,
-      "hash": "6034586f93e123993f75b8b7",
-      "norm_text": "در جواب هر کی که گیر میده به مهندس ها",
-      "channel": "sut_tw",
-      "msg_id": 156792,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        515
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797667254.0,
-      "hash": "0a952b0b73b863f2f2c20cec",
-      "norm_text": "خبر دادند که شرکت ژاپنی تجهیزات پزشکی الیمپوس بعد از 35 سال فعالیت در ایران با بازار ایران خداحافظی کرد یه سری اومدن کامنت گذاشتن به جهنم برن خودمون بهترشو میسازیم به خدا ای کاش میتونستیم مثل شما احمق باشیم سرمونو مثل کبک کنیم زیر برف دور و برمونو نبینیم حداقل راحت زندگی می کردیم zaaaraaa",
-      "channel": "uttweet",
-      "msg_id": 133253,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        516
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797667352.0,
       "hash": "1129fe79ab15c2d862f94a7e",
@@ -6092,6 +6020,78 @@
         859
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797719844.0,
+      "hash": "e19a7eae2ff4c42b476c9411",
+      "norm_text": "یه نفر از دکتر پرسیده من خیلی دوست دارم سکس داشته باشم ولی از لحاظ شرعی گناه داره، چیکار کنم؟ ؛ و دکتر هم یه راه حل خیلی اصولی جلوی پاش میذاره",
+      "channel": "koz_lism",
+      "msg_id": 31710,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        860
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797720963.0,
+      "hash": "6880c53639b71072d49322a0",
+      "norm_text": "یه دخترخانم برای تولدش یه کینگ کونگ 4 متری رو آورده تا باهمدیگه برقصن",
+      "channel": "dirty_kids",
+      "msg_id": 409577,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        861
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797721001.0,
+      "hash": "4fd7e994a0168a8613b4f34f",
+      "norm_text": "کی بوس میخواد",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44357,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        862
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797721063.0,
+      "hash": "187c13dd53857d0a592774a6",
+      "norm_text": "معمای سقوط بلی یا خیر؟",
+      "channel": "dirty_kids",
+      "msg_id": 409579,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        863
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797721176.0,
+      "hash": "2e43a29c98e51a4ac863082f",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44358,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        864
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797721256.0,
+      "hash": "8173c2ff1c49fe374e3016ba",
+      "norm_text": "لیس زدن کف پای خانم پرستار بعد از اتمام جراحی ما نفهمیدیم این فیتیش های مسخره چیه دیگه مثل آدم برید توی تخت هر غلطی خواستید بکنید ویدیو مال ترکیه است",
+      "channel": "dirty_kids",
+      "msg_id": 409580,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        865
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -6970,6 +6970,13 @@
     "dailyofethnicjokes/8351",
     "dailyofethnicjokes/8352",
     "dailyofethnicjokes/8353",
-    "dailyofethnicjokes/8354"
+    "dailyofethnicjokes/8354",
+    "koz_lism/31710",
+    "dirty_kids/409577",
+    "chehreye_shahrestan/44357",
+    "dirty_kids/409579",
+    "chehreye_shahrestan/44358",
+    "dirty_kids/409580",
+    "dirty_kids/409581"
   ]
 }
