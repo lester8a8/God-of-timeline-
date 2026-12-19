@@ -16,7 +16,7 @@
     "persiannbloomberg": 74017,
     "mazene": 125082,
     "negaaraan_ac": 13085,
-    "aqvalanam": 35296,
+    "aqvalanam": 35301,
     "factnameh": 6655,
     "hooshvand": 798,
     "masoudsharings": 1293,
@@ -38,140 +38,28 @@
     "mohammadaleph": 3646,
     "socialmediaanalysis": 1223,
     "startup360": 10581,
-    "wbnet": 108125,
+    "wbnet": 108126,
     "nooshdaroo_web": 1787,
-    "sut_tw": 156855,
-    "dirty_kids": 409548,
-    "jebhe_parsi": 44105,
+    "sut_tw": 156858,
+    "dirty_kids": 409552,
+    "jebhe_parsi": 44106,
     "futballbadtv": 275798,
-    "rapkiingnews": 105345,
-    "koz_lism": 31707,
+    "rapkiingnews": 105346,
+    "koz_lism": 31708,
     "comentive": 45030,
     "dailyofethnicjokes": 8272,
-    "chehreye_shahrestan": 44350,
+    "chehreye_shahrestan": 44352,
     "shaantaazhgar": 12261,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133300,
-    "officialpersiatwiter": 540235,
+    "uttweet": 133305,
+    "officialpersiatwiter": 540239,
     "footfun2020": 202049
   },
   "recent_posts": [
-    {
-      "ts": 1797625360.0,
-      "hash": "1bb778585b030a78e3fa56ee",
-      "norm_text": "درد و بلام توی سر مشهد راستش رو بخواید",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8252,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625381.0,
-      "hash": "b1684f39a2524e1191c09811",
-      "norm_text": "امیدوارم غاز با سرعت 120 کیلومتر بر ساعت دنبالت نکنه 𝐀𝐦𝐞𝐭𝐡𝐲𝐬𝐭",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540088,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625381.0,
-      "hash": "6d26d041b1cb6c6d0df5f444",
-      "norm_text": "یانگ نوید از وقتی از تو ماشین رفت خونه خوانندگیش بهتر شد",
-      "channel": "rapkiingnews",
-      "msg_id": 105305,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625434.0,
-      "hash": "31aff16e0a8f68508297f9be",
-      "norm_text": "طفلک اوبی شهری، با فرض اینکه داره تو یه کشور واقعی زندگی میکنه اومد گفت نه، حکومت هرچی باشه باید جلوی هجوم بیگانه وایساد بی خبر ازینکه کشوری وجود نداره و یه مشت دلقک دبیرستانی دارن با سرنوشتش بازی می کنن",
-      "channel": "aqvalanam",
-      "msg_id": 35270,
-      "target": "-1005662011798"
-    },
-    {
-      "ts": 1797625689.0,
-      "hash": "86ea8caeb832733a7c3284e4",
-      "norm_text": "توافق 1 میلیارد دلاری گوگل برای رفع اتهام فعال سازی اجباری gemini برای کودکان گوگل در پی تحقیقات کمیسیون تجارت فدرال، با پرداخت 1 میلیارد دلار برای حل وفصل پرونده نقض حریم خصوصی کودکان موافقت کرد طبق این پرونده، این شرکت از ماه مه 2025 چت بات gemini را بدون اطلاع رسانی شفاف و کسب رضایت والدین برای کودکان زیر 13 سال فعال کرده و راهکاری برای غیرفعال سازی نتایج هوش مصنوعی در جست وجو ارایه نداده بود بر اساس این توافق، گوگل موظف است امکان جست وجوی بدون هوش مصنوعی را برای کودکان مهیا ساخته و کنترل کامل دسترسی به gemini را به والدین بسپارد هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 795,
-      "target": "-1005662011798"
-    },
-    {
-      "ts": 1797625741.0,
-      "hash": "e3a30a5e1ca5291f556ae02b",
-      "norm_text": "شهرستان اینجوریه که چون ده دقیقه ای میشد که از قطار جامونده بودیم، آقای راننده تاکسی زنگ زد به حسن راننده ی قطار که یواش تر برو ایسگاه بعدی بهت برسم و رسیدیم حسین جوینده",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540089,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625808.0,
-      "hash": "6d0b8154fe27e02ea80f6657",
-      "norm_text": "در حقیقت این مهمه که کجا خود واقعیتی و ازت تقدیر میشه اینکه بدون نگرانی از چیزی، دقیقا همون چیزی که هستی رو نشون میدی و لذت میبری از پذیرفته شدن رفاقتمو با تنهایی به هم نزدم واسه کسی که قراره به شرط رعایت یه سری اصول و سیاست رابطه، دوستم داشته باشه وقتی خودمو سانسور کنم، حتی اگه دوستم داشته باشی، خودم خودمو دوست ندارم چون اون دیگه من نیستم ورژنی از منه که دیر یا زود با اصل نبودنش، به مشکل میخوره کوکتل بمب",
-      "channel": "comentive",
-      "msg_id": 45016,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625823.0,
-      "hash": "71c6be368d6e9d27e776a4c5",
-      "norm_text": "فردا و پس فردا یخبندان در راه است و گسترده ترین سامانه بارشی 5 سال اخیر فعال می شود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 73967,
-      "target": "-1005935478040"
-    },
-    {
-      "ts": 1797625823.0,
-      "hash": "798213677556ca19ddad3914",
-      "norm_text": "نیویورک تایمز مدعی شد آمریکا قصد داشت ذخایر طلای ایران را بمباران کند، به گفته دو مقام آمریکایی که مستقیما از گفت وگوهای صورت گرفته اطلاع داشتند، در اوایل جنگ، هنگامی که ایران با هدف محافظت از ذخایر طلای خود، آنها را از بانک مرکزی خارج کرد، مقام های امنیتی ایالات متحده احتمال بمباران محل نگهداری این ذخایر را مورد بررسی قرار دادند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 73968,
-      "target": "-1005935478040"
-    },
-    {
-      "ts": 1797625878.0,
-      "hash": "87c77433bb63bf05cf444d40",
-      "norm_text": "لاشیا من بچه بودم تحریک شدن چه میدونستم چیه اینم بهمون دروغ گفتن",
-      "channel": "dirty_kids",
-      "msg_id": 409480,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625879.0,
-      "hash": "e8ffb6eafc9f9690ac146633",
-      "norm_text": "امروز تعدادی از هموطنان داخل برف گیر کرده بودن که یکی از افراد باغیرت هلال احمر، این شکلی کمکشون کرد تا نجات پیدا کنن",
-      "channel": "dirty_kids",
-      "msg_id": 409481,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625893.0,
-      "hash": "05ccf0bd8249d005d56a2d91",
-      "norm_text": "new israeli prime minister gadi eisenkot will seek another decade of u s military aid when he meets president trump in florida on tuesday per israeli media read here",
-      "channel": "disclosetv",
-      "msg_id": 22453,
-      "target": "-1005935478040"
-    },
-    {
-      "ts": 1797625900.0,
-      "hash": "e150c77e19ec2718f0d61f1b",
-      "norm_text": "فلیک و گاوی تو تمرین امروز بارسلونا nas",
-      "channel": "footfun2020",
-      "msg_id": 202020,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797625901.0,
-      "hash": "ba153dadc2311aed506a23ef",
-      "norm_text": "ریتارد که هستند، اما این مرض مربوط میشه به خودابرقدرت پنداری در یک فضای ایزوله از جهان بیرون ، که بعد به صورت دیفالت باور می کنند که بقیه جهانیان موظفند زبان شون رو بلد باشند این مرض در ایران هم مبتلایان زیادی دارد",
-      "channel": "aqvalanam",
-      "msg_id": 35271,
-      "target": "-1005662011798"
-    },
     {
       "ts": 1797626075.0,
       "hash": "f6ef1a92ec8f5a572a86a775",
@@ -5626,6 +5514,174 @@
         704
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797700441.0,
+      "hash": "053dd48cb880d23bb8025acd",
+      "norm_text": "گربه م رو برده بودم سونوگرافی، موهای شکمشو که زد دیدم یه چیزای قرمز کوچولو رو شیکمشه گفتم اینا چیهههه؟ گفت سینه هاشه دیگه گفتم عهههه مگه نر ها هم می می دارن؟ خانومه یه نگا بهم کرد گفت شما نداری؟ shining",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540236,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        705
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797700581.0,
+      "hash": "76797bc68a8843097d514764",
+      "norm_text": "بیرانوند تو راه لرستان با ماشین تو برف گیر کرده بود و به این صورت مادر پورشه رو گایید",
+      "channel": "koz_lism",
+      "msg_id": 31708,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        706
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797700822.0,
+      "hash": "65b2309bd88291dab11f8928",
+      "norm_text": "مراحل جدید انلاک شده،دیگه قدرت درس خوندن تو شب امتحان رو هم از دست دادم soheil",
+      "channel": "sut_tw",
+      "msg_id": 156856,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        707
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797701028.0,
+      "hash": "d4df6162446a3f3295cfec2f",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44351,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        708
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701035.0,
+      "hash": "3158ccd0e28ea8e1055358b8",
+      "norm_text": "لوله بخاریاتون رو ببینم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44352,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        709
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797701114.0,
+      "hash": "e6dac47c274bb06b88aad6bf",
+      "norm_text": "سازنده اینو میخوام خدا لعنتتون کنه عالی بود",
+      "channel": "sut_tw",
+      "msg_id": 156857,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        710
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701121.0,
+      "hash": "ab3d26a658ac22163be8569f",
+      "norm_text": "ایران زیبا فیلم از حامد تیزرویان _فلات ایران_",
+      "channel": "uttweet",
+      "msg_id": 133301,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        711
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701221.0,
+      "hash": "51cd01526df6f5c11e50e39d",
+      "norm_text": "لباس زمستونی مگه همون لباس های تابستونی نیست به اضافه کاپشن؟ mo",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540238,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        712
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797701511.0,
+      "hash": "7a12258ed8561099ec432b88",
+      "norm_text": "فقط تو نظام اسلامی میشد آخوند رو ترول کرد",
+      "channel": "aqvalanam",
+      "msg_id": 35298,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        162
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701582.0,
+      "hash": "c33ed5a3e01cfcc091f49380",
+      "norm_text": "غیر ضروری ترین آدم ایران _خار مغیلان_",
+      "channel": "uttweet",
+      "msg_id": 133304,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        713
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701756.0,
+      "hash": "199e86d209eacef42e1ff4d0",
+      "norm_text": "چون تحویل دادن کلاش مثل کم کردن وزنه، باید آروم و پیوسته بری جلو",
+      "channel": "aqvalanam",
+      "msg_id": 35299,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        163
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701868.0,
+      "hash": "39e02f59ebce13c98ef94be9",
+      "norm_text": "همه کسانی که داخل نظامن، براندازن ولی براندازی رو برای فقط یه گوشه ش تجویز می کنن",
+      "channel": "aqvalanam",
+      "msg_id": 35300,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        164
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701919.0,
+      "hash": "82baa560eb3b536b89c34a37",
+      "norm_text": "اصفهان امروز در جذاب و برفی ترین ورژن خودش بود",
+      "channel": "dirty_kids",
+      "msg_id": 409549,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        714
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797701920.0,
+      "hash": "72c147babe546029a4f343df",
+      "norm_text": "امروز یه خبرنگار داشت از کیفیت بد قطعات گروه پژوهش صنعت مدرن که قطعاتش توی ماشینای ایران خودرو به کار میره صحبت میکرد که یه دفعه ریختن سرش و تهدیدش کردن فقط اون خانمه که میگه چرا دارین از ضعف شرکت میگین، ازتون شکایت میکنم",
+      "channel": "dirty_kids",
+      "msg_id": 409552,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        715
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -6195,6 +6251,31 @@
     "sut_tw/156854",
     "rapkiingnews/105345",
     "wbnet/108125",
-    "sut_tw/156855"
+    "sut_tw/156855",
+    "officialpersiatwiter/540236",
+    "koz_lism/31708",
+    "wbnet/108126",
+    "sut_tw/156856",
+    "officialpersiatwiter/540237",
+    "chehreye_shahrestan/44351",
+    "chehreye_shahrestan/44352",
+    "sut_tw/156857",
+    "uttweet/133301",
+    "officialpersiatwiter/540238",
+    "uttweet/133302",
+    "aqvalanam/35297",
+    "sut_tw/156858",
+    "uttweet/133303",
+    "officialpersiatwiter/540239",
+    "rapkiingnews/105346",
+    "jebhe_parsi/44106",
+    "aqvalanam/35298",
+    "uttweet/133304",
+    "uttweet/133305",
+    "aqvalanam/35299",
+    "aqvalanam/35300",
+    "dirty_kids/409549",
+    "dirty_kids/409552",
+    "aqvalanam/35301"
   ]
 }
