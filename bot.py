@@ -2,10 +2,13 @@
 """
 Telegram Public Channel Aggregator & Deduplicator Bot
 -----------------------------------------------------
-Reads public Telegram channels via web preview (t.me/s/<channel>),
-deduplicates exact and near-duplicate posts (Levels 1 & 2, with optional
-Level 3 Gemini semantic check), sorts new posts chronologically, and sends
-them to a private Telegram channel via the Bot API.
+1. Reads public Telegram channels via web preview (t.me/s/<channel>).
+2. Filters out ads/spam (rule-based + optional Gemini AI check).
+3. Deduplicates exact, near-duplicate, and paraphrased posts (Levels 1-3).
+4. Replaces an earlier shorter duplicate with a significantly more complete one.
+5. Guards against duplicate post_url sends with sent_post_keys in state.json.
+6. Downloads and uploads photos/albums/videos directly (up to ~49 MB).
+7. Formats posts cleanly: 📌 source at top -> text -> 🔗 link at bottom.
 """
 
 from __future__ import annotations
@@ -40,13 +43,16 @@ STATE_FILE = BASE_DIR / "state.json"
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TARGET_CHAT_ID = os.environ.get("TELEGRAM_TARGET_CHAT_ID", "").strip()
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
 
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.78"))
 DEDUP_WINDOW_HOURS = int(os.environ.get("DEDUP_WINDOW_HOURS", "72"))
 MAX_RECENT_POSTS = int(os.environ.get("MAX_RECENT_POSTS", "500"))
-INITIAL_POSTS_PER_CHANNEL = int(os.environ.get("INITIAL_POSTS_PER_CHANNEL", "2"))
+MAX_SENT_KEYS = int(os.environ.get("MAX_SENT_KEYS", "2000"))
+INITIAL_POSTS_PER_CHANNEL = int(os.environ.get("INITIAL_POSTS_PER_CHANNEL", "1"))
 MIN_TEXT_LEN_FOR_FUZZY = int(os.environ.get("MIN_TEXT_LEN_FOR_FUZZY", "25"))
 REQUEST_TIMEOUT = 20
+MAX_UPLOAD_BYTES = 49 * 1024 * 1024  # Telegram Bot API upload limit (~50 MB)
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -54,7 +60,6 @@ USER_AGENT = (
     "Chrome/124.0.0.0 Safari/537.36"
 )
 
-# Common boilerplate phrases frequently appended by Persian Telegram channels
 BOILERPLATE_PATTERNS = [
     r"عضویت در کانال.*",
     r"لینک عضویت.*",
@@ -64,6 +69,46 @@ BOILERPLATE_PATTERNS = [
     r"منبع\s*:\s*.*",
     r"فوروارد به دوستان.*",
 ]
+
+# Explicit ad/spam hashtags and strong promotional/betting keywords
+AD_HASHTAGS = ("#تبلیغ", "#تبلیغات", "#آگهی", "#رپورتاژ", "#اسپانسر", "#پارتنر")
+AD_KEYWORDS = (
+    "بونوس",
+    "کازینو",
+    "کش‌بک",
+    "کش بک",
+    "شارژ و برداشت",
+    "لنز بت",
+    "لنزبِت",
+    "lenzbet",
+    "شرط‌بندی",
+    "شرطبندی",
+    "وان‌ایکس",
+    "مل‌بت",
+    "کد هدیه",
+    "امتیاز وفاداری",
+    "ثبت نام آسان و سریع",
+    "بدون فیلتر وارد سایت",
+    "اپلیکیشن اندروید بدون فیلتر",
+    "پیش‌بینی فوتبال",
+    "کارت‌به‌کارت آنلاین و ارز دیجیتال",
+)
+
+PERSIAN_STOPWORDS = {
+    "است", "بود", "شد", "شدند", "شده", "شود", "می", "های", "ها", "این", "آن",
+    "که", "در", "به", "از", "با", "بر", "تا", "برای", "روی", "پس", "قبل",
+    "بعد", "هم", "نیز", "اما", "ولی", "اگر", "یا", "نه", "خود", "او", "وی",
+    "آنها", "ما", "شما", "من", "تو", "یکی", "یک", "دو", "سه", "چند", "همه",
+    "تمام", "گفت", "کرد", "کرده", "کردند", "داد", "داده", "دارد", "دارند",
+    "داشته", "باشد", "باشند", "نیست", "نبود", "خواهد", "اعلام", "گزارش",
+    "خبر", "اخبار", "منبع", "کانال", "پست", "جدید", "امروز", "دیروز", "ساعت",
+    "ساعاتی", "دقایقی", "سال", "ماه", "روز", "شب", "ایران", "تهران", "ای",
+    "دیگر", "بسیار", "بیشتر", "صورت", "وارد", "بوده", "اینکه", "همچنین",
+    "حتی", "فقط", "مانند", "مثل", "چون", "علت", "دلیل", "زمان", "مورد",
+    "توسط", "طی", "قرار", "گرفت", "گرفته", "رفت", "آمد", "اکنون", "الان",
+    "و", "the", "and", "for", "with", "that", "this", "from", "are",
+    "was", "were", "has", "have", "had", "not", "but", "will", "been",
+}
 
 ARABIC_TO_PERSIAN = str.maketrans(
     {
@@ -115,6 +160,10 @@ class Post:
     videos: list[str] = field(default_factory=list)
 
     @property
+    def key(self) -> str:
+        return f"{self.channel}/{self.msg_id}"
+
+    @property
     def has_media(self) -> bool:
         return bool(self.photos or self.videos)
 
@@ -134,11 +183,6 @@ def load_channel_routes(
     path: Path = CHANNELS_FILE,
     default_chat_id: str = TARGET_CHAT_ID,
 ) -> list[tuple[str, str]]:
-    """
-    Parse channels.txt into a list of (channel_username, target_chat_id).
-    Supports optional section headers like [-1001234567890] to route
-    different channels to separate private Telegram channels.
-    """
     if not path.exists():
         logger.warning("Channels file not found: %s", path)
         return []
@@ -165,17 +209,18 @@ def load_channel_routes(
 
 def load_state(path: Path = STATE_FILE) -> dict[str, Any]:
     if not path.exists():
-        return {"last_ids": {}, "recent_posts": []}
+        return {"last_ids": {}, "recent_posts": [], "sent_post_keys": []}
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(data, dict):
             raise ValueError("State must be a JSON object")
         data.setdefault("last_ids", {})
         data.setdefault("recent_posts", [])
+        data.setdefault("sent_post_keys", [])
         return data
     except Exception as exc:
         logger.error("Failed to read state.json (%s); starting fresh.", exc)
-        return {"last_ids": {}, "recent_posts": []}
+        return {"last_ids": {}, "recent_posts": [], "sent_post_keys": []}
 
 
 def save_state(state: dict[str, Any], path: Path = STATE_FILE) -> None:
@@ -187,27 +232,57 @@ def save_state(state: dict[str, Any], path: Path = STATE_FILE) -> None:
     if len(recent) > MAX_RECENT_POSTS:
         recent = recent[-MAX_RECENT_POSTS:]
     state["recent_posts"] = recent
+
+    sent_keys = state.get("sent_post_keys", [])
+    if len(sent_keys) > MAX_SENT_KEYS:
+        sent_keys = sent_keys[-MAX_SENT_KEYS:]
+    state["sent_post_keys"] = sent_keys
+
     path.write_text(
         json.dumps(state, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
 
 
+def is_ad_rule_based(raw_text: str) -> tuple[bool, str]:
+    """Fast rule-based advertisement detector for obvious Persian/betting/promo ads."""
+    if not raw_text:
+        return False, ""
+    lowered = raw_text.translate(ARABIC_TO_PERSIAN).lower()
+
+    for tag in AD_HASHTAGS:
+        if tag in lowered:
+            return True, f"ad-hashtag({tag})"
+
+    # Normalize ZWNJ spaces for keyword check as well
+    hits = [kw for kw in AD_KEYWORDS if kw.translate(ARABIC_TO_PERSIAN).lower() in lowered]
+    if len(hits) >= 2:
+        return True, f"ad-keywords({len(hits)})"
+    if len(hits) == 1 and any(k in hits[0] for k in ("لنز بت", "lenzbet", "کازینو", "بونوس", "کش بک")):
+        return True, f"ad-keyword({hits[0]})"
+
+    # Directory/cross-promo posts with many @channel mentions and "همین حالا عضو شوید"
+    mentions = re.findall(r"@[A-Za-z0-9_]{4,}", raw_text)
+    if len(mentions) >= 4 and ("عضو شوید" in lowered or "نوتیفیکیشن را فعال" in lowered):
+        return True, "ad-directory"
+
+    # Heavy obfuscated emoji-letter spam (common in betting ads: 🔤🔤🔤 / 🔠🔠)
+    obfuscated_count = sum(raw_text.count(ch) for ch in ("🔤", "🔠", "🔣"))
+    if obfuscated_count >= 4:
+        return True, "ad-obfuscated-emoji"
+
+    return False, ""
+
+
 def normalize_text(text: str) -> str:
-    """Clean text for Level 1 (exact) & Level 2 (fuzzy) deduplication."""
     if not text:
         return ""
     s = text.translate(ARABIC_TO_PERSIAN).lower()
-
-    # Remove Arabic diacritics
     s = re.sub(r"[\u0610-\u061a\u064b-\u065f\u0670]", "", s)
-
-    # Remove URLs, @usernames, #hashtags
     s = re.sub(r"https?://\S+|www\.\S+|t\.me/\S+", " ", s)
     s = re.sub(r"@[A-Za-z0-9_]+", " ", s)
     s = re.sub(r"#\S+", " ", s)
 
-    # Drop common channel boilerplate lines
     cleaned_lines: list[str] = []
     for line in s.splitlines():
         ln = line.strip()
@@ -218,10 +293,16 @@ def normalize_text(text: str) -> str:
         cleaned_lines.append(ln)
     s = " ".join(cleaned_lines)
 
-    # Keep only Persian/Arabic/Latin letters, digits, and spaces (strips emojis & punctuation)
     s = re.sub(r"[^\w\s\u0600-\u06ff]", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
     return s
+
+
+def meaningful_tokens(norm_text: str) -> set[str]:
+    return {
+        tok for tok in norm_text.split()
+        if len(tok) >= 3 and tok not in PERSIAN_STOPWORDS and not tok.isdigit()
+    }
 
 
 def text_hash(norm_text: str) -> str:
@@ -229,7 +310,6 @@ def text_hash(norm_text: str) -> str:
 
 
 def compute_similarity(a: str, b: str) -> float:
-    """Blend SequenceMatcher ratio and token Jaccard similarity."""
     if not a or not b:
         return 0.0
     if a == b:
@@ -241,12 +321,10 @@ def compute_similarity(a: str, b: str) -> float:
         return 0.0
     jaccard = len(tokens_a & tokens_b) / len(tokens_a | tokens_b)
 
-    # Fast pre-filter: if very few tokens overlap and lengths differ hugely, skip expensive ratio
     len_ratio = min(len(a), len(b)) / max(len(a), len(b))
     if jaccard < 0.25 and len_ratio < 0.5:
         return jaccard
 
-    # Catch copy-pasted posts where another channel appends an extra sentence/footer
     overlap_ratio = len(tokens_a & tokens_b) / min(len(tokens_a), len(tokens_b))
     if min(len(tokens_a), len(tokens_b)) >= 6 and overlap_ratio >= 0.90:
         return max(0.85, overlap_ratio)
@@ -255,94 +333,180 @@ def compute_similarity(a: str, b: str) -> float:
     return max(seq_ratio, (seq_ratio * 0.6 + jaccard * 0.4))
 
 
-def is_semantic_duplicate_gemini(new_text: str, candidates: list[str]) -> bool:
+def is_ai_candidate(norm_a: str, tokens_a: set[str], norm_b: str) -> bool:
+    """Trigger Level 3 Gemini check if similarity >= 0.12 OR >= 3 meaningful words overlap."""
+    if compute_similarity(norm_a, norm_b) >= 0.12:
+        return True
+    return len(tokens_a & meaningful_tokens(norm_b)) >= 3
+
+
+def analyze_post_with_gemini(
+    raw_text: str,
+    candidates: list[tuple[int, str]],
+) -> tuple[str, int | None]:
     """
-    Optional Level 3 deduplication using Gemini free tier REST API.
-    Only runs when GEMINI_API_KEY is configured and recent candidates exist.
+    Single free-tier Gemini call that checks BOTH:
+      - Is this post an advertisement/promo/betting spam? -> ("AD", None)
+      - Is it the same news/event as one of the numbered previous posts? -> ("DUP", recent_idx)
+      - Otherwise -> ("OK", None)
     """
-    if not GEMINI_API_KEY or not new_text or not candidates:
-        return False
+    if not GEMINI_API_KEY or not raw_text.strip():
+        return "OK", None
 
-    recent_sample = "\n---\n".join(c[:350] for c in candidates[-12:])
-    prompt = (
-        "آیا خبر/پست جدید زیر دقیقاً همان خبر یا موضوع یکی از پست‌های قبلی است "
-        "(حتی با بازنویسی یا جملات متفاوت)؟ فقط یک کلمه جواب بده: YES یا NO.\n\n"
-        f"پست جدید:\n{new_text[:500]}\n\n"
-        f"پست‌های قبلی:\n{recent_sample}"
-    )
-    url = (
-        "https://generativelanguage.googleapis.com/v1beta/models/"
-        f"gemini-2.0-flash:generateContent?key={GEMINI_API_KEY}"
-    )
-    try:
-        resp = requests.post(
-            url,
-            json={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.0, "maxOutputTokens": 5},
-            },
-            timeout=15,
+    picked = candidates[-15:] if candidates else []
+    if picked:
+        formatted = "\n\n".join(
+            f"[{i + 1}] {txt[:400]}" for i, (_, txt) in enumerate(picked)
         )
-        if resp.status_code != 200:
-            logger.warning("Gemini API returned %s; skipping Level 3 check.", resp.status_code)
-            return False
-        answer = (
-            resp.json()
-            .get("candidates", [{}])[0]
-            .get("content", {})
-            .get("parts", [{}])[0]
-            .get("text", "")
-            .strip()
-            .upper()
+        prompt = (
+            "پست جدید زیر را بررسی کن:\n"
+            "1) اگر تبلیغ، آگهی، سایت شرط‌بندی، کازینو، کد تخفیف یا معرفی کانال است: فقط بنویس AD\n"
+            "2) وگرنه اگر دقیقاً همان خبر یا رویداد یکی از پست‌های شماره‌دار قبلی است "
+            "(حتی با بازنویسی کامل، تیتر متفاوت یا خلاصه‌تر/مفصل‌تر): فقط شماره آن پست را بنویس (مثلاً 2)\n"
+            "3) وگرنه اگر یک پست عادی و غیرتکراری است: فقط بنویس OK\n\n"
+            f"پست جدید:\n{raw_text[:700]}\n\n"
+            f"پست‌های قبلی:\n{formatted}"
         )
-        return answer.startswith("YES")
-    except Exception as exc:
-        logger.warning("Gemini Level 3 check failed: %s", exc)
-        return False
+    else:
+        prompt = (
+            "آیا پست زیر تبلیغ، آگهی، سایت شرط‌بندی، کازینو، کد تخفیف یا معرفی گروهی کانال است؟\n"
+            "فقط یک کلمه جواب بده: AD یا OK\n\n"
+            f"پست:\n{raw_text[:700]}"
+        )
+
+    models_to_try = [GEMINI_MODEL]
+    for fallback in ("gemini-2.5-flash", "gemini-2.0-flash"):
+        if fallback not in models_to_try:
+            models_to_try.append(fallback)
+
+    for model_name in models_to_try:
+        url = (
+            "https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{model_name}:generateContent?key={GEMINI_API_KEY}"
+        )
+        try:
+            resp = requests.post(
+                url,
+                json={
+                    "contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {"temperature": 0.0, "maxOutputTokens": 10},
+                },
+                timeout=20,
+            )
+            if resp.status_code == 404:
+                logger.warning("Gemini model %s returned 404; trying fallback.", model_name)
+                continue
+            if resp.status_code != 200:
+                logger.warning(
+                    "Gemini API (%s) returned HTTP %s: %s",
+                    model_name,
+                    resp.status_code,
+                    resp.text[:200],
+                )
+                return "OK", None
+            answer = (
+                resp.json()
+                .get("candidates", [{}])[0]
+                .get("content", {})
+                .get("parts", [{}])[0]
+                .get("text", "")
+                .strip()
+                .upper()
+            )
+            if answer.startswith("AD"):
+                return "AD", None
+            if answer.startswith("OK"):
+                return "OK", None
+            if picked:
+                match = re.search(r"\d+", answer)
+                if match:
+                    idx_1based = int(match.group(0))
+                    if 1 <= idx_1based <= len(picked):
+                        return "DUP", picked[idx_1based - 1][0]
+            return "OK", None
+        except Exception as exc:
+            logger.warning("Gemini check failed (%s): %s", model_name, exc)
+            return "OK", None
+    return "OK", None
 
 
-def check_duplicate(
+def check_post(
     post: Post,
     norm_text: str,
     recent_posts: list[dict[str, Any]],
-) -> tuple[bool, str]:
-    """Return (is_dup, reason)."""
-    # Media-only post without text: deduplicate by media URL signature
+) -> tuple[str, int | None, str]:
+    """
+    Returns (status, matched_index, detail_or_hash) where status is one of:
+      - "SKIP": empty or advertisement
+      - "DUP": duplicate of recent_posts[matched_index]
+      - "OK": new unique post (detail_or_hash is content hash)
+    """
+    # 1. Fast rule-based ad filter
+    is_ad, ad_reason = is_ad_rule_based(post.text)
+    if is_ad:
+        return "SKIP", None, ad_reason
+
+    # 2. Media-only post without text
     if not norm_text:
         if not post.has_media:
-            return True, "empty"
+            return "SKIP", None, "empty"
         media_sig = text_hash("|".join(sorted(post.photos + post.videos)))
-        for item in recent_posts:
+        for idx, item in enumerate(recent_posts):
             if item.get("hash") == media_sig:
-                return True, "exact-media"
-        return False, media_sig
+                return "DUP", idx, "exact-media"
+        return "OK", None, media_sig
 
     digest = text_hash(norm_text)
 
-    # Level 1: exact normalized text match
-    for item in recent_posts:
+    # 3. Level 1: exact normalized text match
+    for idx, item in enumerate(recent_posts):
         if item.get("hash") == digest:
-            return True, "level1-exact"
+            return "DUP", idx, "level1-exact"
 
-    # Level 2: fuzzy similarity match (skip very short texts)
+    # 4. Level 2: fuzzy similarity match + build candidates for Level 3
+    candidates_for_ai: list[tuple[int, str]] = []
     if len(norm_text) >= MIN_TEXT_LEN_FOR_FUZZY:
-        candidates_for_ai: list[str] = []
-        for item in recent_posts:
+        tokens_new = meaningful_tokens(norm_text)
+        for idx, item in enumerate(recent_posts):
             prev_text = item.get("norm_text", "")
             if len(prev_text) < MIN_TEXT_LEN_FOR_FUZZY:
                 continue
             sim = compute_similarity(norm_text, prev_text)
             if sim >= SIMILARITY_THRESHOLD:
-                return True, f"level2-fuzzy({sim:.2f})"
-            if sim >= 0.25:
-                candidates_for_ai.append(prev_text)
+                return "DUP", idx, f"level2-fuzzy({sim:.2f})"
+            if is_ai_candidate(norm_text, tokens_new, prev_text):
+                candidates_for_ai.append((idx, prev_text))
 
-        # Optional Level 3: AI semantic check when GEMINI_API_KEY is provided
-        if GEMINI_API_KEY and candidates_for_ai:
-            if is_semantic_duplicate_gemini(norm_text, candidates_for_ai):
-                return True, "level3-semantic"
+    # 5. Level 3 (Gemini AI): combined ad + paraphrased-duplicate check
+    if GEMINI_API_KEY and (candidates_for_ai or len(norm_text) >= 40):
+        ai_status, matched_idx = analyze_post_with_gemini(post.text, candidates_for_ai)
+        if ai_status == "AD":
+            return "SKIP", None, "ad-gemini"
+        if ai_status == "DUP" and matched_idx is not None:
+            return "DUP", matched_idx, "level3-semantic"
 
-    return False, digest
+    return "OK", None, digest
+
+
+def is_post_better(new_post: Post, new_norm: str, prev_item: dict[str, Any]) -> bool:
+    prev_len = len(prev_item.get("norm_text", ""))
+    prev_has_media = bool(prev_item.get("has_media", False))
+    new_len = len(new_norm)
+
+    if prev_len > 0 and new_len >= int(prev_len * 1.30) and (new_len - prev_len) >= 60:
+        return True
+    if new_post.has_media and not prev_has_media and new_len >= int(prev_len * 0.85):
+        return True
+    return False
+
+
+def delete_sent_messages(session: requests.Session, chat_id: str, msg_ids: list[int]) -> None:
+    for mid in msg_ids:
+        res = tg_api_call(session, "deleteMessage", {"chat_id": chat_id, "message_id": mid})
+        if res:
+            logger.info("Deleted older shorter post msg_id=%d from %s", mid, chat_id)
+        else:
+            logger.warning("Could not delete older msg_id=%d from %s (likely >48h old).", mid, chat_id)
 
 
 def _extract_bg_url(style: str) -> str:
@@ -373,7 +537,6 @@ def _parse_message_element(channel: str, el: Tag) -> Post | None:
 
     post_url = f"https://t.me/{channel}/{msg_id}"
 
-    # Extract text with clean line breaks
     text_el = el.select_one(".tgme_widget_message_text")
     text = ""
     if text_el:
@@ -381,7 +544,6 @@ def _parse_message_element(channel: str, el: Tag) -> Post | None:
             br.replace_with("\n")
         text = text_el.get_text().strip()
 
-    # Extract photos
     photos: list[str] = []
     for photo_el in el.select(".tgme_widget_message_photo_wrap"):
         style = photo_el.get("style", "")
@@ -389,7 +551,6 @@ def _parse_message_element(channel: str, el: Tag) -> Post | None:
         if url:
             photos.append(urljoin("https://t.me", url))
 
-    # Extract videos
     videos: list[str] = []
     for vid_el in el.select("video[src]"):
         src = vid_el.get("src", "").strip()
@@ -431,16 +592,44 @@ def fetch_channel_posts(channel: str, session: requests.Session) -> list[Post]:
         return []
 
 
+def download_media_bytes(session: requests.Session, url: str) -> bytes | None:
+    try:
+        resp = session.get(url, timeout=45, stream=True)
+        if resp.status_code != 200:
+            logger.warning("Media download HTTP %s for %s", resp.status_code, url[:80])
+            return None
+        content_len = resp.headers.get("Content-Length")
+        if content_len and int(content_len) > MAX_UPLOAD_BYTES:
+            logger.warning("Media too large (%s bytes) for Bot API upload.", content_len)
+            return None
+        chunks: list[bytes] = []
+        total = 0
+        for chunk in resp.iter_content(chunk_size=65536):
+            total += len(chunk)
+            if total > MAX_UPLOAD_BYTES:
+                logger.warning("Media exceeded 49 MB limit during download.")
+                return None
+            chunks.append(chunk)
+        return b"".join(chunks) if total > 0 else None
+    except Exception as exc:
+        logger.warning("Media download failed: %s", exc)
+        return None
+
+
 def tg_api_call(
     session: requests.Session,
     method: str,
     payload: dict[str, Any],
+    files: dict[str, Any] | None = None,
     max_retries: int = 3,
 ) -> dict[str, Any] | None:
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/{method}"
     for attempt in range(max_retries):
         try:
-            resp = session.post(url, json=payload, timeout=REQUEST_TIMEOUT)
+            if files:
+                resp = session.post(url, data=payload, files=files, timeout=90)
+            else:
+                resp = session.post(url, json=payload, timeout=REQUEST_TIMEOUT)
             data = resp.json()
             if data.get("ok"):
                 return data
@@ -457,14 +646,30 @@ def tg_api_call(
     return None
 
 
-def _build_footer(post: Post) -> str:
-    return f"\n\n📌 منبع: @{post.channel}\n🔗 {post.post_url}"
+def format_post_text(post: Post) -> str:
+    """Clean layout: 📌 source at top -> post text -> 🔗 link at bottom."""
+    header = f"📌 منبع: @{post.channel}"
+    footer = f"🔗 {post.post_url}"
+    if post.text:
+        return f"{header}\n\n{post.text}\n\n{footer}"
+    return f"{header}\n\n{footer}"
 
 
-def _send_text_chunks(session: requests.Session, target_chat_id: str, text: str) -> bool:
+def _extract_msg_ids(res: dict[str, Any] | None) -> list[int]:
+    if not res:
+        return []
+    result = res.get("result")
+    if isinstance(result, dict) and "message_id" in result:
+        return [int(result["message_id"])]
+    if isinstance(result, list):
+        return [int(m["message_id"]) for m in result if isinstance(m, dict) and "message_id" in m]
+    return []
+
+
+def _send_text_chunks(session: requests.Session, target_chat_id: str, text: str) -> list[int]:
     limit = 4000
     chunks = [text[i : i + limit] for i in range(0, len(text), limit)] or [""]
-    ok = True
+    sent_ids: list[int] = []
     for chunk in chunks:
         res = tg_api_call(
             session,
@@ -472,60 +677,91 @@ def _send_text_chunks(session: requests.Session, target_chat_id: str, text: str)
             {
                 "chat_id": target_chat_id,
                 "text": chunk,
-                "disable_web_page_preview": False,
+                # Disable cramped Telegram link preview box
+                "disable_web_page_preview": True,
             },
         )
-        if not res:
-            ok = False
+        if res and isinstance(res.get("result"), dict) and "message_id" in res["result"]:
+            sent_ids.append(int(res["result"]["message_id"]))
         time.sleep(0.4)
-    return ok
+    return sent_ids
 
 
-def send_post(session: requests.Session, post: Post, target_chat_id: str) -> bool:
-    footer = _build_footer(post)
-    full_text = f"{post.text}{footer}" if post.text else f"📌 منبع: @{post.channel}\n🔗 {post.post_url}"
+def send_post(session: requests.Session, post: Post, target_chat_id: str) -> list[int]:
+    full_text = format_post_text(post)
 
-    # Case 1: Multiple photos (album)
+    # Case 1: Multiple photos (album) — direct upload for full-size zoomable images
     if len(post.photos) >= 2:
         caption = full_text if len(full_text) <= 1024 else ""
         media = []
+        files: dict[str, Any] = {}
         for idx, photo_url in enumerate(post.photos[:10]):
-            item: dict[str, Any] = {"type": "photo", "media": photo_url}
-            if idx == 0 and caption:
+            raw = download_media_bytes(session, photo_url)
+            if not raw:
+                continue
+            attach_name = f"photo{idx}"
+            files[attach_name] = (f"{attach_name}.jpg", raw, "image/jpeg")
+            item: dict[str, Any] = {"type": "photo", "media": f"attach://{attach_name}"}
+            if len(media) == 0 and caption:
                 item["caption"] = caption
             media.append(item)
-        res = tg_api_call(session, "sendMediaGroup", {"chat_id": target_chat_id, "media": media})
-        if res:
-            if not caption:
-                return _send_text_chunks(session, target_chat_id, full_text)
-            return True
-        # Fallback to text message if Telegram rejects media URLs
+
+        if len(media) >= 2:
+            res = tg_api_call(
+                session,
+                "sendMediaGroup",
+                {"chat_id": target_chat_id, "media": json.dumps(media, ensure_ascii=False)},
+                files=files,
+            )
+            if res:
+                return _extract_msg_ids(res) + (_send_text_chunks(session, target_chat_id, full_text) if not caption else [])
+        elif len(media) == 1:
+            only_key = next(iter(files))
+            payload: dict[str, Any] = {"chat_id": target_chat_id}
+            if caption:
+                payload["caption"] = caption
+            res = tg_api_call(session, "sendPhoto", payload, files={"photo": files[only_key]})
+            if res:
+                return _extract_msg_ids(res) + (_send_text_chunks(session, target_chat_id, full_text) if not caption else [])
+        logger.warning("Album upload failed for @%s; falling back to text link.", post.key)
         return _send_text_chunks(session, target_chat_id, full_text)
 
-    # Case 2: Single photo
+    # Case 2: Single photo — direct upload for full-size zoomable image
     if len(post.photos) == 1:
         caption = full_text if len(full_text) <= 1024 else ""
-        payload: dict[str, Any] = {"chat_id": target_chat_id, "photo": post.photos[0]}
-        if caption:
-            payload["caption"] = caption
-        res = tg_api_call(session, "sendPhoto", payload)
-        if res:
-            if not caption:
-                return _send_text_chunks(session, target_chat_id, full_text)
-            return True
+        raw = download_media_bytes(session, post.photos[0])
+        if raw:
+            payload = {"chat_id": target_chat_id}
+            if caption:
+                payload["caption"] = caption
+            res = tg_api_call(
+                session,
+                "sendPhoto",
+                payload,
+                files={"photo": ("photo.jpg", raw, "image/jpeg")},
+            )
+            if res:
+                return _extract_msg_ids(res) + (_send_text_chunks(session, target_chat_id, full_text) if not caption else [])
+        logger.warning("Photo upload failed for @%s; falling back to text link.", post.key)
         return _send_text_chunks(session, target_chat_id, full_text)
 
-    # Case 3: Video
+    # Case 3: Video — direct upload (up to ~49 MB Bot API limit)
     if post.videos:
         caption = full_text if len(full_text) <= 1024 else ""
-        payload = {"chat_id": target_chat_id, "video": post.videos[0]}
-        if caption:
-            payload["caption"] = caption
-        res = tg_api_call(session, "sendVideo", payload)
-        if res:
-            if not caption:
-                return _send_text_chunks(session, target_chat_id, full_text)
-            return True
+        raw = download_media_bytes(session, post.videos[0])
+        if raw:
+            payload = {"chat_id": target_chat_id, "supports_streaming": "true"}
+            if caption:
+                payload["caption"] = caption
+            res = tg_api_call(
+                session,
+                "sendVideo",
+                payload,
+                files={"video": ("video.mp4", raw, "video/mp4")},
+            )
+            if res:
+                return _extract_msg_ids(res) + (_send_text_chunks(session, target_chat_id, full_text) if not caption else [])
+        logger.warning("Video upload failed for @%s; falling back to text link.", post.key)
         return _send_text_chunks(session, target_chat_id, full_text)
 
     # Case 4: Text only
@@ -544,11 +780,12 @@ def main() -> None:
     state = load_state()
     last_ids: dict[str, int] = state["last_ids"]
     recent_posts: list[dict[str, Any]] = state["recent_posts"]
+    sent_post_keys: list[str] = state["sent_post_keys"]
+    sent_keys_set: set[str] = set(sent_post_keys)
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
 
-    # Fetch each unique source channel once, even if routed to multiple targets
     cache: dict[str, list[Post]] = {}
     new_items: list[tuple[Post, str]] = []
     for channel, target_chat_id in routes:
@@ -566,12 +803,14 @@ def main() -> None:
         else:
             candidates = [p for p in posts if p.msg_id > last_id]
 
+        # Double safety guard: never queue a post_key already processed before
+        candidates = [p for p in candidates if p.key not in sent_keys_set]
+
         if candidates:
             logger.info("Found %d new post(s) in @%s -> %s", len(candidates), channel, target_chat_id)
             for p in candidates:
                 new_items.append((p, target_chat_id))
 
-    # Update last seen ID for every fetched channel
     for channel, posts in cache.items():
         if not posts:
             continue
@@ -585,22 +824,69 @@ def main() -> None:
         save_state(state)
         return
 
-    # Sort all new posts strictly by publication time
     new_items.sort(key=lambda item: (item[0].timestamp, item[0].channel, item[0].msg_id))
 
     sent_count = 0
     dup_count = 0
+    ad_count = 0
+    replaced_count = 0
     for post, target_chat_id in new_items:
-        norm = normalize_text(post.text)
-        is_dup, reason_or_hash = check_duplicate(post, norm, recent_posts)
-        if is_dup:
+        if post.key in sent_keys_set:
             dup_count += 1
-            logger.info("Skipped duplicate @%s/%d (%s)", post.channel, post.msg_id, reason_or_hash)
             continue
 
-        ok = send_post(session, post, target_chat_id)
-        if ok:
+        norm = normalize_text(post.text)
+        status, match_idx, reason_or_hash = check_post(post, norm, recent_posts)
+
+        if status == "SKIP":
+            ad_count += 1
+            sent_keys_set.add(post.key)
+            sent_post_keys.append(post.key)
+            logger.info("Skipped @%s (%s)", post.key, reason_or_hash)
+            continue
+
+        if status == "DUP" and match_idx is not None:
+            prev_item = recent_posts[match_idx]
+            if is_post_better(post, norm, prev_item):
+                old_ids = prev_item.get("sent_msg_ids", [])
+                old_target = prev_item.get("target", target_chat_id)
+                new_ids = send_post(session, post, target_chat_id)
+                if new_ids:
+                    if old_ids:
+                        delete_sent_messages(session, old_target, old_ids)
+                    recent_posts[match_idx] = {
+                        "ts": post.timestamp,
+                        "hash": text_hash(norm) if norm else prev_item.get("hash", ""),
+                        "norm_text": norm[:600],
+                        "channel": post.channel,
+                        "msg_id": post.msg_id,
+                        "target": target_chat_id,
+                        "sent_msg_ids": new_ids,
+                        "has_media": post.has_media,
+                    }
+                    sent_keys_set.add(post.key)
+                    sent_post_keys.append(post.key)
+                    replaced_count += 1
+                    logger.info(
+                        "Replaced @%s/%d with more complete @%s (%s)",
+                        prev_item.get("channel"),
+                        prev_item.get("msg_id"),
+                        post.key,
+                        reason_or_hash,
+                    )
+                    time.sleep(1.0)
+                    continue
+            dup_count += 1
+            sent_keys_set.add(post.key)
+            sent_post_keys.append(post.key)
+            logger.info("Skipped duplicate @%s (%s)", post.key, reason_or_hash)
+            continue
+
+        new_ids = send_post(session, post, target_chat_id)
+        if new_ids:
             sent_count += 1
+            sent_keys_set.add(post.key)
+            sent_post_keys.append(post.key)
             recent_posts.append(
                 {
                     "ts": post.timestamp,
@@ -609,15 +895,23 @@ def main() -> None:
                     "channel": post.channel,
                     "msg_id": post.msg_id,
                     "target": target_chat_id,
+                    "sent_msg_ids": new_ids,
+                    "has_media": post.has_media,
                 }
             )
-            logger.info("Sent @%s/%d -> %s", post.channel, post.msg_id, target_chat_id)
-            time.sleep(1.0)  # Gentle pacing to avoid Telegram flood limits
+            logger.info("Sent @%s -> %s", post.key, target_chat_id)
+            time.sleep(1.0)
         else:
-            logger.error("Failed to send @%s/%d -> %s", post.channel, post.msg_id, target_chat_id)
+            logger.error("Failed to send @%s -> %s", post.key, target_chat_id)
 
     save_state(state)
-    logger.info("Done. Sent: %d | Duplicates skipped: %d", sent_count, dup_count)
+    logger.info(
+        "Done. Sent: %d | Replaced: %d | Ads/Empty skipped: %d | Duplicates skipped: %d",
+        sent_count,
+        replaced_count,
+        ad_count,
+        dup_count,
+    )
 
 
 if __name__ == "__main__":
