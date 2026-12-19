@@ -14,7 +14,7 @@
     "disclosetv": 22456,
     "mohem_mat": 147948,
     "persiannbloomberg": 73989,
-    "mazene": 125066,
+    "mazene": 125067,
     "negaaraan_ac": 13076,
     "aqvalanam": 35285,
     "factnameh": 6654,
@@ -40,8 +40,8 @@
     "startup360": 10577,
     "wbnet": 108119,
     "nooshdaroo_web": 1781,
-    "sut_tw": 156784,
-    "dirty_kids": 409500,
+    "sut_tw": 156788,
+    "dirty_kids": 409503,
     "jebhe_parsi": 44097,
     "futballbadtv": 275798,
     "rapkiingnews": 105316,
@@ -55,91 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133251,
-    "officialpersiatwiter": 540133,
-    "footfun2020": 202027
+    "uttweet": 133252,
+    "officialpersiatwiter": 540135,
+    "footfun2020": 202028
   },
   "recent_posts": [
-    {
-      "ts": 1797604808.0,
-      "hash": "48f496bd8f28e9e2ce80559f",
-      "norm_text": "ثمری نداشت",
-      "channel": "futballbadtv",
-      "msg_id": 275752,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604809.0,
-      "hash": "4ab0e49f1593a5a6047dcb80",
-      "norm_text": "و تمام",
-      "channel": "futballbadtv",
-      "msg_id": 275753,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604818.0,
-      "hash": "137f6cfd4a787cd7a087b0c3",
-      "norm_text": "استقلال و فجر سپاسی تو تهران بدون گل مساوی کردن",
-      "channel": "futballbadtv",
-      "msg_id": 275754,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604821.0,
-      "hash": "8d6430075b034afb4a0949ee",
-      "norm_text": "من روزی سه بار خطاب به خودم",
-      "channel": "comentive",
-      "msg_id": 44998,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604878.0,
-      "hash": "6235a7fd408ae2bfe61f2668",
-      "norm_text": "پایان نیمه اول استقلال 0 0 فجرسپاسی opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540008,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604958.0,
-      "hash": "139b050fb7e9e3297812de15",
-      "norm_text": "از اولین شارژ تا هر واریز بعدی، انواع بونوس ها و هدایای ورود بونوس 0 0 2 خوش آمدگویی برای شروعی قدرتمند بونوس 0 0 1 روی هر واریز بونوس 0 0 1 مخصوص کازینو کد هدیه0 2 بعد از واریز امتیاز وفاداری و هدایای نقدی روزانه برای کاربران فعال کش بک 0 3 هفتگی شارژ و برداشت با کارت به کارت آنلاین و ارز دیجیتال g27",
-      "channel": "dirty_kids",
-      "msg_id": 409438,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604959.0,
-      "hash": "8823fba746a034bbf1f0d77c",
-      "norm_text": "اپلیکیشن اندروید بدون فیلتر لنز بت ثبت نام آسان و سریع اپلیکیشن را روی موبایل اندروید خود نصب کنید و بدون نیاز به وارد سایت شوید g27",
-      "channel": "dirty_kids",
-      "msg_id": 409439,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604962.0,
-      "hash": "049caadcfe706d999d8d80ff",
-      "norm_text": "زیاد جق زدن با تمدن کهن به دلقک بازی منجر میشه، برای خود اون تمدن کهن هم حیثیت نمیمونه",
-      "channel": "aqvalanam",
-      "msg_id": 35269,
-      "target": "-1005662011798"
-    },
-    {
-      "ts": 1797604981.0,
-      "hash": "85d0cc31d9cf807cea315087",
-      "norm_text": "مقتدی صدر از نخست وزیر عراق به دلیل مبارزه با مقاومت تشکر کرد و او را فرمانده نیروهای اصلاحات نامید opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540009,
-      "target": "-1005939504325"
-    },
-    {
-      "ts": 1797604989.0,
-      "hash": "084d677166993989ab4e34e1",
-      "norm_text": "فهمیدی منظورمو؟",
-      "channel": "dirty_kids",
-      "msg_id": 409440,
-      "target": "-1005939504325"
-    },
     {
       "ts": 1797605004.0,
       "hash": "530b9990415841892bd44ba6",
@@ -4450,6 +4370,127 @@
         499
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797665417.0,
+      "hash": "88de4803dda848421c9caef9",
+      "norm_text": "این مغز توعه؟ اگه انقدر مغز داری پس چرا انقدر خنگی؟ bahar",
+      "channel": "sut_tw",
+      "msg_id": 156785,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        500,
+        501
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797665603.0,
+      "hash": "cd96c90c18fcc96a5ff16c14",
+      "norm_text": "رجب زاده در مورد اختلاف فجر و تراکتور برید بگردید اولین جایی که پرچم آذربایجان و ترکیه اومد کجا بوده؟ rgh",
+      "channel": "footfun2020",
+      "msg_id": 202028,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        502
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797665709.0,
+      "hash": "d4d4f85350d5fa0ce1ff2d20",
+      "norm_text": "یه امتحان اوپن بوک باید میدادیم در اصل open pdf بین همکارام فقط من بار اول قبول شدم چون اونا دکمه ctrl f رو بلد نبودن و نمیدونستن میتونن واژه ها رو سرچ کنن الان فک میکنن من نابغه ام واقعا آدم باید جایی کار کنه که یه سر و گردن از بقیه بالاتر باشه",
+      "channel": "sut_tw",
+      "msg_id": 156787,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        503
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797666011.0,
+      "hash": "3731c1da5b19c5ea0b6eb44a",
+      "norm_text": "ما الان چی همیم؟ عزیزم ما یه تصمیم صد در صد اشتباه با chemistry فوق العاده ایم",
+      "channel": "sut_tw",
+      "msg_id": 156788,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        504
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797666015.0,
+      "hash": "06584aad3ac86f518a6e0c71",
+      "norm_text": "شاید بگید برنامه نویسا اوسکولن هوش مصنوعی رو ساختن خودشون رو بیکار کردن؛ ولی برنامه نویس ها یه چیز عجیب دیگه هم قبلا ساختن به اسم اوپن سورس توی هیچ صنعت دیگه ای به جز صنعت نرم افزار نمیبینی کسی کاری کنه بعد رایگان در اختیار بقیه بذارتش nima hamdi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540134,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        505
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797666062.0,
+      "hash": "8f98361cad06cf2f333e955e",
+      "norm_text": "ویدیو لو رفته از پدر تشریفات ایران تو یه رستوان اطراف تهران",
+      "channel": "dirty_kids",
+      "msg_id": 409501,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        506
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797666062.0,
+      "hash": "5463630ecd1cd6860993ccea",
+      "norm_text": "من در تمام اوقات",
+      "channel": "dirty_kids",
+      "msg_id": 409502,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        507
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797666063.0,
+      "hash": "8ff9c9617da5f489d8b64057",
+      "norm_text": "تو آلاسکا الان هوا تاریکه و تا 3 بهمن هم خورشید قرار نیس طلوع کنه",
+      "channel": "dirty_kids",
+      "msg_id": 409503,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        508
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797666205.0,
+      "hash": "08b2e3b9df21569db086c6ad",
+      "norm_text": "بخریم یا بفروشیم؟",
+      "channel": "mazene",
+      "msg_id": 125067,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        167
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797666310.0,
+      "hash": "c9745defddc1e2c8c7ac6a67",
+      "norm_text": "الان دلت بسوزه بعدا ماتحتت میسوزه 𝐑𝐢𝐑𝐢",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540135,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        509
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -4557,6 +4598,17 @@
     "aqvalanam/35285",
     "mazene/125066",
     "jebhe_parsi/44097",
-    "officialpersiatwiter/540133"
+    "officialpersiatwiter/540133",
+    "sut_tw/156785",
+    "uttweet/133252",
+    "footfun2020/202028",
+    "sut_tw/156787",
+    "sut_tw/156788",
+    "officialpersiatwiter/540134",
+    "dirty_kids/409501",
+    "dirty_kids/409502",
+    "dirty_kids/409503",
+    "mazene/125067",
+    "officialpersiatwiter/540135"
   ]
 }
