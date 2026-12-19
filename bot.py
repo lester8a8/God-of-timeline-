@@ -43,7 +43,8 @@ STATE_FILE = BASE_DIR / "state.json"
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 TARGET_CHAT_ID = os.environ.get("TELEGRAM_TARGET_CHAT_ID", "").strip()
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "").strip()
+_RESOLVED_GEMINI_MODELS: list[str] | None = None
 
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.78"))
 DEDUP_WINDOW_HOURS = int(os.environ.get("DEDUP_WINDOW_HOURS", "72"))
@@ -340,6 +341,57 @@ def is_ai_candidate(norm_a: str, tokens_a: set[str], norm_b: str) -> bool:
     return len(tokens_a & meaningful_tokens(norm_b)) >= 3
 
 
+def get_gemini_models() -> list[str]:
+    """Auto-discover available Flash models for this API key (cached once per run)."""
+    global _RESOLVED_GEMINI_MODELS
+    if _RESOLVED_GEMINI_MODELS is not None:
+        return _RESOLVED_GEMINI_MODELS
+
+    preferred = [
+        "gemini-3.6-flash",
+        "gemini-3.5-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-3.1-flash",
+        "gemini-3-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-flash",
+    ]
+    candidates: list[str] = []
+    if GEMINI_MODEL:
+        candidates.append(GEMINI_MODEL)
+
+    try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
+        resp = requests.get(url, timeout=15)
+        if resp.status_code == 200:
+            available = []
+            for m in resp.json().get("models", []):
+                methods = m.get("supportedGenerationMethods", [])
+                name = m.get("name", "").removeprefix("models/")
+                if "generateContent" in methods and "flash" in name and "image" not in name and "audio" not in name and "tts" not in name:
+                    available.append(name)
+            for p_name in preferred:
+                for av in available:
+                    if av == p_name or av.startswith(p_name + "-"):
+                        if av not in candidates:
+                            candidates.append(av)
+            for av in sorted(available, reverse=True):
+                if av not in candidates:
+                    candidates.append(av)
+            logger.info("Discovered Gemini models: %s", candidates[:5])
+        else:
+            logger.warning("Gemini list models returned HTTP %s: %s", resp.status_code, resp.text[:200])
+    except Exception as exc:
+        logger.warning("Failed to discover Gemini models: %s", exc)
+
+    for p_name in preferred:
+        if p_name not in candidates:
+            candidates.append(p_name)
+
+    _RESOLVED_GEMINI_MODELS = candidates
+    return _RESOLVED_GEMINI_MODELS
+
+
 def analyze_post_with_gemini(
     raw_text: str,
     candidates: list[tuple[int, str]],
@@ -374,12 +426,8 @@ def analyze_post_with_gemini(
             f"پست:\n{raw_text[:700]}"
         )
 
-    models_to_try = [GEMINI_MODEL]
-    for fallback in ("gemini-2.5-flash", "gemini-2.0-flash"):
-        if fallback not in models_to_try:
-            models_to_try.append(fallback)
-
-    for model_name in models_to_try:
+    models_to_try = list(get_gemini_models())
+    for model_name in list(models_to_try):
         url = (
             "https://generativelanguage.googleapis.com/v1beta/models/"
             f"{model_name}:generateContent?key={GEMINI_API_KEY}"
@@ -389,12 +437,14 @@ def analyze_post_with_gemini(
                 url,
                 json={
                     "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {"temperature": 0.0, "maxOutputTokens": 10},
+                    "generationConfig": {"temperature": 0.0, "maxOutputTokens": 64},
                 },
                 timeout=20,
             )
             if resp.status_code == 404:
-                logger.warning("Gemini model %s returned 404; trying fallback.", model_name)
+                logger.warning("Gemini model %s returned 404; skipping it for this run.", model_name)
+                if _RESOLVED_GEMINI_MODELS and model_name in _RESOLVED_GEMINI_MODELS:
+                    _RESOLVED_GEMINI_MODELS.remove(model_name)
                 continue
             if resp.status_code != 200:
                 logger.warning(
