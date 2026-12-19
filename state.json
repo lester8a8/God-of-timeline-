@@ -10,7 +10,7 @@
     "vahidonline": 79511,
     "mamlekate": 105659,
     "twitter_neviss": 62481,
-    "insiderpaper": 46601,
+    "insiderpaper": 46602,
     "disclosetv": 22456,
     "mohem_mat": 147919,
     "persiannbloomberg": 73989,
@@ -4011,6 +4011,14 @@
       "channel": "futballbadtv",
       "msg_id": 275796,
       "target": "-1005939504325"
+    },
+    {
+      "ts": 1797650945.0,
+      "hash": "db5b10a4b68f1171a1c43339",
+      "norm_text": "just in us determines somali refugees without permanent residence can be deported follow",
+      "channel": "insiderpaper",
+      "msg_id": 46602,
+      "target": "-1005935478040"
     }
   ]
 }
