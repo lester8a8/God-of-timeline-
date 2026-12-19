@@ -37,6 +37,7 @@ jobs:
           TELEGRAM_TARGET_CHAT_ID: ${{ secrets.TELEGRAM_TARGET_CHAT_ID }}
           # سطح ۳ (تشخیص بازنویسی خبری و تبلیغات با هوش مصنوعی رایگان Gemini):
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: "gemini-3.5-flash-lite"
           # تنظیمات اختیاری:
           SIMILARITY_THRESHOLD: "0.78"
           DEDUP_WINDOW_HOURS: "72"
