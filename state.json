@@ -6,13 +6,13 @@
     "iliaen": 4760,
     "ir_breakingnews": 40433,
     "geopoliticintel": 13606,
-    "bbtoday": 99865,
+    "bbtoday": 99866,
     "vahidonline": 79511,
     "mamlekate": 105659,
     "twitter_neviss": 62481,
     "insiderpaper": 46602,
     "disclosetv": 22456,
-    "mohem_mat": 147919,
+    "mohem_mat": 147920,
     "persiannbloomberg": 73989,
     "mazene": 125065,
     "negaaraan_ac": 13075,
@@ -4018,6 +4018,14 @@
       "norm_text": "just in us determines somali refugees without permanent residence can be deported follow",
       "channel": "insiderpaper",
       "msg_id": 46602,
+      "target": "-1005935478040"
+    },
+    {
+      "ts": 1797653600.0,
+      "hash": "e83d2642bc8295497187e601",
+      "norm_text": "شبکه 12 تلویزیون اسراییل از تعیین ضرب الاجل چهارماهه از سوی گادی آیزنکوت نخست وزیر و آویگدور لیبرمن وزیر جنگ این رژیم، برای خلع سلاح جنبش حماس خبر داد",
+      "channel": "mohem_mat",
+      "msg_id": 147920,
       "target": "-1005935478040"
     }
   ]
