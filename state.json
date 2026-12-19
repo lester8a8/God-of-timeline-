@@ -8,7 +8,7 @@
     "geopoliticintel": 13606,
     "bbtoday": 99870,
     "vahidonline": 79514,
-    "mamlekate": 105664,
+    "mamlekate": 105665,
     "twitter_neviss": 62495,
     "insiderpaper": 46604,
     "disclosetv": 22457,
@@ -16,11 +16,11 @@
     "persiannbloomberg": 74040,
     "mazene": 125087,
     "negaaraan_ac": 13087,
-    "aqvalanam": 35311,
+    "aqvalanam": 35313,
     "factnameh": 6655,
-    "hooshvand": 798,
+    "hooshvand": 801,
     "masoudsharings": 1293,
-    "codecloude": 2707,
+    "codecloude": 2708,
     "caulfild": 12721,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -44,10 +44,10 @@
     "dirty_kids": 409576,
     "jebhe_parsi": 44109,
     "futballbadtv": 275798,
-    "rapkiingnews": 105359,
+    "rapkiingnews": 105361,
     "koz_lism": 31709,
     "comentive": 45035,
-    "dailyofethnicjokes": 8273,
+    "dailyofethnicjokes": 8277,
     "chehreye_shahrestan": 44356,
     "shaantaazhgar": 12261,
     "gamenei": 459,
@@ -57,168 +57,9 @@
     "watchyoutubefa": 8372,
     "uttweet": 133316,
     "officialpersiatwiter": 540299,
-    "footfun2020": 202066
+    "footfun2020": 202071
   },
   "recent_posts": [
-    {
-      "ts": 1797662353.0,
-      "hash": "4dfef7739e4429841e7c9cf5",
-      "norm_text": "صابرین نیوز تصویر حسن صدیق عامل تیراندازی در نماز جمعه زیرکوه خراسان جنوبی پ ن در رخداد تیراندازی دیروز در زیرکوه خراسان جنوبی در محل نمازجمعه و طبق آخرین اعلام متاسفانه 4 نفر از هموطنان جان خود را ازدست داده و عده ای زخمی شدند انگیزه تیرانداز اعلام نشده است",
-      "channel": "mohem_mat",
-      "msg_id": 147944,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        159
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662411.0,
-      "hash": "de26c519685c565703b46ae2",
-      "norm_text": "یه پسره موبایل رفیقشو کش رفته و این وضعیت تماسایی هست که فقط تو یه روز، با دخترا داشته سوپرانا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540125,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        468
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662414.0,
-      "hash": "48cfeb20a30c9d4f5207d27a",
-      "norm_text": "یه پسره سگ این دختر خانم شده و قلاده انداخته دور گردنش",
-      "channel": "dirty_kids",
-      "msg_id": 409498,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        469
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662414.0,
-      "hash": "eff162872dc5db49291f77de",
-      "norm_text": "جدیدترین ترند تیک تاک؛ دختر خانم ها سوار گردن دوست پسرشون میشن و به این شکل باهمدیگه آشپزی می کنن",
-      "channel": "dirty_kids",
-      "msg_id": 409499,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        470
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662415.0,
-      "hash": "c50bb3c3a446db1eb412a901",
-      "norm_text": "دنیای شعر و موسیقی در سوگ هنرمندی بزرگ جهانبخش پازوکی، شاعر و آهنگساز شماری از ماندگارترین ترانه های موسیقی ایران و نوازنده توانای ویولن، در 90سالگی در لس آنجلس درگذشت",
-      "channel": "dirty_kids",
-      "msg_id": 409500,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        471
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662712.0,
-      "hash": "4a969e9a808d2592b3d4e69c",
-      "norm_text": "قرار شام با امباپه، وینیسیوس یا بلینگام؟ مارک کاسادو احتمالا اصلا نرم به اون قرار شام rgh",
-      "channel": "footfun2020",
-      "msg_id": 202026,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        472
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662712.0,
-      "hash": "a6f904dd2f6b35bb5fdc2b9f",
-      "norm_text": "یکی از دوستام از تهران تا قم توضیح میداد چرا درونگراس shayan soleimani",
-      "channel": "sut_tw",
-      "msg_id": 156776,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        473
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797662775.0,
-      "hash": "ede5946d8d45065ba15cd9b3",
-      "norm_text": "شنبه ها این هفته قرایت درخشانی از استاد عبدالباسط سوره مریم مقام رست به روایت ورش از نافع",
-      "channel": "mohem_mat",
-      "msg_id": 147945,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        160
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662796.0,
-      "hash": "f7fbeca7c3e962693e2a58fc",
-      "norm_text": "صحبت ها همش درباره پارگی مقعد نظام بود، فرصت نشد به سکس دهانی که داشته هم پرداخته بشه",
-      "channel": "aqvalanam",
-      "msg_id": 35278,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        117
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662826.0,
-      "hash": "a365a0841dbd77f5c4c2f2ea",
-      "norm_text": "این ساز زدن هم عجیبه ها یکی می شینه پشت سازش، یکی می شینه روی سازش، یکی سازشو می کنه تو دهنش، یکی می گیره بغلش ، یکی می ذاره بین پاهاش، واقعا عجیب شقایق",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540126,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        474
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797662923.0,
-      "hash": "4ff68f3e9fc84692c1b0708d",
-      "norm_text": "این فرمانده سابق نیروی هوایی امارات و رفیق نزدیک محمد بن زاید هست اومده تو یک پادکست داره این ادعا رو میکنه که امارات از روز 3 جنگ شروع به حمله به ایران کرد و تهران رو هم می زد حتی seyed shahaboddin",
-      "channel": "twitter_neviss",
-      "msg_id": 62482,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        161
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797662998.0,
-      "hash": "6f6a3a46b8795a31b6fdf628",
-      "norm_text": "کونده داشت با آدیمی شام میخورد که از طریق پخش زنده تلویزیون فهمید خونشو دزد زده",
-      "channel": "futballbadtv",
-      "msg_id": 275797,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        475
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797663019.0,
-      "hash": "e0cd77ad89aad84d02c4fc7d",
-      "norm_text": "دیشب توی بازی استقلال و فجر سپاسی شیراز این دختر جیمی جامپ نوجوان وارد زمین شد و به سمت آسانی بازیکن استقلال رفت و در آغوشش گرفت و باعث شد این صحنه و تصاویر زیبا خلق بشه rada",
-      "channel": "uttweet",
-      "msg_id": 133245,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        476,
-        477,
-        478,
-        479
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797663134.0,
       "hash": "786d2e76617395f7425134e3",
@@ -6093,6 +5934,163 @@
         291
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797714915.0,
+      "hash": "7346ccb267afb87942009062",
+      "norm_text": "اون ابراز امیدواری یه مقدار نظام کمک کند سرش را ببرم توش داره",
+      "channel": "aqvalanam",
+      "msg_id": 35312,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        181
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797714963.0,
+      "hash": "44198034dfbdb26db0e5513c",
+      "norm_text": "امروز 29 آذر، روز پسره",
+      "channel": "rapkiingnews",
+      "msg_id": 105360,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        815
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797714983.0,
+      "hash": "7b04587483bd0e4e5a203365",
+      "norm_text": "",
+      "channel": "aqvalanam",
+      "msg_id": 35313,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        182
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797715303.0,
+      "hash": "68726170295aa6d4797e6dfc",
+      "norm_text": "از این به بعد با یک پرامپت، ظاهر google antigravity رو به سلیقه خودت تغییر بده گوگل قابلیت ساخت تم های اختصاصی با هوش مصنوعی رو به antigravity اضافه کرده کافیه دستور theme رو وارد کنی و یک توضیح متنی، تصویر مرجع یا اسکرین شات بهش بدی ساخت تم اختصاصی روشن و تاریک شخصی سازی رنگ بندی کدها syntax highlighting ساخت پس زمینه متحرک برای صفحه اصلی و چت اشتراک گذاری تم ها و نصب با یک کلیک وارد کردن تم های ترمینال از github یا فایل محلی این قابلیت در نسخه cli هم در دسترسه theme new ساخت تم با پیش نمایش زنده theme import وارد کردن تم های آماده مثلا می تونی یک محیط کدنویسی با پس زمینه متحرک سایبرپانکی و ر",
+      "channel": "codecloude",
+      "msg_id": 2708,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        183
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797715823.0,
+      "hash": "6550cde84c7e6d8132978bd6",
+      "norm_text": "توقف پژوهش های پیش آموزش با opus و تعویق آموزش مدل های مرزی توسط anthropic شرکت anthropic اعلام کرد از مدل بعدی opus، پژوهش در زمینه پیش آموزش مدل های زبانی را برای جلوگیری از پیشرفت فراتر از opus 5 5 مسدود خواهد کرد این شرکت اذعان کرده که این اقدام ممکن است حتی به توقف برخی پژوهش های قانونی یا غیرمرتبط نیز منجر شود علاوه بر این، anthropic برای مدیریت ریسک، فرآیند پیش آموزش بزرگ بعدی خود را دست کم 6 هفته به تعویق انداخته و دوره ای 2 هفته ای را برای بررسی پیش از به کارگیری مدل های جدید اعمال می کند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 799,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        184
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797715882.0,
+      "hash": "5549df928d61ad4cdda7cfed",
+      "norm_text": "انتشار زبان برنامه نویسی rattle توسط anthropic با قابلیت اثبات ریاضی کدها شرکت anthropic زبان برنامه نویسی جدیدی به نام rattle را متن باز کرد که با الگوبرداری از rust، برای عصر کدنویسی مبتنی بر هوش مصنوعی توسعه یافته است هدف این زبان اثبات ریاضی درستی عملکرد کدها تا سطح بایت های فایل اجرایی است؛ برنامه نویس برای هر تابع شروط را تعیین می کند و دستیار antt پایبندی دقیق به آن را بررسی می نماید دستیابی به اشکال زدایی تا 10 برابر سریع تر از rust و رسیدن به فایل اجرایی در کمتر از 100 میلی ثانیه از اهداف کلیدی این پروژه است هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 800,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        185
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797715965.0,
+      "hash": "0a286517ce965d93887a8979",
+      "norm_text": "رونمایی meta از مدل چندوجهی muse glimmer 1 5 برای کدنویسی محلی شرکت meta مدل چندوجهی جدید muse glimmer 1 5 را با 30 میلیارد پارامتر معرفی کرد که توانایی پردازش متن، تصویر و ویدیو را داراست این مدل در بنچمارک های کدنویسی و پردازش های ایجنت محور عملکردی بهتر از رقبای هم اندازه خود مانند مدل های qwen ثبت کرده است به لطف نسخه های فشرده و بهینه سازی حافظه، کاربران می توانند پنجره زمینه 1 میلیون توکنی این مدل را روی سیستم های مجهز به 32 گیگابایت رم یا کارت گرافیک های عادی اجرا کنند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 801,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        186
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797716084.0,
+      "hash": "acaaf6556d02b2b6ce4e2e76",
+      "norm_text": "کانسلو تو بازی با ساراگوسا به دلیل اینکه به داور گفته چشمات ضعیفه و باید عینک بزنی، اخراج شد nas",
+      "channel": "footfun2020",
+      "msg_id": 202069,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        816,
+        817
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797716168.0,
+      "hash": "ed5c35083d8d0c6990c2e20c",
+      "norm_text": "دشمن شماره یک مشهدی ها آنلاین شد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8274,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        818
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797716311.0,
+      "hash": "aaccae4066b7f14c1834ac79",
+      "norm_text": "عاشق ایناییم که میان از من دلیل تنفرم از مشهد رو میپرسن",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8275,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        819
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797716325.0,
+      "hash": "ee416b225a38293c02c7174b",
+      "norm_text": "اصلا مگه تنفر از مشهد دلیل میخواد؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8276,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        820
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797716361.0,
+      "hash": "9c94754ed4afdf3d4fa8e324",
+      "norm_text": "جدیدا خیانت نکردن آپشن شده یادش بخیر قبلا وظیفه بود",
+      "channel": "rapkiingnews",
+      "msg_id": 105361,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        821
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797716558.0,
+      "hash": "083d8a0fc315ce122ef28ecb",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8277,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        822
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -6900,6 +6898,22 @@
     "persiannbloomberg/74037",
     "persiannbloomberg/74038",
     "persiannbloomberg/74039",
-    "persiannbloomberg/74040"
+    "persiannbloomberg/74040",
+    "footfun2020/202068",
+    "aqvalanam/35312",
+    "rapkiingnews/105360",
+    "aqvalanam/35313",
+    "codecloude/2708",
+    "mamlekate/105665",
+    "hooshvand/799",
+    "hooshvand/800",
+    "hooshvand/801",
+    "footfun2020/202069",
+    "dailyofethnicjokes/8274",
+    "footfun2020/202071",
+    "dailyofethnicjokes/8275",
+    "dailyofethnicjokes/8276",
+    "rapkiingnews/105361",
+    "dailyofethnicjokes/8277"
   ]
 }
