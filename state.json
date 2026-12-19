@@ -6,7 +6,7 @@
     "iliaen": 4760,
     "ir_breakingnews": 40462,
     "geopoliticintel": 13606,
-    "bbtoday": 99873,
+    "bbtoday": 99874,
     "vahidonline": 79514,
     "mamlekate": 105666,
     "twitter_neviss": 62495,
@@ -41,7 +41,7 @@
     "wbnet": 108128,
     "nooshdaroo_web": 1788,
     "sut_tw": 156871,
-    "dirty_kids": 409581,
+    "dirty_kids": 409584,
     "jebhe_parsi": 44109,
     "futballbadtv": 275798,
     "rapkiingnews": 105366,
@@ -60,18 +60,6 @@
     "footfun2020": 202077
   },
   "recent_posts": [
-    {
-      "ts": 1797667352.0,
-      "hash": "1129fe79ab15c2d862f94a7e",
-      "norm_text": "بوگاتی از تلویزیون جدید خودش که 400 هزار دلار معادل 116 میلیارد تومن قیمت دارد رونمایی کرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 73991,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        168
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797667352.0,
       "hash": "38a9505289bc73b67ca7691f",
@@ -6092,6 +6080,18 @@
         865
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797721427.0,
+      "hash": "48bd5d59a6e350fcba24c5ce",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 409582,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        866
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -6977,6 +6977,10 @@
     "dirty_kids/409579",
     "chehreye_shahrestan/44358",
     "dirty_kids/409580",
-    "dirty_kids/409581"
+    "dirty_kids/409581",
+    "dirty_kids/409582",
+    "dirty_kids/409583",
+    "dirty_kids/409584",
+    "bbtoday/99874"
   ]
 }
