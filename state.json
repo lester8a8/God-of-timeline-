@@ -13,12 +13,12 @@
     "insiderpaper": 46606,
     "disclosetv": 22459,
     "mohem_mat": 148068,
-    "persiannbloomberg": 74083,
+    "persiannbloomberg": 74085,
     "mazene": 125113,
     "negaaraan_ac": 13096,
     "aqvalanam": 35347,
     "factnameh": 6655,
-    "hooshvand": 806,
+    "hooshvand": 807,
     "masoudsharings": 1293,
     "codecloude": 2711,
     "caulfild": 12725,
@@ -41,13 +41,13 @@
     "wbnet": 108142,
     "nooshdaroo_web": 1794,
     "sut_tw": 156969,
-    "dirty_kids": 409667,
+    "dirty_kids": 409683,
     "jebhe_parsi": 44122,
     "futballbadtv": 275798,
-    "rapkiingnews": 105430,
-    "koz_lism": 31735,
+    "rapkiingnews": 105431,
+    "koz_lism": 31736,
     "comentive": 45051,
-    "dailyofethnicjokes": 8363,
+    "dailyofethnicjokes": 8369,
     "chehreye_shahrestan": 44396,
     "shaantaazhgar": 12261,
     "gamenei": 459,
@@ -57,214 +57,9 @@
     "watchyoutubefa": 8372,
     "uttweet": 133399,
     "officialpersiatwiter": 540488,
-    "footfun2020": 202117
+    "footfun2020": 202118
   },
   "recent_posts": [
-    {
-      "ts": 1797749412.0,
-      "hash": "1a8e7fff412d5659adcd4fb9",
-      "norm_text": "چیزی که تورو نکشت تمرکز درس خوندن رو در تو کشت",
-      "channel": "sut_tw",
-      "msg_id": 156888,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        906
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797749430.0,
-      "hash": "1870875584dd7759e1706d60",
-      "norm_text": "خانوم انقدر ایرانیه که اسم شقایق رو عوض کرده گذاشته شی چون شقایق شق عایق خونده میشه و معنی کاندوم میده",
-      "channel": "aqvalanam",
-      "msg_id": 35316,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        196
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797749581.0,
-      "hash": "abc70325985a20ddeb13012b",
-      "norm_text": "من هرچی استوری کلوزفرند ببینم لایک میکنم محتواش هم مهم نیست از نود بگیر تا کفتر محله اون بنده خدا احساس راحتی کرده با من، حداقل وظیفم، لایک کردنشه sepp",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540312,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        907
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797749597.0,
-      "hash": "5ae9c68a710749fcd6ec3c2c",
-      "norm_text": "امسال هر بار که طلا سعی در افزایش قیمت داشته، آمریکا راهی برای پایین کشیدن آن پیدا کرد اما سلطه غرب بر طلا ممکن است به پایان خود نزدیک شود و چین به تازگی اعلام کرده است که این اتفاق چه زمانی رخ می دهد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40486,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        337
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797749702.0,
-      "hash": "722a109e2199dee8301ec555",
-      "norm_text": "انقدر مدرن شده ایران که دختر میره برای مصاحبه کاری میگن هشت ساعت در روز شش روز در هفته بعلاوه دو بار سکس در ماه نداشتیم اینارو تو دانمارک",
-      "channel": "aqvalanam",
-      "msg_id": 35317,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        197
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797749710.0,
-      "hash": "bef4d880aaccb78b7d127f89",
-      "norm_text": "من مسیول ناراحت شدن تو بعد از اینکه بهت در مورد مرزهایی که دارم گفتم، نیستم",
-      "channel": "sut_tw",
-      "msg_id": 156889,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        908
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797749726.0,
-      "hash": "2d9a2583a5aa0b146685c9a5",
-      "norm_text": "دلار دولتی 288 000",
-      "channel": "mazene",
-      "msg_id": 125088,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        338
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797749737.0,
-      "hash": "2b47037e0f60caf51be4722f",
-      "norm_text": "بهتر است بدون شام به رختخواب بروید تا اینکه با بدهی از خواب بیدار شوید بنجامین فرانکلین",
-      "channel": "ir_breakingnews",
-      "msg_id": 40487,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        339
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797749857.0,
-      "hash": "123c536b44c2a127f8b67cea",
-      "norm_text": "هولدرهای بیت کوین در عرض 30 روز 67 میلیارد دلار ضرر کردند که بیشترین میزان در حداقل 6 سال گذشته است",
-      "channel": "ir_breakingnews",
-      "msg_id": 40488,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        340
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797749886.0,
-      "hash": "72de77bcf0c216f11939c4d8",
-      "norm_text": "لوکاس واسکز خیلی کم آدم هایی پیدا می شن که بتونن مثل وینیسیوس فشار رسانه ها رو تحمل کنن من تا حالا همچین چیزی ندیدم nas",
-      "channel": "footfun2020",
-      "msg_id": 202081,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        909
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797750074.0,
-      "hash": "6b71a2d822eb2b750d054707",
-      "norm_text": "سال 2013 همین موقع بیت کوین در عرض چند ساعت 38 درصد سقوط کرد و به 420 دلار رسید اگر کسی در آن زمان، 10 000 دلار بیت کوین می خرید، امروز ارزش آن بیش از 1 1 میلیون دلار بود",
-      "channel": "ir_breakingnews",
-      "msg_id": 40489,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        341,
-        342
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797750078.0,
-      "hash": "2725762bdd9dae2073407a88",
-      "norm_text": "این گربهه وقتی صاحبش خونه نیست، واسه خودش میچرخه و آواز میخونه یکی از پربازدیدترین ویدیوهای دیروز بوده al",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540313,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        910
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797750310.0,
-      "hash": "a4972cbe0bfd9d1a3cda4134",
-      "norm_text": "واقعا هیچی به اندازه passive income حال نمی ده سود سهام عدالتم واریز شده",
-      "channel": "sut_tw",
-      "msg_id": 156891,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        911
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797750526.0,
-      "hash": "21859620cc2da7943bf136ef",
-      "norm_text": "اگه دوره های جنون شناسی یهودستیزی اقوال رو گذرونده باشید این تست براتون آسونه نه تنها قطعات اجساد توشون پیدا نشده، بلکه از غزه هم نبوده تناژ واردات ضایعات از اسراییل افزایش پیدا کرده یه مشت چپ از خودشون تیوری دادن که از غزه جمع شده، بعد از خودشون تیوری دادن که توش تکه استخوان این چیزها هست، که بعد گمرک رو مجبور کنند که بیشتر رو جنس تحقیق انجام بده، تا با کش دادن زمان تحقیق جلوی واردات رو بگیرن یکی از موارد تیپیکال این جنون",
-      "channel": "aqvalanam",
-      "msg_id": 35319,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        198
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797750606.0,
-      "hash": "a7dda4dee8326432525b2214",
-      "norm_text": "چطوری مثل درباری ها و اشراف زاده ها فحش بدیم که به کسی برنخوره؟",
-      "channel": "dirty_kids",
-      "msg_id": 409587,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        912
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797750606.0,
-      "hash": "fe7c708862ac3f646212d28d",
-      "norm_text": "روستای چرتقلو هشترود کم کم با شاباش ها میشه استخر اسکناس درست کرد",
-      "channel": "dirty_kids",
-      "msg_id": 409588,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        913
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797750610.0,
-      "hash": "98352b3b128bd3963895e0d3",
-      "norm_text": "انقدر نمیدونم دسته گلامو چجوری بیارم خونه، میدم دست داداشم بیاد تو پذیرایی بده بهم امروز روبوسیم کرد باهام خیلی تو نقشش بود",
-      "channel": "sut_tw",
-      "msg_id": 156892,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        914
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797750711.0,
       "hash": "0f85f59f7096bb89ebcbcec0",
@@ -6093,6 +5888,210 @@
         1244
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797802505.0,
+      "hash": "96e50cc6751bee0390a0be42",
+      "norm_text": "بااارها و بااارهااا این فانتزی حجابیهای کیری پیک می رو دیدم که یه توهم دارن احساس میکنن مروارید نامکشوف زیبایین احساس میکنن اگه مرحمت کنن و حجابشونو بردارن زمین و زمان شیفته زیبایی و جمالاتشون میشه متاسفانه خودشونو اینجوری دلداری میدن",
+      "channel": "dirty_kids",
+      "msg_id": 409669,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1245
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797802505.0,
+      "hash": "7928bb9963d8193600f7098a",
+      "norm_text": "آخوند مادرقحبه شب یلدا منفورترین شب هست و مردم قبلا حالشون از این شب بهم میخورد برای همین میوه تابستونی رو تو زمستون میخوردن و عصبانی بودن",
+      "channel": "dirty_kids",
+      "msg_id": 409671,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1246
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797802715.0,
+      "hash": "32740b9e2fa73a5938f08985",
+      "norm_text": "ولودیمیر زلنسکی، رییس جمهوری اوکراین، از تصمیم کانادا برای اختصاص حدود 3 میلیارد و 150 میلیون دلار کمک به بودجه این کشور در سال 2027 خبر داد و افزود کانادا تاکنون بیش از 6 میلیارد دلار کمک بودجه ای و 3 میلیارد و 500 میلیون دلار از محل سود دارایی های مسدودشده روسیه در اختیار اوکراین قرار داده است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74084,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        501
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797802793.0,
+      "hash": "a798d9ef8063bbb6b0771682",
+      "norm_text": "رسانه منتسب به مجتبی خامنه ای با انتشار کلیپی نوشت طوفان در راه است اشاره به شروع عملیات نظامی احتمالی ایران برای شکست محاصره دریایی بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74085,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        502
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797803281.0,
+      "hash": "117b172c0fe9c99e79631ffe",
+      "norm_text": "تو هیچ اپلیکیشنی نریدن برات،بگیر بخواب",
+      "channel": "rapkiingnews",
+      "msg_id": 105431,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1247
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797803527.0,
+      "hash": "709a2f9a49fa2e591fbdc319",
+      "norm_text": "نحوه خوشامدگویی در زنجان",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8364,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1248
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804092.0,
+      "hash": "d8df2eeb6a9220bb649d44e9",
+      "norm_text": "امروز، روز قدردانی از دخترای قد کوتاهه",
+      "channel": "dirty_kids",
+      "msg_id": 409672,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1249
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804102.0,
+      "hash": "18d25fc193fddf10da833699",
+      "norm_text": "پسرا واقعا میتونن خرس رو شکست بدن یه پسر کوهنورد در یه نبرد سنگین با یه خرس، موفقیت شد شکستش بده و این تیوری که پسرا میتونن خرس رو شکست بدن رو رسما تایید کرد",
+      "channel": "dirty_kids",
+      "msg_id": 409673,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1250
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804113.0,
+      "hash": "7031913887cdebe32964df33",
+      "norm_text": "اثر هنری دیگه ای که اصفهانیا خلق کردن خلاقیت10 10 چند روز دیگه برف ادامه داشته باشه کار بجاهای باریکی میکشه",
+      "channel": "dirty_kids",
+      "msg_id": 409674,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1251
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804126.0,
+      "hash": "c19a99ea442b540587c5601c",
+      "norm_text": "فاطی تاجیک تیک تاکر رکورد پارتنر داشتن رو زد ایشون در عرض فقط 5 ماه با 5 نفر دیده شد",
+      "channel": "dirty_kids",
+      "msg_id": 409675,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1252
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804144.0,
+      "hash": "0024763372d978e94c004fd0",
+      "norm_text": "مگه میشه یه ویدیو 15 ثانیه ای رو هفتصد بار ببینی و بازم تکراری نشه؟",
+      "channel": "dirty_kids",
+      "msg_id": 409680,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1253
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804152.0,
+      "hash": "7500ff013a5946c57ff5f0b9",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 409681,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1254
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804166.0,
+      "hash": "28b8de1c1262659483c6616c",
+      "norm_text": "کنید و 0 0 3 درصد بیشتر حسابت شارژ بشه پولت رو 0 0 3 درصد بیشتر کن در اندوبت شانس مال کساییه که ریسک می کنن؛ برد مال کساییه که هوشمندانه انتخاب می کنن اگر در 24 ساعت اول برنده نشدی، طبق شرایط طرح ضرر شما تضمین می شود همین حالا شروع کن و 24 ساعت اول را تجربه کن a29 همین حالا در ثبت نام کن undo20248autto click کانال اندوبت",
+      "channel": "dirty_kids",
+      "msg_id": 409682,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1255
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797804504.0,
+      "hash": "c4e984109a24b09fec391abb",
+      "norm_text": "برا یزدیا، کرمانیا، بلوچا، و همدانیا جوک بساز لطفا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8365,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1256
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797804529.0,
+      "hash": "937e58114bad609bad21697b",
+      "norm_text": "لیست بدترین جاها برای زندگی رو فرستاده میگه جوک بذار از اینا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8366,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1257
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797804566.0,
+      "hash": "8ca246cd01f80c9bd1a040ac",
+      "norm_text": "خوزستانی مظلوم ما هم جوک می خوایم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8367,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1258
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797804608.0,
+      "hash": "d79c79ee7fceea96f863b6f8",
+      "norm_text": "میگفتی بلوچ صلح طلب شاید قبول می کردم ولی خوزستانی مظلوم؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8369,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1259
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
@@ -7864,6 +7863,28 @@
     "persiannbloomberg/74083",
     "comentive/45051",
     "rapkiingnews/105430",
-    "footfun2020/202117"
+    "footfun2020/202117",
+    "footfun2020/202118",
+    "koz_lism/31736",
+    "dirty_kids/409669",
+    "dirty_kids/409671",
+    "persiannbloomberg/74084",
+    "persiannbloomberg/74085",
+    "rapkiingnews/105431",
+    "dailyofethnicjokes/8364",
+    "dirty_kids/409672",
+    "dirty_kids/409673",
+    "dirty_kids/409674",
+    "dirty_kids/409675",
+    "dirty_kids/409680",
+    "dirty_kids/409681",
+    "dirty_kids/409682",
+    "dirty_kids/409683",
+    "dailyofethnicjokes/8365",
+    "dailyofethnicjokes/8366",
+    "hooshvand/807",
+    "dailyofethnicjokes/8367",
+    "dailyofethnicjokes/8368",
+    "dailyofethnicjokes/8369"
   ]
 }
