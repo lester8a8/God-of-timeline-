@@ -6,14 +6,14 @@
     "iliaen": 4760,
     "ir_breakingnews": 40533,
     "geopoliticintel": 13606,
-    "bbtoday": 99885,
+    "bbtoday": 99886,
     "vahidonline": 79524,
     "mamlekate": 105668,
     "twitter_neviss": 62504,
     "insiderpaper": 46606,
     "disclosetv": 22459,
     "mohem_mat": 148068,
-    "persiannbloomberg": 74085,
+    "persiannbloomberg": 74086,
     "mazene": 125113,
     "negaaraan_ac": 13096,
     "aqvalanam": 35347,
@@ -44,11 +44,11 @@
     "dirty_kids": 409683,
     "jebhe_parsi": 44122,
     "futballbadtv": 275798,
-    "rapkiingnews": 105431,
+    "rapkiingnews": 105432,
     "koz_lism": 31736,
     "comentive": 45051,
-    "dailyofethnicjokes": 8369,
-    "chehreye_shahrestan": 44396,
+    "dailyofethnicjokes": 8387,
+    "chehreye_shahrestan": 44398,
     "shaantaazhgar": 12261,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,208 +60,6 @@
     "footfun2020": 202118
   },
   "recent_posts": [
-    {
-      "ts": 1797750711.0,
-      "hash": "0f85f59f7096bb89ebcbcec0",
-      "norm_text": "کمتر از 1 از تاریخچه ی بیت کوین، چنین تخفیفی ارایه داده است",
-      "channel": "ir_breakingnews",
-      "msg_id": 40491,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        343
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797785765.0,
-      "hash": "061e8a51b828682282bf698a",
-      "norm_text": "صبح رفتم بانک مشغول نوشتن درخواست کارت بانکی بودم، کنار باجه یه خانم خیلی مسن سرشو کرد تو باجه گفت چرا این ماه سود پولم واریز نشده؛ آماده بودم بگم مادر جان چیزی کم و کسر داری بگو، که صندوقدار گفت پریروز 640 میلیون براتون واریز شده هیچی دیگه، از صبح تو بهت عجیبیم 𝐒𝐨𝐭𝐨𝐮𝐝𝐞𝐡 محمد ستوده 5 6 سال پیش بانک پارسیان اختیاریه بودم یه خانمی اومد سر و وضع داغون و خرید تره بار دستش گفت 70 تومن میخوام بذارم چقدر سود میدین مسیول باجه گفت مادر جان خیلی زیاد نمیشه و جواب درست نمیداد خانومه گفت 70 میلیارد میخوام بذارم venus منم به بار رفته بودم بانک پارسیان شعبه کامرانیه با بادی به غبغب که 5 میلیارد تو حسابمه و ",
-      "channel": "mohem_mat",
-      "msg_id": 148052,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        469
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797750725.0,
-      "hash": "4de9a570ab0ac31a7a19247f",
-      "norm_text": "ونس در همایش جوانان محافظه کار آمریکا هو شد جی دی ونس در فینیکس هنگام سخنرانی با اعتراض شماری از حاضران روبه رو شد و چند دقیقه نتوانست حرفش را ادامه دهد مخالفان او را هو کردند و هوادارانش شعار آمریکا دادند نیک فوینتس، راست افراطی، پیش از همایش از هوادارانش خواسته بود سخنرانی ونس را بر هم بزنند حمایت جوانان جمهوری خواه از نامزدی ونس در انتخابات 2028 طی یک سال گذشته نصف شده است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74048,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        344
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797784778.0,
-      "hash": "b1241a70a38276246c0570b6",
-      "norm_text": "اشتراک گذاری مقاله ای درباره حدس بیرچ و سوینرتون دایر توسط آلتمن آلتمن پیوندی به مقاله ای در پلتفرم alphaxiv با عنوان the rank conjecture of birch and swinnerton dyer for elliptic curves over q به اشتراک گذاشته است این مقاله به بررسی مسیله مشهور حدس رتبه بیرچ و سوینرتون دایر برای خم های بیضوی روی q می پردازد توضیحات یا جزییات بیشتری درباره محتوای این پژوهش یا ارتباط آن با پروژه های هوش مصنوعی در پیام منتشرنشده است هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 805,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        228
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797750801.0,
-      "hash": "6242e43151d99948ce4eb87c",
-      "norm_text": "پاول دورف جمهوری اسلامی اپلیکیشن های بسیاری ساخته است اما ایرانی ها باز تلگرام را ترجیح می دهند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74050,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        346
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797750833.0,
-      "hash": "54a42de55a36c539c374f228",
-      "norm_text": "رییس جمهور ایران در حال طراحی مسیرهای جایگزین برای صادرات نفت هستیم",
-      "channel": "ir_breakingnews",
-      "msg_id": 40492,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        347
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797750931.0,
-      "hash": "54a5856f18d73cc4379ce883",
-      "norm_text": "در اسراییل",
-      "channel": "ir_breakingnews",
-      "msg_id": 40493,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        348
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751144.0,
-      "hash": "b164b9b9385ee90c15c1536b",
-      "norm_text": "نفت 140 دلاری که به جای سرمایه گذاری در زیرساخت و بالا کشیدن کل اقتصاد، صرف سیر کردن دلال ها شد، و کمی بزک دوزک لایف استایل تهرانی، با فتیش تحصیلات عالی که تکنوکرات های مسلمان به مدت چنددهه به سیاست اصلی خودشون، و به آرمان شما، تبدیل کرده بودند، ترکیب شد،",
-      "channel": "aqvalanam",
-      "msg_id": 35320,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        199
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751163.0,
-      "hash": "021f18db47773b40c732bdbb",
-      "norm_text": "5 سال درد صفر درصد سود روحت شاد هولدر",
-      "channel": "ir_breakingnews",
-      "msg_id": 40497,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        349
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751261.0,
-      "hash": "761814c0505d52303ef5991c",
-      "norm_text": "جیمی جامپی که دل ایرانی ها را ربود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74051,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        350,
-        351,
-        352,
-        353,
-        354,
-        355,
-        356,
-        357,
-        358,
-        359
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751307.0,
-      "hash": "05772dadb1a60ea640ac053d",
-      "norm_text": "کریسمس در ایتالیا",
-      "channel": "ir_breakingnews",
-      "msg_id": 40498,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        360
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751336.0,
-      "hash": "d23729c5b74924a36d1e7dff",
-      "norm_text": "قدیما ابراز علاقه خیلی سخت بودم اونم معلوم نبود برسه دست کراشمون یا بقال سر کوچه steven",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540316,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        916
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751421.0,
-      "hash": "418a037bfbd7ddabb84e8380",
-      "norm_text": "اگر ریسک نکنی، برای کسی کار خواهی کرد که ریسک می کند وارن بافت",
-      "channel": "ir_breakingnews",
-      "msg_id": 40499,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        361,
-        362
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751486.0,
-      "hash": "d4e3c8443b6326a94c63db7b",
-      "norm_text": "معاون هماهنگی امور اقتصادی استاندار تهران نرخ بیکاری تهران در تابستان 1404 و پیش از جنگ، 6٫4 درصد بود که پس از جنگ، با افزایش 4٫2 واحد درصدی، در بهار سال جاری به 10٫6 درصد رسید",
-      "channel": "mohem_mat",
-      "msg_id": 148000,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        363
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797751514.0,
-      "hash": "0f16adb88476c2e62988ef94",
-      "norm_text": "به مادربزرگم زنگ زدم که بگم شال گردنی که تو جنگ شروع کردم به بافتن، بالاخره تموم شد برام خوند چه زنی، شیرزنی، 9 ماهه دوخته پیرهنی",
-      "channel": "sut_tw",
-      "msg_id": 156893,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        917
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797751621.0,
-      "hash": "b00eef5a33dc779663b52348",
-      "norm_text": "یهو یادم اومد چیشد که دیگه آدما با شوق و ذوق واسه هم چیستان تعریف نکردن؟ کیان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540317,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        918
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797751724.0,
       "hash": "8055e4234afb4716582e8f57",
@@ -6092,6 +5890,198 @@
         1259
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797804705.0,
+      "hash": "871367e8406fa77f1917a4b2",
+      "norm_text": "اصفهان بست سیتی ایرانس دادا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8370,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1260
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797804723.0,
+      "hash": "3d37ca633acf029b45e6a088",
+      "norm_text": "best you mean best candidate for carpet bombing",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8371,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1261
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797804829.0,
+      "hash": "2a3945360151778680635e74",
+      "norm_text": "خداروشکر امشب هنوز نگرفتی رو ما مشهدیا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8372,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1262
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797804839.0,
+      "hash": "2bbdb36bd77893297c9638a9",
+      "norm_text": "آدم بهترینو نگه میداره برای آخر کار",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8373,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1263
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797804887.0,
+      "hash": "fdd815a9310023fc5e5750a9",
+      "norm_text": "دوستان منظورم از بهترین، بهترین جا برای توهین بود سوءتفاهم نشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8374,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1264
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797805069.0,
+      "hash": "188235a74e529a35add9e6e0",
+      "norm_text": "آدما هر عنی ان واسه خودشونن واسه من نیستن چون من خودم عنه اژده هام 78",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8375,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1265
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797805218.0,
+      "hash": "9b8c5cf8fcaed4413aa0527f",
+      "norm_text": "بچه ها من عاشق شدم این دوتا قرمه سبزی ایرانی توی 24 ساعت اخیر وایرال ترین محتوای اینستاگرام فارسی شدن",
+      "channel": "rapkiingnews",
+      "msg_id": 105432,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1266
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797805308.0,
+      "hash": "ca35ba8399d9dbb5bb9838f2",
+      "norm_text": "واقعا بعضی وقتا یادم میاد من یه چنل دارم اسمش جوک قومیتی روزانست که هرموقع توش محتوا میذارم یکی میاد میگه داداش بیشتر به فلان جا بپرداز و توهین کن واقعا چیز بامزه ای هست",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8378,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1267
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797805339.0,
+      "hash": "4cfac33030d73459c65ba377",
+      "norm_text": "خیلی ناراحت شدم که همچین آهنگ شاهکاریو جایی گذاشتی که مشهدیا هم بتونن گوشش بدن",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8379,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1268
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797805401.0,
+      "hash": "6e4e0abb079dd45b9aad0e95",
+      "norm_text": "جوک امشب شهرستان کاشمر، استان خراسان رضوی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8380,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1269
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797805455.0,
+      "hash": "1ccc0b82868b5425c314225e",
+      "norm_text": "",
+      "channel": "bbtoday",
+      "msg_id": 99886,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        503
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797805787.0,
+      "hash": "bb4eafb5b4b5fdf949a84581",
+      "norm_text": "شهرستانی ترین فیلترشکن رو میتونید از ربات زیر تهیه کنید کانفیگ نیم بها از 13 کشور مختلف ترکیه برای گیم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44397,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1270
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797806173.0,
+      "hash": "22635bd3e8006230f6c767bb",
+      "norm_text": "مشهدی چیزی هستید دیسلایک میزنید؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8382,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1271
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797806282.0,
+      "hash": "ea35913a86d46ecca38062ac",
+      "norm_text": "دکمه دیسلایک مشهد بهترین شهر دنیاست غذای مورد علاقه من هم شله است",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8383,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1272
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797806910.0,
+      "hash": "ed65fb4e823d9d889a1e9d4c",
+      "norm_text": "کیرم تو این روزی که روز پسر بود خیلی روز بدی بود",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8386,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1273
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797807101.0,
+      "hash": "8e12c5571cbb8a6dd47f867c",
+      "norm_text": "خب دیگه حال و حوصله ندارم کیرم تو مشهد بره شبتون بخیر",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8387,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1274
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
@@ -7885,6 +7875,29 @@
     "hooshvand/807",
     "dailyofethnicjokes/8367",
     "dailyofethnicjokes/8368",
-    "dailyofethnicjokes/8369"
+    "dailyofethnicjokes/8369",
+    "dailyofethnicjokes/8370",
+    "dailyofethnicjokes/8371",
+    "dailyofethnicjokes/8372",
+    "dailyofethnicjokes/8373",
+    "persiannbloomberg/74086",
+    "dailyofethnicjokes/8374",
+    "dailyofethnicjokes/8375",
+    "dailyofethnicjokes/8376",
+    "rapkiingnews/105432",
+    "dailyofethnicjokes/8377",
+    "dailyofethnicjokes/8378",
+    "dailyofethnicjokes/8379",
+    "dailyofethnicjokes/8380",
+    "bbtoday/99886",
+    "chehreye_shahrestan/44397",
+    "dailyofethnicjokes/8381",
+    "dailyofethnicjokes/8382",
+    "dailyofethnicjokes/8383",
+    "dailyofethnicjokes/8384",
+    "chehreye_shahrestan/44398",
+    "dailyofethnicjokes/8385",
+    "dailyofethnicjokes/8386",
+    "dailyofethnicjokes/8387"
   ]
 }
