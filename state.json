@@ -12,16 +12,16 @@
     "twitter_neviss": 62504,
     "insiderpaper": 46606,
     "disclosetv": 22457,
-    "mohem_mat": 148054,
-    "persiannbloomberg": 74072,
+    "mohem_mat": 148056,
+    "persiannbloomberg": 74077,
     "mazene": 125109,
     "negaaraan_ac": 13096,
-    "aqvalanam": 35332,
+    "aqvalanam": 35343,
     "factnameh": 6655,
     "hooshvand": 805,
     "masoudsharings": 1293,
     "codecloude": 2711,
-    "caulfild": 12721,
+    "caulfild": 12724,
     "geekalerts": 4144,
     "kalamebazi": 1586,
     "gamaanresearch": 277,
@@ -38,304 +38,28 @@
     "mohammadaleph": 3646,
     "socialmediaanalysis": 1223,
     "startup360": 10587,
-    "wbnet": 108140,
+    "wbnet": 108142,
     "nooshdaroo_web": 1794,
-    "sut_tw": 156960,
-    "dirty_kids": 409648,
-    "jebhe_parsi": 44119,
+    "sut_tw": 156962,
+    "dirty_kids": 409650,
+    "jebhe_parsi": 44120,
     "futballbadtv": 275798,
-    "rapkiingnews": 105413,
+    "rapkiingnews": 105416,
     "koz_lism": 31730,
-    "comentive": 45041,
+    "comentive": 45042,
     "dailyofethnicjokes": 8363,
-    "chehreye_shahrestan": 44392,
+    "chehreye_shahrestan": 44393,
     "shaantaazhgar": 12261,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133390,
-    "officialpersiatwiter": 540449,
-    "footfun2020": 202102
+    "uttweet": 133394,
+    "officialpersiatwiter": 540458,
+    "footfun2020": 202105
   },
   "recent_posts": [
-    {
-      "ts": 1797718162.0,
-      "hash": "4bc328b316e9830f5e4873b4",
-      "norm_text": "امتیاز اون مرحله رو تو فقط گرفتی تا اینجا",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8324,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        842
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797718755.0,
-      "hash": "440091deb9cd5e360e860efe",
-      "norm_text": "مشتی همه رو گفتی شاهرود و سمنان چی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8335,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        843
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797718906.0,
-      "hash": "9676a61d48b306a26112a92a",
-      "norm_text": "خب دیگه بامزه بازی امشبمون هم در آوردیم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8337,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        844
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797718910.0,
-      "hash": "3174468f561a2a9d7e2e92cd",
-      "norm_text": "بریم بخوابیم کم کم؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8338,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        845
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719133.0,
-      "hash": "9b25da9efff34ab4506d0b42",
-      "norm_text": "چیه جدیدا تلگرام رو باز میکنی نوشته روز جهانی بزاق دهان روز جهانی ریشه درخت بلوط روز جهانی کاغذ دیواری طرح لوزی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8339,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        846
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719163.0,
-      "hash": "8436e7e990b7210a653c50f4",
-      "norm_text": "اگه دست من بود کلا دوتا روز جهانی می داشتیم روز جهانی زن روز جهانی الکل",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8340,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        847
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719230.0,
-      "hash": "d30518185c6e0ab358daf796",
-      "norm_text": "اینایی که دارن دیسلایک میدن بدجور کیر میخوانا",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8341,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        848
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719287.0,
-      "hash": "95a5e8e90360697aea8e64ba",
-      "norm_text": "چه خبره چقد پیام میدی رفتیم یه چای بخوریم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8342,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        849
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719391.0,
-      "hash": "f708b310aa6a31e58317fc30",
-      "norm_text": "لینک چنل آرشیو رو بده",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8344,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        850
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719459.0,
-      "hash": "90856b0d737328847ccf08d0",
-      "norm_text": "خیلیا ازم خواسته بودن که بازم لینک این چنل خاص رو بذارم منم دیگه به اصرار شما میذارم سریع برمیدارم زود جوین بشیدا بمال رو لینک",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8345,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        851
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719473.0,
-      "hash": "ea8d15e022e7747774629b46",
-      "norm_text": "زهرا پاکش کن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8346,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        852
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719508.0,
-      "hash": "7ca1503de8e7bb5449a2c44e",
-      "norm_text": "کلا سه نفر دیگه ظرفیت داریم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8347,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        853
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719521.0,
-      "hash": "5a58e4deb4c8fb7c838b5c82",
-      "norm_text": "زهرا کصکش گفتم پاکش کن سه نفر چیه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8348,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        854
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719594.0,
-      "hash": "ea62188a520ae0fb705131bc",
-      "norm_text": "زهرا کصخل مگه نمیگم پاکش کن؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8350,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        855
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719646.0,
-      "hash": "496f0d59d1bf10dc8f4112e9",
-      "norm_text": "1 نفررررر",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8351,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        856
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719676.0,
-      "hash": "80705f80c14fa4e12944b640",
-      "norm_text": "آموزش کردن کیر تو مشهد",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8352,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        857
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719689.0,
-      "hash": "ff13cd38128257764fcb7647",
-      "norm_text": "بپاکم؟؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8353,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        858
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719800.0,
-      "hash": "25e48ffdd801c0f489d3854e",
-      "norm_text": "خدایی تو بامزگی عضو 5 تای برتر ایران نباشم دیگه 10 تای اول رو هستم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8354,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        859
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797719844.0,
-      "hash": "e19a7eae2ff4c42b476c9411",
-      "norm_text": "یه نفر از دکتر پرسیده من خیلی دوست دارم سکس داشته باشم ولی از لحاظ شرعی گناه داره، چیکار کنم؟ ؛ و دکتر هم یه راه حل خیلی اصولی جلوی پاش میذاره",
-      "channel": "koz_lism",
-      "msg_id": 31710,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        860
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797720963.0,
-      "hash": "6880c53639b71072d49322a0",
-      "norm_text": "یه دخترخانم برای تولدش یه کینگ کونگ 4 متری رو آورده تا باهمدیگه برقصن",
-      "channel": "dirty_kids",
-      "msg_id": 409577,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        861
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797721001.0,
-      "hash": "4fd7e994a0168a8613b4f34f",
-      "norm_text": "کی بوس میخواد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44357,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        862
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797721063.0,
-      "hash": "187c13dd53857d0a592774a6",
-      "norm_text": "معمای سقوط بلی یا خیر؟",
-      "channel": "dirty_kids",
-      "msg_id": 409579,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        863
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797721176.0,
-      "hash": "2e43a29c98e51a4ac863082f",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44358,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        864
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797721256.0,
       "hash": "8173c2ff1c49fe374e3016ba",
@@ -6087,6 +5811,285 @@
         1166
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797789727.0,
+      "hash": "17785ef92db20dfb0dab8459",
+      "norm_text": "لابد مردم قدرت خرید چندهزار متر زمین درخت دار در خیابان پاستور رو داشتن که اونجا مونده بود",
+      "channel": "aqvalanam",
+      "msg_id": 35333,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        235
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797789756.0,
+      "hash": "a691cdc2ddc63de1a2229dca",
+      "norm_text": "جدیدا برای تتو زدن و پاک کردنش مشتری ها باید کلا لخت بشن وگرنه دستگاه کار نمیکنه",
+      "channel": "dirty_kids",
+      "msg_id": 409649,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1167
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797790025.0,
+      "hash": "025d8f9cc4157cc30deabeed",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45042,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1168
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797790048.0,
+      "hash": "779559d951c764c542576a38",
+      "norm_text": "اگه دانشجوهاشون رو یگان ویژه با اره برقی از وسط نصف میکرد استعفا نمیدادن که این نشون میده چقدر فارسی مهمه",
+      "channel": "aqvalanam",
+      "msg_id": 35335,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        236
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797790110.0,
+      "hash": "9254e72aa0f369c11d312472",
+      "norm_text": "2سرویس پیام رسان encrochat و sky ecc رمزنگاری شده ی ماتریکس تعطیل شد مقامات بین المللی در عملیاتی به نام گل شور ، سرویس پیام رسان رمزنگاری شده ی ماتریکس را از کار انداخته اند این عملیات با هماهنگی یوروپل و یوروژاست و با همکاری نیروهای پلیس فرانسه،",
+      "channel": "wbnet",
+      "msg_id": 108142,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        237
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797790150.0,
+      "hash": "615772ea9afba7096aa4ebec",
+      "norm_text": "کاش اینجوری بود که منم از جلوی در و داف رد بشم و باعث ایجاد حدس و گمان هایی بشه که دوست دخترم هستن",
+      "channel": "aqvalanam",
+      "msg_id": 35336,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        238
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797790381.0,
+      "hash": "4c7b4a22bf99154100b48534",
+      "norm_text": "وقتی عمیقا بهش فکر میکنم میبینم نمیتونم اجازه بدم کسی که قبلا با دختر دیگه ای رابطه داشته، بشه پدر بچه هام مرد دسته دو چجوری میخواد پدری کنه اخه برای ازدواج قطعا یه مرد باکره میخوام rey ری",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540451,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1169
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797790622.0,
+      "hash": "12fb9f6b5ace438e5d1904ea",
+      "norm_text": "امروز تخته اتاق اساتیدو یلدایی کردم _hédiyé_",
+      "channel": "uttweet",
+      "msg_id": 133391,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1170,
+        1171
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797790757.0,
+      "hash": "f97f1558fc030659e55e53c5",
+      "norm_text": "حقوق بشر غربی که دروغین بود ژنو از کجا اومد؟ بهرحال تو همون هم شخصیت های سیاسی که در تصمیم گیری های جنگی دخالت دارند یا نظامی ها رو هدایت می کنند، جزء غیرنظامیان محسوب نمیشن و هدف مشروعند حاجی تون فرمانده کل قوا بود",
+      "channel": "aqvalanam",
+      "msg_id": 35338,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        239
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797790811.0,
+      "hash": "86c194cf361a072673be65d1",
+      "norm_text": "تو زرنگ نیستی تو یک حیوانی سعید کمانی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540453,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1172
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797790861.0,
+      "hash": "7ba74586780f2e4fc030066d",
+      "norm_text": "خیلی خندیدم yeg",
+      "channel": "uttweet",
+      "msg_id": 133393,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1173
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797791106.0,
+      "hash": "fdddf024af2fc66bf74de2a2",
+      "norm_text": "کابوس پشت کابوس برای شیاطین سرخ امضای حکم بیستم شدن یونایتد به دست توپچی ها منچستریونایتد نیمه دوم تیم برتر زمین بود و آرسنال تو خونه دفاع می کرد و به سختی موفق شد برد رو حفظ کنه یونایتد با این باخت تو رتبه آخر موند ولی نکته مثبت اینه که خوب بازی کردن و می تونن امیدوار باشن به هفته های آینده nas",
+      "channel": "footfun2020",
+      "msg_id": 202104,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1174
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797791221.0,
+      "hash": "f64f105195a5a3e44738a987",
+      "norm_text": "داداشم عکس دوست دخترش رو استوری کرده و منو هاید کرده اما شوهرم رو نه من الان باید دهن کی رو سرویس کنم؟؟؟؟ sepideh sedighi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540454,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1175
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797791267.0,
+      "hash": "b38e5a06ca29741476a5d7f4",
+      "norm_text": "اون دیگه بابا نیست البته، شوگر متصل بش میگن",
+      "channel": "aqvalanam",
+      "msg_id": 35340,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        240
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797791269.0,
+      "hash": "04320fe200eaeac3198e9c25",
+      "norm_text": "crucifix 1408 9 by donatello crucifix in santa maria novella 1410 by filippo brunelleschi",
+      "channel": "caulfild",
+      "msg_id": 12722,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        241,
+        242
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797791410.0,
+      "hash": "07e40320fdd266b9b90fb023",
+      "norm_text": "20 درصد تخفیف ویژه خرید لباس زنانه و بچگانه به مناسبت شب یلدا فقط تا فردا شب امکان پرداخت به صورت اقساط با اسنپ پی و ترب پی ficostyle ir",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540455,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1176
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797791574.0,
+      "hash": "0dbeb08313e31d46cdbc2080",
+      "norm_text": "اسکان نیوز رسانه نزدیک به یاشار سلطانی از بازداشت وی خبر داد",
+      "channel": "mohem_mat",
+      "msg_id": 148055,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        473
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797791627.0,
+      "hash": "21a44dc3d9420aa8d76ba010",
+      "norm_text": "سنتکام ناو هواپیمابر جورج اچ دبلیو بوش cvn 77 در دریای عرب در حال حرکت است دو ناو هواپیمابر آمریکایی تیودور روزولت cvn 71 همچنان از عملیات سنتکام در خاورمیانه پشتیبانی می کنند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74075,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        474
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797791627.0,
+      "hash": "e2efa6bfc2161caa18f4e5ed",
+      "norm_text": "یک هواپیمای شرکت alpha star aviation امروز از ریاض به تهران پرواز کرد و اندکی قبل از رسیدن هواپیمای دیگری که به سازمان اطلاعات و امنیت ایتالیا aise وابسته است، از آنجا برخاست این هواپیمای سعودی حدود شش و نیم ساعت در ایران توقف داشت و احتمالا اکنون در حال بازگشت به عربستان سعودی است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74077,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        475,
+        476
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797791931.0,
+      "hash": "bb776c035fffe2fa8f077ee8",
+      "norm_text": "دو سه تا انار گذاشته یعنی یلدا دیگه خب فصل اناره الان خب یعنی یلدا بابا انار فقط ایران درنمیاد خفه شو منظورشون یلداست",
+      "channel": "aqvalanam",
+      "msg_id": 35342,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        243
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797792010.0,
+      "hash": "e8f12bf328e7e929b9d565d1",
+      "norm_text": "دیشب توی خوابی که می دیدم هم برق رفت باورم نمی شه",
+      "channel": "sut_tw",
+      "msg_id": 156961,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1177
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797792330.0,
+      "hash": "9ac2244e16b342e7c6c95a2e",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44393,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1178
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797792361.0,
+      "hash": "c774f817dedb10a5cbbb34b3",
+      "norm_text": "شکرخدا اینقدر انگلیسی یاد نگرفتم دنیا داره فارسی یاد میگیره star",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540458,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1179
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -7684,6 +7687,50 @@
     "uttweet/133389",
     "officialpersiatwiter/540449",
     "negaaraan_ac/13096",
-    "uttweet/133390"
+    "uttweet/133390",
+    "aqvalanam/35333",
+    "dirty_kids/409649",
+    "jebhe_parsi/44120",
+    "wbnet/108141",
+    "aqvalanam/35334",
+    "officialpersiatwiter/540450",
+    "comentive/45042",
+    "dirty_kids/409650",
+    "aqvalanam/35335",
+    "wbnet/108142",
+    "aqvalanam/35336",
+    "aqvalanam/35337",
+    "officialpersiatwiter/540451",
+    "rapkiingnews/105416",
+    "persiannbloomberg/74073",
+    "uttweet/133391",
+    "officialpersiatwiter/540452",
+    "aqvalanam/35338",
+    "officialpersiatwiter/540453",
+    "uttweet/133393",
+    "aqvalanam/35339",
+    "footfun2020/202104",
+    "officialpersiatwiter/540454",
+    "uttweet/133394",
+    "aqvalanam/35340",
+    "caulfild/12722",
+    "caulfild/12724",
+    "footfun2020/202105",
+    "officialpersiatwiter/540455",
+    "aqvalanam/35341",
+    "mohem_mat/148055",
+    "persiannbloomberg/74074",
+    "persiannbloomberg/74075",
+    "persiannbloomberg/74076",
+    "persiannbloomberg/74077",
+    "aqvalanam/35342",
+    "officialpersiatwiter/540456",
+    "sut_tw/156961",
+    "mohem_mat/148056",
+    "officialpersiatwiter/540457",
+    "aqvalanam/35343",
+    "sut_tw/156962",
+    "chehreye_shahrestan/44393",
+    "officialpersiatwiter/540458"
   ]
 }
