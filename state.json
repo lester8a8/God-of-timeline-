@@ -4,7 +4,7 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40462,
+    "ir_breakingnews": 40463,
     "geopoliticintel": 13606,
     "bbtoday": 99874,
     "vahidonline": 79515,
@@ -12,10 +12,10 @@
     "twitter_neviss": 62495,
     "insiderpaper": 46604,
     "disclosetv": 22457,
-    "mohem_mat": 147994,
-    "persiannbloomberg": 74043,
+    "mohem_mat": 147995,
+    "persiannbloomberg": 74047,
     "mazene": 125087,
-    "negaaraan_ac": 13087,
+    "negaaraan_ac": 13088,
     "aqvalanam": 35313,
     "factnameh": 6655,
     "hooshvand": 801,
@@ -42,7 +42,7 @@
     "nooshdaroo_web": 1788,
     "sut_tw": 156871,
     "dirty_kids": 409584,
-    "jebhe_parsi": 44109,
+    "jebhe_parsi": 44110,
     "futballbadtv": 275798,
     "rapkiingnews": 105366,
     "koz_lism": 31710,
@@ -60,90 +60,6 @@
     "footfun2020": 202077
   },
   "recent_posts": [
-    {
-      "ts": 1797668112.0,
-      "hash": "534c550617928b27710d1191",
-      "norm_text": "هروقت از یه پسر پرسیدین شغلت چیه گفت با بابام کار میکنم ینی که دیگه خودتون میدونید بقیشو",
-      "channel": "sut_tw",
-      "msg_id": 156794,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        520
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797668113.0,
-      "hash": "2b47ed39eb9d8243f952828b",
-      "norm_text": "مثل سگ به اونی که داره براش دست تکون میده حسودیم میشه t",
-      "channel": "sut_tw",
-      "msg_id": 156795,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        521
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797668142.0,
-      "hash": "fa9290630014329cb0f37436",
-      "norm_text": "گاتزتا فدریکو کیه زا به دنبال جدایی از لیورپول تو ژانویه س لاتزیو، رم و کومو هم مقصدهای احتمالیشن rgh",
-      "channel": "footfun2020",
-      "msg_id": 202029,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        522
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797668226.0,
-      "hash": "52892a947209542346641b00",
-      "norm_text": "فتوشاپ رو پاک کن این اپ اندرویدی همه کاره ست image toolbox حذف پس زمینه با هوش مصنوعی، آفلاین روی خود گوشی؛ عکس هات هیچ جا آپلود نمی شن حذف اطلاعات exif و موقعیت مکانی؛ عکست رو بدون لو دادن جات منتشر کن بیش از 600 فیلتر حرفه ای پردازش گروهی صدها عکس با یه کلیک ocr در بیش از 120 زبان؛ از هر عکسی متن بکش بیرون ابزار کامل pdf و اسکن سند خروجی آماده برای اینستاگرام و یوتیوب، با سایز دقیق هر پلتفرم نسخه google play این برنامه ردیاب گوگل داره، ولی نسخه f droid کاملا آزاده و هیچ اطلاعاتی ازت جمع نمی کنه ما نسخه آزادش رو پیشنهاد می دیم دانلود f droid نسخه آزاد و بدون ردیاب google play github آموزش فار",
-      "channel": "wbnet",
-      "msg_id": 108120,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        126
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797668409.0,
-      "hash": "cf85572564e5ef7873701edd",
-      "norm_text": "academic to academic برای پیدا کردن مقاله به جای کلاد از biomni استفاده کن و برای رفرنس دهی به جای endnote از zotero",
-      "channel": "sut_tw",
-      "msg_id": 156796,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        523
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797668412.0,
-      "hash": "a7d3bdf736cb15219cedadac",
-      "norm_text": "طوطی دیوث دیده بودین؟ بعدشم میخنده azadeh",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540142,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        524
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797668638.0,
-      "hash": "d4fdcbc5ff1fb450874b0cd4",
-      "norm_text": "هر بار که یه کار بانکی دارم، نفر جلوییم یه مشکلی داره که توی کل تاریخ بشریت سابقه نداشته رضا",
-      "channel": "uttweet",
-      "msg_id": 133256,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        525
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797668826.0,
       "hash": "217b91510fe3a8a8cbe6242a",
@@ -6092,6 +6008,90 @@
         303
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797742932.0,
+      "hash": "90584ab90834311e741feadd",
+      "norm_text": "عوام عیب کنندم که عاشقی همه عمر کدام عیب؟ که سعدی خود این هنر دارد نظر به روی تو انداختن حرامش باد که جز تو در همه عالم کسی دگر دارد سعدی نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13088,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        188
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797743727.0,
+      "hash": "2453099d510101f735734b9d",
+      "norm_text": "روبیو در مورد ایران هنوز به راه حلی در این زمینه نزدیک نشده ایم، اما جهان توانسته است خود را با وضعیت موجود وفق دهد",
+      "channel": "mohem_mat",
+      "msg_id": 147995,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        304
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797744168.0,
+      "hash": "1c6328ca287a89dbfc80f154",
+      "norm_text": "مارکو روبیو، وزیر امور خارجه آمریکا کوبا یک کشور شکست خورده است و ما هر کاری از دستمان بربیاید برای تسریع تغییر انجام خواهیم داد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40463,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        305
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797744282.0,
+      "hash": "621d63ce15517b3c503b515e",
+      "norm_text": "در ادامه درگیری های داخلی در اسراییل، بن گویر وزیر امنیت داخلی کابینه نتانیاهو بار دیگر هدف ماشین های آپ پاش قرار گرفت و نقش بر زمین شد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74044,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        306
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797744282.0,
+      "hash": "d87a164794df76d6b7b16c06",
+      "norm_text": "ارتش کوبا توزیع سلاح به مردم را در پایتخت این کشور آغاز کرده است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74045,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        307
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797744282.0,
+      "hash": "9ca5d76b77d9d3d06343d410",
+      "norm_text": "اعتراضات حامیان نتانیاهو تو تل آویو بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74046,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        308
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797744406.0,
+      "hash": "f906c2bf62cc24c165e69058",
+      "norm_text": "دزدیدن دوربین خبرنگار برزیلی وسط پخش زنده ویدیوی وایرال شده از پخش زنده یک خبرنگار برزیلی نشان می دهد که موتورسوار دوربین او را می دزدد و چهره او در اخبار زنده پس از سرقت پخش می شود بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74047,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        309
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -6989,6 +6989,14 @@
     "mohem_mat/147991",
     "mohem_mat/147992",
     "mohem_mat/147993",
-    "mohem_mat/147994"
+    "mohem_mat/147994",
+    "negaaraan_ac/13088",
+    "jebhe_parsi/44110",
+    "mohem_mat/147995",
+    "ir_breakingnews/40463",
+    "persiannbloomberg/74044",
+    "persiannbloomberg/74045",
+    "persiannbloomberg/74046",
+    "persiannbloomberg/74047"
   ]
 }
