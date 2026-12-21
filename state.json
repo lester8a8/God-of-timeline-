@@ -7,7 +7,7 @@
     "ir_breakingnews": 40559,
     "geopoliticintel": 13606,
     "bbtoday": 99896,
-    "vahidonline": 79533,
+    "vahidonline": 79534,
     "mamlekate": 105679,
     "twitter_neviss": 62522,
     "insiderpaper": 46627,
@@ -16,7 +16,7 @@
     "persiannbloomberg": 74131,
     "mazene": 125152,
     "negaaraan_ac": 13101,
-    "aqvalanam": 35387,
+    "aqvalanam": 35388,
     "factnameh": 6666,
     "hooshvand": 818,
     "masoudsharings": 1294,
@@ -44,7 +44,7 @@
     "dirty_kids": 409790,
     "jebhe_parsi": 44140,
     "futballbadtv": 275798,
-    "rapkiingnews": 105481,
+    "rapkiingnews": 105482,
     "koz_lism": 31755,
     "comentive": 45069,
     "dailyofethnicjokes": 8399,
@@ -60,30 +60,6 @@
     "footfun2020": 202153
   },
   "recent_posts": [
-    {
-      "ts": 1797833122.0,
-      "hash": "95fc5465a6336093a0c2ad15",
-      "norm_text": "لادن مستوفی تو یه برنامه ای گفت که یکی از مشکلات زندگیمون اینه که نقاب همدیگرو رمز گشایی میکنیم درحالیکه اون نقاب انتخاب اون فرده و برای زندگی بهش احتیاج داره تا حالا انقدر ساده به روابط انسانی نگاه نکرده بودم hell",
-      "channel": "sut_tw",
-      "msg_id": 156977,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1307
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797833221.0,
-      "hash": "bbdc1ea40d8ffc2bdc0ee255",
-      "norm_text": "این دختر کوچیکه می ره پیش دبستانی عاشق آریا شده الان دو هفته ست نمیره دلتنگش شده همش میگه مهد باز بشه میخوام با آریا ازدواج کنم آریا ببینمت پاره ای بازگشته",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540499,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1308
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797833404.0,
       "hash": "41b34308a66a22296545134b",
@@ -6109,12 +6085,33 @@
         1650
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797893980.0,
+      "hash": "dac6cc5ea846c4d880cc09ba",
+      "norm_text": "دیگه شب یلداس و همتون بیدارید",
+      "channel": "rapkiingnews",
+      "msg_id": 105482,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1651
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797894615.0,
+      "hash": "bad273da1105a1af27fdf936",
+      "norm_text": "سپاه پاسداران بامداد سه شنبه اعلام کرد که نیروی هوافضای این نهاد موضع استقرار سامانه دفاع موشکی پاتریوت در پایگاه هوایی علی السالم کویت را با رمز یا جواد الایمه ادرکنی با موشک های زمین به زمین هدف قرار داده است به گزارش روابط عمومی سپاه، در بیانیه ای آمده است که این حمله در پاسخ به نقض حریم هوایی ایران و تجاوز ارتش آمریکا به مواضعی در منطقه جاسک انجام شد سپاه پاسداران با بیان اینکه حق پاسخ گویی بدون محدود شدن به جغرافیای محل تجاوز برای جمهوری اسلامی محفوظ است، افزود که هیچ مبدا تجاوزی بدون تعارف و مماشات، هدف پاسخ قاطع قرار خواهد گرفت چندین ساعت پیش از حمله به کویت من دو پیام از جاسک داشتم که ",
+      "channel": "vahidonline",
+      "msg_id": 79534,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        669
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "sut_tw/156864",
-    "rapkiingnews/105352",
-    "officialpersiatwiter/540256",
     "ir_breakingnews/40452",
     "footfun2020/202056",
     "sut_tw/156865",
@@ -8111,6 +8108,9 @@
     "aqvalanam/35386",
     "rapkiingnews/105479",
     "aqvalanam/35387",
-    "rapkiingnews/105481"
+    "rapkiingnews/105481",
+    "aqvalanam/35388",
+    "rapkiingnews/105482",
+    "vahidonline/79534"
   ]
 }
