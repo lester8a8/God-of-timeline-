@@ -7,20 +7,20 @@
     "ir_breakingnews": 40559,
     "geopoliticintel": 13606,
     "bbtoday": 99896,
-    "vahidonline": 79532,
+    "vahidonline": 79533,
     "mamlekate": 105678,
-    "twitter_neviss": 62520,
-    "insiderpaper": 46625,
-    "disclosetv": 22461,
+    "twitter_neviss": 62522,
+    "insiderpaper": 46627,
+    "disclosetv": 22462,
     "mohem_mat": 148123,
-    "persiannbloomberg": 74123,
-    "mazene": 125149,
+    "persiannbloomberg": 74124,
+    "mazene": 125152,
     "negaaraan_ac": 13101,
-    "aqvalanam": 35382,
+    "aqvalanam": 35383,
     "factnameh": 6666,
     "hooshvand": 818,
     "masoudsharings": 1294,
-    "codecloude": 2718,
+    "codecloude": 2719,
     "caulfild": 12729,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -41,14 +41,14 @@
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
     "sut_tw": 157038,
-    "dirty_kids": 409781,
+    "dirty_kids": 409782,
     "jebhe_parsi": 44140,
     "futballbadtv": 275798,
-    "rapkiingnews": 105477,
+    "rapkiingnews": 105478,
     "koz_lism": 31755,
     "comentive": 45069,
     "dailyofethnicjokes": 8399,
-    "chehreye_shahrestan": 44420,
+    "chehreye_shahrestan": 44422,
     "shaantaazhgar": 12262,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -57,148 +57,9 @@
     "watchyoutubefa": 8372,
     "uttweet": 133467,
     "officialpersiatwiter": 540696,
-    "footfun2020": 202150
+    "footfun2020": 202153
   },
   "recent_posts": [
-    {
-      "ts": 1797831009.0,
-      "hash": "94c6f43b823b8e93c9a01848",
-      "norm_text": "سازنده اینو میخوام خدا لعنتتون کنه عالی بود sofia",
-      "channel": "sut_tw",
-      "msg_id": 156970,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1279
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797831099.0,
-      "hash": "e705ed0b8a96a73e72485e20",
-      "norm_text": "تصاویری از بازی خداحافظی کارلوس توز rgh",
-      "channel": "footfun2020",
-      "msg_id": 202120,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1280,
-        1281,
-        1282,
-        1283,
-        1284,
-        1285,
-        1286,
-        1287
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797831145.0,
-      "hash": "6e68b16e837a098eeb7dad3b",
-      "norm_text": "خرید فیلترشکن پر سرعت و ارزان",
-      "channel": "jebhe_parsi",
-      "msg_id": 44126,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1288
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797831301.0,
-      "hash": "c55c8713e6de7050ef814018",
-      "norm_text": "قطع گاز 6400 باغ ویلا و 445 اداره در گلستان مدیرعامل شرکت گاز گلستان در جریان کنترل مصرف در بخش های مختلف 9 هزار و 33 باغ ویلا مورد بررسی قرار گرفته که برای 6 هزار و 411 مورد قطع گاز انجام شده است همچنین از مجموع 5 هزار و 740 اداره مورد پایش، 445 مورد با قطع گاز مواجه شده اند در بخش مدارس نیز 2 هزار و 610 واحد بررسی شده و 44 مورد قطع گاز ثبت شده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540491,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1289
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797831311.0,
-      "hash": "5a8e64be17b97023ce37f55c",
-      "norm_text": "اصلیه اونیه ک بچه لات درونتو دوس داشته باشه وگرنه که دختر نانازیو همه میخوان t",
-      "channel": "sut_tw",
-      "msg_id": 156971,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1290
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797831477.0,
-      "hash": "c72b491ff3e18b5134453036",
-      "norm_text": "بن گویر با هواداران و هم حزبی هایش در ادامه اعتراضات علیه دولت مشغول دعای دسته جمعی برای آرزوی سزنگونی دولت جدید هستند",
-      "channel": "mohem_mat",
-      "msg_id": 148075,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        517
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797831481.0,
-      "hash": "d049435f24c31635377c5e70",
-      "norm_text": "یک کشتی دیگر در تنگۀ هرمز مورد اصابت قرارگرفت سازمان تجارت دریایی انگلیس ناخدای یک نفتکش از برخورد پرتابه ناشناس به قسمت جلویی کشتی و آتش سوزی آن خبر داده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540492,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1291
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797831605.0,
-      "hash": "567b72d99660e99accd9b408",
-      "norm_text": "این لایک نکردن استوری رو نمی فهمم، آخه تو دوست منی، کلی باهم حرف می زنیم و وقت می گذرونیم؛ چطور وقتی قیافم میاد توی گوشیت اون قلب کوچیک پایین سمت راست رو نمی زنی؟ اسی ایت سلف",
-      "channel": "uttweet",
-      "msg_id": 133400,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1292
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797831614.0,
-      "hash": "2775a305de86d327a6f4dc7e",
-      "norm_text": "میفهمم منظور ایشون چیه ولی واسه ماهایی که تنها زندگی می کنیم خیلی فیچر خوبیه",
-      "channel": "sut_tw",
-      "msg_id": 156972,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1293
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797831661.0,
-      "hash": "79d7454127f953a22a1f8551",
-      "norm_text": "امروز 21 december، روز جهانی قدردانی از دخترای قد کوتاست جرات داری از دختر قد کوتاه به این مناسبت قدردانی کن تا همون قدردانی رو بکنه یه جایی که نباید sepideh",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540493,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1294
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797831855.0,
-      "hash": "0c4e28c7977c64263fe56d6e",
-      "norm_text": "ماشاءالله شمس الواعظین مساله اصلی این است که هیچ تضمینی وجود ندارد ایران به همان اندازه محدود پاسخ بدهد یا اساسا واکنش نشان ندهد حتی نمی تواند مطمین باشد که پاسخ ایران، اگر رخ دهد، دقیقا هم اندازه و هم سطح همان حمله باشد پاسخ ممکن است شکل دیگری پیدا کند و طرفین را دوباره وارد چرخه ای از حمله و پاسخ کند ترامپ ممکن است بخواهد با یک حرکت کوچک، پیروزی را در داخل امریکا اعلام کند، اما این حرکت می تواند آغاز مرحله ای تازه از تنش باشد تصمیم گیران آمریکایی باید در نظر بگیرند که اقدام نظامی همیشه قابل کنترل نیست و پیامدهای آن ممکن است از هدف اولیه فراتر برود",
-      "channel": "mohem_mat",
-      "msg_id": 148076,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        518
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797831904.0,
       "hash": "57f116eea7b8034f89003694",
@@ -5476,16 +5337,16 @@
       "has_media": false
     },
     {
-      "ts": 1797881996.0,
-      "hash": "52176f57848a27ae36afe82c",
-      "norm_text": "شاهزاده رضا پهلوی در واکنش به سخنان علی زارعی، زندانی سیاسی، درباره تهدید او به اجرای حکم اعدام در صورت خودداری از بدگویی درباره شاهزاده پهلوی، گفت شخصا از علی و هیچ مبارز دیگری انتظار ندارم که در اسارت و زیر فشار و شکنجه، برای دفاع از من، جان خود را به خطر اندازد",
+      "ts": 1797888390.0,
+      "hash": "3f5a870d787a0c73142de0c3",
+      "norm_text": "شنیدن روایت علی زارعی از فشارهای جمهوری اسلامی بر او برای بدگویی از من و تهدید به اجرای حکم اعدام در صورت سر باز زدن از این خواسته، قلب هر انسانی را که اندک بهره ای از انسانیت برده باشد، به درد می آورد علی زارعی، جوانی دلیر و میهن پرست است که جمهوری اسلامی قبلا یک چشمش را از او گرفته و اکنون، پس از بازگشتش به میهن، قصد جانش را کرده است شجاعت، پایبندی به اصول ملی، پایداری در راه آزادی ایران و تن ندادن به ظلم، از والاترین ارزش ها و سرمایه های ملت ما در مسیر بازپس گیری و بازسازی ایران هستند همه ما باید هر روز این ارزش ها را در خود تقویت کنیم اما شخصا از علی و هیچ مبارز دیگری انتظار ندارم که در اس",
       "channel": "twitter_neviss",
-      "msg_id": 62519,
+      "msg_id": 62521,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        641
+        656
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1797882033.0,
@@ -6116,26 +5977,141 @@
         1639
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797888346.0,
+      "hash": "33ba69af2f00bb88d2f63cc1",
+      "norm_text": "now spacex successfully catches starship super heavy booster",
+      "channel": "disclosetv",
+      "msg_id": 22462,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        655
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797888730.0,
+      "hash": "5dbb56c58ec990cdd0fb50d2",
+      "norm_text": "breaking elon musk s spacex catches its massive starship booster midair with giant mechanical chopsticks",
+      "channel": "insiderpaper",
+      "msg_id": 46626,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        657
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797889370.0,
+      "hash": "4e1cf2d3903e0415301de085",
+      "norm_text": "این نگرانی وجود داره که هی بخندن به این کسخل بعد خود نظام هم بفهمه که نباید جدیش بگیره چون جدی گرفتن امثال این تا الان فقط نعمت بوده از لحاظ خودزنی حکومت",
+      "channel": "aqvalanam",
+      "msg_id": 35383,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        327
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797889596.0,
+      "hash": "1fe5d557c3f7da9cc3a83c85",
+      "norm_text": "پیام های دریافتی هم زمان درباره صدور هشدار در کویت و پرتاب موشک از خوزستان",
+      "channel": "vahidonline",
+      "msg_id": 79533,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        658
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797889612.0,
+      "hash": "2ca7501e83704863fdc5641d",
+      "norm_text": "آژیرهای هشدار در کویت در حال حاضر به صدا درآمده اند",
+      "channel": "mazene",
+      "msg_id": 125150,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        659
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797889664.0,
+      "hash": "f5e92a310eb9e3395c290edb",
+      "norm_text": "از این به بعد ایجنت هوش مصنوعی شما با ایجنت دوستان و خانواده تون همکاری می کنه متا از قابلیت جدید muse network رونمایی کرد که امکان اتصال دستیارهای هوش مصنوعی شخصی به یکدیگر رو فراهم می کنه هماهنگی برنامه ها و قرارهای مشترک مدیریت وظایف و کارهای خانه اشتراک گذاری اتفاقات و اطلاعات روزمره کنترل افراد متصل و اطلاعاتی که به اشتراک گذاشته می شه مثلا برای هماهنگی یک مهمونی خانوادگی، ایجنت های اعضای خانواده با یکدیگر ارتباط برقرار می کنن و برنامه ها رو هماهنگ می کنن عملا داریم از دستیارهای هوش مصنوعی شخصی به سمت شبکه ای از ایجنت های متصل به یکدیگر حرکت می کنیم عرضه این قابلیت به صورت تدریجی آغاز شده",
+      "channel": "codecloude",
+      "msg_id": 2719,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        328
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797890208.0,
+      "hash": "5c29a3746e86fc6dc1b09f4c",
+      "norm_text": "breaking rep lauren boebert i am announcing my resignation immediately from the us congress follow",
+      "channel": "insiderpaper",
+      "msg_id": 46627,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        660
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797890423.0,
+      "hash": "b9d730ea246cb3188a3645a8",
+      "norm_text": "چلسی حتی حریف تیم ده نفره هم نشد ژوآیو هم دوای درد آلونسو و تیمش نبود مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202153,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1640
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797890506.0,
+      "hash": "ea6c89ef13ea132bb0af6889",
+      "norm_text": "در حالی که نورنیوز خبر شهادت اسماعیل قاآنی را تکذیب کرده بود سردبیر بغدادپست دقایقی پیش مدعی شد اسماعیل قاانی در خودرو منفجر شده بوده است",
+      "channel": "mazene",
+      "msg_id": 125152,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        661
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797890528.0,
+      "hash": "2b4fdd954d6d900830e5d414",
+      "norm_text": "فوری حمله سپاه به کویت بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74124,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        662
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797890597.0,
+      "hash": "9fd572d97ec1d7522506c97f",
+      "norm_text": "پایگاه آمریکا تو کویت مورد حمله سپاه قرار گرفته",
+      "channel": "rapkiingnews",
+      "msg_id": 105478,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1641
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74027",
-    "uttweet/133308",
-    "ir_breakingnews/40442",
-    "uttweet/133309",
-    "officialpersiatwiter/540252",
-    "uttweet/133310",
-    "dirty_kids/409559",
-    "dirty_kids/409560",
-    "footfun2020/202051",
-    "sut_tw/156859",
-    "officialpersiatwiter/540253",
-    "twitter_neviss/62488",
-    "twitter_neviss/62491",
-    "uttweet/133311",
-    "sut_tw/156860",
-    "ir_breakingnews/40443",
-    "sut_tw/156861",
     "ir_breakingnews/40444",
     "officialpersiatwiter/540254",
     "wbnet/108127",
@@ -8118,6 +8094,23 @@
     "persiannbloomberg/74123",
     "insiderpaper/46625",
     "dirty_kids/409780",
-    "dirty_kids/409781"
+    "dirty_kids/409781",
+    "disclosetv/22462",
+    "twitter_neviss/62521",
+    "dirty_kids/409782",
+    "twitter_neviss/62522",
+    "insiderpaper/46626",
+    "aqvalanam/35383",
+    "vahidonline/79533",
+    "mazene/125150",
+    "chehreye_shahrestan/44421",
+    "chehreye_shahrestan/44422",
+    "codecloude/2719",
+    "mazene/125151",
+    "insiderpaper/46627",
+    "footfun2020/202153",
+    "mazene/125152",
+    "persiannbloomberg/74124",
+    "rapkiingnews/105478"
   ]
 }
