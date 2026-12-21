@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40537,
+    "ir_breakingnews": 40540,
     "geopoliticintel": 13606,
     "bbtoday": 99886,
     "vahidonline": 79524,
     "mamlekate": 105670,
-    "twitter_neviss": 62505,
-    "insiderpaper": 46608,
+    "twitter_neviss": 62507,
+    "insiderpaper": 46610,
     "disclosetv": 22459,
-    "mohem_mat": 148089,
+    "mohem_mat": 148092,
     "persiannbloomberg": 74102,
-    "mazene": 125119,
+    "mazene": 125120,
     "negaaraan_ac": 13100,
-    "aqvalanam": 35366,
+    "aqvalanam": 35368,
     "factnameh": 6655,
     "hooshvand": 813,
     "masoudsharings": 1293,
@@ -38,353 +38,28 @@
     "mohammadaleph": 3646,
     "socialmediaanalysis": 1223,
     "startup360": 10588,
-    "wbnet": 108149,
+    "wbnet": 108150,
     "nooshdaroo_web": 1796,
-    "sut_tw": 156986,
-    "dirty_kids": 409700,
+    "sut_tw": 157000,
+    "dirty_kids": 409706,
     "jebhe_parsi": 44129,
     "futballbadtv": 275798,
-    "rapkiingnews": 105439,
+    "rapkiingnews": 105444,
     "koz_lism": 31739,
-    "comentive": 45052,
+    "comentive": 45053,
     "dailyofethnicjokes": 8390,
-    "chehreye_shahrestan": 44405,
+    "chehreye_shahrestan": 44407,
     "shaantaazhgar": 12261,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133417,
-    "officialpersiatwiter": 540556,
-    "footfun2020": 202135
+    "uttweet": 133418,
+    "officialpersiatwiter": 540570,
+    "footfun2020": 202136
   },
   "recent_posts": [
-    {
-      "ts": 1797766198.0,
-      "hash": "546d55e4182e2ac66a7024cd",
-      "norm_text": "مدیرعامل کلادفلر دو سال پر از هک، نشت اطلاعات و اختلال در انتظارمان است ظاهرا هوش مصنوعی قرار است اینترنت را به جای امن تری تبدیل کند؛ اما پیش از آن، دو سال پر فراز و نشیب در انتظارمان است متیو پرینس ، مدیرعامل کلادفلر، یکی از بزرگ ترین شرکت های ارایه دهنده ی خدمات زیرساخت و امنیت اینترنت، در مصاحبه ای تازه هشدار داده که طی دو سال آینده احتمالا اخبار بسیار ناگواری از هک شدن بانک ها و سازمان هایی خواهیم شنید که آمادگی کافی برای مقابله با حملات مبتنی بر هوش مصنوعی ندارند به گفته ی او، بسیاری از حفره های امنیتی که هوش مصنوعی این روزها کشف می کند، سال هاست در نرم افزارها و زیرساخت های اینترنتی وجو",
-      "channel": "nooshdaroo_web",
-      "msg_id": 1790,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        210,
-        211
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766221.0,
-      "hash": "de8a00d4784aef6d6688af92",
-      "norm_text": "دونکته دیگر در اصطلاح شناسی کهن شطرنج، دیگر مهره ها هنگام اسارت کشته یا ازصفحه بیرون برده میشوند، اما هرگزکشته یا ازصفحه برداشته نمی شود وتنها با بسته شدن همه راه های گریز، مات میشود کهن ترین شعر ازابوطیب مصعبی هم ازتوست شهمات شطرنج بازان تورا مهره زاده به شطرنج بازی",
-      "channel": "sut_tw",
-      "msg_id": 156913,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1009
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766414.0,
-      "hash": "1e3aa16208886cf56811fc60",
-      "norm_text": "سینمادوستان منتظر ساخته جدید ایناریتو با بازی تام کروز در نقشی متفاوت بودند فیلم حفار نهایتا اکران شد ولی باعث تعجب آنکه نمرات اولیه فیلم کمدی سیاه digger با بازی تام کروز، ریز احمد، جان گودمن، ساندرا هولر، جسی پلمونز و اما دارسی به کارگردانی الخاندرو",
-      "channel": "mohem_mat",
-      "msg_id": 148028,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        427
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766442.0,
-      "hash": "18e74de29734e887e88e96d6",
-      "norm_text": "یکی دلار رو ول کنه گوجه رو بگیره rada",
-      "channel": "uttweet",
-      "msg_id": 133343,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1010
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766510.0,
-      "hash": "33c517764e0508f28ccaf112",
-      "norm_text": "من دقت کردم آدما وقتی دوست داشته میشن خوشگلتر میشن",
-      "channel": "sut_tw",
-      "msg_id": 156914,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1011
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797766690.0,
-      "hash": "2e8c710dbb4f14a65950871c",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44376,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1012
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766742.0,
-      "hash": "59d21f3a48f59e319f11f715",
-      "norm_text": "وقتی می بینم یه شماره ای که سیو ندارم بهم زنگ زد سجی",
-      "channel": "uttweet",
-      "msg_id": 133344,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1013
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766809.0,
-      "hash": "751dd8b56702ec76cadf45cd",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44378,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1014
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766861.0,
-      "hash": "1dedd3703585bd9c975d629a",
-      "norm_text": "یه چسه طلا خریدیم مثل ماشین به خرج افتاده دیگه از پس هزینه هاش بر نمیام حلوا ارده",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540367,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1015
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767114.0,
-      "hash": "53e4deeede4dc9bf08d2e864",
-      "norm_text": "بفرما جوجه کونی اینم آخر پاییز کوف بور _ _",
-      "channel": "sut_tw",
-      "msg_id": 156916,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1016
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767333.0,
-      "hash": "66dba1282337efa5601ef61b",
-      "norm_text": "خدایا چقد سخته اینجا کهگیلویه و بویراحمده، در یک اتفاق ماشینی به گارد ریل پل بشار این استان میخوره و سقوط میکنه تو رودخانه، سه نفر در این ماشین حضور داشتن؛ پدر، مادر و دختر چهارساله ای به نام لنا، پدر در کماست، مادر نامشخصه و دختر هم چنان تو رودخونه گم شده و دو روزه از روستا و شهر، از سردسیر تا گرمسیر بسیج شدن و اومدن تا بلکه این دخترو پیدا کنن، تا الان بعد از 48 ساعت هنوز پیدا نشده مردم محلی شهر جمع شدن و تو این دو روز همش تو رودخونه دنبالش میگردن خدایا لنای ناز یعنی میشه برگرده؟ وای چقد سخته، تو این برف و سرما و بارون",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44379,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1017
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767341.0,
-      "hash": "a89637b98276062aaaa11864",
-      "norm_text": "خیلی ناراحتم کردی امیدوارم وقتی نارنگی میخوری توش پر از هسته باشه امیرمحمد",
-      "channel": "uttweet",
-      "msg_id": 133346,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1018
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767350.0,
-      "hash": "502095e69f6e0f7db3643776",
-      "norm_text": "مردم شهرستان تک تک اتفاقات رو تبدیل میکنن به ایونت گردشگری",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44380,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1019
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767539.0,
-      "hash": "8a4ea34c5fdaf69fe2eaa93f",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44381,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1020
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797767559.0,
-      "hash": "e9e1010955a78b0a59b7fd3c",
-      "norm_text": "رجانیوز حادثه مشکوکی برای دو دانشمند ایرانی رخ داده است دو دانشمند عضو یک شرکت دانش بنیان در اثر انفجار خودروی مجاور خود در یکی از شهرهای حومه تهران جان باختند هنوز از ماهیت تروریستی این اقدام اطلاعی در دست نیست در صورت نقش داشتن رژیم صهیونیستی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540370,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1021
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767621.0,
-      "hash": "340e9bca48023fd56d8db393",
-      "norm_text": "به مشتری میگم یه دستمال بدید تا گرد و خاک پیانو رو تمیز کنم، رفته زیرپوش پدرش رو آورده میگه خوبه؟ مادرش رسید گفت نه اون نخی نیست، یه زیرپوش دیگه آورده پیانیست",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540371,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1022
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767627.0,
-      "hash": "18a0c948ab55ad072d8a2678",
-      "norm_text": "هرکیو میبینی یه چنل زده داره نود میفروشه",
-      "channel": "rapkiingnews",
-      "msg_id": 105377,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1023
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797767997.0,
-      "hash": "a75ac4343bc14d14b82bdc66",
-      "norm_text": "اگه یه ذره دیگه برشته تر میشد، امکانش بود با 400 میلیون هم خریدتش",
-      "channel": "koz_lism",
-      "msg_id": 31713,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1024
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797768011.0,
-      "hash": "34d73f13848b0d808d14b8d0",
-      "norm_text": "آدم دو دقیقه با دوستاش میخنده و حس میکنه دنیا ارزش زندگی داره",
-      "channel": "sut_tw",
-      "msg_id": 156917,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1025
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797768121.0,
-      "hash": "2347837200b5885afd0cca8d",
-      "norm_text": "فارس براساس اطلاعات به دست آماده توسط خبرنگار سیاسی فارس، صبح امروز یک دستگاه خودروی نیسان آبی در محدوده امیرآباد صفادشت دچار انفجار و آتش سوزی شد که در پی آن، حریق ناشی از انفجار به یک دستگاه خودروی سمند سفیدرنگ که در مجاورت آن پارک شده بود، سرایت کرد در این حادثه دونفر جان باختند که یکی از آن ها مدیر و دیگری راننده یک شرکت خصوصی دانش بنیان در نزدیکی محل حادثه بوده است",
-      "channel": "mazene",
-      "msg_id": 125098,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        430
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797768198.0,
-      "hash": "da47e2af785cd55bc0f01f5d",
-      "norm_text": "آخرین تلاش های صنف شریف و شیاد بنگاهی بزای جوش دادن معامله و فرو کردن مال به طرفین یا خوردن بالا بود شیرین سعید کمانی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540373,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1027
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797768295.0,
-      "hash": "ec283dc60f28b026f728af9d",
-      "norm_text": "یه بازی ساختن؛ اگه تو خونه بخاری روشن کنی یا از گاز استفاده کنی، پزشکیان با کاپشن می افته دنبالت و باید ازش فرار کنی alef",
-      "channel": "uttweet",
-      "msg_id": 133347,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1028
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797768317.0,
-      "hash": "e255e07070a6c83adbb59f6d",
-      "norm_text": "رفتم کاپشن خریدم کل مسیر برگشتو اشک ریختم چون یادم افتاد دبیرستان که میرفتم با اینکه خیلی سردم بود و از سرما استخونام خشک میشد ولی مامانم نمیتونست برام کاپشن بخره آخر رفت برام یه سویشرت نازک خرید تا چندسال همونو میپوشیدم افرین که درس خوندی رفتی سرکار تونستی برا خودت کاپشن بخری",
-      "channel": "sut_tw",
-      "msg_id": 156918,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1029
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797768361.0,
-      "hash": "4506f3cda57ede8794bce8be",
-      "norm_text": "تابناک، تروریستی بودن حادثه انفجار خودرو در صفادشت را تکذیب کرد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540374,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1030
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797768421.0,
-      "hash": "c067c733a89091f9307085bb",
-      "norm_text": "خواهرم اجرای موسیقی داره میخواستم بلیطشو بگیرم، نمی دونستم سایته چجوریه، رو هر صندلی میزدم رزرو میشد و نمی تونستم بگیرمش پایین صفحه رو نگاه کردم دیدم 20 تا صندلی رو خودم رزرو کردم فقط داشتم مثل بیژن پاکزاد همه ی بلیطای کنسرت خواهرمو می گرفتم تنها با سگام برم بشینم تو سالن خرگوشیانو سنپای",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540375,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1031
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797768458.0,
-      "hash": "ced3aa75a49e4245a352adf4",
-      "norm_text": "یه چالش بریم",
-      "channel": "rapkiingnews",
-      "msg_id": 105378,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1032
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797768625.0,
-      "hash": "668e9a20a24139f7e598602a",
-      "norm_text": "قطعی برق در جشنواره ملی سلمان فارسی sahn",
-      "channel": "uttweet",
-      "msg_id": 133348,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1033
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797768781.0,
       "hash": "c5136c64a11d5787dfc4f5bc",
@@ -5454,14 +5129,14 @@
       "has_media": true
     },
     {
-      "ts": 1797841401.0,
-      "hash": "4beb80590bd4fc7c82731f5a",
-      "norm_text": "آمریکا یک ناوشکن موشک انداز دیگر را در دریای عرب مستقر کرده است سنتکام با انتشار تصویری از ناوشکن کارل ام لوین اعلام کرد این شناور در چارچوب محاصره دریایی ایران گشت زنی می کند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74092,
+      "ts": 1797851138.0,
+      "hash": "4702cb93d17c500c8793c208",
+      "norm_text": "سخنگوی سپاه ناوهای هواپیمابر آمریکایی 700 تا 3000 کیلومتر از مرزهای آبی ایران فاصله دارند و دشمنان بدانند که به زودی محاصره دریایی را خواهیم شکست آمریکا این را بداند که هر تعرضی به خاک جمهوری اسلامی ایران پاسخ کوبنده ای خواهد داشت هر کشوری که پایگاه آمریکا در آن است و بر علیه ما اقدامی کند، بدون تردید با پاسخ سخت ما مواجه خواهد شد",
+      "channel": "mazene",
+      "msg_id": 125120,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        528
+        548
       ],
       "has_media": true
     },
@@ -6093,57 +5768,336 @@
         1381
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797848821.0,
+      "hash": "42b350a6ebd15b09de15a477",
+      "norm_text": "مادرشوهر با یک ساک اومده خونمون ، میگم برای شب چله برنامه تون چیه ؟ میگه هرجا شما برین منم میام دیگه عزیزم خب من دلم می خواد برم خونه مامانم و روم نمیشه بگم دوست دارم تنها برم mahnaz",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540557,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1382
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797848902.0,
+      "hash": "2d1c506b0c924d3a0e13625e",
+      "norm_text": "هم میهنانم، یلدا، نماد پیروزی نور بر تاریکی و یادآور این حقیقت است که حتی درازترین و تاریک ترین شب ها نیز پایانی دارند نور ایران از تاریخ و فرهنگ کهن این سرزمین و همبستگی ملتی سرچشمه می گیرد که بارها از دل سهمگین ترین توفان ها سربلند بیرون آمده است نبرد امروز ما برای بازپس گیری میهن مان از جمهوری اسلامی، جلوه ای دیگر از ایستادگی تاریخی ملت ایران در برابر تاریکی و تباهی است این راه، هرچند دشوار و پرفرازونشیب، به پیروزی خواهد انجامید جشن های ملی ما از ستون های استوار هویت ایرانی و رمز ماندگاری ایران در گذر هزاره ها بوده اند امروز که سلطه ویرانگر جمهوری اسلامی سفره های مردم را کوچک تر و زندگی را ",
+      "channel": "twitter_neviss",
+      "msg_id": 62506,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        543,
+        544
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797849059.0,
+      "hash": "c1c676c0718b4560628376ac",
+      "norm_text": "تو منطق ایرانی کودک صفت اگه آرم شیر و خورشید روی اف14 باشه یعنی عقاب ایرانی ، اما عرب اف16 بخره از آمریکا بازم مال آمریکاست",
+      "channel": "aqvalanam",
+      "msg_id": 35367,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        276
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797849195.0,
+      "hash": "c7a3b5c2be88e81944c2d40b",
+      "norm_text": "",
+      "channel": "rapkiingnews",
+      "msg_id": 105442,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1383
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797849246.0,
+      "hash": "eef43ef9bb9b6444b4e91831",
+      "norm_text": "وقتی یه دختر میاد میگه از همه ی مردا متنفرم؛فقط حرفشو تایید کن و خودتو از اون لیست حذف کن،لازم نیس بیای بهش توضیح بده نه همه ی مردا اونقدرا هم بد نیستن و من ادم خوبیم don t be dumb bro",
+      "channel": "sut_tw",
+      "msg_id": 156987,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1384
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797849276.0,
+      "hash": "6acadbbbbe68b201185fd345",
+      "norm_text": "",
+      "channel": "sut_tw",
+      "msg_id": 156989,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1385
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797849291.0,
+      "hash": "6459aab73fe000edf9b0cbde",
+      "norm_text": "فحش هاشون دقت جغرافیایی هم نداره امارات اندازه اتریشه اروپا تو همون اتریش شونزده تا امپراتوری ساخت مینیاتور چی؟",
+      "channel": "aqvalanam",
+      "msg_id": 35368,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        277
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797849314.0,
+      "hash": "a26ae44395bf832165edccda",
+      "norm_text": "the wall has fallen",
+      "channel": "sut_tw",
+      "msg_id": 156992,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1386
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797849331.0,
+      "hash": "f1e6fd3ba3725a8991d1396e",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44406,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1387
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797849377.0,
+      "hash": "fd79fcb6b9d62a867eb778f4",
+      "norm_text": "az dast nadid awlieh",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44407,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1388
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797849610.0,
+      "hash": "0aa97fd9164aa3300a587447",
+      "norm_text": "اما عزیز من، من به تو بارها فرصت دادم تا رنجاندنم را جبران کنی، اما تو همان فرصت ها را هم صرف رنجاندن دوباره ام کردی آقای خط",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540559,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1389
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797849874.0,
+      "hash": "b8ae2c6994f52c0351a1ba4d",
+      "norm_text": "وزارت خارجه چین الان کاخ سفید را تهدید کرد که از حمله به کوبا دست بردارد ایالات متحده باید فورا به استفاده از نیروی نظامی پایان دهد محاصره یک جانبه خود علیه کوبا را متوقف کند و از اعمال قضایی کوبا و همکاری های چین و کوبا دست بردارد چین مانند همیشه از کوبا در تلاش هایش برای حفظ حاکمیت ملی حمایت خواهد کرد و تمام اقدامات لازم را برای حفاظت از حقوق و منافع مشروع شرکت های چینی فعال در کوبا انجام خواهد داد آمینواسید",
+      "channel": "mohem_mat",
+      "msg_id": 148090,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        545
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797849904.0,
+      "hash": "231648f4dd05199376bfff0d",
+      "norm_text": "توی یکی از کلاس های آنلاین، وسط ارایه یکی از دانشجوها استاد خوابش می بره و از شانس بدش میکروفونش هم باز بوده و این شاهکار خلق میشه؛ star",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540560,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1390,
+        1391,
+        1392
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797849910.0,
+      "hash": "ffd0225f955dd11635050b12",
+      "norm_text": "واقعا اصفهانیا تو حوزه تولید محتوا قوی عمل کردن، اینهمه همه شهرها برف میاد، نهایت با ماشین میچرخن فیلم میگیرن، اما درمورد یه برف برای اصفهان در کمتر از چندساعت، حداقل 5 مدل متفاوت تصویر با هلی شات دیدم، واقعا دمتون گرم",
+      "channel": "sut_tw",
+      "msg_id": 156994,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1393
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797850216.0,
+      "hash": "553c1109cedb47720adc4fe0",
+      "norm_text": "به گفته کارشناسان اقتصادی؛ اگه محاصره ایران تا سال دیگه ادامه پیدا کنه و حقوق ها هم 60 درصد اضافه بشه؛ تورم ایران احتمالا از 200 درصد عبور میکنه در اون صورت دلار تا پایان سال 1406؛ دقیقا 4 برابر میشه و 1 میلیون تومن رو هم رد میکنه",
+      "channel": "dirty_kids",
+      "msg_id": 409703,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1394
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797850217.0,
+      "hash": "0f7eeba3fb4139778ce3b4c8",
+      "norm_text": "ترسم از اینه که شما تا چند سال آینده محال باشه یه خانوم ببینید تزریقی نباشه همه شدن پلاستیکی",
+      "channel": "dirty_kids",
+      "msg_id": 409704,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1395
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797850228.0,
+      "hash": "06d09eeb1ac49fd3f9615bba",
+      "norm_text": "new france s top diplomat said he briefly entered gaza on monday to deliver aid the first such visit by a foreign minister since the war read follow",
+      "channel": "insiderpaper",
+      "msg_id": 46609,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        546
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797850510.0,
+      "hash": "b13b696c85e0a5b99cdab071",
+      "norm_text": "چرا هیچکس به این اشاره نمیکنه که دست کشیدن رو لب شخص مورد نظر چقدر لاس قویی هستش؟",
+      "channel": "sut_tw",
+      "msg_id": 156997,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1396
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797850683.0,
+      "hash": "27c7898afc4fb4ac88084557",
+      "norm_text": "محمدعلی صمدی، نویسنده و پژوهشگر نزدیک به حکومت ایران، با اذعان به غافلگیری تهران در جنگ 12 روزه با اسراییل، گفت تصور نمی کردیم فرماندهان نظامی در منازلشان هدف حمله قرار گیرند صمدی در گفت وگو با رسانه اینترنتی همشهری، وابسته به شهرداری تهران، با اشاره به کشته شدن امیرعلی حاجی زاده، فرمانده پیشین نیروی هوافضای سپاه پاسداران، تجمع فرماندهان نظامی جمهوری اسلامی ایران در یک محل را اشتباه دانست در جریان جنگ 12 روزه که از 23 خرداد 1404 آغاز شد، شماری از فرماندهان ارشد نظامی جمهوری اسلامی ایران، از جمله محمد باقری، حسین سلامی، غلامعلی رشید و امیرعلی حاجی زاده، در حملات اسراییل کشته شدند آمریکا نیز در ",
+      "channel": "twitter_neviss",
+      "msg_id": 62507,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        547
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797850926.0,
+      "hash": "8400b63c58486e1106a80ba7",
+      "norm_text": "سان ترابزون اسپور برای جذب ریچارلیسون با 10 میلیون پوند با تاتنهام به توافق رسید rgh",
+      "channel": "footfun2020",
+      "msg_id": 202136,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1397
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797851420.0,
+      "hash": "444d81b303e520d88f8ee603",
+      "norm_text": "پری امیرحمزه درگذشت پری امیرحمزه بازیگر سینما، تیاتر و تلویزیون پس از تحمل یک دوره بیماری ساعاتی پیش درگذشت پری امیرحمزه سال 1314 بدنیا آمد و کار هنری را در سال 1344 با نمایش پهلوان اکبر می میرد نوشته بهرام بیضایی و کارگردانی عباس جوانمرد آغاز کرد او در فیلم هایی همچون سرایدار، ملکوت، دایره مینا، فصل خون، بی پناه، مجنون، شهرزنان، اعتراض و ایفای نقش داشته است سریال آرایشگاه زیبا ، در پناه تو و",
+      "channel": "mohem_mat",
+      "msg_id": 148092,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        549
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797851054.0,
+      "hash": "c0c11c88114f2d6827cd97e2",
+      "norm_text": "از شب یلدا و عید نوروز و هر مناسبتی که مربوط به ایرانه خیلی خوشم میاد، زنده باد آیین و تمدن ایرانی",
+      "channel": "rapkiingnews",
+      "msg_id": 105443,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1399
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797851117.0,
+      "hash": "deea49bb205c959fe293e850",
+      "norm_text": "نصیحت می کنی و می بینی مخاطب اصلیش خودتی 13 13",
+      "channel": "sut_tw",
+      "msg_id": 156999,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1400
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797851466.0,
+      "hash": "6d9e6b8d7b695fa116510e47",
+      "norm_text": "just in who is investigating the source of three infections in china with a deadly coronavirus that causes middle east respiratory syndrome mers raising the possibility that the pathogen is spreading undetected in animals or people bloomberg reports",
+      "channel": "insiderpaper",
+      "msg_id": 46610,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        550
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797851581.0,
+      "hash": "ec5a9b89a5ef6cb8e25824dd",
+      "norm_text": "پدر شوهر خواهرم موعد چکشون بود و پول کم داشتند قرار شد گوشواره های خواهرم و دخترش رو بفروشن بدن بهش در همین حین یه دفعه مادرشوهرش گفت گوشواره های فسقلی رو بفروشین به من، قشنگن حیفه ماهرخ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540570,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1401
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797851701.0,
+      "hash": "7246614d8deb9b28dfb95bdf",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45053,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1402
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797851713.0,
+      "hash": "a263da4e6ee5b9a2d0b60da8",
+      "norm_text": "هی سیری، منو خاموش کن hon bun",
+      "channel": "sut_tw",
+      "msg_id": 157000,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1403
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540121",
-    "sut_tw/156771",
-    "mohem_mat/147937",
-    "mohem_mat/147938",
-    "mohem_mat/147939",
-    "aqvalanam/35275",
-    "sut_tw/156772",
-    "mohem_mat/147940",
-    "officialpersiatwiter/540122",
-    "uttweet/133242",
-    "sut_tw/156773",
-    "jebhe_parsi/44096",
-    "officialpersiatwiter/540123",
-    "mohem_mat/147941",
-    "uttweet/133243",
-    "wbnet/108118",
-    "mohem_mat/147942",
-    "uttweet/133244",
-    "officialpersiatwiter/540124",
-    "wbnet/108119",
-    "mohem_mat/147943",
-    "aqvalanam/35276",
-    "sut_tw/156774",
-    "mohem_mat/147944",
-    "sut_tw/156775",
-    "officialpersiatwiter/540125",
-    "dirty_kids/409498",
-    "dirty_kids/409499",
-    "dirty_kids/409500",
-    "aqvalanam/35277",
-    "footfun2020/202026",
-    "sut_tw/156776",
-    "mohem_mat/147945",
-    "aqvalanam/35278",
-    "officialpersiatwiter/540126",
-    "twitter_neviss/62482",
-    "futballbadtv/275797",
-    "uttweet/133245",
-    "aqvalanam/35279",
-    "twitter_neviss/62483",
-    "officialpersiatwiter/540127",
-    "aqvalanam/35280",
-    "sut_tw/156777",
-    "mohem_mat/147946",
-    "futballbadtv/275798",
-    "sut_tw/156778",
-    "sut_tw/156779",
-    "officialpersiatwiter/540128",
     "uttweet/133250",
     "aqvalanam/35281",
     "sut_tw/156780",
@@ -8095,6 +8049,54 @@
     "mazene/125119",
     "officialpersiatwiter/540556",
     "dirty_kids/409699",
-    "dirty_kids/409700"
+    "dirty_kids/409700",
+    "dirty_kids/409701",
+    "officialpersiatwiter/540557",
+    "dirty_kids/409702",
+    "twitter_neviss/62506",
+    "officialpersiatwiter/540558",
+    "aqvalanam/35367",
+    "rapkiingnews/105442",
+    "sut_tw/156987",
+    "sut_tw/156989",
+    "aqvalanam/35368",
+    "sut_tw/156992",
+    "chehreye_shahrestan/44406",
+    "chehreye_shahrestan/44407",
+    "officialpersiatwiter/540559",
+    "wbnet/108150",
+    "mohem_mat/148090",
+    "officialpersiatwiter/540560",
+    "sut_tw/156994",
+    "mohem_mat/148091",
+    "sut_tw/156995",
+    "dirty_kids/409703",
+    "dirty_kids/409704",
+    "insiderpaper/46609",
+    "officialpersiatwiter/540564",
+    "sut_tw/156996",
+    "sut_tw/156997",
+    "ir_breakingnews/40538",
+    "officialpersiatwiter/540565",
+    "twitter_neviss/62507",
+    "sut_tw/156998",
+    "footfun2020/202136",
+    "officialpersiatwiter/540566",
+    "rapkiingnews/105443",
+    "officialpersiatwiter/540568",
+    "sut_tw/156999",
+    "mazene/125120",
+    "ir_breakingnews/40539",
+    "officialpersiatwiter/540569",
+    "ir_breakingnews/40540",
+    "uttweet/133418",
+    "mohem_mat/148092",
+    "rapkiingnews/105444",
+    "insiderpaper/46610",
+    "dirty_kids/409705",
+    "dirty_kids/409706",
+    "officialpersiatwiter/540570",
+    "comentive/45053",
+    "sut_tw/157000"
   ]
 }
