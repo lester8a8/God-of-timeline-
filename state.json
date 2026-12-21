@@ -10,13 +10,13 @@
     "vahidonline": 79532,
     "mamlekate": 105678,
     "twitter_neviss": 62520,
-    "insiderpaper": 46624,
+    "insiderpaper": 46625,
     "disclosetv": 22461,
     "mohem_mat": 148123,
-    "persiannbloomberg": 74122,
+    "persiannbloomberg": 74123,
     "mazene": 125149,
     "negaaraan_ac": 13101,
-    "aqvalanam": 35380,
+    "aqvalanam": 35382,
     "factnameh": 6666,
     "hooshvand": 818,
     "masoudsharings": 1294,
@@ -41,13 +41,13 @@
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
     "sut_tw": 157038,
-    "dirty_kids": 409774,
+    "dirty_kids": 409781,
     "jebhe_parsi": 44140,
     "futballbadtv": 275798,
-    "rapkiingnews": 105475,
+    "rapkiingnews": 105477,
     "koz_lism": 31755,
-    "comentive": 45067,
-    "dailyofethnicjokes": 8398,
+    "comentive": 45069,
+    "dailyofethnicjokes": 8399,
     "chehreye_shahrestan": 44420,
     "shaantaazhgar": 12262,
     "gamenei": 459,
@@ -56,190 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133467,
-    "officialpersiatwiter": 540691,
+    "officialpersiatwiter": 540696,
     "footfun2020": 202150
   },
   "recent_posts": [
-    {
-      "ts": 1797809480.0,
-      "hash": "62228c93b8cc692bd9aca775",
-      "norm_text": "متفرقه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8388,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1275
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797809901.0,
-      "hash": "c682b51b3eb6ae7df83a3a0f",
-      "norm_text": "jeff bezos amazon and blue origin lex fridman podcast هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 813,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        249
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797811851.0,
-      "hash": "75077cee62268b7071589874",
-      "norm_text": "باید خوابمو درست کنم هروز دارم فردا میخوابم",
-      "channel": "rapkiingnews",
-      "msg_id": 105434,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1276
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797813383.0,
-      "hash": "6b8da486874aca93af5e9b21",
-      "norm_text": "ایزدی، جانشین فرمانده کل سپاه، داشت از ابرقدرت بودن حرف می زد که برق رفت",
-      "channel": "mamlekate",
-      "msg_id": 105670,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        508
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797815640.0,
-      "hash": "0fefb64d3603132348661a90",
-      "norm_text": "",
-      "channel": "rapkiingnews",
-      "msg_id": 105435,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1277
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797819495.0,
-      "hash": "f45019794cb5527cb3860410",
-      "norm_text": "روز روشن دست دادی در شب تاریک هجر گر سحرگه روی همچون آفتابت دیدمی سعدی شیرازی",
-      "channel": "mohem_mat",
-      "msg_id": 148069,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        509
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797826429.0,
-      "hash": "5c65c784c6fcab9bfb4fec12",
-      "norm_text": "توضیحات دکتر تورج دریایی درباره یلدا در روم و ایران باستان",
-      "channel": "mohem_mat",
-      "msg_id": 148070,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        510
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797829038.0,
-      "hash": "e69e504ca9f3b09973c62292",
-      "norm_text": "در پی انتشار گزارش مدیر اطلاعات ملی درباره انتخابات میان دوره ای سال 2026، دونالد ترامپ اعلام کرد انتخابات ما دستکاری شده تقلبی است این مسیله بسیار مهمی است انتخابات ما دستکاری شده است آرای پستی و بسیاری موارد دیگر، کاملا از کنترل خارج شده اند با تشکر از جی کلیتون به گفته رییس جمهور، این اطلاعات به زودی از حالت طبقه بندی شده خارج منتشر خواهند شد وقت آن رسیده که بمب خبری منفجر شود",
-      "channel": "ir_breakingnews",
-      "msg_id": 40534,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        511
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797829297.0,
-      "hash": "a7f4f614acf80c66e4aa7395",
-      "norm_text": "هنوز با همه دردم امید درمان است که آخری بود آخر، شبان یلدا را سعدی نگاران",
-      "channel": "negaaraan_ac",
-      "msg_id": 13097,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        250
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797830100.0,
-      "hash": "1978809fe4f181dd0d79f613",
-      "norm_text": "معاریو، به نقل از مقامات سرنوشت ذخایر اورانیوم با غنای بالا، نگرانی آیزنکوت در مورد ایران است آیزنکوت تغییر رژیم در ایران را هدف نمی داند و این موضوع مورد بازنگری قرار خواهد گرفت پس از دیدار گادی آیزنکوت، نخست وزیر اسراییل، با برد کوپر، فرمانده سنتکام، مقام های اسراییلی به این برداشت رسیده اند که آمریکا از تاثیر محاصره ایران رضایت دارد و برای ازسرگیری حملات نظامی عجله ای ندارد",
-      "channel": "mohem_mat",
-      "msg_id": 148071,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        512
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797830146.0,
-      "hash": "4c51d3043faa127bc64db33b",
-      "norm_text": "دره کال جنی، طبس 𝔼𝕃şəℕ ξ",
-      "channel": "mohem_mat",
-      "msg_id": 148072,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        513
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797830222.0,
-      "hash": "5e9cff3f369379512af3d0bc",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8389,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1278
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797830260.0,
-      "hash": "9218eb5782138ce6bcb9578b",
-      "norm_text": "طاق بستان، کرمانشاه 𝔼𝕃şəℕ ξ",
-      "channel": "mohem_mat",
-      "msg_id": 148073,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        514
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797830287.0,
-      "hash": "eae6c2d67a3230494a4a4ceb",
-      "norm_text": "طبق برنامه رسمی کاخ سفید، دونالد ترامپ سه شنبه شب ساعت 12 شب به وقت اسراییل با گادی آیزنکوت نخست وزیر اسراییل، دیدار خواهد کرد این دیدار بدون حضور رسانه ها برگزار خواهد شد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40535,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        515
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797830625.0,
-      "hash": "fd323f69ec3fc835c9e5a024",
-      "norm_text": "ادعای کاتز وزیر دفاع پیشین در تجمعات شبانه اسراییل دولت اسراییل و ارتش این کشور به همراه ارتش آمریکا، آماده بودند تا در عملیاتی از پیش برنامه ریزی شده به ایران حمله کنند و ضربه بسیار سنگینی به رژیم ایران وارد کنند چرا به بنیامین نتانیاهو، نخست وزیر وقت، به همراه رییس جمهور ترامپ و ارتش های اسراییل و آمریکا اجازه اقدام داده نشد؟ زیرا گادی آیزنکوت، با وجود اینکه موضوع اقدام نظامی اسراییل علیه ایران با او مطرح شده بود و تمامی روسای دستگاه های امنیتی بر فوریت و اهمیت آن تاکید کرده بودند، اجازه انجام این حمله را نداد",
-      "channel": "mohem_mat",
-      "msg_id": 148074,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        516
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797831009.0,
       "hash": "94c6f43b823b8e93c9a01848",
@@ -6116,30 +5936,189 @@
         1626
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797886526.0,
+      "hash": "800b6e002ae573f6e645fb1e",
+      "norm_text": "با احترام، یلدایی که بهم هندونه این شکلی نده به درد نمیخوره",
+      "channel": "dirty_kids",
+      "msg_id": 409775,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1627
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797886527.0,
+      "hash": "e6f721ee95fc49dc16ae008d",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 409776,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1628
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797886601.0,
+      "hash": "9a0d641cde1922f07bb76438",
+      "norm_text": "گر عقل خواب باشد لر در کمال است",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8399,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1629
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797886602.0,
+      "hash": "88920d7ba10a27e83c63595f",
+      "norm_text": "حافظ بهم گفت کونت پاره ست",
+      "channel": "rapkiingnews",
+      "msg_id": 105476,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1630
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797886681.0,
+      "hash": "102a6cac18505a2eacca204e",
+      "norm_text": "واقعیتش از یلدا متنفرم آخرین یلدا، مامان گفت وایسا عکس بگیریم و من مثل احمقا گفتم باید برم دو ماه بعد، مامان برای همیشه رفت تا ابد از یلدا متنفرم سینا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540694,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1631
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797886929.0,
+      "hash": "eaf33382648d5bf3536e015f",
+      "norm_text": "اولین یلدای بدون علی خامنه ای بر تمام هلهله کنندگان نهم اسفند مبارک باد",
+      "channel": "dirty_kids",
+      "msg_id": 409777,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1632
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797886930.0,
+      "hash": "f011b387c689bb16e4d52a89",
+      "norm_text": "کیانوش چله رو با نام یلدا آقافضلی یاد کرده، اونی که ریتوییت کرده هم اکانت وحید محمدلو جاویدنام دی ماهه",
+      "channel": "dirty_kids",
+      "msg_id": 409778,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1633
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797887102.0,
+      "hash": "aaeb7875bb9d9c6800192590",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45068,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1634
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797887225.0,
+      "hash": "aa188dac00e7f78f9123c516",
+      "norm_text": "امشب یک دقیقه بیشتر گور بابای تو و تلاشی که نکردی",
+      "channel": "rapkiingnews",
+      "msg_id": 105477,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1635
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797887263.0,
+      "hash": "7ccfee3b944e75548c4d6b47",
+      "norm_text": "گردان بیت حانون قبل 7 اکتبر 850 نفر نیرو داشته الان به گفته خودشون 8 نفرشون موندن نتیجه اون جنگی که می گفتن اسراییل به هیچ نتیجه ای نرسید",
+      "channel": "aqvalanam",
+      "msg_id": 35382,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        326
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797887401.0,
+      "hash": "bd9007dbfed40d8037abd560",
+      "norm_text": "luma gallery گالری لوما نزدیک ترین تجربه گالری آیفون در اندروید دانلود از بازار دانلود از مایکت",
+      "channel": "comentive",
+      "msg_id": 45069,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1636
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797887722.0,
+      "hash": "88bc874a6d4f12622139771d",
+      "norm_text": "من این خانم رو نمی شناسم، ولی حقیقت رو خیلی واضح در این کلیپ بیان کردن نشون دادن که حتی با وجود تفاوت احتمالی در دیدگاه های سیاسی، می شه شرافت داشت و حقیقت رو گفت",
+      "channel": "dirty_kids",
+      "msg_id": 409779,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1637
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797888195.0,
+      "hash": "89f33a6f9abd2f22c8812340",
+      "norm_text": "10 billionaires got 572 billion richer in 2026 adding a combined 1 6 billion every day 66 7 million every hour 1 1 million every minute 18 500 every second forbes",
+      "channel": "insiderpaper",
+      "msg_id": 46625,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        654
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797888314.0,
+      "hash": "5a45ff9d9d843e707a04c062",
+      "norm_text": "وارد اولین زمستون بدون علی خامنه ای شدیم",
+      "channel": "dirty_kids",
+      "msg_id": 409780,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1638
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797888315.0,
+      "hash": "169f22a26a49be9a05797048",
+      "norm_text": "دوباره دی ماه خونین از راه رسید",
+      "channel": "dirty_kids",
+      "msg_id": 409781,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1639
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74018",
-    "dirty_kids/409556",
-    "dirty_kids/409557",
-    "dirty_kids/409558",
-    "persiannbloomberg/74020",
-    "officialpersiatwiter/540249",
-    "aqvalanam/35304",
-    "persiannbloomberg/74021",
-    "persiannbloomberg/74023",
-    "persiannbloomberg/74024",
-    "persiannbloomberg/74025",
-    "rapkiingnews/105351",
-    "uttweet/133306",
-    "persiannbloomberg/74026",
-    "aqvalanam/35305",
-    "dailyofethnicjokes/8273",
-    "officialpersiatwiter/540250",
-    "uttweet/133307",
-    "ir_breakingnews/40441",
-    "officialpersiatwiter/540251",
-    "mazene/125083",
     "persiannbloomberg/74027",
     "uttweet/133308",
     "ir_breakingnews/40442",
@@ -8118,6 +8097,27 @@
     "officialpersiatwiter/540689",
     "aqvalanam/35380",
     "officialpersiatwiter/540690",
-    "officialpersiatwiter/540691"
+    "officialpersiatwiter/540691",
+    "officialpersiatwiter/540692",
+    "aqvalanam/35381",
+    "officialpersiatwiter/540693",
+    "dirty_kids/409775",
+    "dirty_kids/409776",
+    "dailyofethnicjokes/8399",
+    "rapkiingnews/105476",
+    "officialpersiatwiter/540694",
+    "officialpersiatwiter/540695",
+    "officialpersiatwiter/540696",
+    "dirty_kids/409777",
+    "dirty_kids/409778",
+    "comentive/45068",
+    "rapkiingnews/105477",
+    "aqvalanam/35382",
+    "comentive/45069",
+    "dirty_kids/409779",
+    "persiannbloomberg/74123",
+    "insiderpaper/46625",
+    "dirty_kids/409780",
+    "dirty_kids/409781"
   ]
 }
