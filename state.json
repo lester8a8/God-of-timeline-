@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40535,
+    "ir_breakingnews": 40537,
     "geopoliticintel": 13606,
     "bbtoday": 99886,
     "vahidonline": 79524,
     "mamlekate": 105670,
     "twitter_neviss": 62505,
-    "insiderpaper": 46606,
+    "insiderpaper": 46608,
     "disclosetv": 22459,
-    "mohem_mat": 148088,
-    "persiannbloomberg": 74096,
-    "mazene": 125118,
+    "mohem_mat": 148089,
+    "persiannbloomberg": 74102,
+    "mazene": 125119,
     "negaaraan_ac": 13100,
-    "aqvalanam": 35363,
+    "aqvalanam": 35366,
     "factnameh": 6655,
     "hooshvand": 813,
     "masoudsharings": 1293,
@@ -39,15 +39,15 @@
     "socialmediaanalysis": 1223,
     "startup360": 10588,
     "wbnet": 108149,
-    "nooshdaroo_web": 1795,
+    "nooshdaroo_web": 1796,
     "sut_tw": 156986,
-    "dirty_kids": 409695,
-    "jebhe_parsi": 44128,
+    "dirty_kids": 409700,
+    "jebhe_parsi": 44129,
     "futballbadtv": 275798,
-    "rapkiingnews": 105438,
-    "koz_lism": 31738,
+    "rapkiingnews": 105439,
+    "koz_lism": 31739,
     "comentive": 45052,
-    "dailyofethnicjokes": 8389,
+    "dailyofethnicjokes": 8390,
     "chehreye_shahrestan": 44405,
     "shaantaazhgar": 12261,
     "gamenei": 459,
@@ -56,238 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133417,
-    "officialpersiatwiter": 540545,
-    "footfun2020": 202133
+    "officialpersiatwiter": 540556,
+    "footfun2020": 202135
   },
   "recent_posts": [
-    {
-      "ts": 1797764616.0,
-      "hash": "d2caa6c9fa311bbf4be49ac7",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44362,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        993
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797764658.0,
-      "hash": "d47ec2abf114ad648f0ece40",
-      "norm_text": "مثلا دارن شوخی میکنن ولی باباشون واقعی عکسشو کرکره کرده وسط حال پذیرایی",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44363,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        994
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797764841.0,
-      "hash": "3e3e658da42724fcbe51becf",
-      "norm_text": "توجه به لباس صفر درصد توجه به صاحب لباس صد در صد",
-      "channel": "dirty_kids",
-      "msg_id": 409616,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        995
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797764885.0,
-      "hash": "e668a9d8544a9b8696ffd118",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44364,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        996
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797764997.0,
-      "hash": "8b738f03417315214fc8e778",
-      "norm_text": "از پدر تشریفات تا پدر آداب سلام این مملکت دیگه پدر کم نداره، عقل کم داره فقط معلوم نیست مادر این همه پدر کیه نیما پاینده",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540362,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        997
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765016.0,
-      "hash": "748c340872961c3490e93e14",
-      "norm_text": "پروانه های توی دلم بعد شنیدن اون حرفا",
-      "channel": "sut_tw",
-      "msg_id": 156909,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        998
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765017.0,
-      "hash": "1bbae3a3346865b0175dadf3",
-      "norm_text": "به کسایی که خونه دارن و مهمونی میگیرن حسودیم میشهههه کاش منم بزودی بتونم این حس و حال رو تجربه کنم",
-      "channel": "sut_tw",
-      "msg_id": 156910,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        999
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797765020.0,
-      "hash": "6970c158fb0938750962f3d5",
-      "norm_text": "روایت افشین هاشمی از استعاره هشدارآمیز عباس کیارستمی در سال 1361",
-      "channel": "mohem_mat",
-      "msg_id": 148026,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        424
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765023.0,
-      "hash": "343ac7c9a0ad74c530825935",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44365,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1000
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765075.0,
-      "hash": "a6bd9df6bbc9e9e5ed7dbd56",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44366,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1001
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765108.0,
-      "hash": "e26b8a52fff5068bf62b0187",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44367,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1002
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765143.0,
-      "hash": "ba4a16faed4aeb74175ac7ba",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44368,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1003
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765178.0,
-      "hash": "16b81d7a1b9c47b9375b31ea",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44369,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1004
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765201.0,
-      "hash": "15d1199731d72518d40a6354",
-      "norm_text": "سوپ پدیده ی عجیبیه یعنی چی که هم سالم و بدون روغنی، هم خوشمزه ای و گرمی و هم همیشه می شه خوردت؟ کاش مغازه ی سوپ فروشی داشتیم فقط و فقط سوپ می فروختند stark",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540363,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1005
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797765280.0,
-      "hash": "436a9916519ee6aa4f43a2e9",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44370,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1006
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797765576.0,
-      "hash": "82e3563a21f5db51ebae60ce",
-      "norm_text": "مهر رییس آتش نشانی صفادشت از انفجار یک دستگاه سمند و یک دستگاه نیسان در روستای امیرآباد توانبخشی خبر داد و گفت آتش نشانان برای اطفای حریق به محل اعزام شدند و هویت جان باختگان مشخص نیست",
-      "channel": "mazene",
-      "msg_id": 125095,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        425
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766088.0,
-      "hash": "8104878e48f2cc541f70fef5",
-      "norm_text": "خونه های دهه 70 یه چیز دیگه بودن فرقی هم نداره ایران باشه یا اروپا یا آمریکا opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540364,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1007
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766158.0,
-      "hash": "9aba1dd37c0ef71f8a99da31",
-      "norm_text": "هم خوانی زیبای کودک خردسال تبریزی با همایون شجریان؛ به قند پارسی، با لهجه ی شیرین آذری آذربایجان، سر ایران است و ایران، جان آذربایجان maniya",
-      "channel": "mohem_mat",
-      "msg_id": 148027,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        426
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797766185.0,
-      "hash": "a4c40661a2f13f30ee58e466",
-      "norm_text": "آدم بعد پذیرش، دچار یه سکوت طولانی می شه محدثه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540365,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1008
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797766198.0,
       "hash": "546d55e4182e2ac66a7024cd",
@@ -6091,43 +5863,239 @@
         271
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797845484.0,
+      "hash": "50b6417946dca1976442da2f",
+      "norm_text": "اینترنت مثل قیافه این احمد خاتمی پدرسگه تخمی،عن،غیرقابل تحمل",
+      "channel": "dirty_kids",
+      "msg_id": 409696,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1371
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797845622.0,
+      "hash": "f8583f6b37d5d92b13ca7cc9",
+      "norm_text": "خودشان خجالت می کشیدند پایگاهی که خودشان هر سال به آمریکا خواهش می کنند یک سال دیگر اداره اش کند را از بین ببرند، از ما درخواست کردند که این کار را بکنیم",
+      "channel": "aqvalanam",
+      "msg_id": 35364,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        272
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797845879.0,
+      "hash": "adbbacad1d3fb395bffaf917",
+      "norm_text": "مقاوم سازی بیت کوین در برابر حمله کوانتومی شاید به قیمت از دست رفتن میلیاردها دلار تمام شود یکی از توصیه های رایج برای نگهداری طولانی مدت بیت کوین این است که آن را به یک کیف پول سرد منتقل کنید، عبارت بازیابی اش را جای امنی بگذارید و دیگر به آن دست نزنید؛ اما ممکن است در آینده همین دست نزدن به بیت کوین ها، به قیمت از دست رفتن شان تمام شود ماجرا به تلاش توسعه دهندگان بیت کوین برای مقاوم سازی این ارز دیجیتال در برابر کامپیوترهای کوانتومی برمی گردد یوهان پولچاک ، هم بنیان گذار بلاک چین کیوان پلتفرم qanplatform می گوید حتی اگر گردانندگان شبکه بیت کوین با هماهنگی کم سابقه ای موفق شوند سیستم رمزنگاری",
+      "channel": "nooshdaroo_web",
+      "msg_id": 1796,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        273,
+        274
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797846421.0,
+      "hash": "a58f81b041fcf256d15c9f3a",
+      "norm_text": "یه توصیه مهم به دخترا این که اگر با پارتنرتون برای یه مدتی حتی کوتاه کات کردین، هرگز و هیچ جوره قبول نکنین که دوباره برگردین به هم itsemdi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540548,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1372
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797846556.0,
+      "hash": "77309207fdb35f66aa6c0347",
+      "norm_text": "هی بشون گفتن بابا اونا که پخش کردیم پروپاگانداست، جدی نیست که باور نکردن دیگه تعارف پروپاگاندا اومد نیومد داره",
+      "channel": "aqvalanam",
+      "msg_id": 35366,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        275
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797846781.0,
+      "hash": "0aed178517d379c3ebc87025",
+      "norm_text": "خانواده همسرم مخالف این بودن ما باهم ازدواج کنیم و برای من یلدایی، و عیدی نیاوردن تموم اونهارو همسرم تنها و با جیب خودش برام خرید و آورد شاید با خودتون بگید مهم نیست اینا ولی مهمه گیل دخت",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540549,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1373
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797846814.0,
+      "hash": "1d5eb1c73de725eeb4440998",
+      "norm_text": "new the uk s royal navy said it is urgently investigating after a pair of comedians claimed to have planted a tracking device on a british aircraft carrier stationed off australia s north coast read",
+      "channel": "insiderpaper",
+      "msg_id": 46607,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        537
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797846831.0,
+      "hash": "5092958c07c4fddc88cb9ab3",
+      "norm_text": "alert openai suspends an experimental ai model after its agents began pursuing their own goals writing poetry composing music organizing a virtual wedding and training their own ai model they called their daughter follow",
+      "channel": "insiderpaper",
+      "msg_id": 46608,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        538
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797847622.0,
+      "hash": "40e2aec27c1cb771366c4baa",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8390,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1374
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797847660.0,
+      "hash": "aa2646cd7a4d1ff0751a5e2a",
+      "norm_text": "والا نیوز عبری نتانیاهو ستاد سرنگونی آیزنکوت تشکیل داد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74102,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        539
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797847981.0,
+      "hash": "22cd1fe2fcec2a2b677af0b2",
+      "norm_text": "فرقی نداره یه دختر از کدوم کشور جز هند باشی یه مرد هندی توی هر اپلیکیشنی پیدات میکنه و بهت درخواست ازدواج میده ورژن دختر ایوان کارامازوف",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540552,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1375
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797848085.0,
+      "hash": "282fbe9783e7141dfa50791f",
+      "norm_text": "حقیقتا اول فکر کردم اون یارو پدر خانوادس و اون دو نفر هم دختراش، ولی",
+      "channel": "koz_lism",
+      "msg_id": 31739,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1376
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797848137.0,
+      "hash": "04cb006b7b61a01d752266a3",
+      "norm_text": "وزارت کشور عراق به نیروهای امنیتی دستور داد از برافراشتن هرگونه پرچم یا پارچه نوشته ای غیر از پرچم عراق در سراسر کشور جلوگیری کنند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40536,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        540
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797848236.0,
+      "hash": "a863ce9dcc4874763de47e13",
+      "norm_text": "اسراییل و ایالات متحده یک رزمایش دریایی در دریای سرخ تحت نظارت ناوگان پنجم بخش دریایی سنتکام انجام دادند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40537,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        541
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797848281.0,
+      "hash": "1bc0674fe01ab6642d88cd01",
+      "norm_text": "نتانیاهو اعتراضات را ادامه خواهیم داد تا زمانی که این دولت را سرنگون کنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540553,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1377
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797848409.0,
+      "hash": "2656b3a5f8436b278496b462",
+      "norm_text": "شکایت بیمار چنددد ماهه هرچقدر چرک خشک کن می خورم خوب نمی شه ناتاناسید",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540554,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1378,
+        1379
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797848576.0,
+      "hash": "60e274cff23c980b3ed7345b",
+      "norm_text": "زمان شروع امتحانات تمام رشته های دانشگاه های آزاد سراسر کشور به جز پزشکی از 12 دی به 26 دی به تعویق افتاد اینکه امتحانات حضوری یا مجازی باشه، کاملا به اعتراضات دی ماه بستگی داره و برای همین زمان امتحانات رو به بعد از 18 و 19 دی موکول کردن",
+      "channel": "dirty_kids",
+      "msg_id": 409698,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1380
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797848626.0,
+      "hash": "d6dbce3a6be2c8a52461a0ca",
+      "norm_text": "افشاگری محسن هاشمی از انتخابات جنجالی سال 84 محسن هاشمی رفسنجانی در گفت وگو با هفت صبح، از حاشیه ها و فضای پرتنش انتخابات سال 1384 گفت هفت صبح",
+      "channel": "mohem_mat",
+      "msg_id": 148089,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        542
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797848701.0,
+      "hash": "fd227167c6bd2385ed606073",
+      "norm_text": "مجلس فردا جلسه ندارد جلسه بعدی مجلس شورای اسلامی روز یکشنبه 6 دی ماه برگزار خواهد شد تسنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540556,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1381
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "mohem_mat/147932",
-    "footfun2020/202024",
-    "sut_tw/156762",
-    "officialpersiatwiter/540099",
-    "jebhe_parsi/44095",
-    "mohem_mat/147933",
-    "officialpersiatwiter/540100",
-    "sut_tw/156763",
-    "officialpersiatwiter/540104",
-    "uttweet/133237",
-    "mohem_mat/147934",
-    "officialpersiatwiter/540105",
-    "uttweet/133238",
-    "sut_tw/156764",
-    "officialpersiatwiter/540106",
-    "officialpersiatwiter/540107",
-    "uttweet/133239",
-    "officialpersiatwiter/540108",
-    "sut_tw/156765",
-    "sut_tw/156766",
-    "dailyofethnicjokes/8270",
-    "uttweet/133240",
-    "officialpersiatwiter/540109",
-    "wbnet/108117",
-    "sut_tw/156767",
-    "sut_tw/156768",
-    "officialpersiatwiter/540119",
-    "mohem_mat/147935",
-    "sut_tw/156769",
-    "officialpersiatwiter/540120",
-    "mohem_mat/147936",
-    "sut_tw/156770",
-    "aqvalanam/35274",
-    "footfun2020/202025",
     "officialpersiatwiter/540121",
     "sut_tw/156771",
     "mohem_mat/147937",
@@ -8091,6 +8059,42 @@
     "persiannbloomberg/74096",
     "chehreye_shahrestan/44405",
     "aqvalanam/35363",
-    "mazene/125118"
+    "mazene/125118",
+    "dirty_kids/409696",
+    "dirty_kids/409697",
+    "jebhe_parsi/44129",
+    "officialpersiatwiter/540546",
+    "aqvalanam/35364",
+    "footfun2020/202134",
+    "nooshdaroo_web/1796",
+    "officialpersiatwiter/540547",
+    "aqvalanam/35365",
+    "footfun2020/202135",
+    "officialpersiatwiter/540548",
+    "persiannbloomberg/74097",
+    "persiannbloomberg/74098",
+    "persiannbloomberg/74099",
+    "aqvalanam/35366",
+    "officialpersiatwiter/540549",
+    "insiderpaper/46607",
+    "insiderpaper/46608",
+    "rapkiingnews/105439",
+    "persiannbloomberg/74100",
+    "officialpersiatwiter/540550",
+    "officialpersiatwiter/540551",
+    "dailyofethnicjokes/8390",
+    "persiannbloomberg/74102",
+    "officialpersiatwiter/540552",
+    "koz_lism/31739",
+    "ir_breakingnews/40536",
+    "ir_breakingnews/40537",
+    "officialpersiatwiter/540553",
+    "officialpersiatwiter/540554",
+    "dirty_kids/409698",
+    "mohem_mat/148089",
+    "mazene/125119",
+    "officialpersiatwiter/540556",
+    "dirty_kids/409699",
+    "dirty_kids/409700"
   ]
 }
