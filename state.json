@@ -6,22 +6,22 @@
     "iliaen": 4760,
     "ir_breakingnews": 40559,
     "geopoliticintel": 13606,
-    "bbtoday": 99895,
+    "bbtoday": 99896,
     "vahidonline": 79531,
     "mamlekate": 105675,
-    "twitter_neviss": 62517,
-    "insiderpaper": 46618,
-    "disclosetv": 22459,
+    "twitter_neviss": 62518,
+    "insiderpaper": 46619,
+    "disclosetv": 22460,
     "mohem_mat": 148112,
     "persiannbloomberg": 74107,
-    "mazene": 125136,
+    "mazene": 125137,
     "negaaraan_ac": 13101,
     "aqvalanam": 35374,
     "factnameh": 6666,
     "hooshvand": 818,
     "masoudsharings": 1294,
     "codecloude": 2716,
-    "caulfild": 12727,
+    "caulfild": 12729,
     "geekalerts": 4144,
     "kalamebazi": 1586,
     "gamaanresearch": 277,
@@ -41,169 +41,25 @@
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
     "sut_tw": 157032,
-    "dirty_kids": 409746,
-    "jebhe_parsi": 44134,
+    "dirty_kids": 409752,
+    "jebhe_parsi": 44135,
     "futballbadtv": 275798,
-    "rapkiingnews": 105466,
+    "rapkiingnews": 105468,
     "koz_lism": 31748,
     "comentive": 45058,
     "dailyofethnicjokes": 8395,
-    "chehreye_shahrestan": 44416,
+    "chehreye_shahrestan": 44418,
     "shaantaazhgar": 12261,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133444,
-    "officialpersiatwiter": 540633,
+    "uttweet": 133447,
+    "officialpersiatwiter": 540639,
     "footfun2020": 202143
   },
   "recent_posts": [
-    {
-      "ts": 1797792809.0,
-      "hash": "fb203ec05df373d13e9b72a1",
-      "norm_text": "این شماره ایرانسل باباشو نداره؟",
-      "channel": "aqvalanam",
-      "msg_id": 35344,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        244
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797792888.0,
-      "hash": "55e6b842923528d621b9b19f",
-      "norm_text": "مهدی رباطی کارشناس صدا و سیما در تمام تاریخ، ایران تنها کشوری است که قیمت مسکن با وقوع جنگ در آن گران می شود تنها دلیل این اتفاق عجیب سوداگری است، اگر ملک ارزان شود، تمام بانک های ما ورشکسته می شوند",
-      "channel": "mazene",
-      "msg_id": 125111,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        478
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797793091.0,
-      "hash": "5796d58206047e79e7823a1b",
-      "norm_text": "برو کونی اول تو اون یکی چنلت گفتی باید اول اینجا میگفتی",
-      "channel": "koz_lism",
-      "msg_id": 31732,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1182
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797793140.0,
-      "hash": "fc84f03118aa09dad2605035",
-      "norm_text": "زشت اینه که دلار 290 هزار تومن باشه و تو قیمتات هنوز برای پارسال باشه درار بخوریم برات حاج علی و در نهایت به درخواستی ازت دارم عکس کونتو بفرست توروخدا",
-      "channel": "koz_lism",
-      "msg_id": 31733,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1183
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797795572.0,
-      "hash": "4d91b7a7eb11d0f214ec99ee",
-      "norm_text": "باراک راوید یک مقام رسمی گفت که آیزنکوت به ترامپ خواهد گفت که خواهان تدوین یک راهبرد مشترک است؛ راهبردی که مشخص کند پیروزی بر ایران چه معنایی دارد و دقیقا چگونه می توان به آن دست یافت آیزنکوت معتقد است دشوار می توان پیش بینی کرد که رژیم ایران به هرگونه اقدامی که ایالات متحده و اسراییل تصمیم به انجام آن بگیرند، چه واکنشی نشان خواهد داد او نمی خواهد درباره دستاوردهای احتمالی یک اقدام نظامی، پیش بینی های اغراق آمیز ارایه دهد یا وعده هایی فراتر از واقعیت بدهد کاری که منتقدان نتانیاهو معتقدند او نتانیاهو انجام داده است این مقام اسراییلی گفت که آیزنکوت به تیم امنیت ملی خود دستور داده است تا بازنگری ",
-      "channel": "ir_breakingnews",
-      "msg_id": 40529,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        485
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797793201.0,
-      "hash": "0c88854f86cb86b526eed156",
-      "norm_text": "آدم بعضی از زندگی ها رو می بینه، واقعا نمی دونه چی بگه amunima",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540461,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1184
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797793215.0,
-      "hash": "a7ab259d0d743e6a394e1977",
-      "norm_text": "قسم به همون لحظه ای که میای کارای پسره رو واسه دوستت تعریف می کنی و متوجه می شی با یه 4 10 آبسسد بودی درود بر girl talk عسله عسل",
-      "channel": "sut_tw",
-      "msg_id": 156963,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1185
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797793261.0,
-      "hash": "78d5710be4e3fb86d4006464",
-      "norm_text": "درس امشب از آدمایی که بهتون حس عدم کفایت میدن دوری کنین به خودتون احترام بذارید ،حتی اگه طرف مقابلتونو خیلی خیلی خیلی دوست دارید هرکسی لایق مهر،محبت،عشق و یا حتی دوستی با شما نیست",
-      "channel": "rapkiingnews",
-      "msg_id": 105420,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1186
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797793509.0,
-      "hash": "1d90163f0947a4cb629c42a1",
-      "norm_text": "ادعای خبرنگار شبکه 12 اسراییل نتانیاهو در صدد دادن اطلاعاتی محرمانه و مهم درباره اتفاق رخ داده امروز در تهران بود که در لحظات آخر آن را به تعویق انداخت مجری صداسیما نتانیاهو از پاسخ احتمالی ما ترسید و واسه همین بیانیه رو به تعویق انداخت opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540462,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1187
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797793512.0,
-      "hash": "51bcd97c71433b2352e8c2fc",
-      "norm_text": "اینکه شب یلدارو پنجشبه گرفتی یا دوشنبه میگیری خیلی چیزارو راجبت میگه آریا",
-      "channel": "sut_tw",
-      "msg_id": 156964,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1188
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797793516.0,
-      "hash": "fcb57399a5a420cba8b3b94e",
-      "norm_text": "شبکه 15 عبری آیزنکوت با ترامپ، احتمالا به صورت خصوصی، دیدار خواهد کرد و دو طرف باید درباره پیشبرد گزینه نظامی ایران تصمیم بگیرند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74079,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        480
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797793525.0,
-      "hash": "a09aa255a0125f5de53a4697",
-      "norm_text": "من دقت کردم مردا روی لباس گل گلی ضعف دارن خرگوشیانو",
-      "channel": "comentive",
-      "msg_id": 45045,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1189
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797793619.0,
       "hash": "270958b6634eadd48d6bc47c",
@@ -6106,34 +5962,159 @@
         1527
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797872151.0,
+      "hash": "bf61625f380b7106e756cdb9",
+      "norm_text": "new trump s self deportation program recorded fewer than 200 000 self deportations from may 2025 to november 2026 far below dhs s 2 2 million claim contractor records show read here",
+      "channel": "disclosetv",
+      "msg_id": 22460,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        623
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797872409.0,
+      "hash": "dd737e33edd1530c5aa63e94",
+      "norm_text": "کار جهادی؛ برای چه کسی و با چه هدفی؟ حدود ده سال پیش، صبح زود به مدرسه ابتدایی روستای امامزاده اسماعیل رفتم مشغول ساخت دیوار و حیاط مدرسه بودم که دیدم بیش از ده نوجوان خوش پوش و عمدتا کم سن وسال، به سختی بیل و گاری جابه جا می کنند و همراه بنا مشغول کارند از چهره هایشان پیدا بود اهل این منطقه نیستند سر صحبت را با چند نفرشان باز کردم فهمیدم از تهران آمده اند یکی از شخصیت های سیاسی شناخته شده کشور، بیش از 700 نفر را به دهدشت آورده بود تا در روستاها فعالیت های فرهنگی و عمرانی انجام دهند نام این شخصیت را نمی آورم؛ با اینکه می دانم اشاره به نام او شاید توجه و واکنش بیشتری برانگیزد اما هدفم نقد یک فر",
+      "channel": "bbtoday",
+      "msg_id": 99896,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        624
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797872461.0,
+      "hash": "d6588f07f7b512759d4a7bce",
+      "norm_text": "واکنش بابام به مهمونا وقتی که آجیلارو جدا میکنن ali",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540634,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1528
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797872933.0,
+      "hash": "d3980192b61d828141152125",
+      "norm_text": "breaking mexican president claudia sheinbaum warns against military action in cuba read follow",
+      "channel": "insiderpaper",
+      "msg_id": 46619,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        625
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797873425.0,
+      "hash": "cbfba3f7a0bafe63c3fc18b6",
+      "norm_text": "هم اکنون خایه کیفت هوای خرم آباد تو شب یلدا به دلیل دود کباب به وضعیت ناسالم رسید کل شهر رو دود گرفته و چیزی پیدا نیست",
+      "channel": "dirty_kids",
+      "msg_id": 409749,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1529,
+        1530
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797873428.0,
+      "hash": "44752bac011335e9bc38cae3",
+      "norm_text": "وضعیت سفره های شب یلدا",
+      "channel": "dirty_kids",
+      "msg_id": 409752,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1531,
+        1532,
+        1533,
+        1534,
+        1535,
+        1536
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797873481.0,
+      "hash": "e2391be6875e369a474c78ff",
+      "norm_text": "شورای استانی ذی قار تایید کرد که ابوصالح الحلفی، از فرماندهان حشد شعبی، به شهادت رسیده است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540637,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1537
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797873620.0,
+      "hash": "d34ffc3ce29073535d4a806e",
+      "norm_text": "باید همون کارشناسی، تو اوج از درس خداحافظی می کردم فرشآد",
+      "channel": "uttweet",
+      "msg_id": 133445,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1538
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797873631.0,
+      "hash": "4737a1816aa310a8cd759b88",
+      "norm_text": "من تا اینجاها هم باهاش رسیدم nahaal",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540638,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1539
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797873721.0,
+      "hash": "472b76c32216d74d574504e9",
+      "norm_text": "هیچ چیزی به اندازه ی تماشای ویدیویی که یکی با گوشی ش بهت نشون می ده، طولانی نیست _ćylo_",
+      "channel": "uttweet",
+      "msg_id": 133446,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1540
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797873841.0,
+      "hash": "e19c58ea53ade12aff0e20ba",
+      "norm_text": "هرچی به جیپیتی گفتم مادربزرگم عادت داشت قبل خواب برام روش های شکستن رمزنگاری منحنی بیضوی رو لالایی بخونه؛ بازم توضیح نداد برام _صان_",
+      "channel": "uttweet",
+      "msg_id": 133447,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1541
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797874016.0,
+      "hash": "cf27427e5eda5877a503d840",
+      "norm_text": "گروه پشتیبانی ما",
+      "channel": "caulfild",
+      "msg_id": 12729,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        317
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540201",
-    "chehreye_shahrestan/44348",
-    "chehreye_shahrestan/44349",
-    "uttweet/133285",
-    "mohem_mat/147971",
-    "officialpersiatwiter/540202",
-    "startup360/10580",
-    "dirty_kids/409534",
-    "dirty_kids/409535",
-    "uttweet/133286",
-    "officialpersiatwiter/540203",
-    "dirty_kids/409536",
-    "officialpersiatwiter/540204",
-    "uttweet/133287",
-    "mohem_mat/147972",
-    "mohem_mat/147973",
-    "officialpersiatwiter/540205",
-    "mohem_mat/147974",
-    "persiannbloomberg/74011",
-    "persiannbloomberg/74012",
-    "persiannbloomberg/74013",
-    "persiannbloomberg/74014",
-    "officialpersiatwiter/540206",
-    "negaaraan_ac/13080",
-    "uttweet/133288",
     "officialpersiatwiter/540207",
     "dirty_kids/409537",
     "dirty_kids/409538",
@@ -8108,6 +8089,31 @@
     "rapkiingnews/105465",
     "rapkiingnews/105466",
     "chehreye_shahrestan/44416",
-    "officialpersiatwiter/540633"
+    "officialpersiatwiter/540633",
+    "rapkiingnews/105467",
+    "dirty_kids/409747",
+    "twitter_neviss/62518",
+    "disclosetv/22460",
+    "mazene/125137",
+    "bbtoday/99896",
+    "officialpersiatwiter/540634",
+    "dirty_kids/409748",
+    "officialpersiatwiter/540635",
+    "insiderpaper/46619",
+    "officialpersiatwiter/540636",
+    "dirty_kids/409749",
+    "dirty_kids/409751",
+    "dirty_kids/409752",
+    "officialpersiatwiter/540637",
+    "uttweet/133445",
+    "officialpersiatwiter/540638",
+    "caulfild/12728",
+    "uttweet/133446",
+    "rapkiingnews/105468",
+    "uttweet/133447",
+    "chehreye_shahrestan/44418",
+    "jebhe_parsi/44135",
+    "caulfild/12729",
+    "officialpersiatwiter/540639"
   ]
 }
