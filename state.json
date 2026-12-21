@@ -8,7 +8,7 @@
     "geopoliticintel": 13606,
     "bbtoday": 99886,
     "vahidonline": 79524,
-    "mamlekate": 105669,
+    "mamlekate": 105670,
     "twitter_neviss": 62504,
     "insiderpaper": 46606,
     "disclosetv": 22459,
@@ -44,7 +44,7 @@
     "dirty_kids": 409683,
     "jebhe_parsi": 44122,
     "futballbadtv": 275798,
-    "rapkiingnews": 105432,
+    "rapkiingnews": 105435,
     "koz_lism": 31736,
     "comentive": 45051,
     "dailyofethnicjokes": 8388,
@@ -60,42 +60,6 @@
     "footfun2020": 202118
   },
   "recent_posts": [
-    {
-      "ts": 1797752172.0,
-      "hash": "766f62206a4b30910b72f401",
-      "norm_text": "این 17 ثانیه را از فیلم وزیر جدید صهیونیست ها ببینید اینکه چطور نفوذشان رو گسترش دادند و چطور در 20 سال گذشته امکان دستگیری اینها فراهم نشده دلیلش این هست که اجازه نمیدن کسی که اسرار رو میدونه زنده بمونه داوود حشمتی",
-      "channel": "mohem_mat",
-      "msg_id": 148001,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        367
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797752179.0,
-      "hash": "04bf7b3a153eacb831678d33",
-      "norm_text": "طبق گزارش ها، ایران اکنون به طور متوسط هر 12 دقیقه یک موشک شلیک می کند بین 12 تا 18 دسامبر، ایران 439 موشک و 57 پهپاد شلیک کرده است تقریبا نیمی از این موشک ها تنها در 48 ساعت شلیک شده اند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40504,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        368
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797752363.0,
-      "hash": "558eb48acc7f66d7ca93cbcc",
-      "norm_text": "روبیو هنوز کارهای بیشتری درباره لبنان باید انجام شود وزیر خارجه آمریکا گفت ترامپ و آیزنکوت هفته آینده حضوری دیدار می کنند تا درباره روابط دوجانبه با اسراییل، از جمله ایران و آینده لبنان، گفت وگو کنند روبیو گفت امسال در مسیر صلح پایدار میان اسراییل و لبنان پیشرفت هایی حاصل شده، اما کارهای بیشتری باقی مانده است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74061,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        369
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797752412.0,
       "hash": "96deae98bfdf7ca79b12c37d",
@@ -6082,6 +6046,42 @@
         249
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797811851.0,
+      "hash": "75077cee62268b7071589874",
+      "norm_text": "باید خوابمو درست کنم هروز دارم فردا میخوابم",
+      "channel": "rapkiingnews",
+      "msg_id": 105434,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1276
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797813383.0,
+      "hash": "6b8da486874aca93af5e9b21",
+      "norm_text": "ایزدی، جانشین فرمانده کل سپاه، داشت از ابرقدرت بودن حرف می زد که برق رفت",
+      "channel": "mamlekate",
+      "msg_id": 105670,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        508
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797815640.0,
+      "hash": "0fefb64d3603132348661a90",
+      "norm_text": "",
+      "channel": "rapkiingnews",
+      "msg_id": 105435,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1277
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
@@ -7903,6 +7903,9 @@
     "mamlekate/105669",
     "persiannbloomberg/74088",
     "dailyofethnicjokes/8388",
-    "hooshvand/813"
+    "hooshvand/813",
+    "rapkiingnews/105434",
+    "mamlekate/105670",
+    "rapkiingnews/105435"
   ]
 }
