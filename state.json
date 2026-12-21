@@ -48,7 +48,7 @@
     "koz_lism": 31755,
     "comentive": 45069,
     "dailyofethnicjokes": 8399,
-    "chehreye_shahrestan": 44422,
+    "chehreye_shahrestan": 44424,
     "shaantaazhgar": 12262,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,19 +60,6 @@
     "footfun2020": 202153
   },
   "recent_posts": [
-    {
-      "ts": 1797833404.0,
-      "hash": "41b34308a66a22296545134b",
-      "norm_text": "پروژه ت رو ویدیو کن اسکیل ایجنت brag پروژه ت رو می خونه و ازش یه ویدیوی لانچ کوتاه می سازه، با موزیک، موشن و متن آماده ی انتشار رایگان و اوپن سورس mit ، 24٫6 هزار ستاره نصب تو کلاود کد plugin marketplace add latent spaces brag plugin install brag نصب تو بقیه ی ایجنت ها کدکس، آنتی گرویتی، کرسر و npx skills add skill brag استفاده، تو پوشه ی پروژه let s brag لحن دلخواه brag tone fake series a launch from 2016 نریشن پیش فرض خاموشه brag voice خروجی تو پوشه ی brag output آماده ست پلن، متن اشتراک و brag mp4 پیش نیاز یه ایجنت، node js 22 و ffmpeg رندر با hyperframes انجام می شه نسخه ی آماده ی سایت let",
-      "channel": "codecloude",
-      "msg_id": 2712,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        255,
-        256
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797833433.0,
       "hash": "78f5fd6ae0cb475a24cda0cd",
@@ -6109,11 +6096,21 @@
         669
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797894961.0,
+      "hash": "200bdca0d37b8e007ba0a780",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44423,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1652
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "ir_breakingnews/40452",
-    "footfun2020/202056",
     "sut_tw/156865",
     "sut_tw/156866",
     "startup360/10582",
@@ -8111,6 +8108,8 @@
     "rapkiingnews/105481",
     "aqvalanam/35388",
     "rapkiingnews/105482",
-    "vahidonline/79534"
+    "vahidonline/79534",
+    "chehreye_shahrestan/44423",
+    "chehreye_shahrestan/44424"
   ]
 }
