@@ -12,7 +12,7 @@
     "twitter_neviss": 62504,
     "insiderpaper": 46606,
     "disclosetv": 22459,
-    "mohem_mat": 148068,
+    "mohem_mat": 148069,
     "persiannbloomberg": 74088,
     "mazene": 125113,
     "negaaraan_ac": 13096,
@@ -60,18 +60,6 @@
     "footfun2020": 202118
   },
   "recent_posts": [
-    {
-      "ts": 1797752412.0,
-      "hash": "96deae98bfdf7ca79b12c37d",
-      "norm_text": "استقلال اعلام کرد پنجره نقل و انتقالاتی این باشگاه که به علت شکایت منتظر محمد بسته شده بود، با تایید فیفا باز شد مورتی",
-      "channel": "footfun2020",
-      "msg_id": 202082,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        922
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797752500.0,
       "hash": "2bd7c715591c06a810af2354",
@@ -6082,6 +6070,18 @@
         1277
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797819495.0,
+      "hash": "f45019794cb5527cb3860410",
+      "norm_text": "روز روشن دست دادی در شب تاریک هجر گر سحرگه روی همچون آفتابت دیدمی سعدی شیرازی",
+      "channel": "mohem_mat",
+      "msg_id": 148069,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        509
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
@@ -7906,6 +7906,7 @@
     "hooshvand/813",
     "rapkiingnews/105434",
     "mamlekate/105670",
-    "rapkiingnews/105435"
+    "rapkiingnews/105435",
+    "mohem_mat/148069"
   ]
 }
