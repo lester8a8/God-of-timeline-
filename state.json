@@ -13,8 +13,8 @@
     "insiderpaper": 46620,
     "disclosetv": 22460,
     "mohem_mat": 148123,
-    "persiannbloomberg": 74110,
-    "mazene": 125141,
+    "persiannbloomberg": 74115,
+    "mazene": 125146,
     "negaaraan_ac": 13101,
     "aqvalanam": 35379,
     "factnameh": 6666,
@@ -40,13 +40,13 @@
     "startup360": 10596,
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
-    "sut_tw": 157033,
-    "dirty_kids": 409766,
+    "sut_tw": 157037,
+    "dirty_kids": 409768,
     "jebhe_parsi": 44138,
     "futballbadtv": 275798,
     "rapkiingnews": 105472,
     "koz_lism": 31751,
-    "comentive": 45058,
+    "comentive": 45063,
     "dailyofethnicjokes": 8398,
     "chehreye_shahrestan": 44418,
     "shaantaazhgar": 12262,
@@ -55,167 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133460,
-    "officialpersiatwiter": 540661,
+    "uttweet": 133461,
+    "officialpersiatwiter": 540668,
     "footfun2020": 202150
   },
   "recent_posts": [
-    {
-      "ts": 1797798601.0,
-      "hash": "9510caaf3e42920902f8adcc",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45049,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1225
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797798625.0,
-      "hash": "c2b37570921b64e8cb499241",
-      "norm_text": "آدم هایی که با والدین عصبانی بزرگ شدن، تا آخر عمر دنبال کسی می گردن که کنارش احساس آرامش کنن، با این تفاوت که این بار خودشون همون آدم عصبانی رابطه هستن mocaliin",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540480,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1226
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797798646.0,
-      "hash": "78f8e08d846c587105bfc82e",
-      "norm_text": "مارک لوین، سخنگوی اصلی نتانیاهو در آمریکا، از ترامپ خواست تا دیدار با آیزنکوت را لغو کند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40532,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        497
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797798711.0,
-      "hash": "8693f2f18bd2d6eb99e0f00c",
-      "norm_text": "اگه گلوله داخل بدن بمونه چه اتفاقی میفته",
-      "channel": "dirty_kids",
-      "msg_id": 409664,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1227
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797798906.0,
-      "hash": "fd9ce88a574df0114c93ce89",
-      "norm_text": "بچه ها میدونید که فلسفه شیرینی دادن اینه که یسری آدم پابه پای تو نگران بودن و انتظار کشیدن و وقتی خبر خوب رو شنیدن همراه تو خوشحال شدن دیگه؟ وگرنه مثلا گفتید شیرینی و بهتون بیلاخ دادن، نباید ناراحت بشید خیلی zhino",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540481,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1228
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797798928.0,
-      "hash": "60be4e6d34b3421e2ffd808c",
-      "norm_text": "راهکار گوگل برای سازگاری وب سایت ها با خزنده های هوش مصنوعی با فرمت markdown گوگل در وبلاگ ابری خود اعلام کرد قرارداد 25 ساله سیو seo با ورود موتورهای پاسخ مبتنی بر مدل های زبانی در حال دگرگونی است؛ سامانه هایی که به جای ایندکس لینک ها، مستقیما محتوای صفحات را خلاصه می کنند به دلیل اجرای نشدن جاوااسکریپت و خطای پارسرهای هوش مصنوعی در خواندن ساختار html، گوگل پیشنهاد می کند وب سایت ها نسخه سبک و پیش رندرشده markdown صفحات را در لبه شبکه تحویل دهند این راهکار علاوه بر انتقال بی نقص داده ها، حجم صفحات را تا حد چشمگیری برای نمونه از 150 کیلوبایت به 2 کیلوبایت کاهش داده و هزینه سرور و پهنای باند را",
-      "channel": "hooshvand",
-      "msg_id": 806,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        248
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797798964.0,
-      "hash": "1b3f6460b65bf1bd1de697f6",
-      "norm_text": "در زاپوریژژیا، درخت کریسمس اصلی شهر در بحبوحه گلوله باران مداوم روسیه با توری ضد پهپاد محافظت شده است",
-      "channel": "ir_breakingnews",
-      "msg_id": 40533,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        498
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797799038.0,
-      "hash": "5e65a32e8714b19c675fbcf8",
-      "norm_text": "just in israeli defense minister avigdor liberman tells board of peace officials that if hamas is not disarmed within 90 days israel will act to disarm hamas by all means at its disposal",
-      "channel": "disclosetv",
-      "msg_id": 22459,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        499
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797799204.0,
-      "hash": "8d99e32ed70d9166ce9490fd",
-      "norm_text": "پسرا بلاخره یکیمون خرس رو شکست داد این تیوری به طور رسمی تایید میشه که مردا میتونن با خرس مبارزه کنن پیروز بشن ممد روانی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540482,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1229
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797799681.0,
-      "hash": "6b74b988578fc836a3355d88",
-      "norm_text": "قالیباف نامه تقاضای عفو حمید رسایی را به قوه قضاییه فرستاد جماران opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540484,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1230
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797799861.0,
-      "hash": "15726fd1cf52d6307f928f73",
-      "norm_text": "حقیقت sina shams",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540485,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1231
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797799964.0,
-      "hash": "85090f6889d277ca9773540e",
-      "norm_text": "رسمی گری اونیل بعد از باخت 4 0 به برایتون، از ایپسویچ اخراج شد rgh",
-      "channel": "footfun2020",
-      "msg_id": 202115,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1232
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797800126.0,
-      "hash": "21135126bc073ce4908872ae",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45050,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1233
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797800221.0,
       "hash": "1b86a58c0ffcf4c7e2ac4f4e",
@@ -6112,37 +5956,165 @@
         1577
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797879241.0,
+      "hash": "6bf251679ad04ea6b538922f",
+      "norm_text": "پارسال شب یلدا زنداییم با فیس و افاده تعریف میکرد کلاسای مشاوره گروهی میره و زندگیشو زیرورو کرده جمله طلاییشم این بود هر کی ناراحتتون میکنه حذفش کنید خلاصه امشب همه دعوتیم خونه پدربزرگم و خبر رسیده دایی با زنش نمیان 𝐒𝐨𝐭𝐨𝐮𝐝𝐞𝐡",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540662,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1578
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797879661.0,
+      "hash": "45d62f6667aea8296a1b6ca5",
+      "norm_text": "شاهکار مناسبتی ahmad hadavi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540663,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1579
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797880021.0,
+      "hash": "9ee91cd1aefb895da478f5e7",
+      "norm_text": "دیروز زنگ زدیم برای یکی از رستوران های اصفهان که مراسم شب یلدا دارن میز رزرو کنیم، فرمودن سلف سرویسه و نفری 20 میلیون تومان قرار بود با بچه های فروشگاه بریم و دیشب با همسرم مشورت کردم و قرار شد همین پول رو بذاریم رو حقوقشون برق شادی تو چشماشون به اندازه 10 تا جشن و مهمونی خوشحالمون کرد شما هم اگه کارفرمایی امروز هوای خانواده دومت رو داشته باش پیانیست",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540664,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1580
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797880441.0,
+      "hash": "7bd219ad56926d9bd9a59a3f",
+      "norm_text": "زنگ زدم به دوستم بیاد با هم بریم خرید گفت داره برای مراسم فردای یلدای بچه ش توی مهد تیرامیسو درست میکنه گفتم چه ربطی به یلدا داره، گفت تیرامیسوی اناره، انااااارر s_h_i_n",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540665,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1581
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797880511.0,
+      "hash": "f9cd0163aab94f19686e6bb6",
+      "norm_text": "این سنت هندونه خوردن تو مناسبتی که هیچ جوره فصل هندونه نیست نشون میده ایرانیا از ابتدا کسخل بودن reyhane",
+      "channel": "sut_tw",
+      "msg_id": 157035,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1582
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797880538.0,
+      "hash": "c10ee9983d5a14805e4e8f79",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45059,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1583
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797880830.0,
+      "hash": "8f84346b4c1a74449d8214d2",
+      "norm_text": "چیزی که سفارش میدی vs چیزی که تحویل میگیری اکس ادیسون",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540666,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1584
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797880953.0,
+      "hash": "869e5d089a31ffbbe0f24456",
+      "norm_text": "یلدا مبارک",
+      "channel": "mazene",
+      "msg_id": 125145,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        639
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797881112.0,
+      "hash": "8fed76ef113756ee4a348f23",
+      "norm_text": "بچه که بودم وقتی فهمیدم سکس چیه گفتم عیییی عمرا اینکارو انجام بدم انگار درست پیشبینی کرده بودم یک ترک کوچک",
+      "channel": "sut_tw",
+      "msg_id": 157037,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1585
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797881221.0,
+      "hash": "afd635a4db1099242d3eec8e",
+      "norm_text": "دلم می خواد پسرایی که چهار پنج نفری کنار هم تو خیابون راه می رن رو با توپ بولینگ بزنم و امتیاز کامل بگیرم pew",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540667,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1586
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797881272.0,
+      "hash": "6a49c90c251663de8c892722",
+      "norm_text": "یک مقام ایرانی در کنسولگری تهران در بصره هویت سه ایرانی که کشته شدند، هنوز مشخص نشده است",
+      "channel": "mazene",
+      "msg_id": 125146,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        640
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797881404.0,
+      "hash": "37021a7fd906b1cdfe6abccc",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45063,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1587
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797881461.0,
+      "hash": "728513fa3c4856bb0a879512",
+      "norm_text": "علاوه بر فرود هواپیما و یا زدن خرس، 99 درصد پسرها فارغ از اینکه طرفدار چه تیمی هستن فکر می کنن اگه همین الان سرمربی منچستریونایتد بشن می تونن تیم رو نجات بدن _دومینور هارمونیک_",
+      "channel": "uttweet",
+      "msg_id": 133461,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1588
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/409546",
-    "uttweet/133298",
-    "officialpersiatwiter/540226",
-    "koz_lism/31706",
-    "uttweet/133300",
-    "officialpersiatwiter/540227",
-    "factnameh/6655",
-    "officialpersiatwiter/540228",
-    "sut_tw/156851",
-    "mazene/125081",
-    "nooshdaroo_web/1787",
-    "koz_lism/31707",
-    "officialpersiatwiter/540229",
-    "mohem_mat/147981",
-    "officialpersiatwiter/540230",
-    "aqvalanam/35296",
-    "wbnet/108123",
-    "footfun2020/202048",
-    "officialpersiatwiter/540231",
-    "startup360/10581",
-    "footfun2020/202049",
-    "sut_tw/156852",
-    "mazene/125082",
-    "officialpersiatwiter/540232",
-    "mohem_mat/147982",
-    "sut_tw/156853",
-    "officialpersiatwiter/540233",
-    "officialpersiatwiter/540234",
     "wbnet/108124",
     "chehreye_shahrestan/44350",
     "dirty_kids/409547",
@@ -8114,6 +8086,34 @@
     "officialpersiatwiter/540658",
     "footfun2020/202148",
     "footfun2020/202150",
-    "officialpersiatwiter/540661"
+    "officialpersiatwiter/540661",
+    "dirty_kids/409767",
+    "dirty_kids/409768",
+    "officialpersiatwiter/540662",
+    "mazene/125142",
+    "officialpersiatwiter/540663",
+    "officialpersiatwiter/540664",
+    "sut_tw/157034",
+    "persiannbloomberg/74111",
+    "officialpersiatwiter/540665",
+    "sut_tw/157035",
+    "comentive/45059",
+    "persiannbloomberg/74112",
+    "mazene/125144",
+    "sut_tw/157036",
+    "officialpersiatwiter/540666",
+    "comentive/45060",
+    "comentive/45061",
+    "persiannbloomberg/74113",
+    "persiannbloomberg/74114",
+    "mazene/125145",
+    "persiannbloomberg/74115",
+    "comentive/45062",
+    "sut_tw/157037",
+    "officialpersiatwiter/540667",
+    "mazene/125146",
+    "comentive/45063",
+    "uttweet/133461",
+    "officialpersiatwiter/540668"
   ]
 }
