@@ -10,13 +10,13 @@
     "vahidonline": 79532,
     "mamlekate": 105678,
     "twitter_neviss": 62520,
-    "insiderpaper": 46621,
+    "insiderpaper": 46624,
     "disclosetv": 22461,
     "mohem_mat": 148123,
-    "persiannbloomberg": 74120,
-    "mazene": 125148,
+    "persiannbloomberg": 74122,
+    "mazene": 125149,
     "negaaraan_ac": 13101,
-    "aqvalanam": 35379,
+    "aqvalanam": 35380,
     "factnameh": 6666,
     "hooshvand": 818,
     "masoudsharings": 1294,
@@ -41,12 +41,12 @@
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
     "sut_tw": 157038,
-    "dirty_kids": 409772,
+    "dirty_kids": 409774,
     "jebhe_parsi": 44140,
     "futballbadtv": 275798,
     "rapkiingnews": 105475,
-    "koz_lism": 31754,
-    "comentive": 45063,
+    "koz_lism": 31755,
+    "comentive": 45067,
     "dailyofethnicjokes": 8398,
     "chehreye_shahrestan": 44420,
     "shaantaazhgar": 12262,
@@ -56,143 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133467,
-    "officialpersiatwiter": 540682,
+    "officialpersiatwiter": 540691,
     "footfun2020": 202150
   },
   "recent_posts": [
-    {
-      "ts": 1797805339.0,
-      "hash": "4cfac33030d73459c65ba377",
-      "norm_text": "خیلی ناراحت شدم که همچین آهنگ شاهکاریو جایی گذاشتی که مشهدیا هم بتونن گوشش بدن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8379,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1268
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797805401.0,
-      "hash": "6e4e0abb079dd45b9aad0e95",
-      "norm_text": "جوک امشب شهرستان کاشمر، استان خراسان رضوی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8380,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1269
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797805455.0,
-      "hash": "1ccc0b82868b5425c314225e",
-      "norm_text": "",
-      "channel": "bbtoday",
-      "msg_id": 99886,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        503
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797805787.0,
-      "hash": "bb4eafb5b4b5fdf949a84581",
-      "norm_text": "شهرستانی ترین فیلترشکن رو میتونید از ربات زیر تهیه کنید کانفیگ نیم بها از 13 کشور مختلف ترکیه برای گیم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44397,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1270
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797806173.0,
-      "hash": "22635bd3e8006230f6c767bb",
-      "norm_text": "مشهدی چیزی هستید دیسلایک میزنید؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8382,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1271
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797806282.0,
-      "hash": "ea35913a86d46ecca38062ac",
-      "norm_text": "دکمه دیسلایک مشهد بهترین شهر دنیاست غذای مورد علاقه من هم شله است",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8383,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1272
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797806910.0,
-      "hash": "ed65fb4e823d9d889a1e9d4c",
-      "norm_text": "کیرم تو این روزی که روز پسر بود خیلی روز بدی بود",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8386,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1273
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797807101.0,
-      "hash": "8e12c5571cbb8a6dd47f867c",
-      "norm_text": "خب دیگه حال و حوصله ندارم کیرم تو مشهد بره شبتون بخیر",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8387,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1274
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797807581.0,
-      "hash": "349d79a73ec05c46c14fa4bc",
-      "norm_text": "آخر این فشارها چه می شود؟ پیش بینی زنده یاد مانوک خدابخشیان درباره فشار حداکثری و سرنوشت کشور",
-      "channel": "persiannbloomberg",
-      "msg_id": 74087,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        504
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797807658.0,
-      "hash": "548bbf785acb3b491888ac30",
-      "norm_text": "یسراییل کاتز در مصاحبه با برنامه موریا در شش شبکه 13 اسراییل گفته است که حمله مشترک آمریکا و اسراییل علیه ایران قطعی شده بود، اما پس از تشکیل دولت جدید به دست گادی آیزنکوت لغو شد مهم ترین محورهای گفته های کاتز حمله برنامه ریزی شده ضربه سوم یک تاریخ مشخص و قطعی برای بعد از انتخابات اسراییل تعیین شده بود و ارتش اسراییل و سنتکام در آمادگی کامل بودند هدف، تکمیل دستاوردهای عملیات های عم کلاوی شیر برخاسته و غرش شیر در حوزه هسته ای و سایر حوزه ها و مقابله با یک تهدید جدی از طرف ایران عنوان شده است شرط رییس جمهور آمریکا به گفته کاتز، رییس جمهور آمریکا گفت می خواهم با نتانیاهو شروع کنم و با نتانیاهو تم",
-      "channel": "mamlekate",
-      "msg_id": 105669,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        505,
-        506
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797807777.0,
-      "hash": "594462773a4af6a79b44127a",
-      "norm_text": "حوثی ها سه عملیات منحصر به فرد در عمق خاک عربستان انجام دادیم بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74088,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        507
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797809480.0,
       "hash": "62228c93b8cc692bd9aca775",
@@ -1625,16 +1492,16 @@
       "has_media": true
     },
     {
-      "ts": 1797843481.0,
+      "ts": 1797885661.0,
       "hash": "d88f1e14af9683e89232532b",
       "norm_text": "فعالیت مدارس از 5 دی حضوری است سخنگوی آموزش وپرورش مدارس از شنبه پنجم دی ماه، به صورت حضوری فعالیت خواهند کرد و جزییات مربوط به مقاطع مختلف تحصیلی متعاقبا اطلاع رسانی می شود تسنیم opt",
       "channel": "officialpersiatwiter",
-      "msg_id": 540537,
+      "msg_id": 540689,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        1360
+        1624
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1797843661.0,
@@ -6116,27 +5983,142 @@
         1617
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797884271.0,
+      "hash": "b90ae565ee7e5ced3d160cd7",
+      "norm_text": "new sam altman is reportedly turning his 30 million california ranch into a doomsday ready compound with major alternative energy and emergency preparedness upgrades the california post reports",
+      "channel": "insiderpaper",
+      "msg_id": 46622,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        651,
+        652
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797884432.0,
+      "hash": "92b596eb35e0f43c6552f343",
+      "norm_text": "شب یلدا گنگ ترین جشن ایرانیاست برای من، یکی کنار اتیشه، یکی کیک خریده، یکی آجیل میخوره، یکی رفته زیر میز با شورت قرمز داره انگور میخوره، یکی میز مزه چیده، اون یکی سفره عقد چیده هرکس در حد وسع و توان خودش در حال جشن گرفتنه میاستنی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540683,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1618
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797884739.0,
+      "hash": "ce73b5d006b6322e205c204e",
+      "norm_text": "فاطمه فاطمه فاطمه سینوس²",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540684,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1619
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797884832.0,
+      "hash": "204b1c4fcb7362173878c1c3",
+      "norm_text": "breaking elon musk and spacex have begun donating potentially more than 20 billion in company shares to trump accounts for children marking one of the largest charitable donations in history nyt reports",
+      "channel": "insiderpaper",
+      "msg_id": 46624,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        653
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797885007.0,
+      "hash": "f45f32a5fba3984e34e2f202",
+      "norm_text": "رسما و شرعا وارد زمستون شدیم، سلام بر سرما، سلام بر یخ زدن و لذت بردن از خوابیدن کنار بخاری، سلام بر بوی ادکلن های مناسب زمستون، سلام بر برف، ریدم تو تابستون آقا الماسی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540686,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1620
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797885022.0,
+      "hash": "e66183d80325bac25afcc3ea",
+      "norm_text": "00 00 کص ننش هرجا که هستش",
+      "channel": "koz_lism",
+      "msg_id": 31755,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1621
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797885092.0,
+      "hash": "b29a0a94dd7063cbe32d6f55",
+      "norm_text": "کاملا حق با شماست خانم جلوباز لطفا شماره و آدرس خودت رو بذار که اگه کسی نتونست خودشو کنترل بکنه بیاد شب رو کنارت باشه",
+      "channel": "dirty_kids",
+      "msg_id": 409773,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1622
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797885601.0,
+      "hash": "4eb0309ded164fc651df08b8",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45067,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1623
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797885746.0,
+      "hash": "d0bf1f57f75d8e41acb95104",
+      "norm_text": "اگه همه یه اندازه کسخلند چرا فقط کشور تو دچار جنونه؟ از افراد مصاحبه می گیرید تا عملکردشون رو بسنجید؟ عملکرد فرو رفته توت مقعدت حس نداره؟ کشور تو به شکل استثنایی دیوانه ست، و هر اتفاقی توش میفته یه ربطی به این حالت استثنایی داره",
+      "channel": "aqvalanam",
+      "msg_id": 35380,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        325
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797885854.0,
+      "hash": "a9c7ade124b69c5f664410b4",
+      "norm_text": "الجزیره به نقل از سرکنسول ایران در بصره 3 شهروند ایرانی بر اثر جراحات ناشی از حادثه انفجار خودرو در منطقه البطحاء، واقع در استان ذی قار، جان باختند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540690,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1625
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797885961.0,
+      "hash": "0e4d4b744fb5a075eac45d40",
+      "norm_text": "شب نشینی رفتیم خونه دوستمون بچه ش گفت بیا بازی کنیم منم جوگیر، داشتیم بازی میکردیم، داشتم خودم رو جر میدادم ببرم، یکهو دوستم مامانش اومد به بچه ش گفت پسرم بباز، بباز، شیوا جون بچه ست، ناراحت میشه، دیگه عمو نمیارتش خونه مون باهاش بازی کنی ها s_h_i_n",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540691,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1626
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540243",
-    "comentive/45031",
-    "rapkiingnews/105350",
-    "dirty_kids/409553",
-    "dirty_kids/409554",
-    "nooshdaroo_web/1788",
-    "comentive/45032",
-    "dirty_kids/409555",
-    "vahidonline/79512",
-    "officialpersiatwiter/540244",
-    "jebhe_parsi/44107",
-    "vahidonline/79513",
-    "vahidonline/79514",
-    "negaaraan_ac/13086",
-    "officialpersiatwiter/540245",
-    "mohem_mat/147983",
-    "mohem_mat/147984",
-    "officialpersiatwiter/540248",
     "persiannbloomberg/74018",
     "dirty_kids/409556",
     "dirty_kids/409557",
@@ -8118,6 +8100,24 @@
     "officialpersiatwiter/540680",
     "officialpersiatwiter/540681",
     "officialpersiatwiter/540682",
-    "chehreye_shahrestan/44420"
+    "chehreye_shahrestan/44420",
+    "insiderpaper/46622",
+    "persiannbloomberg/74121",
+    "officialpersiatwiter/540683",
+    "mazene/125149",
+    "officialpersiatwiter/540684",
+    "insiderpaper/46624",
+    "officialpersiatwiter/540685",
+    "officialpersiatwiter/540686",
+    "koz_lism/31755",
+    "dirty_kids/409773",
+    "persiannbloomberg/74122",
+    "officialpersiatwiter/540687",
+    "dirty_kids/409774",
+    "comentive/45067",
+    "officialpersiatwiter/540689",
+    "aqvalanam/35380",
+    "officialpersiatwiter/540690",
+    "officialpersiatwiter/540691"
   ]
 }
