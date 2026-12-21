@@ -18,7 +18,7 @@
     "negaaraan_ac": 13096,
     "aqvalanam": 35347,
     "factnameh": 6655,
-    "hooshvand": 807,
+    "hooshvand": 813,
     "masoudsharings": 1293,
     "codecloude": 2711,
     "caulfild": 12725,
@@ -47,7 +47,7 @@
     "rapkiingnews": 105432,
     "koz_lism": 31736,
     "comentive": 45051,
-    "dailyofethnicjokes": 8387,
+    "dailyofethnicjokes": 8388,
     "chehreye_shahrestan": 44398,
     "shaantaazhgar": 12261,
     "gamenei": 459,
@@ -60,30 +60,6 @@
     "footfun2020": 202118
   },
   "recent_posts": [
-    {
-      "ts": 1797751848.0,
-      "hash": "a6ab9e2503ce144d6f0338b1",
-      "norm_text": "در سال 1999، اقتصاد ترکیه از روسیه بزرگتر بود سپس نفت همه چیز را تغییر داد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40502,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        365
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797751998.0,
-      "hash": "b8db63099f0e622fc96f8e66",
-      "norm_text": "چین امسال 26 درصد کمتر نفت خاورمیانه می خرد هند، 13 6 کمتر و آنها عجله ای برای امضای قرارداد برای سال 2207 ندارند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40503,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        366
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797752172.0,
       "hash": "766f62206a4b30910b72f401",
@@ -6082,6 +6058,30 @@
         507
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797809480.0,
+      "hash": "62228c93b8cc692bd9aca775",
+      "norm_text": "متفرقه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8388,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1275
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797809901.0,
+      "hash": "c682b51b3eb6ae7df83a3a0f",
+      "norm_text": "jeff bezos amazon and blue origin lex fridman podcast هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 813,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        249
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
@@ -7901,6 +7901,8 @@
     "dailyofethnicjokes/8387",
     "persiannbloomberg/74087",
     "mamlekate/105669",
-    "persiannbloomberg/74088"
+    "persiannbloomberg/74088",
+    "dailyofethnicjokes/8388",
+    "hooshvand/813"
   ]
 }
