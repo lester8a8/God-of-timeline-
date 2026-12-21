@@ -4,7 +4,7 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40533,
+    "ir_breakingnews": 40534,
     "geopoliticintel": 13606,
     "bbtoday": 99886,
     "vahidonline": 79524,
@@ -12,10 +12,10 @@
     "twitter_neviss": 62504,
     "insiderpaper": 46606,
     "disclosetv": 22459,
-    "mohem_mat": 148069,
+    "mohem_mat": 148070,
     "persiannbloomberg": 74088,
     "mazene": 125113,
-    "negaaraan_ac": 13096,
+    "negaaraan_ac": 13097,
     "aqvalanam": 35347,
     "factnameh": 6655,
     "hooshvand": 813,
@@ -37,7 +37,7 @@
     "narimangharib": 1943,
     "mohammadaleph": 3646,
     "socialmediaanalysis": 1223,
-    "startup360": 10587,
+    "startup360": 10588,
     "wbnet": 108142,
     "nooshdaroo_web": 1794,
     "sut_tw": 156969,
@@ -60,42 +60,6 @@
     "footfun2020": 202118
   },
   "recent_posts": [
-    {
-      "ts": 1797752500.0,
-      "hash": "2bd7c715591c06a810af2354",
-      "norm_text": "منابع ارشد در رهبری جنبش شیعه امل به روزنامه لبنانی النهار گفتند که این جنبش شیعه به رهبری نبیه بری، متحد حزب الله، در تظاهراتی که برای امروز در میدان ریاض الصلح بیروت برنامه ریزی شده است، شرکت نخواهد کرد این منابع افزودند که حزب الله حق دارد طبق قانون به خیابان ها بیاید و نظرات خود را بیان کند و همچنین مخالفت خود را با تصمیمات دولت ابراز کند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40505,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        370
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797752614.0,
-      "hash": "658eaedda09a533ad155e3c8",
-      "norm_text": "پرهزینه ترین پروژه های نظامی جهان",
-      "channel": "ir_breakingnews",
-      "msg_id": 40506,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        371
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797752663.0,
-      "hash": "ce2120831e8557089a3702e5",
-      "norm_text": "روزتون بخیر پسراا",
-      "channel": "rapkiingnews",
-      "msg_id": 105367,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        923
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797752679.0,
       "hash": "baae48db5b5a4c50c49c39bb",
@@ -6082,6 +6046,42 @@
         509
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797826429.0,
+      "hash": "5c65c784c6fcab9bfb4fec12",
+      "norm_text": "توضیحات دکتر تورج دریایی درباره یلدا در روم و ایران باستان",
+      "channel": "mohem_mat",
+      "msg_id": 148070,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        510
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797829038.0,
+      "hash": "e69e504ca9f3b09973c62292",
+      "norm_text": "در پی انتشار گزارش مدیر اطلاعات ملی درباره انتخابات میان دوره ای سال 2026، دونالد ترامپ اعلام کرد انتخابات ما دستکاری شده تقلبی است این مسیله بسیار مهمی است انتخابات ما دستکاری شده است آرای پستی و بسیاری موارد دیگر، کاملا از کنترل خارج شده اند با تشکر از جی کلیتون به گفته رییس جمهور، این اطلاعات به زودی از حالت طبقه بندی شده خارج منتشر خواهند شد وقت آن رسیده که بمب خبری منفجر شود",
+      "channel": "ir_breakingnews",
+      "msg_id": 40534,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        511
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797829297.0,
+      "hash": "a7f4f614acf80c66e4aa7395",
+      "norm_text": "هنوز با همه دردم امید درمان است که آخری بود آخر، شبان یلدا را سعدی نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13097,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        250
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
@@ -7907,6 +7907,10 @@
     "rapkiingnews/105434",
     "mamlekate/105670",
     "rapkiingnews/105435",
-    "mohem_mat/148069"
+    "mohem_mat/148069",
+    "mohem_mat/148070",
+    "startup360/10588",
+    "ir_breakingnews/40534",
+    "negaaraan_ac/13097"
   ]
 }
