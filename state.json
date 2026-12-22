@@ -4,7 +4,7 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40565,
+    "ir_breakingnews": 40567,
     "geopoliticintel": 13606,
     "bbtoday": 99899,
     "vahidonline": 79545,
@@ -13,10 +13,10 @@
     "insiderpaper": 46653,
     "disclosetv": 22462,
     "mohem_mat": 148186,
-    "persiannbloomberg": 74170,
-    "mazene": 125162,
+    "persiannbloomberg": 74174,
+    "mazene": 125163,
     "negaaraan_ac": 13109,
-    "aqvalanam": 35407,
+    "aqvalanam": 35409,
     "factnameh": 6668,
     "hooshvand": 824,
     "masoudsharings": 1294,
@@ -41,12 +41,12 @@
     "wbnet": 108169,
     "nooshdaroo_web": 1810,
     "sut_tw": 157125,
-    "dirty_kids": 409874,
+    "dirty_kids": 409876,
     "jebhe_parsi": 44150,
     "futballbadtv": 275798,
-    "rapkiingnews": 105528,
+    "rapkiingnews": 105530,
     "koz_lism": 31767,
-    "comentive": 45093,
+    "comentive": 45094,
     "dailyofethnicjokes": 8403,
     "chehreye_shahrestan": 44437,
     "shaantaazhgar": 12263,
@@ -55,215 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133533,
-    "officialpersiatwiter": 540874,
-    "footfun2020": 202175
+    "uttweet": 133535,
+    "officialpersiatwiter": 540882,
+    "footfun2020": 202176
   },
   "recent_posts": [
-    {
-      "ts": 1797887225.0,
-      "hash": "aa188dac00e7f78f9123c516",
-      "norm_text": "امشب یک دقیقه بیشتر گور بابای تو و تلاشی که نکردی",
-      "channel": "rapkiingnews",
-      "msg_id": 105477,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1635
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797887263.0,
-      "hash": "7ccfee3b944e75548c4d6b47",
-      "norm_text": "گردان بیت حانون قبل 7 اکتبر 850 نفر نیرو داشته الان به گفته خودشون 8 نفرشون موندن نتیجه اون جنگی که می گفتن اسراییل به هیچ نتیجه ای نرسید",
-      "channel": "aqvalanam",
-      "msg_id": 35382,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        326
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797887401.0,
-      "hash": "bd9007dbfed40d8037abd560",
-      "norm_text": "luma gallery گالری لوما نزدیک ترین تجربه گالری آیفون در اندروید دانلود از بازار دانلود از مایکت",
-      "channel": "comentive",
-      "msg_id": 45069,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1636
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797887722.0,
-      "hash": "88bc874a6d4f12622139771d",
-      "norm_text": "من این خانم رو نمی شناسم، ولی حقیقت رو خیلی واضح در این کلیپ بیان کردن نشون دادن که حتی با وجود تفاوت احتمالی در دیدگاه های سیاسی، می شه شرافت داشت و حقیقت رو گفت",
-      "channel": "dirty_kids",
-      "msg_id": 409779,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1637
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797888195.0,
-      "hash": "89f33a6f9abd2f22c8812340",
-      "norm_text": "10 billionaires got 572 billion richer in 2026 adding a combined 1 6 billion every day 66 7 million every hour 1 1 million every minute 18 500 every second forbes",
-      "channel": "insiderpaper",
-      "msg_id": 46625,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        654
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797888314.0,
-      "hash": "5a45ff9d9d843e707a04c062",
-      "norm_text": "وارد اولین زمستون بدون علی خامنه ای شدیم",
-      "channel": "dirty_kids",
-      "msg_id": 409780,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1638
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797888315.0,
-      "hash": "169f22a26a49be9a05797048",
-      "norm_text": "دوباره دی ماه خونین از راه رسید",
-      "channel": "dirty_kids",
-      "msg_id": 409781,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1639
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797888346.0,
-      "hash": "33ba69af2f00bb88d2f63cc1",
-      "norm_text": "now spacex successfully catches starship super heavy booster",
-      "channel": "disclosetv",
-      "msg_id": 22462,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        655
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797888730.0,
-      "hash": "5dbb56c58ec990cdd0fb50d2",
-      "norm_text": "breaking elon musk s spacex catches its massive starship booster midair with giant mechanical chopsticks",
-      "channel": "insiderpaper",
-      "msg_id": 46626,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        657
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797889370.0,
-      "hash": "4e1cf2d3903e0415301de085",
-      "norm_text": "این نگرانی وجود داره که هی بخندن به این کسخل بعد خود نظام هم بفهمه که نباید جدیش بگیره چون جدی گرفتن امثال این تا الان فقط نعمت بوده از لحاظ خودزنی حکومت",
-      "channel": "aqvalanam",
-      "msg_id": 35383,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        327
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797889596.0,
-      "hash": "1fe5d557c3f7da9cc3a83c85",
-      "norm_text": "پیام های دریافتی هم زمان درباره صدور هشدار در کویت و پرتاب موشک از خوزستان",
-      "channel": "vahidonline",
-      "msg_id": 79533,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        658
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797889612.0,
-      "hash": "2ca7501e83704863fdc5641d",
-      "norm_text": "آژیرهای هشدار در کویت در حال حاضر به صدا درآمده اند",
-      "channel": "mazene",
-      "msg_id": 125150,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        659
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797889664.0,
-      "hash": "f5e92a310eb9e3395c290edb",
-      "norm_text": "از این به بعد ایجنت هوش مصنوعی شما با ایجنت دوستان و خانواده تون همکاری می کنه متا از قابلیت جدید muse network رونمایی کرد که امکان اتصال دستیارهای هوش مصنوعی شخصی به یکدیگر رو فراهم می کنه هماهنگی برنامه ها و قرارهای مشترک مدیریت وظایف و کارهای خانه اشتراک گذاری اتفاقات و اطلاعات روزمره کنترل افراد متصل و اطلاعاتی که به اشتراک گذاشته می شه مثلا برای هماهنگی یک مهمونی خانوادگی، ایجنت های اعضای خانواده با یکدیگر ارتباط برقرار می کنن و برنامه ها رو هماهنگ می کنن عملا داریم از دستیارهای هوش مصنوعی شخصی به سمت شبکه ای از ایجنت های متصل به یکدیگر حرکت می کنیم عرضه این قابلیت به صورت تدریجی آغاز شده",
-      "channel": "codecloude",
-      "msg_id": 2719,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        328
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797890208.0,
-      "hash": "5c29a3746e86fc6dc1b09f4c",
-      "norm_text": "breaking rep lauren boebert i am announcing my resignation immediately from the us congress follow",
-      "channel": "insiderpaper",
-      "msg_id": 46627,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        660
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797890423.0,
-      "hash": "b9d730ea246cb3188a3645a8",
-      "norm_text": "چلسی حتی حریف تیم ده نفره هم نشد ژوآیو هم دوای درد آلونسو و تیمش نبود مورتی",
-      "channel": "footfun2020",
-      "msg_id": 202153,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1640
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797890506.0,
-      "hash": "ea6c89ef13ea132bb0af6889",
-      "norm_text": "در حالی که نورنیوز خبر شهادت اسماعیل قاآنی را تکذیب کرده بود سردبیر بغدادپست دقایقی پیش مدعی شد اسماعیل قاانی در خودرو منفجر شده بوده است",
-      "channel": "mazene",
-      "msg_id": 125152,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        661
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797890528.0,
-      "hash": "2b4fdd954d6d900830e5d414",
-      "norm_text": "فوری حمله سپاه به کویت بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74124,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        662
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797890597.0,
       "hash": "9fd572d97ec1d7522506c97f",
@@ -6097,34 +5893,213 @@
         1966
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797970238.0,
+      "hash": "147af4567e2e360a988e7e6c",
+      "norm_text": "کان هدف اول اسراییل در جنگ پیش رو حذف مجتبی خامنه ای است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74172,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        814
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797970250.0,
+      "hash": "a472f5693bc4c8de524282c6",
+      "norm_text": "سپاه پاسداران انقلاب اسلامی بسم رب الشهداء والصدیقین ایالات متحده ی جنایتکار و کودک کش که در رویارویی با ایران اسلامی متحمل شکست های پی درپی نظامی و سیاسی شده است، در تلاشی برای سرپوش گذاشتن بر ناتوانی و ناکامی های مکرر خود، دست به اقدام تروریستی دیگری زده است در این جنایت، چهار تن از شهروندان ایرانی که در حال بازگشت از زیارت حرم امام حسین ع در کربلای عراق بودند، جان خود را از دست دادند سپاه پاسداران انقلاب اسلامی، شهادت این عزیزان را به امت اسلامی، ملت های ایران و عراق، جبهه مقاومت و خانواده های شهدای این جنایت تسلیت گفته و با آنان ابراز همدردی می کند بی شک، ایالات متحده ی متجاوز با پاسخی قاط",
+      "channel": "ir_breakingnews",
+      "msg_id": 40566,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        815
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797970497.0,
+      "hash": "8568e57ac080d2b79d2bfc20",
+      "norm_text": "اینو از گالری تا هر پلتفرمی سیو دارم و باید حداقل ساعتی دوبار نگاش کنم toofan",
+      "channel": "uttweet",
+      "msg_id": 133534,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1967
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797970521.0,
+      "hash": "7d46a108ddc027f0331a865e",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 409875,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1968
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797970521.0,
+      "hash": "f836297b9f4d6a072657ba81",
+      "norm_text": "به هر حال طرح هر مساله، نیاز به یه مقدمه چینی خوب و یه پایان بندی فوق العاده داره",
+      "channel": "dirty_kids",
+      "msg_id": 409876,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1969
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797970768.0,
+      "hash": "7642a17d65cd1725785a623f",
+      "norm_text": "میکس پیشرو و پایا",
+      "channel": "rapkiingnews",
+      "msg_id": 105529,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1970
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797970801.0,
+      "hash": "6db55376f976b353711560fc",
+      "norm_text": "وزارت خارجه ایران به حمله آمریکا در عراق با قدرت پاسخ خواهد داد محکومیت رسمی این حمله از سوی بغداد کافی نیست معاون وزیر امور خارجه کشورمان در گفت و گو با العالم برخی از قربانیان این حمله، شهروندان ایرانی بودند و دولت عراق باید از جان زایران حمایت کند",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540876,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1971
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797970921.0,
+      "hash": "c2f24bb1e82105169f1eb77c",
+      "norm_text": "فامیلمون ناخن کاره و من میرم پیشش همیشه تمام و کمال پولشو ازم میگیره منم بهش حق میدم چون داره زحمت میکشه ولی آیا وقتی از من می خواد براش نسخه بزنم نباید ازش پول بگیرم؟ روم نمیشه متاسفانه شاید بگین 2 ثانیس کاری نداره ولی خب منم برا اینکه الان بتونم نسخه بزنم 7 سال درس خوندم من اونی ام که سایه هم نداشت",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540877,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1972
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797971371.0,
+      "hash": "2b3bd764aab156ea315248a7",
+      "norm_text": "رصد جنگنده دشمن با دوربین مادون قرمز چیه دیگه؟ خب اونو منم میتونم انجام بدم اگه یکم پول دستم بیاد تکنولوژیش واسه دهه پنجاه میلادیه یعنی وقتی که خمینی هنوز طلبه بود",
+      "channel": "aqvalanam",
+      "msg_id": 35408,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        393
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797971435.0,
+      "hash": "4376bcef43556a2b540cf099",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45094,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1973
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797971461.0,
+      "hash": "4ff90bd5f56d986f4d17a540",
+      "norm_text": "عاشق این رستوران هام که تو پیجشون مینویسن حضور بازیگران مطرح کشور در مجموعه ما بعد میری ویدیو رو باز میکنی میبینی پادوی حجره ی حشمت فردوس با کارگر توفیق تو بزنگاه نشستن دارن غذا میخورن shi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540879,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1974
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797971761.0,
+      "hash": "c6a683541391a567ab702b3c",
+      "norm_text": "وای من اصلا کرم پودر ندارم وای اصلا آرایش بلد نیستم میرید بیکینی لیزر می کنید؟ چطور روتون میشه؟ وای من تا حالا موهامو رنگ نکردم کل لوازم آرایش من تو یه کیف اندازه کف دست جا میشه دوستم فقط کتابه کاش منم ادایی بودم هممممه اینا، جمله های آدمای پیک میه حالا خود دانید خانومی که من باشم",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540880,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1975
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797971942.0,
+      "hash": "fbab0f72c10c6f5ac912dc92",
+      "norm_text": "پاشو برو دوتا نون بخر هیچی نداریم چرا ماشین همه منفجر میشه غیر از قاآنی؟",
+      "channel": "aqvalanam",
+      "msg_id": 35409,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        394
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797972082.0,
+      "hash": "30811adb175f5794d55d8712",
+      "norm_text": "گاهی سنت و اخلاق در تعارض قرار می گیرند؛ تفکر نقادانه یعنی به جای پیروی از عادت، مکث کنیم و ببینیم بر چه اساسی یکی را بر دیگری ترجیح می دهیم این همان فکر کردن درباره فکر کردن است drakbarsoltani",
+      "channel": "uttweet",
+      "msg_id": 133535,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1976
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797972204.0,
+      "hash": "5d5b56a02b05ee7788512e0f",
+      "norm_text": "رافینیا و همسرش دو کامیون پر از سبدهای غذایی، اسباب بازی و هدایای کریسمس رو برای صدها خانواده به زادگاهشون تو برزیل بردن nas",
+      "channel": "footfun2020",
+      "msg_id": 202176,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1977
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797972361.0,
+      "hash": "196be0169d20b70b16973c96",
+      "norm_text": "از کور رنگیم همینقدر بگم که با یکی دوست شده بودم، آخر جملاتم براش قلب میفرستادم اون هی نادیده میگرفت و ادامه میداد یه روز برگشت بهم گفت یه سوال گفتم بله چی شده؟ گفت منظورت از قلبی که میفرستی چیه؟ گفتم خب نشانه ی علاقست دیگه گفت پس چرا قهوه ایه ؟ دسته دار",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540882,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1978
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797972383.0,
+      "hash": "3c5bd18bc2900983cb02b1e7",
+      "norm_text": "مقدمات برگزاری نشست آیزنکوت و ترامپ در مار یه لاگو در حال انجام است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40567,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        816
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "wbnet/108135",
-    "sut_tw/156940",
-    "mazene/125102",
-    "mazene/125103",
-    "nooshdaroo_web/1791",
-    "wbnet/108136",
-    "vahidonline/79523",
-    "uttweet/133360",
-    "sut_tw/156941",
-    "officialpersiatwiter/540402",
-    "uttweet/133361",
-    "uttweet/133362",
-    "sut_tw/156942",
-    "rapkiingnews/105395",
-    "officialpersiatwiter/540403",
-    "uttweet/133363",
-    "uttweet/133364",
-    "mazene/125104",
-    "officialpersiatwiter/540404",
-    "sut_tw/156944",
-    "officialpersiatwiter/540405",
-    "dirty_kids/409630",
-    "dirty_kids/409631",
-    "mohem_mat/148032",
-    "uttweet/133365",
     "mazene/125105",
     "mohem_mat/148033",
     "twitter_neviss/62504",
@@ -8099,6 +8074,31 @@
     "ir_breakingnews/40565",
     "dirty_kids/409873",
     "officialpersiatwiter/540874",
-    "dirty_kids/409874"
+    "dirty_kids/409874",
+    "persiannbloomberg/74171",
+    "officialpersiatwiter/540875",
+    "persiannbloomberg/74172",
+    "ir_breakingnews/40566",
+    "mazene/125163",
+    "persiannbloomberg/74173",
+    "uttweet/133534",
+    "dirty_kids/409875",
+    "dirty_kids/409876",
+    "rapkiingnews/105529",
+    "officialpersiatwiter/540876",
+    "persiannbloomberg/74174",
+    "officialpersiatwiter/540877",
+    "rapkiingnews/105530",
+    "officialpersiatwiter/540878",
+    "aqvalanam/35408",
+    "comentive/45094",
+    "officialpersiatwiter/540879",
+    "officialpersiatwiter/540880",
+    "aqvalanam/35409",
+    "officialpersiatwiter/540881",
+    "uttweet/133535",
+    "footfun2020/202176",
+    "officialpersiatwiter/540882",
+    "ir_breakingnews/40567"
   ]
 }
