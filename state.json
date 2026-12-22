@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40563,
+    "ir_breakingnews": 40565,
     "geopoliticintel": 13606,
     "bbtoday": 99899,
     "vahidonline": 79545,
     "mamlekate": 105700,
     "twitter_neviss": 62531,
-    "insiderpaper": 46652,
+    "insiderpaper": 46653,
     "disclosetv": 22462,
-    "mohem_mat": 148184,
-    "persiannbloomberg": 74169,
-    "mazene": 125161,
+    "mohem_mat": 148186,
+    "persiannbloomberg": 74170,
+    "mazene": 125162,
     "negaaraan_ac": 13109,
-    "aqvalanam": 35406,
+    "aqvalanam": 35407,
     "factnameh": 6668,
     "hooshvand": 824,
     "masoudsharings": 1294,
@@ -40,11 +40,11 @@
     "startup360": 10601,
     "wbnet": 108169,
     "nooshdaroo_web": 1810,
-    "sut_tw": 157124,
-    "dirty_kids": 409870,
-    "jebhe_parsi": 44149,
+    "sut_tw": 157125,
+    "dirty_kids": 409874,
+    "jebhe_parsi": 44150,
     "futballbadtv": 275798,
-    "rapkiingnews": 105527,
+    "rapkiingnews": 105528,
     "koz_lism": 31767,
     "comentive": 45093,
     "dailyofethnicjokes": 8403,
@@ -55,227 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133530,
-    "officialpersiatwiter": 540865,
-    "footfun2020": 202172
+    "uttweet": 133533,
+    "officialpersiatwiter": 540874,
+    "footfun2020": 202175
   },
   "recent_posts": [
-    {
-      "ts": 1797884432.0,
-      "hash": "92b596eb35e0f43c6552f343",
-      "norm_text": "شب یلدا گنگ ترین جشن ایرانیاست برای من، یکی کنار اتیشه، یکی کیک خریده، یکی آجیل میخوره، یکی رفته زیر میز با شورت قرمز داره انگور میخوره، یکی میز مزه چیده، اون یکی سفره عقد چیده هرکس در حد وسع و توان خودش در حال جشن گرفتنه میاستنی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540683,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1618
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797884739.0,
-      "hash": "ce73b5d006b6322e205c204e",
-      "norm_text": "فاطمه فاطمه فاطمه سینوس²",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540684,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1619
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797884832.0,
-      "hash": "204b1c4fcb7362173878c1c3",
-      "norm_text": "breaking elon musk and spacex have begun donating potentially more than 20 billion in company shares to trump accounts for children marking one of the largest charitable donations in history nyt reports",
-      "channel": "insiderpaper",
-      "msg_id": 46624,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        653
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797885007.0,
-      "hash": "f45f32a5fba3984e34e2f202",
-      "norm_text": "رسما و شرعا وارد زمستون شدیم، سلام بر سرما، سلام بر یخ زدن و لذت بردن از خوابیدن کنار بخاری، سلام بر بوی ادکلن های مناسب زمستون، سلام بر برف، ریدم تو تابستون آقا الماسی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540686,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1620
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797885022.0,
-      "hash": "e66183d80325bac25afcc3ea",
-      "norm_text": "00 00 کص ننش هرجا که هستش",
-      "channel": "koz_lism",
-      "msg_id": 31755,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1621
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797885092.0,
-      "hash": "b29a0a94dd7063cbe32d6f55",
-      "norm_text": "کاملا حق با شماست خانم جلوباز لطفا شماره و آدرس خودت رو بذار که اگه کسی نتونست خودشو کنترل بکنه بیاد شب رو کنارت باشه",
-      "channel": "dirty_kids",
-      "msg_id": 409773,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1622
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797885601.0,
-      "hash": "4eb0309ded164fc651df08b8",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45067,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1623
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797885746.0,
-      "hash": "d0bf1f57f75d8e41acb95104",
-      "norm_text": "اگه همه یه اندازه کسخلند چرا فقط کشور تو دچار جنونه؟ از افراد مصاحبه می گیرید تا عملکردشون رو بسنجید؟ عملکرد فرو رفته توت مقعدت حس نداره؟ کشور تو به شکل استثنایی دیوانه ست، و هر اتفاقی توش میفته یه ربطی به این حالت استثنایی داره",
-      "channel": "aqvalanam",
-      "msg_id": 35380,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        325
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797885854.0,
-      "hash": "a9c7ade124b69c5f664410b4",
-      "norm_text": "الجزیره به نقل از سرکنسول ایران در بصره 3 شهروند ایرانی بر اثر جراحات ناشی از حادثه انفجار خودرو در منطقه البطحاء، واقع در استان ذی قار، جان باختند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540690,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1625
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797885961.0,
-      "hash": "0e4d4b744fb5a075eac45d40",
-      "norm_text": "شب نشینی رفتیم خونه دوستمون بچه ش گفت بیا بازی کنیم منم جوگیر، داشتیم بازی میکردیم، داشتم خودم رو جر میدادم ببرم، یکهو دوستم مامانش اومد به بچه ش گفت پسرم بباز، بباز، شیوا جون بچه ست، ناراحت میشه، دیگه عمو نمیارتش خونه مون باهاش بازی کنی ها s_h_i_n",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540691,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1626
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797886526.0,
-      "hash": "800b6e002ae573f6e645fb1e",
-      "norm_text": "با احترام، یلدایی که بهم هندونه این شکلی نده به درد نمیخوره",
-      "channel": "dirty_kids",
-      "msg_id": 409775,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1627
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797886527.0,
-      "hash": "e6f721ee95fc49dc16ae008d",
-      "norm_text": "",
-      "channel": "dirty_kids",
-      "msg_id": 409776,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1628
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797886601.0,
-      "hash": "9a0d641cde1922f07bb76438",
-      "norm_text": "گر عقل خواب باشد لر در کمال است",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8399,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1629
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797886602.0,
-      "hash": "88920d7ba10a27e83c63595f",
-      "norm_text": "حافظ بهم گفت کونت پاره ست",
-      "channel": "rapkiingnews",
-      "msg_id": 105476,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1630
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797886681.0,
-      "hash": "102a6cac18505a2eacca204e",
-      "norm_text": "واقعیتش از یلدا متنفرم آخرین یلدا، مامان گفت وایسا عکس بگیریم و من مثل احمقا گفتم باید برم دو ماه بعد، مامان برای همیشه رفت تا ابد از یلدا متنفرم سینا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540694,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1631
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797886929.0,
-      "hash": "eaf33382648d5bf3536e015f",
-      "norm_text": "اولین یلدای بدون علی خامنه ای بر تمام هلهله کنندگان نهم اسفند مبارک باد",
-      "channel": "dirty_kids",
-      "msg_id": 409777,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1632
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797886930.0,
-      "hash": "f011b387c689bb16e4d52a89",
-      "norm_text": "کیانوش چله رو با نام یلدا آقافضلی یاد کرده، اونی که ریتوییت کرده هم اکانت وحید محمدلو جاویدنام دی ماهه",
-      "channel": "dirty_kids",
-      "msg_id": 409778,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1633
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797887102.0,
-      "hash": "aaeb7875bb9d9c6800192590",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45068,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1634
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797887225.0,
       "hash": "aa188dac00e7f78f9123c516",
@@ -6097,38 +5881,225 @@
         391
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797967541.0,
+      "hash": "87e1140b87bd0982f9ac6b56",
+      "norm_text": "دوران پرایم لیتو",
+      "channel": "rapkiingnews",
+      "msg_id": 105528,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1954
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797967561.0,
+      "hash": "304e44301d16e19de5f15c04",
+      "norm_text": "یک داروی ساده می توانست جان مارادونا را نجات دهد پرونده جنجالی و دردناک درگذشت دیگو مارادونا، اسطوره بی تکرار فوتبال آرژانتین و جهان، با افشاگری های تکان دهنده پزشکان در دادگاه تجدیدنظر، وارد فاز جدیدی شده است اکنون هفت متخصص کادر پزشکی او با اتهام تلخ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540866,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1955
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797967862.0,
+      "hash": "4414f59a55f5be0ac66acf75",
+      "norm_text": "آموزش فعال سازی 2 برابر شدن ظرفیت کلاد هدیه سال نو میلادی آنتروپیک توی این ویدیو 35 ثانیه ای یاد می گیرید چطور توی claude و claude code مصرفتون رو نصف کنید، لیمیت رو دستی صفر کنید؛ و اگر اکانتتون بن شده یا شامل این آفر نمی شه، آخر ویدیو راه حلش رو هم براتون گفتیم راهنمای کامل",
+      "channel": "sut_tw",
+      "msg_id": 157125,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1956
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797967948.0,
+      "hash": "43086b2d1e9080925b117183",
+      "norm_text": "طالع اگر مدد دهد، دامنش آورم به کف گر بکشم زهی طرب، ور بکشد زهی شرف بی خبرند زاهدان، نقش بخوان و لاتقل مست ریاست محتسب، باده بده و لاتخف صوفی شهر بین که چون لقمه شبهه می خورد پاردمش دراز باد آن حیوان خوش علف حافظ اگر قدم زنی در راه خاندان به صدق بدرقه رهت شود همت شحنه ی نجف جناب حافظ مناسبتی",
+      "channel": "mohem_mat",
+      "msg_id": 148185,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        810
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797968422.0,
+      "hash": "ef21d98fcbd7db85b01f8a08",
+      "norm_text": "بابک زنجانی رسما کشورو گرفته دستش قراره به زودی یه کارت به اسم دات وان پی عرضه کنه که به جای ریال، شما با ارز شخصی بابک زنجانی یعنی دوتو خرید میکنین",
+      "channel": "dirty_kids",
+      "msg_id": 409871,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1957
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797968498.0,
+      "hash": "8bcfa5e3f3c2e24b8baf83e3",
+      "norm_text": "دادگاه های آرژانتین شش نفر از اعضای کادر درمان رو تو پرونده مرگ دیه گو آرماندو مارادونا مجرم شناختن و حکم هایی بین 3 تا 10 سال زندان براشون صادر کردن لیوپولدو لوکه، جراح مغز و اعصاب 10 سال زندان و محرومیت از فعالیت حرفه ای آگوستینا کوساچوف، روان پزشک 9 سال زندان نانسی فورلینی، هماهنگ کننده بیمه درمانی خصوصی 8 سال زندان کارلوس دیاز، روان شناس 4 سال زندان ماریانو پرونی، هماهنگ کننده پرستاری 3 سال زندان ریکاردو آلمیرون، پرستار 3 سال زندان همه این افراد به قتل عمد ساده عدم مداخله و بی توجهی آگاهانه محکوم شدن با این حال، هیچکدوم فعلا بلافاصله به زندان نمی رن چون حکم هنوز قطعی نشده nas",
+      "channel": "footfun2020",
+      "msg_id": 202175,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1958
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797968580.0,
+      "hash": "039a40b3a6c0c8e801b12d88",
+      "norm_text": "چینی ها اومدن عروسک های جنسی رو به هوش مصنوعی مجهز کردن و میتونی بهش بگی چه پوزیشنی میخوای تا اجراش کنه",
+      "channel": "dirty_kids",
+      "msg_id": 409872,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1959
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797968647.0,
+      "hash": "ef9aa69eae67df5695ac6f06",
+      "norm_text": "کی داوطلب میشه بره بش بگه خارج از ایران هم همینجوریه؟",
+      "channel": "aqvalanam",
+      "msg_id": 35407,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        392
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797968731.0,
+      "hash": "6b0c67663166f88148b3e9c6",
+      "norm_text": "هیچوقت فکر نمیکردم یه روزی تمرین بدنسازی مازیار لرستانی رو ببینم تینا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540870,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1960
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797969034.0,
+      "hash": "270c658272a103c02d93572f",
+      "norm_text": "داشتم فکر میکردم اما اسم قشنگیه میتونم اسم دخترنازم رو بذارم اما باحال بود بعد یادم افتاد فامیلای ما ایرانیا چیه؟ غلامی پور قلعه گنجی هاشم زاده قره گوزلو و فک کن طفل بی نوا بره مدرسه صداش بزنن اما غلامی chaotic barbie",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540871,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1961
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797969049.0,
+      "hash": "f31dbe1a07f41c41529f5681",
+      "norm_text": "breaking spacex lands starship upper stage to complete historic double catch",
+      "channel": "insiderpaper",
+      "msg_id": 46653,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        811
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797969361.0,
+      "hash": "f06859a21666ea003f0f244f",
+      "norm_text": "دیشب دعا کردم خدا یه دختر خوشگل و پولدار و خانواده دار بذاره سر راهم صبح سر زعفرانیه دختره یه جور با پرادو زد بهم که موتورم پرت شد دو تا کوچه اونورتر خداروشکر خانواده دارم بود، 4 تا داداشاش اومدن مثل سگ کتک زدنم علیرضا باشم خوبه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540872,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1962
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797969486.0,
+      "hash": "6386480ad36d88d1cafcea96",
+      "norm_text": "ایلان ماسک و تیم نابغه اش تحول بزرگی در موشک سازی ثبت کردند اسپیس ایکس ایلان ماسک به تازگی تاریخ ساز شده و مرحله بالایی استارشیپ را در برج پرتاب تگزاس به دام انداخته و برای اولین بار در تاریخ، هر دو مرحله یک موشک مداری را در یک ماموریت به دام انداخته است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40564,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        812
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797969542.0,
+      "hash": "3563d721d4d205778250931d",
+      "norm_text": "درس خوندیم دانشگاه قبول شیم دوباره گیر کردیم ور دل خانواده quokka",
+      "channel": "uttweet",
+      "msg_id": 133532,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1963
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797969842.0,
+      "hash": "a71bcc9e783bdfcc8efaa50b",
+      "norm_text": "سنجش این ارشدو 4 قسطه اسنپ پی نمیکنه ؟ nabi",
+      "channel": "uttweet",
+      "msg_id": 133533,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1964
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797969878.0,
+      "hash": "c2dcc84e6ce1eeaf2ac19fdf",
+      "norm_text": "نیویورک تایمز آمریکا برنامه ریزی برای حملات احتمالی به پایگاه های پهپادها و سامانه های پدافند هوایی در کوبا را در دستور کار قرار داده است",
+      "channel": "mazene",
+      "msg_id": 125162,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        813
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797969994.0,
+      "hash": "df09576634edc45e0352b103",
+      "norm_text": "این جاسوس سپاه فکر کرده بود با پاک کردن پست های سابق اش مردم گول حرفهای امروزش را خواهند خورد",
+      "channel": "dirty_kids",
+      "msg_id": 409873,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1965
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797970100.0,
+      "hash": "9b771275b96ad7966ee15d9d",
+      "norm_text": "تا ابد تمام عوامل این فیلم برا مرده محسوب میشن",
+      "channel": "dirty_kids",
+      "msg_id": 409874,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1966
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/409627",
-    "uttweet/133359",
-    "jebhe_parsi/44116",
-    "sut_tw/156932",
-    "sut_tw/156933",
-    "rapkiingnews/105393",
-    "officialpersiatwiter/540394",
-    "startup360/10586",
-    "officialpersiatwiter/540395",
-    "mohem_mat/148031",
-    "sut_tw/156935",
-    "koz_lism/31715",
-    "officialpersiatwiter/540396",
-    "officialpersiatwiter/540397",
-    "mamlekate/105668",
-    "wbnet/108134",
-    "sut_tw/156937",
-    "rapkiingnews/105394",
-    "officialpersiatwiter/540398",
-    "footfun2020/202090",
-    "sut_tw/156938",
-    "officialpersiatwiter/540399",
-    "officialpersiatwiter/540400",
-    "dirty_kids/409628",
-    "dirty_kids/409629",
-    "sut_tw/156939",
-    "twitter_neviss/62503",
-    "officialpersiatwiter/540401",
-    "startup360/10587",
     "wbnet/108135",
     "sut_tw/156940",
     "mazene/125102",
@@ -8099,6 +8070,35 @@
     "sut_tw/157122",
     "sut_tw/157123",
     "sut_tw/157124",
-    "wbnet/108169"
+    "wbnet/108169",
+    "footfun2020/202174",
+    "rapkiingnews/105528",
+    "officialpersiatwiter/540866",
+    "officialpersiatwiter/540867",
+    "uttweet/133531",
+    "officialpersiatwiter/540868",
+    "sut_tw/157125",
+    "mohem_mat/148185",
+    "jebhe_parsi/44150",
+    "dirty_kids/409871",
+    "officialpersiatwiter/540869",
+    "mohem_mat/148186",
+    "footfun2020/202175",
+    "dirty_kids/409872",
+    "aqvalanam/35407",
+    "officialpersiatwiter/540870",
+    "officialpersiatwiter/540871",
+    "insiderpaper/46653",
+    "officialpersiatwiter/540872",
+    "persiannbloomberg/74170",
+    "ir_breakingnews/40564",
+    "uttweet/133532",
+    "officialpersiatwiter/540873",
+    "uttweet/133533",
+    "mazene/125162",
+    "ir_breakingnews/40565",
+    "dirty_kids/409873",
+    "officialpersiatwiter/540874",
+    "dirty_kids/409874"
   ]
 }
