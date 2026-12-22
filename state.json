@@ -10,7 +10,7 @@
     "vahidonline": 79547,
     "mamlekate": 105700,
     "twitter_neviss": 62531,
-    "insiderpaper": 46653,
+    "insiderpaper": 46654,
     "disclosetv": 22462,
     "mohem_mat": 148186,
     "persiannbloomberg": 74174,
@@ -41,13 +41,13 @@
     "wbnet": 108169,
     "nooshdaroo_web": 1810,
     "sut_tw": 157125,
-    "dirty_kids": 409881,
+    "dirty_kids": 409883,
     "jebhe_parsi": 44150,
     "futballbadtv": 275798,
-    "rapkiingnews": 105532,
-    "koz_lism": 31767,
+    "rapkiingnews": 105533,
+    "koz_lism": 31768,
     "comentive": 45097,
-    "dailyofethnicjokes": 8403,
+    "dailyofethnicjokes": 8409,
     "chehreye_shahrestan": 44437,
     "shaantaazhgar": 12263,
     "gamenei": 459,
@@ -60,102 +60,6 @@
     "footfun2020": 202181
   },
   "recent_posts": [
-    {
-      "ts": 1797892470.0,
-      "hash": "3be348c839b832f76a467003",
-      "norm_text": "خوشحال ترین محتوایی که از دهقان تو اینترنت وجود داره",
-      "channel": "rapkiingnews",
-      "msg_id": 105479,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1649
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797892563.0,
-      "hash": "6aeed8fffc4e514ac3c89718",
-      "norm_text": "اوبی شهری به بیعاری میگه جنگیدن",
-      "channel": "aqvalanam",
-      "msg_id": 35387,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        331
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797892633.0,
-      "hash": "4c1cc6d37d292ed9c9a546da",
-      "norm_text": "باورم نمیشه لبخند سعید دهقان رو دیدم این هوش مصنوعیه سعید دهقان نمیخنده",
-      "channel": "rapkiingnews",
-      "msg_id": 105481,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1650
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797893980.0,
-      "hash": "dac6cc5ea846c4d880cc09ba",
-      "norm_text": "دیگه شب یلداس و همتون بیدارید",
-      "channel": "rapkiingnews",
-      "msg_id": 105482,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1651
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797894615.0,
-      "hash": "bad273da1105a1af27fdf936",
-      "norm_text": "سپاه پاسداران بامداد سه شنبه اعلام کرد که نیروی هوافضای این نهاد موضع استقرار سامانه دفاع موشکی پاتریوت در پایگاه هوایی علی السالم کویت را با رمز یا جواد الایمه ادرکنی با موشک های زمین به زمین هدف قرار داده است به گزارش روابط عمومی سپاه، در بیانیه ای آمده است که این حمله در پاسخ به نقض حریم هوایی ایران و تجاوز ارتش آمریکا به مواضعی در منطقه جاسک انجام شد سپاه پاسداران با بیان اینکه حق پاسخ گویی بدون محدود شدن به جغرافیای محل تجاوز برای جمهوری اسلامی محفوظ است، افزود که هیچ مبدا تجاوزی بدون تعارف و مماشات، هدف پاسخ قاطع قرار خواهد گرفت چندین ساعت پیش از حمله به کویت من دو پیام از جاسک داشتم که ",
-      "channel": "vahidonline",
-      "msg_id": 79534,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        669
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797894961.0,
-      "hash": "200bdca0d37b8e007ba0a780",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44423,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1652
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797901268.0,
-      "hash": "b43bcbcccee4d708b9e614fe",
-      "norm_text": "حماس اطلاعات میدانی نشان می دهد که نقض آتش بس به میزان 39 درصد افزایش یافته و تخریب خانه ها به میزان 147 درصد در دوران آیزنکووت افزایش یافته است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74132,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        671
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797901268.0,
-      "hash": "b16e1513939ae2be8da2d54b",
-      "norm_text": "وزیر خارجه فرانسه قصد داریم برای افزایش فشار بر حکومت ایران با اسراییل همکاری کنیم بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74133,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        672
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797901268.0,
       "hash": "4bdf287ed4acb0284b5e75b7",
@@ -6099,20 +6003,105 @@
         1993
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797975109.0,
+      "hash": "7eefa4137e7c0ce8cf16139b",
+      "norm_text": "کپسول نذری، ها دیگه علنا افتادین به گدایی قدرت اول منطقه کصکش اول منطقه",
+      "channel": "dirty_kids",
+      "msg_id": 409883,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1994
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797975790.0,
+      "hash": "ccc4e9ecfd768f44ad0eb35f",
+      "norm_text": "breaking north korea threatens to target japan over military buildup kcna",
+      "channel": "insiderpaper",
+      "msg_id": 46654,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        819
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797976452.0,
+      "hash": "f6cffc5cca9f785389e40e3d",
+      "norm_text": "بعضی وقتا دلم میخواد این چنلو بفروشم و بهش فکر نکنم ولی یکم بهش حس پدر فرزندی دارم خدایی، سه ساله بچمو بزرگ کردم اولین جمله ای که از دهنش در اومده یه روز یه ترکه بوده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8404,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1995
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797976532.0,
+      "hash": "4f908cdfa2898ef40c1c4c38",
+      "norm_text": "داداش جوک امشب",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8405,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1996
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797976541.0,
+      "hash": "ca4335281c497b714a35a429",
+      "norm_text": "این جوک قرنه امشب نیست",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8406,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1997
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797976575.0,
+      "hash": "282b5bc529447c8e11206048",
+      "norm_text": "تاپ 5 شهرای ایران که نباید وجود داشته باشن 1 مشهد 2 کرج 3 خلخال 4 طبس 5 ساوه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8407,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1998
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797976653.0,
+      "hash": "d2a078d56132bf1e07515575",
+      "norm_text": "هی دارید میگید چرا اینا فلانیا نه خب بریم همرو مو شکافی کنیم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8408,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1999
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797976709.0,
+      "hash": "81fa81109d3652f6c5aa5d34",
+      "norm_text": "1 مشهد مشهد کل دلیل وجودش زیارتگاه دینی بودنه، نه جغرافیای خاصی داره و نه برتریتی نسبت به همسایه هاش داره و بدتر از همه اونجا شله میخورن و شمع میدزدن و کلا آدمای دزد زیادی داره، اصلا نباید وجود داشته باشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8409,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2000
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/105398",
-    "sut_tw/156947",
-    "mohem_mat/148039",
-    "sut_tw/156948",
-    "dirty_kids/409632",
-    "dirty_kids/409633",
-    "jebhe_parsi/44117",
-    "officialpersiatwiter/540410",
-    "sut_tw/156949",
-    "officialpersiatwiter/540411",
-    "mohem_mat/148040",
     "officialpersiatwiter/540412",
     "rapkiingnews/105399",
     "footfun2020/202093",
@@ -8101,6 +8090,17 @@
     "comentive/45097",
     "rapkiingnews/105532",
     "dirty_kids/409879",
-    "dirty_kids/409881"
+    "dirty_kids/409881",
+    "dirty_kids/409882",
+    "dirty_kids/409883",
+    "rapkiingnews/105533",
+    "insiderpaper/46654",
+    "koz_lism/31768",
+    "dailyofethnicjokes/8404",
+    "dailyofethnicjokes/8405",
+    "dailyofethnicjokes/8406",
+    "dailyofethnicjokes/8407",
+    "dailyofethnicjokes/8408",
+    "dailyofethnicjokes/8409"
   ]
 }
