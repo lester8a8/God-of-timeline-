@@ -13,7 +13,7 @@
     "insiderpaper": 46654,
     "disclosetv": 22463,
     "mohem_mat": 148186,
-    "persiannbloomberg": 74174,
+    "persiannbloomberg": 74175,
     "mazene": 125163,
     "negaaraan_ac": 13109,
     "aqvalanam": 35413,
@@ -48,7 +48,7 @@
     "koz_lism": 31768,
     "comentive": 45097,
     "dailyofethnicjokes": 8449,
-    "chehreye_shahrestan": 44438,
+    "chehreye_shahrestan": 44440,
     "shaantaazhgar": 12263,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,18 +60,6 @@
     "footfun2020": 202181
   },
   "recent_posts": [
-    {
-      "ts": 1797919210.0,
-      "hash": "274f01fc05274829bcf0098a",
-      "norm_text": "اون لحظه ای که فکر می کنی به خاطر کتابی که دستت گرفتی آدم بهتری از بقیه هستی، همون کتاب رو بذار زمین و دیگه نخون senjed",
-      "channel": "sut_tw",
-      "msg_id": 157046,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1670
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797919261.0,
       "hash": "b8e7588f445b6dffc0fc76c9",
@@ -6100,12 +6088,21 @@
         2036
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797981929.0,
+      "hash": "b84d2afddfb68cb1bc20ecbd",
+      "norm_text": "داشی خنده نداره اگر خونده باشی فردوسی داخل کتابش ب تورک ها توهین میکنه ک بعدش امیر تیمور میبره سر قبرش ک اسبش میرینه رو قبرش و میگه چشم هایت را باز کن و ببین من یک تورک هستم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44439,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2037
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "mohem_mat/148045",
-    "officialpersiatwiter/540424",
-    "footfun2020/202096",
     "footfun2020/202097",
     "uttweet/133376",
     "officialpersiatwiter/540425",
@@ -8102,6 +8099,9 @@
     "dailyofethnicjokes/8448",
     "chehreye_shahrestan/44438",
     "hooshvand/825",
-    "dailyofethnicjokes/8449"
+    "dailyofethnicjokes/8449",
+    "persiannbloomberg/74175",
+    "chehreye_shahrestan/44439",
+    "chehreye_shahrestan/44440"
   ]
 }
