@@ -9,14 +9,14 @@
     "bbtoday": 99896,
     "vahidonline": 79536,
     "mamlekate": 105679,
-    "twitter_neviss": 62522,
+    "twitter_neviss": 62523,
     "insiderpaper": 46629,
     "disclosetv": 22462,
-    "mohem_mat": 148152,
+    "mohem_mat": 148153,
     "persiannbloomberg": 74143,
     "mazene": 125155,
     "negaaraan_ac": 13103,
-    "aqvalanam": 35394,
+    "aqvalanam": 35397,
     "factnameh": 6666,
     "hooshvand": 820,
     "masoudsharings": 1294,
@@ -39,281 +39,27 @@
     "socialmediaanalysis": 1223,
     "startup360": 10598,
     "wbnet": 108158,
-    "nooshdaroo_web": 1801,
-    "sut_tw": 157061,
-    "dirty_kids": 409800,
+    "nooshdaroo_web": 1802,
+    "sut_tw": 157069,
+    "dirty_kids": 409805,
     "jebhe_parsi": 44143,
     "futballbadtv": 275798,
     "rapkiingnews": 105484,
     "koz_lism": 31757,
     "comentive": 45070,
     "dailyofethnicjokes": 8401,
-    "chehreye_shahrestan": 44429,
+    "chehreye_shahrestan": 44430,
     "shaantaazhgar": 12262,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133481,
-    "officialpersiatwiter": 540726,
+    "uttweet": 133483,
+    "officialpersiatwiter": 540735,
     "footfun2020": 202157
   },
   "recent_posts": [
-    {
-      "ts": 1797849874.0,
-      "hash": "b8ae2c6994f52c0351a1ba4d",
-      "norm_text": "وزارت خارجه چین الان کاخ سفید را تهدید کرد که از حمله به کوبا دست بردارد ایالات متحده باید فورا به استفاده از نیروی نظامی پایان دهد محاصره یک جانبه خود علیه کوبا را متوقف کند و از اعمال قضایی کوبا و همکاری های چین و کوبا دست بردارد چین مانند همیشه از کوبا در تلاش هایش برای حفظ حاکمیت ملی حمایت خواهد کرد و تمام اقدامات لازم را برای حفاظت از حقوق و منافع مشروع شرکت های چینی فعال در کوبا انجام خواهد داد آمینواسید",
-      "channel": "mohem_mat",
-      "msg_id": 148090,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        545
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797849904.0,
-      "hash": "231648f4dd05199376bfff0d",
-      "norm_text": "توی یکی از کلاس های آنلاین، وسط ارایه یکی از دانشجوها استاد خوابش می بره و از شانس بدش میکروفونش هم باز بوده و این شاهکار خلق میشه؛ star",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540560,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1390,
-        1391,
-        1392
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797849910.0,
-      "hash": "ffd0225f955dd11635050b12",
-      "norm_text": "واقعا اصفهانیا تو حوزه تولید محتوا قوی عمل کردن، اینهمه همه شهرها برف میاد، نهایت با ماشین میچرخن فیلم میگیرن، اما درمورد یه برف برای اصفهان در کمتر از چندساعت، حداقل 5 مدل متفاوت تصویر با هلی شات دیدم، واقعا دمتون گرم",
-      "channel": "sut_tw",
-      "msg_id": 156994,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1393
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797850216.0,
-      "hash": "553c1109cedb47720adc4fe0",
-      "norm_text": "به گفته کارشناسان اقتصادی؛ اگه محاصره ایران تا سال دیگه ادامه پیدا کنه و حقوق ها هم 60 درصد اضافه بشه؛ تورم ایران احتمالا از 200 درصد عبور میکنه در اون صورت دلار تا پایان سال 1406؛ دقیقا 4 برابر میشه و 1 میلیون تومن رو هم رد میکنه",
-      "channel": "dirty_kids",
-      "msg_id": 409703,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1394
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797850217.0,
-      "hash": "0f7eeba3fb4139778ce3b4c8",
-      "norm_text": "ترسم از اینه که شما تا چند سال آینده محال باشه یه خانوم ببینید تزریقی نباشه همه شدن پلاستیکی",
-      "channel": "dirty_kids",
-      "msg_id": 409704,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1395
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797850228.0,
-      "hash": "06d09eeb1ac49fd3f9615bba",
-      "norm_text": "new france s top diplomat said he briefly entered gaza on monday to deliver aid the first such visit by a foreign minister since the war read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46609,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        546
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797850510.0,
-      "hash": "b13b696c85e0a5b99cdab071",
-      "norm_text": "چرا هیچکس به این اشاره نمیکنه که دست کشیدن رو لب شخص مورد نظر چقدر لاس قویی هستش؟",
-      "channel": "sut_tw",
-      "msg_id": 156997,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1396
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797850683.0,
-      "hash": "27c7898afc4fb4ac88084557",
-      "norm_text": "محمدعلی صمدی، نویسنده و پژوهشگر نزدیک به حکومت ایران، با اذعان به غافلگیری تهران در جنگ 12 روزه با اسراییل، گفت تصور نمی کردیم فرماندهان نظامی در منازلشان هدف حمله قرار گیرند صمدی در گفت وگو با رسانه اینترنتی همشهری، وابسته به شهرداری تهران، با اشاره به کشته شدن امیرعلی حاجی زاده، فرمانده پیشین نیروی هوافضای سپاه پاسداران، تجمع فرماندهان نظامی جمهوری اسلامی ایران در یک محل را اشتباه دانست در جریان جنگ 12 روزه که از 23 خرداد 1404 آغاز شد، شماری از فرماندهان ارشد نظامی جمهوری اسلامی ایران، از جمله محمد باقری، حسین سلامی، غلامعلی رشید و امیرعلی حاجی زاده، در حملات اسراییل کشته شدند آمریکا نیز در ",
-      "channel": "twitter_neviss",
-      "msg_id": 62507,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        547
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797850926.0,
-      "hash": "8400b63c58486e1106a80ba7",
-      "norm_text": "سان ترابزون اسپور برای جذب ریچارلیسون با 10 میلیون پوند با تاتنهام به توافق رسید rgh",
-      "channel": "footfun2020",
-      "msg_id": 202136,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1397
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797851420.0,
-      "hash": "444d81b303e520d88f8ee603",
-      "norm_text": "پری امیرحمزه درگذشت پری امیرحمزه بازیگر سینما، تیاتر و تلویزیون پس از تحمل یک دوره بیماری ساعاتی پیش درگذشت پری امیرحمزه سال 1314 بدنیا آمد و کار هنری را در سال 1344 با نمایش پهلوان اکبر می میرد نوشته بهرام بیضایی و کارگردانی عباس جوانمرد آغاز کرد او در فیلم هایی همچون سرایدار، ملکوت، دایره مینا، فصل خون، بی پناه، مجنون، شهرزنان، اعتراض و ایفای نقش داشته است سریال آرایشگاه زیبا ، در پناه تو و",
-      "channel": "mohem_mat",
-      "msg_id": 148092,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        549
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797851054.0,
-      "hash": "c0c11c88114f2d6827cd97e2",
-      "norm_text": "از شب یلدا و عید نوروز و هر مناسبتی که مربوط به ایرانه خیلی خوشم میاد، زنده باد آیین و تمدن ایرانی",
-      "channel": "rapkiingnews",
-      "msg_id": 105443,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1399
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797851117.0,
-      "hash": "deea49bb205c959fe293e850",
-      "norm_text": "نصیحت می کنی و می بینی مخاطب اصلیش خودتی 13 13",
-      "channel": "sut_tw",
-      "msg_id": 156999,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1400
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797851466.0,
-      "hash": "6d9e6b8d7b695fa116510e47",
-      "norm_text": "just in who is investigating the source of three infections in china with a deadly coronavirus that causes middle east respiratory syndrome mers raising the possibility that the pathogen is spreading undetected in animals or people bloomberg reports",
-      "channel": "insiderpaper",
-      "msg_id": 46610,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        550
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797851581.0,
-      "hash": "ec5a9b89a5ef6cb8e25824dd",
-      "norm_text": "پدر شوهر خواهرم موعد چکشون بود و پول کم داشتند قرار شد گوشواره های خواهرم و دخترش رو بفروشن بدن بهش در همین حین یه دفعه مادرشوهرش گفت گوشواره های فسقلی رو بفروشین به من، قشنگن حیفه ماهرخ",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540570,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1401
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797851701.0,
-      "hash": "7246614d8deb9b28dfb95bdf",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45053,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1402
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797851713.0,
-      "hash": "a263da4e6ee5b9a2d0b60da8",
-      "norm_text": "هی سیری، منو خاموش کن hon bun",
-      "channel": "sut_tw",
-      "msg_id": 157000,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1403
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797851941.0,
-      "hash": "41787df3f5864e4da21eebcb",
-      "norm_text": "تلاش هوش مصنوعی برای رپ کردن بخشی از شاهنامه، ماجرای کاوه آهنگر و پسرش کل زمانی که صرف کرد، از جمله برای ساختن ویدیو، حدود 18 دقیقه roozbeh pournader",
-      "channel": "uttweet",
-      "msg_id": 133419,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1404
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797852004.0,
-      "hash": "661053e266c2533b6874e491",
-      "norm_text": "ای زن بترکی بچه رو ول کن دیگه، چهارتا برگ دستش گرفته بود یه گوشه نشسته بود the radio demon",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540571,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1407
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797852006.0,
-      "hash": "0ed0e0696264356898cd5ca9",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45054,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1408
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797852245.0,
-      "hash": "0dd6847eeace15ce59d819c8",
-      "norm_text": "امروز هم آخرین روز پاییزه به همین زودی این پاییز هم تموم شد",
-      "channel": "rapkiingnews",
-      "msg_id": 105445,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1409
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797852293.0,
-      "hash": "759ced4daf75f691f5547fc6",
-      "norm_text": "فارس سخنگوی سپاه به زودی محاصره را با عملیات ترکیبی خواهیم شکست",
-      "channel": "mohem_mat",
-      "msg_id": 148093,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        551
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797852314.0,
       "hash": "984ef6744d35d6bcc30e562c",
@@ -6098,40 +5844,262 @@
         1720
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797928219.0,
+      "hash": "d660bcc34b2059b9a535f8f0",
+      "norm_text": "کاش اون کیرخری که می خوای انجام بدی رو شروع کنی کون گشاد مضطرب اهمالکار نیموگ",
+      "channel": "sut_tw",
+      "msg_id": 157062,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1721
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797928273.0,
+      "hash": "3a7c2dcfe8e2289b5bfd7c7b",
+      "norm_text": "آیزنکوت ما تهدید ایران را دست کم نمی گیریم؛ من بیش از 25 سال است که از آن آگاهم پس از گذشت این 3 سال، ایرانی ها برای دستیابی به توانمندی هسته ای بسیار مصمم هستند ما به همراه آمریکایی ها، اجازه نخواهیم داد که آن ها به چنین توانمندی ای دست یابند عملیات های بسیاری انجام شده است و هر فردی در دوران تصدی خود، سهمی در این اقدامات داشته است این موضوع باید از دستور کار رسانه ها خارج شده و به عرصه مباحث نظامی، اطلاعاتی و راهبردی بازگردد",
+      "channel": "mohem_mat",
+      "msg_id": 148153,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        710
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797928381.0,
+      "hash": "13ac8e72481c5e4fc2fcfcad",
+      "norm_text": "دوستم دیشب دیت داشته بعد پسره 1 ساعت قبل از دیت میگه قدش 170 هس دوستمم میگه خب کار بدیه بخاطر فقط قد 1ساعت مونده به دیت کنسل کنه و میره دیت میبینه داداشمون قدش 193 هس و دروغ گفته بخاطر اینکه نمیخواد بخاطر قد انتخاب شه طمه ملقب به رها",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540727,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1722
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797928526.0,
+      "hash": "06a827d2b1fe5d44cd83d267",
+      "norm_text": "معلم یکی از بچه هارو برای پرسش صدا کرد دوربینش وصل شد و چون نور کم بود چهره معلوم نبود به معلم گفت خانوم برق نیست تصویرم تاریکه خانم گفت اشکال نداره به مامانت بگو پرده رو بکشه0 با آرامش گفت خانوم مامانمون تو آسانسور گیر کرده یک قاب از کلاس آنلاین _fahime_",
+      "channel": "uttweet",
+      "msg_id": 133482,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1723
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797928551.0,
+      "hash": "3cdc048ae9ad702a116fbf6f",
+      "norm_text": "همه چی به ندانستن و سواد نداشتن مربوط نیست به شاش داشتن هم مربوطه اگه چرایی چیزی رو نمی دونی و همزمان شاش هم داری، در پیدا کردن نزدیک ترین جواب دم دست، عجله میکنی مثلا وقتی قیمت سوخت تو آمریکا اومد پایین تر گفتن این گاوبندی شرکت های نفتی با دموکرات ها بود",
+      "channel": "aqvalanam",
+      "msg_id": 35395,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        342
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797928808.0,
+      "hash": "ca8f81a8b44f03090a0b5ba2",
+      "norm_text": "سقوط جرثقیل روی ساختمان مسکونی در استانبول یک جرثقیل در استانبول روی یک ساختمان مسکونی شش طبقه سقوط کرد این حادثه خوشبختانه هیچ مصدومی نداشت بر اساس گزارش های اولیه، هنگام وقوع حادثه اپراتوری در کابین جرثقیل حضور نداشت و واحدهای مسکونی آسیب دیده نیز خالی بودند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540728,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1724
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797928922.0,
+      "hash": "5dd5eed48d1263763f1e2958",
+      "norm_text": "می دونین دلم چی می خواد سال دیگه دم شیرینی و آجیل فروشی ها صف باشه فراوون و بی حساب بخرن مردم",
+      "channel": "dirty_kids",
+      "msg_id": 409802,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1725
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797928923.0,
+      "hash": "6dde153550ff1715b3262726",
+      "norm_text": "هیچ کدومشون پر نکشیدن، فرشته نشدن، توی آسمون دور هم جمع نشدن و قرار نیست زندگی بعدی ای براشون وجود داشته باشه همشون کشته شدن و قاتل ج ا بود",
+      "channel": "dirty_kids",
+      "msg_id": 409803,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1726
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797929041.0,
+      "hash": "2d883d3e0f1adcf9ec494e6a",
+      "norm_text": "عناوین جدید برای انتقال وجه در بانک مرکزی از 27 آذر ماه، بانک مرکزی، 41 عنوان جدید بابت برای تراکنش های بانکی تعریف کرده و باید عنوان درست را انتخاب کرد وگرنه مشکل مالیاتی به وجود می آید opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540729,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1727
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797929070.0,
+      "hash": "d22922782d600c4a3ca33ffa",
+      "norm_text": "بهم ریختن مملکت در برابر حکومتی که تمایل نداره قتل عامت کنه جیگر نمیخواد البته، در برابر حکومتی که ماهی یه دونه گور دسته جمعی درست می کرد میخواست",
+      "channel": "aqvalanam",
+      "msg_id": 35396,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        343
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797929221.0,
+      "hash": "fa7ac3cd917372d7bbeb69a8",
+      "norm_text": "آقا ملت چطور ازدواج می کنن جدی اینایی که ما باهاشون دیت می کنیم همون دیت اول خط و نشون می کشن که ببین من قصد ازدواج ندارما، باشه قرمساق باشه، حالا اگه من خواستم زنت شم تو نگیر جناب گوز الدوله آذینک",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540730,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1728
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797929409.0,
+      "hash": "06d8a3fad4f308db1ff4922a",
+      "norm_text": "اکانت پسر باید از نظر محتوا شبیه فن پیج دوست دخترش باشه toofan",
+      "channel": "sut_tw",
+      "msg_id": 157066,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1729
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797929518.0,
+      "hash": "598f27a901a168c7c3339d09",
+      "norm_text": "هکرها تا کجا پیش می روند؟ از سرقت اطلاعات تا سفارش قتل پژوهشگر گوگل یک هکر 24 ساله ی هلندی که مظنون به عضویت در گروه هکری مشهور shinyhunters است، به تلاش برای اجیر کردن فردی دیگر برای قتل دو نفر متهم شده یکی از اعضای سابق همین گروه و همین طور یک پژوهشگر امنیت سایبری در گوگل که سال ها مشغول ردیابی فعالیت های shinyhunters بوده است این پژوهشگر پیش تر هم هدف تهدیدهای عجیبی قرار گرفته بود هکرها از گوگل خواسته بودند او و یکی از همکارانش را اخراج کند، وگرنه اطلاعات سرقتی را منتشر می کنند یکی از هکرها حتی برای به دست آوردن یک تار موی این پژوهشگر، 5 هزار دلار جایزه تعیین کرده بود متهم فعلا اتهامات را ر",
+      "channel": "nooshdaroo_web",
+      "msg_id": 1802,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        344,
+        345
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797929641.0,
+      "hash": "98dd54bc5e94ab25fc549d15",
+      "norm_text": "قندسابیدن بالای سرمون رو سپردم به دست کسی که 2 بار هست جدا شده و بار سومه داره ازدواج می کنه که تموم بشه این لاطایلات fateme moradi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540731,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1730
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797929709.0,
+      "hash": "24fd3ac3f49686b185ad748a",
+      "norm_text": "ما دیگه از دستور دادن مدیر و معاون گذر کردیم صبح ها با دستورات دانش آموزان از خواب بیدار میشیم vahid",
+      "channel": "sut_tw",
+      "msg_id": 157067,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1731
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797929888.0,
+      "hash": "400d5c52e96bc34838322908",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44430,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1732
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797930018.0,
+      "hash": "98d224561a8df8f94885b2ac",
+      "norm_text": "من اگه بچه ام شب یلدا به دنیا بیاد دختر باشه میذارم یلدا پسر باشه میذارم امیر خرمالو نیمستراداموس",
+      "channel": "sut_tw",
+      "msg_id": 157068,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1733
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797930063.0,
+      "hash": "31183166f1624bdff9e85b48",
+      "norm_text": "عیدی عجیب نماینده مشهد به مردم مشهد برق خانه تان جمعه ها قطع نمی شود opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540732,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1734
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797930308.0,
+      "hash": "fa2725e0265ceb58716a0bd2",
+      "norm_text": "تصادف زنجیره ای مرگبار در اهواز سه کشته بر جای گذاشت سخنگوی سازمان آتش نشانی و خدمات ایمنی شهرداری اهواز از وقوع تصادف زنجیره ای در ابتدای پل برومی اهواز خبر داد که در پی برخورد 2 دستگاه تریلی با 2 خودروی سواری و آتش سوزی خودروها، سه کشته و هفت مصدوم بر جای گذاشت opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540733,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1735
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797930421.0,
+      "hash": "84dca0d365eb8a52508f1b50",
+      "norm_text": "مردم کرج مالکین محترم پلاک 68، تو کرج و حاشیه ش چیزی هست ما نمیدونیم چی منتظرتونه که هیچ جای ایران نیست و اونجاست شماها تو نیاوران عجله دارید تو خزانه عجله دارید تو میدون فردوسی عجله دارید تو آزادگان عجله دارید، صادقانه اونجا چه خبره که انقدر عجله دارید که زودتر برسید؟ اکوان دیو",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540734,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1736
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797930841.0,
+      "hash": "83c77941f1d35e957f17b096",
+      "norm_text": "یه خانمی دیشب گفت دکتر طب سنتی بهم گفته واسه درمان کبد چربت باید بری پیش آتش درست شده از چوب وایسی که چربیاش آب شه آدم باید منصف باشه، خلاقیت 10 از 10 مستانه تابش",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540735,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1737
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74043",
-    "dailyofethnicjokes/8305",
-    "dailyofethnicjokes/8306",
-    "dailyofethnicjokes/8307",
-    "dailyofethnicjokes/8308",
-    "rapkiingnews/105365",
-    "dailyofethnicjokes/8309",
-    "dailyofethnicjokes/8310",
-    "dailyofethnicjokes/8311",
-    "dailyofethnicjokes/8312",
-    "dailyofethnicjokes/8313",
-    "dailyofethnicjokes/8314",
-    "dailyofethnicjokes/8315",
-    "footfun2020/202076",
-    "dailyofethnicjokes/8316",
-    "dailyofethnicjokes/8317",
-    "dailyofethnicjokes/8318",
-    "dailyofethnicjokes/8319",
-    "dailyofethnicjokes/8320",
-    "dailyofethnicjokes/8321",
-    "dailyofethnicjokes/8322",
-    "bbtoday/99873",
-    "dailyofethnicjokes/8323",
-    "dailyofethnicjokes/8324",
-    "rapkiingnews/105366",
-    "dailyofethnicjokes/8335",
-    "dailyofethnicjokes/8336",
-    "dailyofethnicjokes/8337",
-    "dailyofethnicjokes/8338",
-    "dailyofethnicjokes/8339",
-    "dailyofethnicjokes/8340",
     "dailyofethnicjokes/8341",
     "dailyofethnicjokes/8342",
     "footfun2020/202077",
@@ -8100,6 +8068,37 @@
     "officialpersiatwiter/540725",
     "sut_tw/157061",
     "dailyofethnicjokes/8401",
-    "officialpersiatwiter/540726"
+    "officialpersiatwiter/540726",
+    "sut_tw/157062",
+    "mohem_mat/148153",
+    "officialpersiatwiter/540727",
+    "sut_tw/157063",
+    "uttweet/133482",
+    "aqvalanam/35395",
+    "officialpersiatwiter/540728",
+    "sut_tw/157064",
+    "dirty_kids/409801",
+    "dirty_kids/409802",
+    "dirty_kids/409803",
+    "officialpersiatwiter/540729",
+    "aqvalanam/35396",
+    "sut_tw/157065",
+    "officialpersiatwiter/540730",
+    "aqvalanam/35397",
+    "sut_tw/157066",
+    "nooshdaroo_web/1802",
+    "uttweet/133483",
+    "officialpersiatwiter/540731",
+    "sut_tw/157067",
+    "chehreye_shahrestan/44430",
+    "sut_tw/157068",
+    "officialpersiatwiter/540732",
+    "twitter_neviss/62523",
+    "dirty_kids/409804",
+    "dirty_kids/409805",
+    "officialpersiatwiter/540733",
+    "sut_tw/157069",
+    "officialpersiatwiter/540734",
+    "officialpersiatwiter/540735"
   ]
 }
