@@ -13,7 +13,7 @@
     "insiderpaper": 46627,
     "disclosetv": 22462,
     "mohem_mat": 148123,
-    "persiannbloomberg": 74131,
+    "persiannbloomberg": 74134,
     "mazene": 125152,
     "negaaraan_ac": 13101,
     "aqvalanam": 35388,
@@ -44,7 +44,7 @@
     "dirty_kids": 409790,
     "jebhe_parsi": 44140,
     "futballbadtv": 275798,
-    "rapkiingnews": 105482,
+    "rapkiingnews": 105483,
     "koz_lism": 31755,
     "comentive": 45069,
     "dailyofethnicjokes": 8399,
@@ -60,42 +60,6 @@
     "footfun2020": 202153
   },
   "recent_posts": [
-    {
-      "ts": 1797833433.0,
-      "hash": "78f5fd6ae0cb475a24cda0cd",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44401,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1309
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797833581.0,
-      "hash": "ac278c99a2574403e85be6e4",
-      "norm_text": "بابانویل خودش دنبال انار خوب ساوه ست که شب یلدا جشن بگیره، اون وقت یه عده از هموطنای ما دنبال خرید درخت کاج برای کریسمسن reza",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540500,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1310
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797833625.0,
-      "hash": "b6cd2d3e579a7cc56e0c97b0",
-      "norm_text": "30 آذر پرمیرلیگ چلسی استون ویلا 23 30 این بازی هم مثل شب یلدا یه دقیقه بیشتره؟ یا کنسله اون داستان؟ یلداتون مبارک دوستان bein sports 1 sky sports main event می خوای هیچ برنامه و مسابقه ای رو از دست ندی و همه چی رو با گزارش عالی از شبکه های خارجی ببینی؟ سرویس پخش زنده فوتفان رو از دست نده sm11 rgh",
-      "channel": "footfun2020",
-      "msg_id": 202129,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1311
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797833957.0,
       "hash": "a2fb71767e9efbdb2ffde1d7",
@@ -6108,13 +6072,45 @@
         1652
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797901268.0,
+      "hash": "b43bcbcccee4d708b9e614fe",
+      "norm_text": "حماس اطلاعات میدانی نشان می دهد که نقض آتش بس به میزان 39 درصد افزایش یافته و تخریب خانه ها به میزان 147 درصد در دوران آیزنکووت افزایش یافته است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74132,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        671
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797901268.0,
+      "hash": "b16e1513939ae2be8da2d54b",
+      "norm_text": "وزیر خارجه فرانسه قصد داریم برای افزایش فشار بر حکومت ایران با اسراییل همکاری کنیم بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74133,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        672
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797901268.0,
+      "hash": "4bdf287ed4acb0284b5e75b7",
+      "norm_text": "پست مجدد سردبیر بغداد پست اسماعیل قاآنی بین افراد ترور شده امشب نیست اما گویا این اشخاص بودن باقر الکعبی برادر فرمانده النجباء ابو صالح الحلفی رییس اطلاعات کتایب حزب الله عراق تکذیب کرد خودش سید مجتبی مشاور در سپاه پاسداران حاج مهدوی مشاور ارشد در نیروی قدس بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74134,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        673
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "startup360/10582",
-    "rapkiingnews/105353",
-    "officialpersiatwiter/540257",
-    "sut_tw/156867",
     "officialpersiatwiter/540258",
     "mazene/125086",
     "footfun2020/202057",
@@ -8110,6 +8106,10 @@
     "chehreye_shahrestan/44423",
     "chehreye_shahrestan/44424",
     "chehreye_shahrestan/44425",
-    "vahidonline/79535"
+    "vahidonline/79535",
+    "rapkiingnews/105483",
+    "persiannbloomberg/74132",
+    "persiannbloomberg/74133",
+    "persiannbloomberg/74134"
   ]
 }
