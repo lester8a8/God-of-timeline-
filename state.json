@@ -6,21 +6,21 @@
     "iliaen": 4760,
     "ir_breakingnews": 40568,
     "geopoliticintel": 13606,
-    "bbtoday": 99899,
+    "bbtoday": 99902,
     "vahidonline": 79547,
     "mamlekate": 105700,
     "twitter_neviss": 62531,
     "insiderpaper": 46654,
-    "disclosetv": 22462,
+    "disclosetv": 22463,
     "mohem_mat": 148186,
     "persiannbloomberg": 74174,
     "mazene": 125163,
     "negaaraan_ac": 13109,
-    "aqvalanam": 35410,
+    "aqvalanam": 35413,
     "factnameh": 6668,
     "hooshvand": 824,
     "masoudsharings": 1294,
-    "codecloude": 2720,
+    "codecloude": 2721,
     "caulfild": 12734,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -41,13 +41,13 @@
     "wbnet": 108169,
     "nooshdaroo_web": 1810,
     "sut_tw": 157125,
-    "dirty_kids": 409883,
+    "dirty_kids": 409890,
     "jebhe_parsi": 44150,
     "futballbadtv": 275798,
-    "rapkiingnews": 105533,
+    "rapkiingnews": 105536,
     "koz_lism": 31768,
     "comentive": 45097,
-    "dailyofethnicjokes": 8409,
+    "dailyofethnicjokes": 8432,
     "chehreye_shahrestan": 44437,
     "shaantaazhgar": 12263,
     "gamenei": 459,
@@ -60,331 +60,6 @@
     "footfun2020": 202181
   },
   "recent_posts": [
-    {
-      "ts": 1797901268.0,
-      "hash": "4bdf287ed4acb0284b5e75b7",
-      "norm_text": "پست مجدد سردبیر بغداد پست اسماعیل قاآنی بین افراد ترور شده امشب نیست اما گویا این اشخاص بودن باقر الکعبی برادر فرمانده النجباء ابو صالح الحلفی رییس اطلاعات کتایب حزب الله عراق تکذیب کرد خودش سید مجتبی مشاور در سپاه پاسداران حاج مهدوی مشاور ارشد در نیروی قدس بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74134,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        673
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797904572.0,
-      "hash": "422918dc1437a4dc9bc38f67",
-      "norm_text": "گوهر قیمتی از کام نهنگان آرند هر که او را غم جانست به دریا نرود باد آسایش گیتی نزند بر دل ریش صبح صادق ندمد تا شب یلدا نرود سعدی شیرازی",
-      "channel": "mohem_mat",
-      "msg_id": 148124,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        674
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797905045.0,
-      "hash": "bea538a5e2da95181e44ceb8",
-      "norm_text": "عکسهای ایرنا از مرحوم شهرابی جوان شهید شده در ترور صفادشت",
-      "channel": "mohem_mat",
-      "msg_id": 148125,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        675,
-        676
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797905591.0,
-      "hash": "f348a5e1e8ee3d8da184eb02",
-      "norm_text": "در حمله پهپادی دیشب به یک خودرو در حال حرکت در جاده بصره بغداد 4 سرنشین آن هدف قرار گرفتند با اعلام کنسولگری ایران در بصره 3 نفر از آنها ایرانی و یک نفر از سران کتایب حزب الله عراق بوده است آکسیوس در خبر غیر رسمی نوشت که آمریکا مسیول این حمله بوده است رسانه های نزدیک به حزب الله عراق عکسهای مستشاران ایران شهید این حمله را منتشر کردند",
-      "channel": "mohem_mat",
-      "msg_id": 148127,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        677
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797931407.0,
-      "hash": "748cda1141a8e5b965359161",
-      "norm_text": "ادامه سکوت مقامات تهران درباره انفجار صفادشت؛ اکسیوس رضا شهرابی فراهانی با برنامه تسلیحات شیمیایی مرتبط بود عصر روز یکشنبه خبرگزاری های رسمی ایران از جمله تسنیم و فارس از انفجار یک نیسان آبی در محدوده امیرآباد صفادشت و کشته شدن دو نفر خبر دادند و با گذشت حدود 48 ساعت، هنوز مقامات تهران جزییات رسمی این انفجار را اعلام نکرده اند اما اکسیوس به نقل از سه منبع آگاه که اطلاعات مستقیمی درباره این موضوع دارند، گزارش داد که متخصصی که روز یکشنبه در یکی از حومه های تهران ترور شد، هدایت پروژه تسلیحات شیمیایی جمهوری اسلامی را بر عهده داشت",
-      "channel": "mamlekate",
-      "msg_id": 105682,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        713
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797905717.0,
-      "hash": "ff4d3a021d5f348f5762edad",
-      "norm_text": "به یاد جاویدنام یلدا آقافضلی یلدا مبارک بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74135,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        679
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797905921.0,
-      "hash": "c4ca9477ca545ef9d75cb6af",
-      "norm_text": "تنها یکبار در سال 1960 فردی به سرپرستی موقت سازمان ملل انتخاب شده است امروز شورای امنیت کاترین پولارد از کشور گویان را برای 2 ماه برای سرپرست معرفی کرد چون بریتانیا در برابر گزینه آمریکا و روسیه ایستاد و اجازه نداده نماینده پیشین امارات متحده به دبیرکلی سازمان ملل برسد بهمن کلباسی",
-      "channel": "mohem_mat",
-      "msg_id": 148130,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        680
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797905972.0,
-      "hash": "b90b42002ee42d39a714685c",
-      "norm_text": "باراک راوید یک مشاور ارشد آیزنکوت به آکسیوس گفته که نتانیاهو می خواست پیش از برگزاری انتخابات اسراییل و پیش از مراسم تحلیف دولت جدید، ترامپ را با حمله به ایران همراه سازد؛ اما ترامپ از این اقدام حمایت نکرد این منبع گفته بی بی نتوانست ترامپ را قانع کند ترامپ نمی خواست این کار را انجام دهد اگر او می خواست، این حمله انجام می شد",
-      "channel": "mohem_mat",
-      "msg_id": 148131,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        681
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797906415.0,
-      "hash": "a041d28671103928e26988db",
-      "norm_text": "بهمن هدایتی bahman hedayati اخبار تلویزیون بیست و یکم فروردین 1359",
-      "channel": "mohem_mat",
-      "msg_id": 148132,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        682
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797907565.0,
-      "hash": "790257637df4c401cb437a6e",
-      "norm_text": "سخنگوی وزارت امور خارجه، حمله مسلحانه صورت گرفته علیه چند تبعه پاکستانی در یکی از شهرهای شرقی کشور که منجر به جان باختن و مجروح شدن چند تبعه پاکستانی شد را به شدت محکوم کرد",
-      "channel": "mohem_mat",
-      "msg_id": 148134,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        683
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797908292.0,
-      "hash": "c6a559b3f1ba486453aeeae2",
-      "norm_text": "یک مقام ارشد کاخ سفید به کانال 12 اسراییل گفت ایالات متحده از هیچ گونه طرح مشخصی از سوی اسراییل برای حمله به ایران در اواسط ماه دسامبر اطلاع نداشته است و ترامپ در دو هفته پیش از ادای سوگند کابینه گادی آیزنکوت هیچ قصدی برای حمله به ایران نداشته است",
-      "channel": "mohem_mat",
-      "msg_id": 148135,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        684
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797909500.0,
-      "hash": "17b1163cea7251372f6e5622",
-      "norm_text": "اکسیوس به نقل از سه منبع که مستقیما از موضوع اطلاع دارند گزارش داد رضا شهرابی فراهانی، فعال حوزه صنایع شیمیایی که یک شنبه در انفجاری در صفادشت در حومه تهران کشته شد، پروژه تسلیحات شیمیایی جمهوری اسلامی را هدایت می کرد رضا شهرابی فراهانی، پژوهشگر شیمی و مدیرعامل شرکت صنایع شیمیایی پیمان پژوه سینا بود و مقام های جمهوری اسلامی او را دانشمند می خوانند رسانه های ایران گزارش دادند بمبی هنگام عبور خودروی او منفجر شد و فراهانی و راننده اش در این انفجار کشته شدند فرماندار شهرستان ملارد به رسانه های ایران گفت نتیجه تحقیقات نشان داده است فراهانی در حمله ای هدفمند کشته شده است هنوز هیچ کشور یا سازمانی مسی",
-      "channel": "vahidonline",
-      "msg_id": 79536,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        685
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797913963.0,
-      "hash": "4e2d67e23d5a27c4ef604d93",
-      "norm_text": "سه شنبه 1 دی 1405 سرتیتر اخبار استارتاپی روز ویجت های کلاد؛ چالشی تازه برای اپل و اپ استور استارتاپ360 مدیر فناوری متا ایجنت های هوش مصنوعی پلتفرم آینده هستند استارتاپ360 سهمیه بنزین یلدا؛ 50 لیتر بنزین با نرخ 10 هزار تومان استارتاپ360 فروشندگان بومی محلی دیجی کالا به 25 هزار نفر رسیدند استارتاپ360 اعتبار خرید دیجی پی تا سقف 400 میلیون تومان به اعضای سازمان نصر اختصاص می یابد استارتاپ360 از ویترین فروشگاه های معتبر تا تحویل دو ساعته؛ تجربه خرید از تپسی شاپ استارتاپ360 پایگاه های اطلاعات مکانی و نقشه کشور ادغام می شوند پیوست دستور دادستانی برای مقابله با کلاهبرداری اینترنتی؛ بانک ها مکلف به پاس",
-      "channel": "startup360",
-      "msg_id": 10598,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        332
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797914014.0,
-      "hash": "094335603d5448190fa157dd",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8400,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1653
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797914037.0,
-      "hash": "3b6f8adab7bdc09367d5c20d",
-      "norm_text": "اکسیوس مسیول ایرانی که روز یکشنبه ترور شد، مسیول برنامه شیمیایی تهران بود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74137,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        686
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797914515.0,
-      "hash": "a99ba072b0bdc27f097ff01d",
-      "norm_text": "تصویب قانون محدودسازی فروش بین المللی تراشه های هوش مصنوعی در کنگره آمریکا هر دو مجلس کنگره آمریکا پیش از پایان سال جاری، قانونی را برای محدودسازی فروش بین المللی تراشه های پیشرفته هوش مصنوعی به اتفاق آرا به تصویب رساندند این مصوبه با هدف تشدید کنترل های صادراتی بر سخت افزارهای پردازشی هوش مصنوعی تصویب شده است هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 820,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        334
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797914742.0,
-      "hash": "397c107b1870544a4c027421",
-      "norm_text": "انتقال کشته شدگان در استان ذی قار به ساختمان کنسولگری جمهوری اسلامی ایران در بصره بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74138,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        687
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797914801.0,
-      "hash": "52bd694aa24a9bf995e29ff0",
-      "norm_text": "گذرگاه مرزی شلمچه بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74139,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        688
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797914974.0,
-      "hash": "b908ff66ce87e0b31217abb6",
-      "norm_text": "alert cyberattacks or data breaches reported today us postal service confirms cyber incident after hackers claim to have stolen multiple databases portugal s largest bank hit by cyberattack forcing suspension of online banking services ikea confirms data breach affecting customers across multiple countries cyberattack disrupts government websites across libya popular calorie tracking app yazio suffers data breach affecting 26 5 million users luxembourg suspends land registry services following cyberattack follow",
-      "channel": "insiderpaper",
-      "msg_id": 46628,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        689
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797915574.0,
-      "hash": "cbc6e743853143a805151f65",
-      "norm_text": "رویترز وزارت خارجه آمریکا موافقت خود را برای یک قرارداد احتمالی فروش سیستم هشدار موشکی بالستیک، تجهیزات ارتباطی ماهواره ای و تجهیزات مرتبط به عربستان سعودی به ارزش 12 میلیارد دلار اعلام کرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74140,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        690
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797915643.0,
-      "hash": "81e32d3a74defc12ec00788d",
-      "norm_text": "رونمایی به مناسبت شب یلدا ربات فیلم سوپر شهرستان هرشب یه پورن شهرستانی برای شهرستانی های عزیز این شما و اولین فیلم سوپر شهرستانی چنل",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44426,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1654
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797915731.0,
-      "hash": "7bcb2fb3f10ec97560838f46",
-      "norm_text": "نفت برنت 88 دلار بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74141,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        691
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797915860.0,
-      "hash": "b91724d626b8dadc81fbf852",
-      "norm_text": "هم شکری تو هم نمک با تو چه نسبت آب را چند به رغم دوستان دشمن خویش پروری خاقانی نگاران",
-      "channel": "negaaraan_ac",
-      "msg_id": 13102,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        335
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797917089.0,
-      "hash": "025557441507c56e417abfaa",
-      "norm_text": "یکی از رایج ترین عادتای ناسالم صبحگاهی اینه چند بار اسنوز کردن آلارم یا تنظیم چندین آلارم با فاصله های کوتاه کوتاه کساییکه این کار رو می کنن تازه خیلی هم خوشحالن چون به خیال خودشون اینجوری میتونن بیشتر بخوابن خواب ما از چرخه ها و مراحل مختلفی تشکیل شده و بیدار شدن های مکرر تو دقایق پایانی خواب پیوستگی خوابو مختل میکنه و تجربه بیدار شدنو سخت تر میکنه به این حالت، گیجی و کاهش هوشیاری بعد از بیدار شدن، یا اصطلاحا اینرسی خواب می گن و این اینرسی خواب میتونه تا ساعت های زیادی ادامه پیدا کنه طوری که عملا میتونه کل روزتونو خراب کنه پس اگه باید ساعت 8 بیدار بشیید، به جای تنظیم چندتا آلارم مثلا 10 دقیقه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540697,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1655
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797917421.0,
-      "hash": "e6735c47b52c691e7fae4ba3",
-      "norm_text": "دوتا جزیره دوتا پنجره ، فکنم سیاوش قمیشی تنها خواننده ایه که تخمشم نیست اسم آهنگاش یکی شده ، استاد کلش به طرز چشمگیری کیریه سآرا",
-      "channel": "sut_tw",
-      "msg_id": 157039,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1656
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797917461.0,
-      "hash": "e435e01d664184e2af63b39e",
-      "norm_text": "سه بازیگر اصلی هری پاتر هوادار چه تیمین؟ دامینیک هری سلتیک آرابلا هرماینی منچستریونایتد آلستر رون منچستریونایتد rgh",
-      "channel": "footfun2020",
-      "msg_id": 202154,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1657
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797917486.0,
-      "hash": "11c6ad9d41e803e97f771865",
-      "norm_text": "تیزر فصل جدید سریال ستایش منتشر شد خرید فیلترشکن پر سرعت و ارزان",
-      "channel": "jebhe_parsi",
-      "msg_id": 44141,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1658
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797917565.0,
       "hash": "a5a5efc9ab55b39a457e100f",
@@ -6099,46 +5774,335 @@
         2000
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797976894.0,
+      "hash": "8bd4fcb23aa4a3e59e0c552e",
+      "norm_text": "پشمامممم ترب ربات هوشمند انسان نما آورده 25 میلیارد",
+      "channel": "rapkiingnews",
+      "msg_id": 105535,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2005
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797976810.0,
+      "hash": "01784befaffae3ffdbb8153a",
+      "norm_text": "ترامپ بعد دیدار امشبش با آیزنکوت گفته بر خلاف نتانیاهو، آیزنکوت اصلا قصدی برای سرنگونی رژیم ایران نداره و فقط دنبال اینه که ایران هسته ای نداشته باشه تغییر رژیم توی ایران واقعا کار سختیه، البته که ما رهبر ایران رو حذف کردیم و رژیم رو تغییر دادیم اگه رژیم ایران سرنگون بشه، فکر نکنین یه پسر خوب و معصوم احتمالا منظورش شاهزاده رضا پهلویه سرکار میاد",
+      "channel": "dirty_kids",
+      "msg_id": 409885,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2002
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797976857.0,
+      "hash": "e1922ded82bc04606abac586",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 409888,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2003
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797976869.0,
+      "hash": "1318f8fbfd432a5e7c68c79c",
+      "norm_text": "کنید و 0 0 3 درصد بیشتر حسابت شارژ بشه پولت رو 0 0 3 درصد بیشتر کن در اندوبت شانس مال کساییه که ریسک می کنن؛ برد مال کساییه که هوشمندانه انتخاب می کنن اگر در 24 ساعت اول برنده نشدی، طبق شرایط طرح ضرر شما تضمین می شود همین حالا شروع کن و 24 ساعت اول را تجربه کن a1 همین حالا در ثبت نام کن undo20248autto click کانال اندوبت",
+      "channel": "dirty_kids",
+      "msg_id": 409889,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2004
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797976978.0,
+      "hash": "d8fac6096996d7ad16165ab5",
+      "norm_text": "5 ساوه کیریه آقا کیریه خوشم نمیاد از ساوه و ساوه ای",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8413,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2006
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797976997.0,
+      "hash": "714c2c5b24d1415fe562fe20",
+      "norm_text": "حجت الاسلام استاد پناهیان آقای پزشکیان، اگر مردم مبعوث نبودند شما و دولتتان هم نبودید اگر این تجمعات نبود، شورشیان مسلح دی ماه تا الان شما را جمع کرده و وزرای شما را هم به دار کشیده بودند رفتار خاتمی یک عملیات صهیونیستی است",
+      "channel": "bbtoday",
+      "msg_id": 99900,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        820
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797977172.0,
+      "hash": "ae27a8696638bdeea957c184",
+      "norm_text": "کرج قطب اقتصادی جهانه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8415,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2007
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977178.0,
+      "hash": "f2d493fa8cdf41d2975b5a2b",
+      "norm_text": "آره قطب اقتصادی جهان پنجم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8416,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2008
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977193.0,
+      "hash": "5b28edcadd6fcc493087a0d5",
+      "norm_text": "اگه کرج یکروزی مستقل بشه اولین کشور چهان پنجمی جهان میشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8417,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2009
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977342.0,
+      "hash": "7759dbf5396261aa6c73272c",
+      "norm_text": "ببینید مثلا یک جایی مثل اصفهان رو هممون قبول داریم کیریه دیگه درسته؟ ولی از لحاظ جغرافیایی و سیاسی منطقیه وجود داشتنش اولا که محل بارش زیاد و زاینده رود هستش دوما تقریبا مرکز فلات ایرانه سوما به هرحال یکجا باید وجود داشته باشه که فردا روزی ما بتوانیم روش بمب اتم رو تست کنیم دیگه؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8418,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2010
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977434.0,
+      "hash": "8cdfd25389e2ea56a56b9a5a",
+      "norm_text": "now trump holds hands with israel s new prime minister eisenkot at mar a lago looks like a nice man to me",
+      "channel": "disclosetv",
+      "msg_id": 22463,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        821
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797977555.0,
+      "hash": "8013ac1cab608461caba4a21",
+      "norm_text": "الو بگو کارتو",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8419,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2011
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977560.0,
+      "hash": "ae8a26e7515edf4f39c5c0d6",
+      "norm_text": "افتادم یکهو یاد تو",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8420,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2012
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977619.0,
+      "hash": "62fa6b5b4f717136506b1498",
+      "norm_text": "تو تبریز فلافل رو با کاغذ دورش میخورن چونکه نمیدونن اون بخشی از ساندویچ نیست تو اصفهان هم با کاغذ دورش میخورن چون حیفه دور ریخته بشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8421,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2013
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977633.0,
+      "hash": "f374f8a12cc6ae0d193dfed6",
+      "norm_text": "میشخ ببنمت ؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8422,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2014
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977657.0,
+      "hash": "49eb5f27ff3f57d9bdaf30da",
+      "norm_text": "امروز یه نفر جرج کارلین رو بم معرفی کرد",
+      "channel": "aqvalanam",
+      "msg_id": 35411,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        396
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797977728.0,
+      "hash": "86d9cd6a5823632da8439253",
+      "norm_text": "پیک آپ لاین مخصوص ممبرای چنل جوک قومیتی روزانه سلام خانوم شما نابودی مشهد هستید؟ چون با فکر کردن بهتون روزم ساخته میشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8424,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2015
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797977905.0,
+      "hash": "9f159911cf1b6ea66b2db17d",
+      "norm_text": "متفرقه واقعا عجب حرف های عمیقی زد فردریک نیچه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8425,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2016
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797978040.0,
+      "hash": "61c378a6b0c385d78a632ee5",
+      "norm_text": "مردم شبا خوابشون میگیره من کوصخولم میگیره میام تو این چنل پیام میذارم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8426,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2017
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797978109.0,
+      "hash": "6a5bf4e306b7e590ace9142f",
+      "norm_text": "یکی از آهنگ های مورد علاقه ام",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8428,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2018
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797978214.0,
+      "hash": "0d34db3d338f4a3a054c43f5",
+      "norm_text": "یه سری شون یه جوری ان که اگه قسم نخوریم که تحلیلگر خفنی ان ممکنه بندازن مون تو قفس سگ ها",
+      "channel": "aqvalanam",
+      "msg_id": 35412,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        397
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797978303.0,
+      "hash": "a68d80acec9600462883f522",
+      "norm_text": "امشب تو به من فکر کن، من خوابم میاد شب بخیر",
+      "channel": "rapkiingnews",
+      "msg_id": 105536,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2019
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797978360.0,
+      "hash": "5c2d8d62e081ce3a366e1684",
+      "norm_text": "اینستاگرام رسما وارد قلمرو یوتیوب شد اینستاگرام عرضه آزمایشی قابلیت جدیدی به نام features رو برای گروهی از تولیدکنندگان محتوا آغاز کرده که امکان انتشار ویدیوهای بلند تا 90 دقیقه رو فراهم می کنه انتشار ویدیوهای بلند و افقی اتصال ریلزهای کوتاه به نسخه کامل ویدیو امکان تماشا روی تلویزیون های هوشمند مناسب پادکست، آموزش، مصاحبه و ولاگ برخی از تولیدکنندگانی که به این قابلیت دسترسی پیدا کردن فعلا این قابلیت برای کاربران منتخب فعاله و شرایط دریافت دسترسی عمومی اعلام نشده به نظرتون اینستاگرام با این حرکت می تونه به رقیب جدی یوتیوب تبدیل بشه؟ کد کلاد x com instagram youtube",
+      "channel": "codecloude",
+      "msg_id": 2721,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        398,
+        399,
+        400
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797978473.0,
+      "hash": "4b393112cc5cb9f93c3013d9",
+      "norm_text": "larp it till you make it",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8431,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2020
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797978560.0,
+      "hash": "cfc78b697f00159aeeebd15d",
+      "norm_text": "بیانیه دولت عراق کمیته ای به ریاست هادی العامری برای سفر به ایران و بررسی دلایل حملات به نفتکش های عراق تشکیل شد",
+      "channel": "bbtoday",
+      "msg_id": 99902,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        822
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797978629.0,
+      "hash": "ce8b97965052a192cc6ed6ec",
+      "norm_text": "قدیما شبا کصشر میگفتم مردم لفت میدادن الان جوین میدن اینا همش بخاطر اینه شبانه شروع کردم بگم کیرم تو مشهد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8432,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2021
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797978630.0,
+      "hash": "ca7caaae9faf6dcf2fc4970b",
+      "norm_text": "گاهی یادشون میره که قبلا گفتن اسلام به تنهایی کامله",
+      "channel": "aqvalanam",
+      "msg_id": 35413,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        401
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540412",
-    "rapkiingnews/105399",
-    "footfun2020/202093",
-    "uttweet/133366",
-    "insiderpaper/46606",
-    "mazene/125107",
-    "uttweet/133367",
-    "mohem_mat/148041",
-    "officialpersiatwiter/540413",
-    "footfun2020/202094",
-    "wbnet/108137",
-    "rapkiingnews/105400",
-    "wbnet/108139",
-    "officialpersiatwiter/540414",
-    "uttweet/133368",
-    "officialpersiatwiter/540415",
-    "mazene/125108",
-    "uttweet/133369",
-    "chehreye_shahrestan/44389",
-    "sut_tw/156950",
-    "mohem_mat/148042",
-    "rapkiingnews/105401",
-    "officialpersiatwiter/540416",
-    "officialpersiatwiter/540417",
-    "dirty_kids/409634",
-    "dirty_kids/409635",
-    "jebhe_parsi/44118",
-    "mazene/125109",
-    "uttweet/133370",
-    "aqvalanam/35326",
-    "officialpersiatwiter/540418",
-    "rapkiingnews/105402",
-    "officialpersiatwiter/540419",
-    "rapkiingnews/105403",
-    "aqvalanam/35327",
-    "officialpersiatwiter/540420",
-    "uttweet/133371",
     "aqvalanam/35328",
     "dirty_kids/409636",
     "dirty_kids/409637",
@@ -8101,6 +8065,43 @@
     "dailyofethnicjokes/8406",
     "dailyofethnicjokes/8407",
     "dailyofethnicjokes/8408",
-    "dailyofethnicjokes/8409"
+    "dailyofethnicjokes/8409",
+    "dirty_kids/409884",
+    "rapkiingnews/105534",
+    "dirty_kids/409885",
+    "dirty_kids/409886",
+    "dirty_kids/409887",
+    "dirty_kids/409888",
+    "dirty_kids/409889",
+    "dirty_kids/409890",
+    "rapkiingnews/105535",
+    "dailyofethnicjokes/8413",
+    "bbtoday/99900",
+    "dailyofethnicjokes/8414",
+    "dailyofethnicjokes/8415",
+    "dailyofethnicjokes/8416",
+    "dailyofethnicjokes/8417",
+    "dailyofethnicjokes/8418",
+    "disclosetv/22463",
+    "dailyofethnicjokes/8419",
+    "dailyofethnicjokes/8420",
+    "dailyofethnicjokes/8421",
+    "dailyofethnicjokes/8422",
+    "dailyofethnicjokes/8423",
+    "aqvalanam/35411",
+    "dailyofethnicjokes/8424",
+    "dailyofethnicjokes/8425",
+    "dailyofethnicjokes/8426",
+    "dailyofethnicjokes/8427",
+    "dailyofethnicjokes/8428",
+    "dailyofethnicjokes/8429",
+    "aqvalanam/35412",
+    "dailyofethnicjokes/8430",
+    "rapkiingnews/105536",
+    "codecloude/2721",
+    "dailyofethnicjokes/8431",
+    "bbtoday/99902",
+    "dailyofethnicjokes/8432",
+    "aqvalanam/35413"
   ]
 }
