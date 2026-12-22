@@ -10,10 +10,10 @@
     "vahidonline": 79536,
     "mamlekate": 105679,
     "twitter_neviss": 62522,
-    "insiderpaper": 46628,
+    "insiderpaper": 46629,
     "disclosetv": 22462,
-    "mohem_mat": 148147,
-    "persiannbloomberg": 74142,
+    "mohem_mat": 148152,
+    "persiannbloomberg": 74143,
     "mazene": 125155,
     "negaaraan_ac": 13103,
     "aqvalanam": 35394,
@@ -21,7 +21,7 @@
     "hooshvand": 820,
     "masoudsharings": 1294,
     "codecloude": 2719,
-    "caulfild": 12729,
+    "caulfild": 12730,
     "geekalerts": 4144,
     "kalamebazi": 1586,
     "gamaanresearch": 277,
@@ -40,292 +40,26 @@
     "startup360": 10598,
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
-    "sut_tw": 157058,
-    "dirty_kids": 409794,
+    "sut_tw": 157061,
+    "dirty_kids": 409800,
     "jebhe_parsi": 44143,
     "futballbadtv": 275798,
-    "rapkiingnews": 105483,
-    "koz_lism": 31755,
-    "comentive": 45069,
-    "dailyofethnicjokes": 8400,
-    "chehreye_shahrestan": 44427,
+    "rapkiingnews": 105484,
+    "koz_lism": 31757,
+    "comentive": 45070,
+    "dailyofethnicjokes": 8401,
+    "chehreye_shahrestan": 44429,
     "shaantaazhgar": 12262,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133478,
-    "officialpersiatwiter": 540718,
-    "footfun2020": 202156
+    "uttweet": 133481,
+    "officialpersiatwiter": 540726,
+    "footfun2020": 202157
   },
   "recent_posts": [
-    {
-      "ts": 1797847622.0,
-      "hash": "40e2aec27c1cb771366c4baa",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8390,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1374
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797847660.0,
-      "hash": "aa2646cd7a4d1ff0751a5e2a",
-      "norm_text": "والا نیوز عبری نتانیاهو ستاد سرنگونی آیزنکوت تشکیل داد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74102,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        539
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797847981.0,
-      "hash": "22cd1fe2fcec2a2b677af0b2",
-      "norm_text": "فرقی نداره یه دختر از کدوم کشور جز هند باشی یه مرد هندی توی هر اپلیکیشنی پیدات میکنه و بهت درخواست ازدواج میده ورژن دختر ایوان کارامازوف",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540552,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1375
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797848085.0,
-      "hash": "282fbe9783e7141dfa50791f",
-      "norm_text": "حقیقتا اول فکر کردم اون یارو پدر خانوادس و اون دو نفر هم دختراش، ولی",
-      "channel": "koz_lism",
-      "msg_id": 31739,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1376
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797848137.0,
-      "hash": "04cb006b7b61a01d752266a3",
-      "norm_text": "وزارت کشور عراق به نیروهای امنیتی دستور داد از برافراشتن هرگونه پرچم یا پارچه نوشته ای غیر از پرچم عراق در سراسر کشور جلوگیری کنند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40536,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        540
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797848236.0,
-      "hash": "a863ce9dcc4874763de47e13",
-      "norm_text": "اسراییل و ایالات متحده یک رزمایش دریایی در دریای سرخ تحت نظارت ناوگان پنجم بخش دریایی سنتکام انجام دادند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40537,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        541
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797848281.0,
-      "hash": "1bc0674fe01ab6642d88cd01",
-      "norm_text": "نتانیاهو اعتراضات را ادامه خواهیم داد تا زمانی که این دولت را سرنگون کنیم opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540553,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1377
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797848409.0,
-      "hash": "2656b3a5f8436b278496b462",
-      "norm_text": "شکایت بیمار چنددد ماهه هرچقدر چرک خشک کن می خورم خوب نمی شه ناتاناسید",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540554,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1378,
-        1379
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797848576.0,
-      "hash": "60e274cff23c980b3ed7345b",
-      "norm_text": "زمان شروع امتحانات تمام رشته های دانشگاه های آزاد سراسر کشور به جز پزشکی از 12 دی به 26 دی به تعویق افتاد اینکه امتحانات حضوری یا مجازی باشه، کاملا به اعتراضات دی ماه بستگی داره و برای همین زمان امتحانات رو به بعد از 18 و 19 دی موکول کردن",
-      "channel": "dirty_kids",
-      "msg_id": 409698,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1380
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797848626.0,
-      "hash": "d6dbce3a6be2c8a52461a0ca",
-      "norm_text": "افشاگری محسن هاشمی از انتخابات جنجالی سال 84 محسن هاشمی رفسنجانی در گفت وگو با هفت صبح، از حاشیه ها و فضای پرتنش انتخابات سال 1384 گفت هفت صبح",
-      "channel": "mohem_mat",
-      "msg_id": 148089,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        542
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797848701.0,
-      "hash": "fd227167c6bd2385ed606073",
-      "norm_text": "مجلس فردا جلسه ندارد جلسه بعدی مجلس شورای اسلامی روز یکشنبه 6 دی ماه برگزار خواهد شد تسنیم opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540556,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1381
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797848821.0,
-      "hash": "42b350a6ebd15b09de15a477",
-      "norm_text": "مادرشوهر با یک ساک اومده خونمون ، میگم برای شب چله برنامه تون چیه ؟ میگه هرجا شما برین منم میام دیگه عزیزم خب من دلم می خواد برم خونه مامانم و روم نمیشه بگم دوست دارم تنها برم mahnaz",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540557,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1382
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797851952.0,
-      "hash": "79413fac7eb5007b270207b1",
-      "norm_text": "پیام شاهزاده رضا پهلوی بمناسبت یلدا هم میهنانم، یلدا، نماد پیروزی نور بر تاریکی و یادآور این حقیقت است که حتی درازترین و تاریک ترین شب ها نیز پایانی دارند نور ایران از تاریخ و فرهنگ کهن این سرزمین و همبستگی ملتی سرچشمه می گیرد که بارها از دل سهمگین ترین توفان ها سربلند بیرون آمده است نبرد امروز ما برای بازپس گیری میهن مان از جمهوری اسلامی، جلوه ای دیگر از ایستادگی تاریخی ملت ایران در برابر تاریکی و تباهی است این راه، هرچند دشوار و پرفرازونشیب، به پیروزی خواهد انجامید جشن های ملی ما از ستون های استوار هویت ایرانی و رمز ماندگاری ایران در گذر هزاره ها بوده اند امروز که سلطه ویرانگر جمهوری اسلامی ",
-      "channel": "dirty_kids",
-      "msg_id": 409707,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1405,
-        1406
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797849059.0,
-      "hash": "c1c676c0718b4560628376ac",
-      "norm_text": "تو منطق ایرانی کودک صفت اگه آرم شیر و خورشید روی اف14 باشه یعنی عقاب ایرانی ، اما عرب اف16 بخره از آمریکا بازم مال آمریکاست",
-      "channel": "aqvalanam",
-      "msg_id": 35367,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        276
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797849195.0,
-      "hash": "c7a3b5c2be88e81944c2d40b",
-      "norm_text": "",
-      "channel": "rapkiingnews",
-      "msg_id": 105442,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1383
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797849246.0,
-      "hash": "eef43ef9bb9b6444b4e91831",
-      "norm_text": "وقتی یه دختر میاد میگه از همه ی مردا متنفرم؛فقط حرفشو تایید کن و خودتو از اون لیست حذف کن،لازم نیس بیای بهش توضیح بده نه همه ی مردا اونقدرا هم بد نیستن و من ادم خوبیم don t be dumb bro",
-      "channel": "sut_tw",
-      "msg_id": 156987,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1384
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797849276.0,
-      "hash": "6acadbbbbe68b201185fd345",
-      "norm_text": "",
-      "channel": "sut_tw",
-      "msg_id": 156989,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1385
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797849291.0,
-      "hash": "6459aab73fe000edf9b0cbde",
-      "norm_text": "فحش هاشون دقت جغرافیایی هم نداره امارات اندازه اتریشه اروپا تو همون اتریش شونزده تا امپراتوری ساخت مینیاتور چی؟",
-      "channel": "aqvalanam",
-      "msg_id": 35368,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        277
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797849314.0,
-      "hash": "a26ae44395bf832165edccda",
-      "norm_text": "the wall has fallen",
-      "channel": "sut_tw",
-      "msg_id": 156992,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1386
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797849331.0,
-      "hash": "f1e6fd3ba3725a8991d1396e",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44406,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1387
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797849377.0,
-      "hash": "fd79fcb6b9d62a867eb778f4",
-      "norm_text": "az dast nadid awlieh",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44407,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1388
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797849610.0,
-      "hash": "0aa97fd9164aa3300a587447",
-      "norm_text": "اما عزیز من، من به تو بارها فرصت دادم تا رنجاندنم را جبران کنی، اما تو همان فرصت ها را هم صرف رنجاندن دوباره ام کردی آقای خط",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540559,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1389
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797849874.0,
       "hash": "b8ae2c6994f52c0351a1ba4d",
@@ -6100,44 +5834,273 @@
         705
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797925209.0,
+      "hash": "7838944522378fe41bb94158",
+      "norm_text": "بابام به فیلترشکنش دو ثانیه فرصت میده کار کنه، کار نکرد دهن تمام اعضای خانواده سرویسه خلافکار",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540719,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1704
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797925262.0,
+      "hash": "c1b1dff81acf24c322eabd76",
+      "norm_text": "جزیره ای درنروژ که گویی زمان درآن متوقف شده است",
+      "channel": "dirty_kids",
+      "msg_id": 409796,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1705
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797925263.0,
+      "hash": "c55fad8bd7140118a38bed32",
+      "norm_text": "خدا میدونه دیشب چند میلیون پدر شرمنده شدند و چند میلیون بچه غمگین هندوانه دونه ای 1 الی 2 میلیون تومن انار کیلویی 300 هزار تومن آجیل نصف دیه ی کامل الآن یکی میگه حالا واجبه چله بگیرید ؟",
+      "channel": "dirty_kids",
+      "msg_id": 409797,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1706
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797925263.0,
+      "hash": "6fc3f92fd69bfc6f2938c714",
+      "norm_text": "وقتی گرانی گوجه فرنگی دست مایه طنز در جامعه میشود ابرقدرت منطقه قدرت تثبیت قیمت حتی صیفی جان مصرفی مردم را ندارد",
+      "channel": "dirty_kids",
+      "msg_id": 409798,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1707
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797925481.0,
+      "hash": "80d88e72a0687d1970a3941a",
+      "norm_text": "ویدیوی منتشرشده در شبکه های اجتماعی در روز دوشنبه 30 آذر، برگزاری جشن شب یلدا در روستای گردشگری زول، از توابع شهرستان قاینات در استان خراسان جنوبی را به تصویر می کشد در این مراسم، مردان با پوشیدن لباس های سنتی خراسانی به اجرای رقص گروهی می پردازند و زنان نیز با نواختن دف در این جشن همراه می شوند اجرای موسیقی محلی با سازهای سنتی، نمایش هنر پشم ریسی و تهیه شیرینی سنتی کف بیخ از دیگر بخش های این مراسم است کف یا کف بیخ از خوراکی های سنتی خراسان است که با استفاده از ریشه گیاه چوبک، معروف به بیخ ، تهیه می شود و بافتی سبک و پف دار دارد تهیه این شیرینی از رسوم دیرینه مردم خراسان، به ویژه در شب یلدا اس",
+      "channel": "mohem_mat",
+      "msg_id": 148149,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        706
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797925845.0,
+      "hash": "9c430d7493833162fafb2ee0",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44429,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1708
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797925981.0,
+      "hash": "5a8108d6eee0a48cc079ba17",
+      "norm_text": "یکی از آشناها رفته بود خواستگاری دختری که دوستش داشت پدر دختر گفته بود 200 تا سکه مهریه و وکالت در طلاق از من مشورت گرفتن به پسره گفتم با توجه به سن و شرایط مالی که داری، اگه قراره وکالت در طلاق بدی، بیشتر از 14 تا سکه مهریه قبول نکن گفت دختره دوستم داره و قول داده بعد از عقد بیشترش رو ببخشه گفتم من به عنوان وکیل نظرم رو گفتم، خودت می دونی خلاصه با 150 تا سکه مهریه و وکالت در طلاق ازدواج کردن و تا جایی که خبر دارم، خانم هنوز یه دونه هم نبخشیده من واقعا براشون آرزوی خوشبختی دارم، ولی اگه فردا روز آقا بیاد پیشم و از توقیف اموال و قسط های مهریه بگه و بره تو نقش قربانی، با مجسمه بانوی عدالت می کوب",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540721,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1709
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797926461.0,
+      "hash": "2428fd6abf25b5bb37316d40",
+      "norm_text": "زاویه ی دید واقعا مهمه diane",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540722,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1710
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797926567.0,
+      "hash": "446efba4be2a4b9ad2d0cbe9",
+      "norm_text": "پزشکیان را برکنار و چندسال هم دموکراسی بازی را جمع کنید ملتی که حداقل 70 درصدشان پای اینستاگرام و اینترنشنال و بی بی سی نفس میکشند صلاحیت تعیین سرنوشتش را ندارد شکاک",
+      "channel": "mohem_mat",
+      "msg_id": 148151,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        707
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797926701.0,
+      "hash": "4f5a387a0049704ef4cdd1d7",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45070,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1711
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797926821.0,
+      "hash": "175387f90395e330b8a58a21",
+      "norm_text": "دخترم کلاس اول بود جمع و منهای ساده رو یاد نمیگرفت 80مدل مختلف باهاش کار کردم باز میگفت 7به علاوه 3 میشه 9 باباش به دسته پاسور برداشت 4 دست باهاش 4 برگ بازی کرد بچه راه افتاد زنده مانده ی مرداب",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540723,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1712
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797926840.0,
+      "hash": "50ea767d814be7f86e358ca3",
+      "norm_text": "چقدر بهتر بود که سینه ام با سینه ی تو درهم آمیزد، تا آنکه برای سقوط به صخره ها سپرده شود بر پایه ی یک افسانه، سافو شاعر یونان باستان عاشق مردی به نام فایون می شه، ولی فایون ترکش می کنه و به سیسیل می ره سافو که از بی توجهی معشوقش خسته و ناامید شده بود، تصمیم می گیره خودش رو از بالای صخره های جزیره ی لفکادا به دریا بندازه تو باورهای یونان باستان پریدن از این صخره می تونست آدم رو از رنج عشق یک طرفه رها کنه در روایت این تصویر، سافو به جای دریا با سر به زمین می خوره و خون از سرش جاری می شه the suicide of sappho 1510 by jean pichore",
+      "channel": "caulfild",
+      "msg_id": 12730,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        341
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797926900.0,
+      "hash": "43c62163f7672bf89931b4e2",
+      "norm_text": "آقای راننده گفت اسم خیابونای بالاشهر چه خوبه، مریم، گلنار، زیبا حالا پایین شهر، اعدام توپخونه جوادیه مولوی مولوی رو که گفت ساکت شد بعد دوباره گفت حالا مولوی مرد خوبی بود، ولی منظورم رو فهمیدین دیگه؟ را",
+      "channel": "uttweet",
+      "msg_id": 133480,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1713
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797926901.0,
+      "hash": "13e683d47cbda3503f81b1f7",
+      "norm_text": "new a pakistani ai filmmaker says he created an ai generated film entirely on his laptop in just one week for 1 800 which has since amassed over 1 billion views on youtube follow",
+      "channel": "insiderpaper",
+      "msg_id": 46629,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        708
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797927009.0,
+      "hash": "fbe64adaf37423aa5fa58438",
+      "norm_text": "جشن های ملی برخلاف پارتی های غربی، اصلا سینگل فرندلی نیستن ژان کلمانس",
+      "channel": "sut_tw",
+      "msg_id": 157059,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1714
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797927124.0,
+      "hash": "b6ec40553df200cd2db5c76a",
+      "norm_text": "خیابون یجوری خلوته انگار فقط من دارم میرم سر کار شایدم فقط من دارم میرم سر کار iammehdi",
+      "channel": "uttweet",
+      "msg_id": 133481,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1715
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797927308.0,
+      "hash": "39ba6a33619644558932e0ce",
+      "norm_text": "زیبا ترین و درخور ترین و لایق ترین نامی که روی این بنا میشد گذاشت رو ، همون سازنده ی این بنا روش گذاشته عالی قاپو که به فارسی میشه دروازه ی برین یا ورودی بهشت رفیق دون کامیلو",
+      "channel": "sut_tw",
+      "msg_id": 157060,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1716
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797927420.0,
+      "hash": "8772ac074440d166ee2390e6",
+      "norm_text": "یه صاحب کار داره از کارگر 13 سالش تعریف و تمجید میکنه که یهو متوجه میشه پدر و مادر این پسر تو دی ماه جاویدنام شدن یعنی با گلوله ای که شلیک شده یه بچه 13 ساله پدر و مادرش رو از دست داده",
+      "channel": "koz_lism",
+      "msg_id": 31756,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1717
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797927459.0,
+      "hash": "33d0d0f2b50527883cb3738d",
+      "norm_text": "نیویورک تایمز در گزارشی نوشته پیت هگست، وزیر دفاع آمریکا، تلاش کرده باورهای مذهبی و مسیحی خودش رو وارد ساختار ارتش کند هگست در پنتاگون مراسم دعای مسیحی برگزار کرده و از افسران و کارکنان نظامی و غیرنظامی خواسته در این مراسم شرکت کنند برنامه هگست فقط به برگزاری مراسم مذهبی محدود نشده و تلاش کرده فضای فکری ارتش را هم تغییر بده، از کتاب هایی که نظامیان می خوانند و محتوای دوره های آموزشی گرفته تا تعریفی که از یک سرباز و فرمانده ایده آل ارایه قبلا می شده همه در ساختار ارتش تغییر کرده نیویورک تایمز نوشته این باورها بر نگاه هگست به ارتش هم تاثیر گذاشته، او بارها از بازگشت به نقش های سنتی زن و مرد دفاع",
+      "channel": "mohem_mat",
+      "msg_id": 148152,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        709
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797927584.0,
+      "hash": "298147a6e78dddc0aaec6bf4",
+      "norm_text": "صبحححح زیباتون بخیررر",
+      "channel": "rapkiingnews",
+      "msg_id": 105484,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1718
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797927957.0,
+      "hash": "da5273f40b46ca4f77359887",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8401,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1719
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797928021.0,
+      "hash": "45125be60c48d5f484afd457",
+      "norm_text": "فهمیدم که مورچه ها اصلن درکی از ما بعنوان انسان ندارن چون قدرت بینایی شون محدوده وما در مقایسه با اونا خیلی بزرگیم از دید اونا ما فقط سایه های در حال حرکتیم این موضوع باعث شد به این فکر کنم که چه چیزی همین حالا درست پیش چشم من است اما آنقدر عظیم است که نمی توانم درکش کنم؟ mocaliin",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540726,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1720
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/409575",
-    "dirty_kids/409576",
-    "persiannbloomberg/74033",
-    "persiannbloomberg/74034",
-    "persiannbloomberg/74035",
-    "persiannbloomberg/74036",
-    "persiannbloomberg/74037",
-    "persiannbloomberg/74038",
-    "persiannbloomberg/74039",
-    "persiannbloomberg/74040",
-    "footfun2020/202068",
-    "aqvalanam/35312",
-    "rapkiingnews/105360",
-    "aqvalanam/35313",
-    "codecloude/2708",
-    "mamlekate/105665",
-    "hooshvand/799",
-    "hooshvand/800",
-    "hooshvand/801",
-    "footfun2020/202069",
-    "dailyofethnicjokes/8274",
-    "footfun2020/202071",
-    "dailyofethnicjokes/8275",
-    "dailyofethnicjokes/8276",
-    "rapkiingnews/105361",
-    "dailyofethnicjokes/8277",
-    "footfun2020/202072",
-    "rapkiingnews/105362",
-    "rapkiingnews/105363",
-    "footfun2020/202074",
-    "mamlekate/105666",
-    "bbtoday/99871",
-    "bbtoday/99872",
-    "persiannbloomberg/74041",
-    "persiannbloomberg/74042",
     "persiannbloomberg/74043",
     "dailyofethnicjokes/8305",
     "dailyofethnicjokes/8306",
@@ -8102,6 +8065,41 @@
     "uttweet/133478",
     "officialpersiatwiter/540718",
     "jebhe_parsi/44143",
-    "persiannbloomberg/74142"
+    "persiannbloomberg/74142",
+    "mohem_mat/148148",
+    "officialpersiatwiter/540719",
+    "dirty_kids/409795",
+    "dirty_kids/409796",
+    "dirty_kids/409797",
+    "dirty_kids/409798",
+    "mohem_mat/148149",
+    "officialpersiatwiter/540720",
+    "chehreye_shahrestan/44429",
+    "officialpersiatwiter/540721",
+    "uttweet/133479",
+    "mohem_mat/148150",
+    "persiannbloomberg/74143",
+    "officialpersiatwiter/540722",
+    "dirty_kids/409799",
+    "dirty_kids/409800",
+    "mohem_mat/148151",
+    "comentive/45070",
+    "officialpersiatwiter/540723",
+    "caulfild/12730",
+    "uttweet/133480",
+    "insiderpaper/46629",
+    "sut_tw/157059",
+    "uttweet/133481",
+    "officialpersiatwiter/540724",
+    "sut_tw/157060",
+    "koz_lism/31756",
+    "mohem_mat/148152",
+    "footfun2020/202157",
+    "rapkiingnews/105484",
+    "koz_lism/31757",
+    "officialpersiatwiter/540725",
+    "sut_tw/157061",
+    "dailyofethnicjokes/8401",
+    "officialpersiatwiter/540726"
   ]
 }
