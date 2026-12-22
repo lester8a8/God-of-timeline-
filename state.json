@@ -12,10 +12,10 @@
     "twitter_neviss": 62522,
     "insiderpaper": 46628,
     "disclosetv": 22462,
-    "mohem_mat": 148135,
-    "persiannbloomberg": 74139,
-    "mazene": 125152,
-    "negaaraan_ac": 13101,
+    "mohem_mat": 148136,
+    "persiannbloomberg": 74141,
+    "mazene": 125153,
+    "negaaraan_ac": 13102,
     "aqvalanam": 35388,
     "factnameh": 6666,
     "hooshvand": 820,
@@ -40,15 +40,15 @@
     "startup360": 10598,
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
-    "sut_tw": 157038,
+    "sut_tw": 157039,
     "dirty_kids": 409790,
-    "jebhe_parsi": 44140,
+    "jebhe_parsi": 44141,
     "futballbadtv": 275798,
     "rapkiingnews": 105483,
     "koz_lism": 31755,
     "comentive": 45069,
     "dailyofethnicjokes": 8400,
-    "chehreye_shahrestan": 44425,
+    "chehreye_shahrestan": 44427,
     "shaantaazhgar": 12262,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -56,130 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133467,
-    "officialpersiatwiter": 540696,
-    "footfun2020": 202153
+    "officialpersiatwiter": 540698,
+    "footfun2020": 202154
   },
   "recent_posts": [
-    {
-      "ts": 1797835518.0,
-      "hash": "dfb942f10db620f8f06427b4",
-      "norm_text": "مارکوس یورنته، ستاره اتلتیکومادرید، دیشب تو بازی با سلتاویگو هم از طرف بعضی هوادارای خودی هو شد و هم هوادارای حریف بعد از بازی وقتی ازش درباره هو شدنش پرسیدن، گفت احتمالا کسایی که من رو هو کردن چپ بودن یورنته دیدگاه های راست گرایانه داره و چند بار در مورد این موضوع حرف زده rgh",
-      "channel": "footfun2020",
-      "msg_id": 202130,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1329
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797835621.0,
-      "hash": "34f2e503e7cce7684cfe6c84",
-      "norm_text": "چرا هیچ کس هنوز برعکس مایکروویو رو اختراع نکرده؟ می خوام یه جعبه داشته باشم که بتونم کوکاکولام رو توش بذارم و تو 30 ثانیه سرد بشه، دیگه از منتظر موندن برای یخچال خسته شدم خانه شماره 10",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540511,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1330
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797835705.0,
-      "hash": "6dc365f9ba70c6e52c3b1c39",
-      "norm_text": "می دونید چرا فال خیام نمی گیرن؟ چون خیام برعکس حافظ بهتون می گه جایی براتون نریدن _شهروند ساده_",
-      "channel": "uttweet",
-      "msg_id": 133407,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1331
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797835824.0,
-      "hash": "df2413ab0794b8cefcefdfd2",
-      "norm_text": "چه زیباست بی بی سی عمدن حرف طرف رو غلط ترجمه می کنه و سلطنت طلب که به صورت دیفالت به بی بی سی میگه آیت الله بی بی سی در این مورد خاص به تیتر بی بی سی اعتماد می کنه، همزمان یهودستیزی خودش رو که موقتا به خاطر گل روی اف35 گذاشته بود تو کشو، میاره بیرون",
-      "channel": "aqvalanam",
-      "msg_id": 35351,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        261
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797835981.0,
-      "hash": "77a7c60f2698b37bfb127cca",
-      "norm_text": "چه لزومی داره ماشین لباسشویی درمورد تایمش به ما دروغ بگه ده دقیقه س داره میچرخه فقط یه دقیقه از تایمش کم شده خب بیشعور یه ساعت دیگه برق میره رهاااا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540512,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1332
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797836032.0,
-      "hash": "5b971c6cf91da8b9a3f74aa7",
-      "norm_text": "اوبی شهری در ایران جز کند کردن حرکت کشور خاصیتی نداشت، اما یک افکت در خارج ایجاد کرد، و اون ایجاد این تصویر دروغ بود که مردم ایران خیلی جلوتر از حکومتش هستند با حکومت فرق داشتن مساوی جلوتر بودن نیست این تصویر دروغ خودش رو خوب تثبیت کرده بود، و الان دیپلمات ها",
-      "channel": "aqvalanam",
-      "msg_id": 35352,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        262
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797836041.0,
-      "hash": "3643797cb0ff5291a24f1b60",
-      "norm_text": "ما میگیم لاوبامبینگ و گوست، مولانا میگه یک ریسمان فکندی، بردیم بر بلندی من در هوا معلق، وان ریسمان گسسته mehrqd",
-      "channel": "uttweet",
-      "msg_id": 133408,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1333
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797836109.0,
-      "hash": "e64041baed1b685194372d75",
-      "norm_text": "داینامیک آیلند رو بیار رو ویندوز یه پیل کوچیک بالای صفحه ت می شینه و ساعت رو نشون می ده؛ ماوس رو ببری روش، باز می شه و همه چیز دم دستته اسمش pixelperch ه موزیک رو از همون جا کنترل می کنی، متن آهنگ هم نشون می ده با alt space اپ و فایل پیدا می کنی؛ تاریخچه ی کلیپ بورد هم داره یادداشت، ریمایندر، تقویم و قفسه ی فایل هم توش هست اگه بخوای تسک بار ویندوز رو هم می کنه یه داک شیشه ای تمیز فقط حدود 3 مگه، با راست نوشته شده و رایگان و اوپن سورسه اکانت و ردیابی هم نداره یه نکته فقط رو ویندوز 11 کار می کنه چون امضای پولی نداره، موقع نصب ویندوز هشدار می ده؛ اول more info، بعد run anyway نسخه ی مایکروسافت اس",
-      "channel": "codecloude",
-      "msg_id": 2713,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        263
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797836436.0,
-      "hash": "fc79c8c577ca9ca99b9d7db1",
-      "norm_text": "",
-      "channel": "sut_tw",
-      "msg_id": 156979,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1334
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797836454.0,
-      "hash": "b6106dee215ff6166f3ddfe4",
-      "norm_text": "حضرت به مخیله ش هم نمی رسید تسبیحش بعدا بشه اورانویون",
-      "channel": "aqvalanam",
-      "msg_id": 35353,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        264
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797836641.0,
       "hash": "d8eed3d1718b385c815c9199",
@@ -6104,21 +5984,129 @@
         689
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797915574.0,
+      "hash": "cbc6e743853143a805151f65",
+      "norm_text": "رویترز وزارت خارجه آمریکا موافقت خود را برای یک قرارداد احتمالی فروش سیستم هشدار موشکی بالستیک، تجهیزات ارتباطی ماهواره ای و تجهیزات مرتبط به عربستان سعودی به ارزش 12 میلیارد دلار اعلام کرد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74140,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        690
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797915643.0,
+      "hash": "81e32d3a74defc12ec00788d",
+      "norm_text": "رونمایی به مناسبت شب یلدا ربات فیلم سوپر شهرستان هرشب یه پورن شهرستانی برای شهرستانی های عزیز این شما و اولین فیلم سوپر شهرستانی چنل",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44426,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1654
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797915731.0,
+      "hash": "7bcb2fb3f10ec97560838f46",
+      "norm_text": "نفت برنت 88 دلار بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74141,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        691
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797915860.0,
+      "hash": "b91724d626b8dadc81fbf852",
+      "norm_text": "هم شکری تو هم نمک با تو چه نسبت آب را چند به رغم دوستان دشمن خویش پروری خاقانی نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13102,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        335
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797917089.0,
+      "hash": "025557441507c56e417abfaa",
+      "norm_text": "یکی از رایج ترین عادتای ناسالم صبحگاهی اینه چند بار اسنوز کردن آلارم یا تنظیم چندین آلارم با فاصله های کوتاه کوتاه کساییکه این کار رو می کنن تازه خیلی هم خوشحالن چون به خیال خودشون اینجوری میتونن بیشتر بخوابن خواب ما از چرخه ها و مراحل مختلفی تشکیل شده و بیدار شدن های مکرر تو دقایق پایانی خواب پیوستگی خوابو مختل میکنه و تجربه بیدار شدنو سخت تر میکنه به این حالت، گیجی و کاهش هوشیاری بعد از بیدار شدن، یا اصطلاحا اینرسی خواب می گن و این اینرسی خواب میتونه تا ساعت های زیادی ادامه پیدا کنه طوری که عملا میتونه کل روزتونو خراب کنه پس اگه باید ساعت 8 بیدار بشیید، به جای تنظیم چندتا آلارم مثلا 10 دقیقه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540697,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1655
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797917421.0,
+      "hash": "e6735c47b52c691e7fae4ba3",
+      "norm_text": "دوتا جزیره دوتا پنجره ، فکنم سیاوش قمیشی تنها خواننده ایه که تخمشم نیست اسم آهنگاش یکی شده ، استاد کلش به طرز چشمگیری کیریه سآرا",
+      "channel": "sut_tw",
+      "msg_id": 157039,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1656
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797917461.0,
+      "hash": "e435e01d664184e2af63b39e",
+      "norm_text": "سه بازیگر اصلی هری پاتر هوادار چه تیمین؟ دامینیک هری سلتیک آرابلا هرماینی منچستریونایتد آلستر رون منچستریونایتد rgh",
+      "channel": "footfun2020",
+      "msg_id": 202154,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1657
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797917486.0,
+      "hash": "11c6ad9d41e803e97f771865",
+      "norm_text": "تیزر فصل جدید سریال ستایش منتشر شد خرید فیلترشکن پر سرعت و ارزان",
+      "channel": "jebhe_parsi",
+      "msg_id": 44141,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1658
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797917565.0,
+      "hash": "a5a5efc9ab55b39a457e100f",
+      "norm_text": "new trump approval poll national approve 28 1 since nov disapprove 69 1 lowest ever approval rating arg c adults 12 16 12 20 political polls جدید نظرسنجی میزان مقبولیت ترامپ سراسری موافق 28 1 نسبت به نوامبر مخالف 69 1 کمترین میزان مقبولیت تا به حال",
+      "channel": "mohem_mat",
+      "msg_id": 148136,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        692
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797917662.0,
+      "hash": "4149155d8409b4b4371808d0",
+      "norm_text": "امشب یک دقیقه بیشتر منچستر یونایتد 20م جدوله sirene",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540698,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1659
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "ir_breakingnews/40453",
-    "mohem_mat/147986",
-    "rapkiingnews/105355",
-    "ir_breakingnews/40454",
-    "sut_tw/156870",
-    "footfun2020/202059",
-    "officialpersiatwiter/540266",
-    "footfun2020/202060",
-    "officialpersiatwiter/540267",
-    "officialpersiatwiter/540268",
-    "sut_tw/156871",
-    "chehreye_shahrestan/44353",
     "chehreye_shahrestan/44354",
     "uttweet/133312",
     "negaaraan_ac/13087",
@@ -8106,6 +8094,18 @@
     "hooshvand/820",
     "persiannbloomberg/74138",
     "persiannbloomberg/74139",
-    "insiderpaper/46628"
+    "insiderpaper/46628",
+    "persiannbloomberg/74140",
+    "chehreye_shahrestan/44426",
+    "chehreye_shahrestan/44427",
+    "persiannbloomberg/74141",
+    "negaaraan_ac/13102",
+    "mazene/125153",
+    "officialpersiatwiter/540697",
+    "sut_tw/157039",
+    "footfun2020/202154",
+    "jebhe_parsi/44141",
+    "mohem_mat/148136",
+    "officialpersiatwiter/540698"
   ]
 }
