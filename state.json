@@ -10,15 +10,15 @@
     "vahidonline": 79536,
     "mamlekate": 105679,
     "twitter_neviss": 62522,
-    "insiderpaper": 46627,
+    "insiderpaper": 46628,
     "disclosetv": 22462,
     "mohem_mat": 148135,
-    "persiannbloomberg": 74136,
+    "persiannbloomberg": 74139,
     "mazene": 125152,
     "negaaraan_ac": 13101,
     "aqvalanam": 35388,
     "factnameh": 6666,
-    "hooshvand": 818,
+    "hooshvand": 820,
     "masoudsharings": 1294,
     "codecloude": 2719,
     "caulfild": 12729,
@@ -37,7 +37,7 @@
     "narimangharib": 1943,
     "mohammadaleph": 3647,
     "socialmediaanalysis": 1223,
-    "startup360": 10597,
+    "startup360": 10598,
     "wbnet": 108158,
     "nooshdaroo_web": 1801,
     "sut_tw": 157038,
@@ -47,7 +47,7 @@
     "rapkiingnews": 105483,
     "koz_lism": 31755,
     "comentive": 45069,
-    "dailyofethnicjokes": 8399,
+    "dailyofethnicjokes": 8400,
     "chehreye_shahrestan": 44425,
     "shaantaazhgar": 12262,
     "gamenei": 459,
@@ -60,95 +60,6 @@
     "footfun2020": 202153
   },
   "recent_posts": [
-    {
-      "ts": 1797835081.0,
-      "hash": "625287ac177647eb2f6783b0",
-      "norm_text": "کتاب خوان به کتاب خوان اون لحظه ای که فکر می کنی به خاطر کتابی که دستت گرفتی آدم بهتری از بقیه هستی، همون کتاب رو بذار زمین و دیگه نخون حالا هر کتابی که بود senjed",
-      "channel": "uttweet",
-      "msg_id": 133406,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1318
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797835204.0,
-      "hash": "edcc9260849091bfdddb8367",
-      "norm_text": "بچه که بودم فکر میکردم قراره مستقل بشم و دقیقا یه خونه این شکلی داشته باشم برج های دوقلو سامان، تهران ᵖᵉʳᵈⁱᵗᵃ𐙚",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540505,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1319,
-        1320,
-        1321,
-        1322,
-        1323,
-        1324
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797835208.0,
-      "hash": "2bc14320fcfc63b65d10c52d",
-      "norm_text": "یلدا رسید کجایی؟ یلدا رسید کجایی؟",
-      "channel": "dirty_kids",
-      "msg_id": 409684,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1325
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797835208.0,
-      "hash": "91ba1dc27dc497032abca893",
-      "norm_text": "اولین یلدا بدون وجود این مادرجنده بر همگی مبارک",
-      "channel": "dirty_kids",
-      "msg_id": 409685,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1326
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797835209.0,
-      "hash": "b49e1341145f741d686aa711",
-      "norm_text": "یلداتون مبارک",
-      "channel": "dirty_kids",
-      "msg_id": 409686,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1327
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797835485.0,
-      "hash": "2ab2c6101dec70ea60f4b4aa",
-      "norm_text": "در طول تاریخ هیچ جدایی ای بدتر از جدایی انسان از پتو توی صبح روزای ابری و سرد نبوده و نیست صبحتون بخیر عزیزان",
-      "channel": "rapkiingnews",
-      "msg_id": 105436,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1328
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797835510.0,
-      "hash": "91835af755e8335eed496437",
-      "norm_text": "یه گوشه تو جهنم هست که شیخ فضل الله نوری داره به امیرکبیر میگه چی بت گفتم؟",
-      "channel": "aqvalanam",
-      "msg_id": 35350,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        260
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797835518.0,
       "hash": "dfb942f10db620f8f06427b4",
@@ -4880,16 +4791,16 @@
       "has_media": true
     },
     {
-      "ts": 1797881908.0,
-      "hash": "102fae0db20a63fa649c0a8f",
-      "norm_text": "شرکت anthropic دو مدل جدید هوش مصنوعی خودش رو عرضه کرد claude opus 5 6 claude sonnet 5 6",
-      "channel": "codecloude",
-      "msg_id": 2718,
+      "ts": 1797914480.0,
+      "hash": "d615739a58a97f301e12aba4",
+      "norm_text": "رونمایی anthropic از مدل های جدید claude opus 5 6 و claude sonnet 5 6 شرکت anthropic رسما از دو مدل جدید claude opus 5 6 و claude sonnet 5 6 رونمایی کرد این شرکت اعلام کرده که این مدل ها در زمینه های کدنویسی، تحلیل داده و طراحی هوشمندی بسیار بالاتری ارایه می دهند همچنین تدابیر حفاظتی و ایمنی قدرتمندی در حوزه های پرخطر برای این نسخه در نظر گرفته شده است هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 819,
       "target": "-1005662011798",
       "sent_msg_ids": [
-        324
+        333
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1797881934.0,
@@ -6109,17 +6020,93 @@
         685
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797913963.0,
+      "hash": "4e2d67e23d5a27c4ef604d93",
+      "norm_text": "سه شنبه 1 دی 1405 سرتیتر اخبار استارتاپی روز ویجت های کلاد؛ چالشی تازه برای اپل و اپ استور استارتاپ360 مدیر فناوری متا ایجنت های هوش مصنوعی پلتفرم آینده هستند استارتاپ360 سهمیه بنزین یلدا؛ 50 لیتر بنزین با نرخ 10 هزار تومان استارتاپ360 فروشندگان بومی محلی دیجی کالا به 25 هزار نفر رسیدند استارتاپ360 اعتبار خرید دیجی پی تا سقف 400 میلیون تومان به اعضای سازمان نصر اختصاص می یابد استارتاپ360 از ویترین فروشگاه های معتبر تا تحویل دو ساعته؛ تجربه خرید از تپسی شاپ استارتاپ360 پایگاه های اطلاعات مکانی و نقشه کشور ادغام می شوند پیوست دستور دادستانی برای مقابله با کلاهبرداری اینترنتی؛ بانک ها مکلف به پاس",
+      "channel": "startup360",
+      "msg_id": 10598,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        332
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797914014.0,
+      "hash": "094335603d5448190fa157dd",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8400,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1653
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797914037.0,
+      "hash": "3b6f8adab7bdc09367d5c20d",
+      "norm_text": "اکسیوس مسیول ایرانی که روز یکشنبه ترور شد، مسیول برنامه شیمیایی تهران بود بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74137,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        686
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797914515.0,
+      "hash": "a99ba072b0bdc27f097ff01d",
+      "norm_text": "تصویب قانون محدودسازی فروش بین المللی تراشه های هوش مصنوعی در کنگره آمریکا هر دو مجلس کنگره آمریکا پیش از پایان سال جاری، قانونی را برای محدودسازی فروش بین المللی تراشه های پیشرفته هوش مصنوعی به اتفاق آرا به تصویب رساندند این مصوبه با هدف تشدید کنترل های صادراتی بر سخت افزارهای پردازشی هوش مصنوعی تصویب شده است هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 820,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        334
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797914742.0,
+      "hash": "397c107b1870544a4c027421",
+      "norm_text": "انتقال کشته شدگان در استان ذی قار به ساختمان کنسولگری جمهوری اسلامی ایران در بصره بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74138,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        687
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797914801.0,
+      "hash": "52bd694aa24a9bf995e29ff0",
+      "norm_text": "گذرگاه مرزی شلمچه بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74139,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        688
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797914974.0,
+      "hash": "b908ff66ce87e0b31217abb6",
+      "norm_text": "alert cyberattacks or data breaches reported today us postal service confirms cyber incident after hackers claim to have stolen multiple databases portugal s largest bank hit by cyberattack forcing suspension of online banking services ikea confirms data breach affecting customers across multiple countries cyberattack disrupts government websites across libya popular calorie tracking app yazio suffers data breach affecting 26 5 million users luxembourg suspends land registry services following cyberattack follow",
+      "channel": "insiderpaper",
+      "msg_id": 46628,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        689
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/105354",
-    "officialpersiatwiter/540264",
-    "mohem_mat/147985",
-    "footfun2020/202058",
-    "startup360/10583",
-    "sut_tw/156869",
-    "officialpersiatwiter/540265",
-    "comentive/45035",
     "ir_breakingnews/40453",
     "mohem_mat/147986",
     "rapkiingnews/105355",
@@ -8111,6 +8098,14 @@
     "mohem_mat/148133",
     "mohem_mat/148134",
     "mohem_mat/148135",
-    "vahidonline/79536"
+    "vahidonline/79536",
+    "startup360/10598",
+    "dailyofethnicjokes/8400",
+    "persiannbloomberg/74137",
+    "hooshvand/819",
+    "hooshvand/820",
+    "persiannbloomberg/74138",
+    "persiannbloomberg/74139",
+    "insiderpaper/46628"
   ]
 }
