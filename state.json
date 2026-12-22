@@ -6,21 +6,21 @@
     "iliaen": 4760,
     "ir_breakingnews": 40562,
     "geopoliticintel": 13606,
-    "bbtoday": 99897,
-    "vahidonline": 79540,
+    "bbtoday": 99899,
+    "vahidonline": 79541,
     "mamlekate": 105695,
     "twitter_neviss": 62531,
-    "insiderpaper": 46642,
+    "insiderpaper": 46648,
     "disclosetv": 22462,
-    "mohem_mat": 148177,
-    "persiannbloomberg": 74163,
+    "mohem_mat": 148179,
+    "persiannbloomberg": 74168,
     "mazene": 125157,
     "negaaraan_ac": 13107,
-    "aqvalanam": 35399,
+    "aqvalanam": 35404,
     "factnameh": 6667,
-    "hooshvand": 821,
+    "hooshvand": 824,
     "masoudsharings": 1294,
-    "codecloude": 2719,
+    "codecloude": 2720,
     "caulfild": 12732,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -37,14 +37,14 @@
     "narimangharib": 1943,
     "mohammadaleph": 3647,
     "socialmediaanalysis": 1224,
-    "startup360": 10598,
-    "wbnet": 108163,
+    "startup360": 10600,
+    "wbnet": 108164,
     "nooshdaroo_web": 1808,
-    "sut_tw": 157105,
-    "dirty_kids": 409844,
-    "jebhe_parsi": 44147,
+    "sut_tw": 157106,
+    "dirty_kids": 409853,
+    "jebhe_parsi": 44148,
     "futballbadtv": 275798,
-    "rapkiingnews": 105511,
+    "rapkiingnews": 105517,
     "koz_lism": 31763,
     "comentive": 45087,
     "dailyofethnicjokes": 8402,
@@ -55,475 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133504,
-    "officialpersiatwiter": 540811,
-    "footfun2020": 202165
+    "uttweet": 133514,
+    "officialpersiatwiter": 540823,
+    "footfun2020": 202166
   },
   "recent_posts": [
-    {
-      "ts": 1797871035.0,
-      "hash": "e1d167f5872f106f969ad41e",
-      "norm_text": "با این اسکیل، مشکل طراحی ریسپانسیو ایجنت های برنامه نویسی رو حل کن اسکیل جدید responsive strategy به ایجنت هوش مصنوعی یاد می ده که طراحی سایت رو متناسب با فضای واقعی صفحه تغییر بده، نه صرفا ابعاد نمایشگر تعیین breakpoint بر اساس محتوا استفاده از css container queries تنظیم پویا اندازه فونت و فاصله المان ها شناسایی باگ های طراحی ریسپانسیو تبدیل جداول به کارت در نمایشگرهای کوچک مثلا به جای اینکه جدول در نسخه موبایل از صفحه بیرون بزنه، ایجنت ساختارش رو به کارت های مرتب و خوانا تبدیل می کنه یه اسکیل کاربردی برای توسعه دهندگانی که با ایجنت های هوش مصنوعی سایت طراحی می کنن کدکلاد ابزارها و آموزش های",
-      "channel": "codecloude",
-      "msg_id": 2716,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        316
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871077.0,
-      "hash": "dbf52f8c4cd2f58984005821",
-      "norm_text": "عکسهای جدید امین تیجی",
-      "channel": "rapkiingnews",
-      "msg_id": 105461,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1515,
-        1516,
-        1517
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871126.0,
-      "hash": "3a14213689272ef138e0fc74",
-      "norm_text": "امید دانا خبرنگار ایرانی خبر از ترور سردار قاآنی داد",
-      "channel": "mazene",
-      "msg_id": 125135,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        619
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871233.0,
-      "hash": "f1b6abc8121f6d04de1a4557",
-      "norm_text": "قیمت برنج سر به فلک کشید فیوچرز برنج شیکاگو به 19 888 دلار در هر 100 پوند افزایش یافت که بالاترین سطح آن از سپتامبر 2008 است این بیش از دو برابر سطحی است که در آغاز سال 2026 مشاهده شد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40559,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        620
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871389.0,
-      "hash": "af5146f1e6c54e876c61fae2",
-      "norm_text": "بچها کیکمووو صفا باشه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44411,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1518
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871401.0,
-      "hash": "9f0d34e442bc7a7efd1aa872",
-      "norm_text": "عن این خانم از هندوانه شب یلدای بعضیا قراره قرمز تر بشه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44412,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1519
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797871522.0,
-      "hash": "de197160d814e1e9bb0a3cca",
-      "norm_text": "جدی کی به شما گفته بود بشینین تو آب انار کستون تنگ میشه؟ چقدر این ملت رو اسکم کردن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44413,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1520
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797871526.0,
-      "hash": "d0fb7fcd15ec3e8d878fd45a",
-      "norm_text": "تصاویر تکمیلی از انفجار خودرو در بزرگراه شماره 1، واقع در استان ذی قار، جنوب عراق opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540631,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1521
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871621.0,
-      "hash": "e7e0ef8b341a7a080805035b",
-      "norm_text": "دختره توی گروه تلگرام آگهی زده برای یلدا تنهام، کسی میاد بریم بیرون؟ بعدش چند تا پسر هم فورا بهش پیام دادن که بیا با هم بریم امروز جواب گذاشته چقدر پسرا هول و کثیفن عزیزم، خودت آگهی دادی که تنهایی، دیگه چرا از این زندگی طلبکاری؟ ؟؟؟ گرافیک باز",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540632,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1522
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797871736.0,
-      "hash": "70e115612a8ef5a43d7d4834",
-      "norm_text": "منابع عراقی شهادت یک مقام برجسته در گروه کتایب حزب الله عراق",
-      "channel": "mazene",
-      "msg_id": 125136,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        621
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871797.0,
-      "hash": "efbf04669fe6c58e9845c4ad",
-      "norm_text": "پشمامم",
-      "channel": "rapkiingnews",
-      "msg_id": 105464,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1523
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797871808.0,
-      "hash": "d5d3390a4b5ddc3d6d3d0c3b",
-      "norm_text": "breaking cyberattack hits spain s traffic authority disruptions could last days read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46618,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        622
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871827.0,
-      "hash": "ebcd0acce9f49f14bf217f12",
-      "norm_text": "فتاحی و دورچی ترک دادنن",
-      "channel": "rapkiingnews",
-      "msg_id": 105465,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1524
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797871879.0,
-      "hash": "7a83e670815e3979122e43f4",
-      "norm_text": "ترک جدید و به نام spooky منتشر شد youtube",
-      "channel": "rapkiingnews",
-      "msg_id": 105466,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1525
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797871975.0,
-      "hash": "7d7b0ca890d4645afa61fe8b",
-      "norm_text": "علی اقا از کسایی که تو مدرسه کون میدادن سوال نداری دیگه؟",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44416,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1526
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797872041.0,
-      "hash": "54f32953b074b23fe0c6e10a",
-      "norm_text": "امشب باید اجاره خونه رو پرداخت می کردم عصری داداشم پیام داد اجاره ت رو پرداخت کردم، هدیه ی من برا شب یلدات اولین بار بود هدیه یلدا می گرفتم مربی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540633,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1527
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797872151.0,
-      "hash": "bf61625f380b7106e756cdb9",
-      "norm_text": "new trump s self deportation program recorded fewer than 200 000 self deportations from may 2025 to november 2026 far below dhs s 2 2 million claim contractor records show read here",
-      "channel": "disclosetv",
-      "msg_id": 22460,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        623
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797872409.0,
-      "hash": "dd737e33edd1530c5aa63e94",
-      "norm_text": "کار جهادی؛ برای چه کسی و با چه هدفی؟ حدود ده سال پیش، صبح زود به مدرسه ابتدایی روستای امامزاده اسماعیل رفتم مشغول ساخت دیوار و حیاط مدرسه بودم که دیدم بیش از ده نوجوان خوش پوش و عمدتا کم سن وسال، به سختی بیل و گاری جابه جا می کنند و همراه بنا مشغول کارند از چهره هایشان پیدا بود اهل این منطقه نیستند سر صحبت را با چند نفرشان باز کردم فهمیدم از تهران آمده اند یکی از شخصیت های سیاسی شناخته شده کشور، بیش از 700 نفر را به دهدشت آورده بود تا در روستاها فعالیت های فرهنگی و عمرانی انجام دهند نام این شخصیت را نمی آورم؛ با اینکه می دانم اشاره به نام او شاید توجه و واکنش بیشتری برانگیزد اما هدفم نقد یک فر",
-      "channel": "bbtoday",
-      "msg_id": 99896,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        624
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797872461.0,
-      "hash": "d6588f07f7b512759d4a7bce",
-      "norm_text": "واکنش بابام به مهمونا وقتی که آجیلارو جدا میکنن ali",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540634,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1528
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797872933.0,
-      "hash": "d3980192b61d828141152125",
-      "norm_text": "breaking mexican president claudia sheinbaum warns against military action in cuba read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46619,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        625
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797873425.0,
-      "hash": "cbfba3f7a0bafe63c3fc18b6",
-      "norm_text": "هم اکنون خایه کیفت هوای خرم آباد تو شب یلدا به دلیل دود کباب به وضعیت ناسالم رسید کل شهر رو دود گرفته و چیزی پیدا نیست",
-      "channel": "dirty_kids",
-      "msg_id": 409749,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1529,
-        1530
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797873428.0,
-      "hash": "44752bac011335e9bc38cae3",
-      "norm_text": "وضعیت سفره های شب یلدا",
-      "channel": "dirty_kids",
-      "msg_id": 409752,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1531,
-        1532,
-        1533,
-        1534,
-        1535,
-        1536
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797873481.0,
-      "hash": "e2391be6875e369a474c78ff",
-      "norm_text": "شورای استانی ذی قار تایید کرد که ابوصالح الحلفی، از فرماندهان حشد شعبی، به شهادت رسیده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540637,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1537
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797873620.0,
-      "hash": "d34ffc3ce29073535d4a806e",
-      "norm_text": "باید همون کارشناسی، تو اوج از درس خداحافظی می کردم فرشآد",
-      "channel": "uttweet",
-      "msg_id": 133445,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1538
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797873631.0,
-      "hash": "4737a1816aa310a8cd759b88",
-      "norm_text": "من تا اینجاها هم باهاش رسیدم nahaal",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540638,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1539
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797873721.0,
-      "hash": "472b76c32216d74d574504e9",
-      "norm_text": "هیچ چیزی به اندازه ی تماشای ویدیویی که یکی با گوشی ش بهت نشون می ده، طولانی نیست _ćylo_",
-      "channel": "uttweet",
-      "msg_id": 133446,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1540
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797873841.0,
-      "hash": "e19c58ea53ade12aff0e20ba",
-      "norm_text": "هرچی به جیپیتی گفتم مادربزرگم عادت داشت قبل خواب برام روش های شکستن رمزنگاری منحنی بیضوی رو لالایی بخونه؛ بازم توضیح نداد برام _صان_",
-      "channel": "uttweet",
-      "msg_id": 133447,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1541
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797874016.0,
-      "hash": "cf27427e5eda5877a503d840",
-      "norm_text": "گروه پشتیبانی ما",
-      "channel": "caulfild",
-      "msg_id": 12729,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        317
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797874100.0,
-      "hash": "39baaf7bc665f178c74f5216",
-      "norm_text": "آره شب میذاریمش کنار کتاب lisan al gaib arash",
-      "channel": "uttweet",
-      "msg_id": 133448,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1542
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797874435.0,
-      "hash": "63f0a24f148aaf2600f4a906",
-      "norm_text": "مدیر فناوری متا ایجنت های هوش مصنوعی پلتفرم آینده هستند اندرو بازورث، مدیر ارشد فناوری متا، در پستی در اینستاگرام، ایجنت هوش مصنوعی میوز muse را مهم ترین محصول ساخته شده این شرکت در سال جاری دانست او معتقد است ایجنت های هوش مصنوعی برای نخستین بار امکان ساخت محصولاتی بهتر از گوشی های هوشمند را فراهم می کنند بازورث توضیح داد که متا پیش از این به پلتفرمی نیاز داشت که بتواند دستگاه های مختلف را در کنار یکدیگر کاربردی تر کند به اعتقاد او، این قابلیت اکنون با توسعه ایجنت های هوش مصنوعی فراهم شده است و این فناوری می تواند عملکرد دستگاه های مختلف را بهبود دهد به گفته مدیر ارشد فناوری متا، کاربران میوز",
-      "channel": "startup360",
-      "msg_id": 10596,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        318
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797874884.0,
-      "hash": "0c20c6ce9bbc8ebdebb658bf",
-      "norm_text": "درس امشب آزارگر همیشه کتک نمیزنه گاهی اینقدر تو رو نادیده میگیره که عشق و احترام به خودت و زندگی رو از دست میدی احساس دردناک نامریی بودن",
-      "channel": "rapkiingnews",
-      "msg_id": 105469,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1543
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797874922.0,
-      "hash": "d6e7cde858de4d619c29dd40",
-      "norm_text": "از سرکار داشتم میومدم خونه، سرایدار شرکت گفت من امشب که شب یلداست نمیتونم برم پیش زن و بچه ام خانوادش قزوینه اومدم خونه باقالی پلو ماهی درست کردم و میوه و شکلات و ترشی و نوشابه گذاشتم، الان بردم براش خیلی خوشحال شد اچ",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540642,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1544
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797875129.0,
-      "hash": "a4cc2bb10225aeceab679e66",
-      "norm_text": "new benin footballers duck for cover as bees swarm read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46620,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        626
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797875221.0,
-      "hash": "805cb5f17dfe853772a4c43e",
-      "norm_text": "چله تان مبارک و امیدوارم شب چله خوبی داشته باشید",
-      "channel": "mohammadaleph",
-      "msg_id": 3647,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        319
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797875221.0,
-      "hash": "36f16b7b2f44256b6aa747e2",
-      "norm_text": "من اگه انار بگیرم که هرکدوم یک کیلو باشه هم بابام میگه چرا میوه ریز میخری نمونه ای از اخرین اناری که بابام واسه شب یلدا خریده امید ناامید",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540643,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1545
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797875264.0,
-      "hash": "91c477c876930996f29f25ab",
-      "norm_text": "وانمود می کنند یلدا یه ربطی به امیدواری داره چجوری ربط داره آخه؟ طرف میدونسته از فرداش قراره روز بلندتر بشه تقویم و فصل که سوپرایز نداره امیدواری واسه وقتیه که هیچی معلوم نیست برعکسش هم همینطور وقتی بدونی قراره همگی به گای سگ برن، دیگه اسمش یاس نیست که یاس وقتیه که معلوم نیست شکست بخوری ولی فرض کنی شکست میخوری یلدا صرفا برای اینه که ببینی کدوم یکی از دخترها هنوز شمارتو داره اگه برای شما هم اینه، مبارکتون باشه",
-      "channel": "aqvalanam",
-      "msg_id": 35375,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        320
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797875690.0,
-      "hash": "e8b41e8dbe0138d66cd94a74",
-      "norm_text": "حمله به خودرو در عراق که چهار کشته بر جا گذاشت کار آمریکا بود شبکه آی24نیوز دوشنبه 30 آذر به نقل از یک مقام آمریکایی گزارش داد آمریکا عامل انفجاری در عراق بود که در آن چهار نفر، از جمله دو ایرانی، کشته شدند vahidonlive",
-      "channel": "vahidonline",
-      "msg_id": 79532,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        628
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797875641.0,
-      "hash": "b059d4795f2efb0e0b175f9f",
-      "norm_text": "یه فامیل داریم خیلی فاز زرگیو پولداری داره و هرسال شب یلدا به فامیلا برنج و روغن و مرغ میده، امسال به فامیلا برخورد تصمیم گرفتن وقتی میارن دم در هیشکی در رو باز نکنه الان تو گروه خانوادگی دیدم دختر خالم نوشته ریدم دهن همتون من سهم همتونو گرفتم عکسم فرستاده از 50 تا بسته its bina",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540644,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1546
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797875729.0,
       "hash": "950273a3c52cdceb0201fd6e",
@@ -2923,16 +2459,16 @@
       "has_media": true
     },
     {
-      "ts": 1797920239.0,
+      "ts": 1797954777.0,
       "hash": "3348b91c69261c92eb7e9484",
       "norm_text": "آن مرحوم کار بر روی سلاح شیمیایی را از شوفاژخانه اداره آغاز کرد",
       "channel": "aqvalanam",
-      "msg_id": 35390,
+      "msg_id": 35402,
       "target": "-1005662011798",
       "sent_msg_ids": [
-        336
+        372
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1797920404.0,
@@ -5573,16 +5109,16 @@
       "has_media": true
     },
     {
-      "ts": 1797948169.0,
-      "hash": "a3dd0466de0bda02fb8f64b0",
-      "norm_text": "گادی آیزنکوت نخست وزیر اسراییل در فلوریدا است اولین دیدار حضوری با ترامپ در مارالاگو برگزار می شود",
-      "channel": "ir_breakingnews",
-      "msg_id": 40562,
+      "ts": 1797953533.0,
+      "hash": "05d49f8b567ac31e18643dc6",
+      "norm_text": "سی بی اس آیزنکوت در نخستین دیدار با ترامپ به او خواهد گفت که حملات هوایی نمی توانند به سرنگونی حکومت ایران منجر شود؛ آمریکا و اسراییل باید بر جلوگیری از دستیابی ایران به سلاح هسته ای تمرکز کنند انتخاب",
+      "channel": "mohem_mat",
+      "msg_id": 148179,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        758
+        783
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1797948180.0,
@@ -6105,71 +5641,468 @@
         1864
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797953231.0,
+      "hash": "c74680b818fc8f62e570a8fd",
+      "norm_text": "breaking a magnitude 4 2 earthquake has struck near seocheon south korea the country s meteorological agency reports",
+      "channel": "insiderpaper",
+      "msg_id": 46643,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        781
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797953286.0,
+      "hash": "f53976a1ac6da333ab0a9b0e",
+      "norm_text": "پلاکاردبازی از چرا نیویورک را نمی زنید؟ رسید به چرا آنتن ندارم؟",
+      "channel": "aqvalanam",
+      "msg_id": 35400,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        370
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797953421.0,
+      "hash": "d8ab9bf697279015e1dbfcec",
+      "norm_text": "حجت الاسلام پناهیان آقای پزشکیان منتظریم شما جواب خاتمی را بدهید مجلس باید یک پارچه علیه اراجیف خاتمی واکنش نشان بدهد رجانیوز",
+      "channel": "mohem_mat",
+      "msg_id": 148178,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        782
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797953670.0,
+      "hash": "39b30fe609d7d63a58ce2c73",
+      "norm_text": "just in more than half of gen z aged 18 to 24 in the us refuse to engage with ai generated content up from 43 in 2025 to 53 in 2026 according to a bain company survey",
+      "channel": "insiderpaper",
+      "msg_id": 46645,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        784
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797953677.0,
+      "hash": "f3e8884d2c7f9143f27088fd",
+      "norm_text": "وقتی یه تشکیلاتی درست شده که فانکشن اون تشکیلات منوط به اینه که تو رو گاد فرض کنند، و خودت هم انقدر باهوش نباشی که بفهمی فانکشن اون تشکیلات منوط به گاد بودن توعه نه اینکه واقعا گاد باشی، خودت هم باور می کنی و به تدریج فکر می کنی هرجوری لبات باز و بسته بشه به نفع شنوندگانه",
+      "channel": "aqvalanam",
+      "msg_id": 35401,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        371
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797953762.0,
+      "hash": "e9c8f364e452d9cee29f1eec",
+      "norm_text": "باز خوبه شماها پلن b هاتون خوب پیش میره من از a تا z رو ریدم ، دارم وارد الفبای فارسی میشم lena",
+      "channel": "uttweet",
+      "msg_id": 133507,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1865
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797954022.0,
+      "hash": "bee0a65efbb065e1da16c1eb",
+      "norm_text": "یه مستاجر داشتیم قدیم، 6 سال مونده بود بعد 6 سال به دلایل شخصی گفتیم بلند بشه هر سال اجارشو خودش میبرد بالا و میداد آشنا بود سالی که بلندش کردیم اومد گفت منو بدخت کردین اگر هر سال رهن و اجاره میبردید بالا من جورش میکردم الان من پول رهن هیچ جایی ندارم لطف کردن همیشه خوب نیست ای ک نو ناثینگ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540813,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1866
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797954046.0,
+      "hash": "6788d6ad5349c85f356c1b12",
+      "norm_text": "نیویورک تایمز ترامپ و آیزنکوت امشب حمله به تاسیسات نفتی ایران را بررسی خواهند کرد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74167,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        785
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797954231.0,
+      "hash": "9de82f60ed936646b81ce648",
+      "norm_text": "پیشنهادات کردستان عراق برای توافق با بغداد 1 سهم کردستان از بودجه، 14 درصد باشد 2 حقوق ها از هزینه های عملیاتی مستثنی شوند 3 درآمدهای گمرکی به نسبت 50 درصد به کردستان و 50 درصد به دولت مرکزی اختصاص یابد 4 100 درصد مالیات ها متعلق به کردستان باشد 5 آمادگی برای تحویل نفت به شرکت سومو 6 تشکیل یک تیم فنی برای حفاظت از مرزها 7 موضوع گاز در بودجه لحاظ نشود 8 یک طرف ثالث، نظارت بر نفت و گذرگاه های مرزی را بر عهده داشته باشد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74168,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        786
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797954330.0,
+      "hash": "c48c096f5ec9bde2373d1863",
+      "norm_text": "سایپا زیاد تولید کرده ولی این زانتیا2 واقعا تهه کثافت بود کلا هم نگرفت و سریع جمعش کردن فک کنم سال 87 اومد چه چیزایی که ندیدیم vatan",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540814,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1867,
+        1868,
+        1869
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797954473.0,
+      "hash": "eaf39f2ce3e7e0f84a44ca34",
+      "norm_text": "breaking ukraine s zelensky says spoke with trump ahead of holiday truces read follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46646,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        787
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797954841.0,
+      "hash": "106ff2821e2c8aae8ce7fe51",
+      "norm_text": "ماشین بابامو بخاطر تخلف رانندگی سه روز توقیف کردن دادن پارکینگ مردی امروز انقد از خونه موندن حوصلش سر رفته بود که یهو گفت خدا هیچ مردیو مسکونی نکنه sepy",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540818,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1870
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797954912.0,
+      "hash": "37616616902950d397aec772",
+      "norm_text": "کاپ قاعدگی هم تعلق می گیره به اون دسته از خانمایی که پریودن moh",
+      "channel": "uttweet",
+      "msg_id": 133510,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1871
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797954937.0,
+      "hash": "3c5fafd3c1865ddde2fdadde",
+      "norm_text": "breaking americans who break even gambling in 2026 could still owe thousands of dollars in federal taxes under new irs rule",
+      "channel": "insiderpaper",
+      "msg_id": 46647,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        788
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955146.0,
+      "hash": "df6b7d20cda68be516929a42",
+      "norm_text": "زمین اون سایت ها هم خیلی میارزه، مایلید آنتن اینارو بکنید زمین رو بفروشید، چه کاریه ارتباطات",
+      "channel": "aqvalanam",
+      "msg_id": 35403,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        373
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955235.0,
+      "hash": "633884f8b4cda2912de2628f",
+      "norm_text": "surfsense یک notebooklm شخصی و متن باز یه دستیار هوش مصنوعی برای تحقیق، مطالعه و گفتگو با فایل ها و اسناد شخصی؛ با تمرکز روی حریم خصوصی امکانات تحلیل pdf، word، excel و فایل های مختلف پرسش و پاسخ از اسناد همراه با ارجاع به منابع ساخت گزارش، اسلاید و پادکست تولید فلش کارت، آزمون و نقشه ذهنی جست وجو در وب و محتوای یوتیوب حریم خصوصی امکان ذخیره اطلاعات روی کامپیوتر شخصی و استفاده از مدل های هوش مصنوعی محلی؛ بدون نیاز به آپلود اسناد در فضای ابری ویندوز، مک و لینوکس رایگان و متن باز با مجوز apache 2 0 وب سایت دانلود گیت هاب",
+      "channel": "wbnet",
+      "msg_id": 108164,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        374
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955261.0,
+      "hash": "f3b848767a85b0a7e868b5da",
+      "norm_text": "بیب حضوری ببینمت خوردمت علیرضا_کاف",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540819,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1872
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955322.0,
+      "hash": "c8f758f5695a9ec5e5265ee5",
+      "norm_text": "آخرین وضعیت دریاچه ارومیه حجم آب دریاچه همینک به 2 میلیارد و 610 میلیون مترمکعب رسیده که با حجم مورد نیاز برای تامین تراز اکولوژیک و احیا شدن، حدود 12 تا 13 میلیارد مترمکعب فاصله دارد _ali nahidinezhad_",
+      "channel": "uttweet",
+      "msg_id": 133511,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1873
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955460.0,
+      "hash": "5d2bd992c262989b0da8e658",
+      "norm_text": "هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 822,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        375
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955461.0,
+      "hash": "10a558db823831dc7027ab11",
+      "norm_text": "هوش مصنوعی جای ترانه سراها را می گیرد؟ برنی تاپین، ترانه سرای بریتانیایی و همکار قدیمی التون جان، معتقد است هوش مصنوعی هرگز نمی تواند یک ترانه ی ماندگار بنویسد، چون قلب ندارد اندرسون کوپر، مجری شبکه ی سی ان ان، هم از تجربه ی خودش می گوید او از چت جی پی تی خواست 500 کلمه درباره ی سوگ به سبک خودش بنویسد نتیجه آن قدر به نوشته هایش نزدیک بود که حدود دو ماه دست به قلم نبرد استارتاپ360 را همه جا دنبال کنید",
+      "channel": "startup360",
+      "msg_id": 10600,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        376
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955570.0,
+      "hash": "e18d7541d6463e6d2924835b",
+      "norm_text": "عرضه مدل kimi k3 2 flash توسط استارتاپ چینی moonshot استارتاپ چینی moonshot مدل kimi k3 2 flash را معرفی کرد که در ارزیابی های خود در 29 بنچمارک از 33 بنچمارک موفق به شکست مدل deepseek v4 1 flash شده است این مدل از پنجره زمینه 1m و درک بومی تصویر و ویدیو بهره می برد و هزینه آن 0٫30 دلار برای ورودی و 1٫20 دلار برای خروجی به ازای هر یک میلیون توکن است مدل جدید برای تراشه های ascend 950dt شرکت huawei و zhenwu m890 شرکت alibaba بهینه سازی شده و وزن های باز آن به زودی منتشر خواهد شد هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 823,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        377
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955573.0,
+      "hash": "1a9977ea504339256703e91a",
+      "norm_text": "رونمایی openai از مدل gpt 6 2 cyber برای کشف و ترمیم خودکار آسیب پذیری ها شرکت openai از مدل جدید gpt 6 2 cyber رونمایی کرد که برای کشف اکسپلویت ها و ترمیم آسیب پذیری ها طراحی شده است این ابزار هوشمند با حداقل هدایت انسانی می تواند فایل های باینری و سفت افزار دستگاه ها را حتی بدون دسترسی به سورس کد تحلیل و اصلاح کند این مدل در آزمون اجرای کد در مرورگر کروم به موفقیت 82٫7 درصدی رسیده و در آزمایش های داخلی زنجیره های آسیب پذیری خطرناکی را در سیستم عامل ها، روترها و فایروال های سازمانی شناسایی کرده است هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 824,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        378
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955579.0,
+      "hash": "0361dcf50c2cc9f494f8d4ab",
+      "norm_text": "breaking pentagon chief summoned to testify before senate committee on iran war lawmaker read follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46648,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        789
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955621.0,
+      "hash": "5663b2f5871cae5ea739856d",
+      "norm_text": "دوره دبیرستان معلم زبان گیر داده بود که سعی کنین کل کلاس رو انگلیسی صحبت کنین تا یادگیری بیشتر بشه و به یکی از دانش آموزا گفت درس 6 رو بخون، پسره گفت lesson شیش، معلممون بیخیال شد پرت و پلا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540820,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1874
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955703.0,
+      "hash": "608ab4cc9afb8b453f29d1f5",
+      "norm_text": "",
+      "channel": "rapkiingnews",
+      "msg_id": 105516,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1875
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955710.0,
+      "hash": "63825c987640e50a17e19603",
+      "norm_text": "فوری آکسیوس به نقل از یک مقام آمریکایی ایالات متحده حمله هوایی در را با هدف قرار دادن عناصر ایرانی انجام داد 21 15 تهران 1405 09 30 مشاهده خبر اصلی",
+      "channel": "bbtoday",
+      "msg_id": 99898,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        790
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955714.0,
+      "hash": "9503a94d131e0fee6d305318",
+      "norm_text": "کاش کسخل بودم",
+      "channel": "rapkiingnews",
+      "msg_id": 105517,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1876
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955779.0,
+      "hash": "6b6d910078f78e41596d9334",
+      "norm_text": "بسمه تعالی با لطف و عنایت ایزد منان، مجموعه درسهای آیت الله العظمی منتظری ره آماده سازی و تنظیم شده و جهت سهولت دسترسی و استفاده دانش پژوهان و افرادی که خواهان استفاده از این دروس هستند به صورت مجزا در کانالهای تلگرامی به نام خود دروس به اشتراک گذاشته شده است با استفاده از لینک هر درس و یا با اشتراک در کانال مربوطه می توان نسبت به استفاده و دانلود درسها اقدام کرد امید که این کار مرضی خداوند متعال و برای همه عزیزان و سروران گرامی مفید باشد کانال تلگرامی آیت الله منتظری کتابسرای آیت الله منتظری کتاب الزکاه دراسات فی ولایه الفقیه دراسات فی المکاسب المحرمه سب المومن صلاه مسافر روضه کافی درسهای فلس",
+      "channel": "bbtoday",
+      "msg_id": 99899,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        791
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955800.0,
+      "hash": "2de6492553f4868d02cd1112",
+      "norm_text": "اون قسمت از خانواده ایرانی که شما غصه داری و میری تو اتاقت و در از دستت ول می شه و محکم می خوره و بایستی برگردی در رو باز کنی و توضیح بدی که نمی خواستم در رو بکوبم تا از یه بحران جدید جلوگیری کنی هم از قسمت های خوب روزگاره تخم شربتی",
+      "channel": "uttweet",
+      "msg_id": 133513,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1877
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955803.0,
+      "hash": "00c0df9717998f9ffb80de7f",
+      "norm_text": "عرزشی نکبت ناراحت شده ولی از شامش نگذشته",
+      "channel": "dirty_kids",
+      "msg_id": 409851,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1878
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955850.0,
+      "hash": "28af99ae5542c8ae93121bfb",
+      "norm_text": "اسپورت جذب ارلینگ هالند برای بارسلونا، مجموعا حدود 310 میلیون یورو هزینه خواهد داشت مبلغ انتقال 150 میلیون یورو حقوق در طول پنج سال 160 میلیون یورو حقوق سالانه 32 میلیون یورو مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202166,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1879
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955878.0,
+      "hash": "8a762ed0e09a03df4757d2bc",
+      "norm_text": "کلا پسرا رو راحت میشه گول زد",
+      "channel": "dirty_kids",
+      "msg_id": 409852,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1880
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955922.0,
+      "hash": "dcf58551db80d1af43651138",
+      "norm_text": "مرکز عملیات تجارت دریایی بریتانیا روز سه شنبه اول دی ماه از اصابت پرتابه های ناشناس به سه کشتی در نزدیکی بندر فاو عراق، بندر خورفکان امارات متحده عربی و پایانه نفتی جازان عربستان سعودی خبر داد به گزارش خبرگزاری رویترز، حمله به کشتی حامل گاز طبیعی مایع در آب های امارات موجب آتش سوزی شد که مهار شده است در حمله به نفتکش در نزدیکی بندر فاو عراق نیز تلفات جانی یا آسیب زیست محیطی گزارش نشده است مقام های عراقی همچنین از اصابت پرتابه ای ناشناس به یک نفتکش در بندر بصره خبر داده اند، اما هنوز مشخص نیست که این گزارش مربوط به همان حادثه در نزدیکی فاو است یا حمله ای جداگانه مرکز عملیات تجارت دریایی بریتانی",
+      "channel": "vahidonline",
+      "msg_id": 79541,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        792
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797955947.0,
+      "hash": "7ffd2a4bf0ffac67f809f587",
+      "norm_text": "سامانه پاتریوت در پایگاه علی السالم کویت هدف قرار گرفت سپاه پاسداران به فضل و مدد الهی، در پاسخ به نقض حریم هوایی جمهوری اسلامی ایران و تجاوز ناکام ارتش آمریکا به مواضعی در منطقه جاسک، دقایقی پیش رزمندگان نیروی هوافضای سپاه پاسداران انقلاب اسلامی، پس از",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540821,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1881
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797955982.0,
+      "hash": "fd6db7596f588c999b19b3bd",
+      "norm_text": "درختان اصفهان قربانی کم آبی؛ راهکار عجیب شهرداری برای نجات فضای سبز پاسخگوست؟ شکستن و سقوط شماری از درختان اصفهان هم زمان با بارندگی های اخیر، بار دیگر وضعیت نگران کننده فضای سبز این شهر را به کانون توجه آورده است؛ وضعیتی که در کنار عوامل جوی و فرسودگی درختان، بحران چندساله کم آبی و محدودیت منابع آبی برای نگهداری فضای سبز نیز ضرورت توجه به آن را دوچندان می کند در شرایطی که آبیاری فضای سبز یکی از مصارف قابل توجه منابع آب شهری است، شهرداری اصفهان از اجرای طرحی گسترده برای تامین آب موردنیاز درختان و فضای سبز از محل فاضلاب تصفیه شده خبر می دهد بر اساس اعلام شهرداری، با سرمایه گذاری کلان، پنج تصفیه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540822,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1882,
+        1883
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797956070.0,
+      "hash": "32c21b8e84fc1017dbf9ddb6",
+      "norm_text": "بهترین فال تاریخ",
+      "channel": "dirty_kids",
+      "msg_id": 409853,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1884
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797956101.0,
+      "hash": "293e48928e68c71d8518f5c5",
+      "norm_text": "یه بار تو خونه تلفنی داشتم به دوست دخترم میگفتم یه جنتلمن واقعی مشروب زیاد نمیخوره بابام یهو از اونور داد زد گوه هم همینطور پسرم علیرضا باشم خوبه؟",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540823,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1885
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797956102.0,
+      "hash": "14db64daf5e83e4a4c5067fa",
+      "norm_text": "با موهایی که ازم میریزه تو حموم میشه قالی 2 در 3 تراکم بالا بافت sadra",
+      "channel": "uttweet",
+      "msg_id": 133514,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        1886
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "footfun2020/202087",
-    "mohem_mat/148014",
-    "sut_tw/156898",
-    "uttweet/133339",
-    "officialpersiatwiter/540350",
-    "mohem_mat/148015",
-    "dirty_kids/409606",
-    "dirty_kids/409607",
-    "dirty_kids/409608",
-    "uttweet/133340",
-    "sut_tw/156899",
-    "officialpersiatwiter/540351",
-    "dirty_kids/409609",
-    "sut_tw/156900",
-    "sut_tw/156901",
-    "officialpersiatwiter/540352",
-    "dirty_kids/409610",
-    "mohem_mat/148016",
-    "sut_tw/156902",
-    "rapkiingnews/105375",
-    "mazene/125094",
-    "officialpersiatwiter/540353",
-    "mohem_mat/148017",
-    "twitter_neviss/62500",
-    "twitter_neviss/62501",
-    "uttweet/133341",
-    "officialpersiatwiter/540354",
-    "aqvalanam/35325",
-    "rapkiingnews/105376",
-    "uttweet/133342",
-    "sut_tw/156903",
-    "footfun2020/202088",
-    "mohem_mat/148018",
-    "mohem_mat/148019",
-    "dirty_kids/409611",
-    "dirty_kids/409612",
-    "officialpersiatwiter/540355",
-    "comentive/45038",
-    "comentive/45039",
-    "mohem_mat/148020",
-    "mohem_mat/148021",
-    "comentive/45040",
-    "sut_tw/156904",
-    "mohem_mat/148022",
-    "officialpersiatwiter/540356",
-    "mohem_mat/148023",
-    "officialpersiatwiter/540357",
-    "sut_tw/156905",
-    "sut_tw/156906",
-    "mohem_mat/148024",
-    "comentive/45041",
-    "officialpersiatwiter/540359",
-    "officialpersiatwiter/540360",
-    "sut_tw/156907",
-    "sut_tw/156908",
-    "mohem_mat/148025",
-    "negaaraan_ac/13094",
-    "chehreye_shahrestan/44362",
-    "chehreye_shahrestan/44363",
-    "officialpersiatwiter/540361",
-    "dirty_kids/409613",
-    "dirty_kids/409616",
     "chehreye_shahrestan/44364",
     "officialpersiatwiter/540362",
     "sut_tw/156909",
@@ -8107,6 +8040,68 @@
     "rapkiingnews/105511",
     "aqvalanam/35399",
     "sut_tw/157105",
-    "officialpersiatwiter/540811"
+    "officialpersiatwiter/540811",
+    "insiderpaper/46643",
+    "insiderpaper/46644",
+    "aqvalanam/35400",
+    "sut_tw/157106",
+    "mohem_mat/148178",
+    "persiannbloomberg/74164",
+    "officialpersiatwiter/540812",
+    "uttweet/133505",
+    "rapkiingnews/105512",
+    "mohem_mat/148179",
+    "dirty_kids/409845",
+    "dirty_kids/409846",
+    "uttweet/133506",
+    "persiannbloomberg/74165",
+    "insiderpaper/46645",
+    "aqvalanam/35401",
+    "jebhe_parsi/44148",
+    "uttweet/133507",
+    "dirty_kids/409847",
+    "persiannbloomberg/74166",
+    "uttweet/133508",
+    "officialpersiatwiter/540813",
+    "persiannbloomberg/74167",
+    "startup360/10599",
+    "dirty_kids/409848",
+    "codecloude/2720",
+    "persiannbloomberg/74168",
+    "uttweet/133509",
+    "officialpersiatwiter/540814",
+    "insiderpaper/46646",
+    "officialpersiatwiter/540817",
+    "aqvalanam/35402",
+    "officialpersiatwiter/540818",
+    "uttweet/133510",
+    "insiderpaper/46647",
+    "aqvalanam/35403",
+    "wbnet/108164",
+    "officialpersiatwiter/540819",
+    "uttweet/133511",
+    "hooshvand/822",
+    "startup360/10600",
+    "aqvalanam/35404",
+    "hooshvand/823",
+    "hooshvand/824",
+    "insiderpaper/46648",
+    "officialpersiatwiter/540820",
+    "rapkiingnews/105516",
+    "bbtoday/99898",
+    "rapkiingnews/105517",
+    "bbtoday/99899",
+    "dirty_kids/409849",
+    "dirty_kids/409850",
+    "uttweet/133513",
+    "dirty_kids/409851",
+    "footfun2020/202166",
+    "dirty_kids/409852",
+    "vahidonline/79541",
+    "officialpersiatwiter/540821",
+    "officialpersiatwiter/540822",
+    "dirty_kids/409853",
+    "officialpersiatwiter/540823",
+    "uttweet/133514"
   ]
 }
