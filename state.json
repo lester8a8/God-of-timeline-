@@ -4,22 +4,22 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40575,
+    "ir_breakingnews": 40577,
     "geopoliticintel": 13606,
     "bbtoday": 99909,
     "vahidonline": 79550,
-    "mamlekate": 105702,
+    "mamlekate": 105704,
     "twitter_neviss": 62533,
-    "insiderpaper": 46661,
+    "insiderpaper": 46663,
     "disclosetv": 22465,
-    "mohem_mat": 148232,
+    "mohem_mat": 148233,
     "persiannbloomberg": 74200,
     "mazene": 125165,
-    "negaaraan_ac": 13112,
-    "aqvalanam": 35426,
+    "negaaraan_ac": 13113,
+    "aqvalanam": 35430,
     "factnameh": 6668,
     "hooshvand": 827,
-    "masoudsharings": 1294,
+    "masoudsharings": 1295,
     "codecloude": 2721,
     "caulfild": 12736,
     "geekalerts": 4144,
@@ -39,14 +39,14 @@
     "socialmediaanalysis": 1224,
     "startup360": 10601,
     "wbnet": 108172,
-    "nooshdaroo_web": 1812,
-    "sut_tw": 157159,
-    "dirty_kids": 409911,
+    "nooshdaroo_web": 1813,
+    "sut_tw": 157165,
+    "dirty_kids": 409917,
     "jebhe_parsi": 44154,
     "futballbadtv": 275798,
-    "rapkiingnews": 105546,
-    "koz_lism": 31770,
-    "comentive": 45103,
+    "rapkiingnews": 105548,
+    "koz_lism": 31771,
+    "comentive": 45104,
     "dailyofethnicjokes": 8451,
     "chehreye_shahrestan": 44446,
     "shaantaazhgar": 12264,
@@ -55,325 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133555,
-    "officialpersiatwiter": 540951,
-    "footfun2020": 202193
+    "uttweet": 133558,
+    "officialpersiatwiter": 540961,
+    "footfun2020": 202195
   },
   "recent_posts": [
-    {
-      "ts": 1797941575.0,
-      "hash": "aaf43dd5be19c32e9dbe400a",
-      "norm_text": "بهش گفتم کرم این کیک مزه ی پارافین نمی ده؟ یه نگاهی به بسته اش کرد و گفت اتفاقا کارخونه اش هم تو مشهده _1314_",
-      "channel": "uttweet",
-      "msg_id": 133494,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1801
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797941899.0,
-      "hash": "6ad9d6d9d97a0e202385f24b",
-      "norm_text": "کدوم ایرانه اینجا",
-      "channel": "rapkiingnews",
-      "msg_id": 105492,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1802
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797942181.0,
-      "hash": "be3efec00a42e1788b2c69d5",
-      "norm_text": "خوش به حال حمید شبخیز همونجوری زندگی میکنه که مدنظر خیام بود علی مطبوعات",
-      "channel": "uttweet",
-      "msg_id": 133496,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1803
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797942216.0,
-      "hash": "1fa778d214cda50351d12f23",
-      "norm_text": "breaking xbox live down users unable to sign in",
-      "channel": "insiderpaper",
-      "msg_id": 46636,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        750
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797942314.0,
-      "hash": "a8607e381d1a58708a20a593",
-      "norm_text": "یه زنه اسم جهارقلوهاشو گذاشته سامر اتم وینتر و جسیکا حالا کامنت های ملت واقعا عالیه فقط باقرزاده ملینسا",
-      "channel": "sut_tw",
-      "msg_id": 157083,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1804,
-        1805,
-        1806
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797942336.0,
-      "hash": "78a82f9d7db0b86e504d7541",
-      "norm_text": "breaking facing new ai risks trump task force issues new memo to show it already has tools to oversee ai and protect americans ap",
-      "channel": "insiderpaper",
-      "msg_id": 46637,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        751
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797942421.0,
-      "hash": "d9be1aa5ea7123842d8ee08e",
-      "norm_text": "اونجایی که میفهمی ماشین سدان از شاسی بلند خیلی راحت تر و بهتره، یعنی بالغ شدی lasts0ldier",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540776,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1807
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797942481.0,
-      "hash": "ce0eccf9ff7fe80a218048a2",
-      "norm_text": "این خارجیا اذیت نیستن شروع زمستونشون 21 دسامبره؟ زنده باد تقویم ایرانی _ベヘナム بهنام_",
-      "channel": "uttweet",
-      "msg_id": 133497,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1808
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797942672.0,
-      "hash": "fa570ee44b0dd8d815adee2e",
-      "norm_text": "بانوهای ایرانی سخت در تلاشن تا بتونن شبیه داف های روسی بشن",
-      "channel": "koz_lism",
-      "msg_id": 31762,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1809
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797942841.0,
-      "hash": "9fb58b32133328b9ab084b78",
-      "norm_text": "بیب",
-      "channel": "uttweet",
-      "msg_id": 133498,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1810
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797942924.0,
-      "hash": "5b2274c4f95a0eb913ae7852",
-      "norm_text": "هر کی کاپشن داره از قدیم داره یاس",
-      "channel": "sut_tw",
-      "msg_id": 157087,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1811
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797943219.0,
-      "hash": "e9b1e0755844af5e83bc77d0",
-      "norm_text": "عزیزان لطفا وقتی برنامه دورهمی هست، بدون اجازه و اطلاع دادن به بقیه، کسی رو دعوت نکنید، ممکنه بعضی از افراد باهم اصطکاک داشته باشند که شما بی خبری یا به هر دلیلی راضی نباشند، دعوت کردن افراد بدون اطلاع به دیگران نوعی خودخواهی و با عرض پوزش حماقت است افشید",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540778,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1812
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797943516.0,
-      "hash": "850041558c3a33c6f06e2136",
-      "norm_text": "ظاهرا علیرضا قربانی، دارنده سیمکارت سفید، برنامه دارد میراث تاریخی و طبیعی ایران را یکی یکی به نابودی بکشاند بعد از تخت جمشید، حالا نوبت ژیوپارک جهانی قشم است که لودرها و ماشین آلات سنگین برای برگزاری کنسرت او به جان طبیعت چند میلیون ساله اش بی افتند و آن را تخریب کنند",
-      "channel": "dirty_kids",
-      "msg_id": 409831,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1813
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797943525.0,
-      "hash": "af035e2a26f049518a83e1dd",
-      "norm_text": "میشه انقدر از بابانویل درخواست پسر 10 10 نکنید ؟ این دفه سومیه که سعی داره منو ببره cina",
-      "channel": "sut_tw",
-      "msg_id": 157089,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1814
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797943980.0,
-      "hash": "e73e47accb434788397640a5",
-      "norm_text": "انفجار 4 نفتکش توسط سپاه هم اکنون",
-      "channel": "rapkiingnews",
-      "msg_id": 105493,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1815
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797943981.0,
-      "hash": "cd2c873b5b7a3a05bb862304",
-      "norm_text": "یه خانومی اومد پیشم برای سرماخوردگی، من سومین دکتری بودم که مراجعه میکرد، حالا داروهای قبلیشو ببین سفازولین، دگزا، کترولاک، کوآموکسی و انواع شربت و قرص هیچی دیگه، چیزی به ذهنم نرسید، بستریش کردم شیمی درمانی بشه تربچه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540780,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1816
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797944341.0,
-      "hash": "5f9efa9913d3852329160274",
-      "norm_text": "نیکزاد میزان افزایش حقوق در سال آینده قطعی نیست نایب رییس مجلس در پاسخ به تذکر نماینده مردم مهریز و بافق در مجلس شورای اسلامی تاکید کرد دولت اعلام کرده است که افزایش حقوق ها در سال آینده 60 درصد خواهد بود، اما لزوما میزان افزایش به همین عدد محدود نمی شود",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540781,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1817
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797944450.0,
-      "hash": "4bab5800a68352852be088be",
-      "norm_text": "چرا استرس باعث میشه موها فقط از سر بریزن؟ نمیشه از باسن، پاها و یه جای دیگه بریزن؟؟؟؟ _ملک عذاب_",
-      "channel": "uttweet",
-      "msg_id": 133501,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1818
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797944461.0,
-      "hash": "9ea42e498ba90f9d9c538326",
-      "norm_text": "وقتی میخوای تو یه رستوران ادایی دستات رو بشوری rojan",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540782,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1819
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797944821.0,
-      "hash": "39de9590e285782fa0153d0f",
-      "norm_text": "با دیجی پی من واسه زیدم یه چیزی خریدیم گفت پول می زنم قسطاشو بده با یه حالت زرنگ طوری گفتم پولتو میخورم قسطاتم نمیدم گفت احمق میان سراغ خودت زید زیدان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540783,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1820
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797944821.0,
-      "hash": "a1c953aa619d751909663819",
-      "norm_text": "مردم درک نمیکنن که تبدیل شدن به کسی کاملا متفاوت از کسایی که تورو بزرگ کردن چه تلاش روانی ای می طلبه رضا",
-      "channel": "uttweet",
-      "msg_id": 133502,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1821
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797945080.0,
-      "hash": "9937505b3ff80f25f5d33cb1",
-      "norm_text": "new mexico charges vampire novelist accused of inspiring murder read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46638,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        752
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797945197.0,
-      "hash": "4783eef63de5e2f031916dc6",
-      "norm_text": "این مهندس رضا شهرابی فراهانی صنایع شیمیایی که صفادشت زدن و احتمالا هم هدف اصلی ترور خود این نبوده و همراهش بوده که اسمش رو نگفتن ، خودش برداشته کلی نامه و مکاتبه گذاشته توی قسمت معرفی شرکت تو سایتش مملکته",
-      "channel": "mamlekate",
-      "msg_id": 105686,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        753
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797945241.0,
-      "hash": "d0fad3525fe464548abeac86",
-      "norm_text": "وضعیت حافظه ام جوریه که از یه انلاین شاپه سفارش داده بودم پولمو خورده بود،امروز دوباره اومدم ازش سفارش بدم پیام خودمو دیدم کویین چنگولی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540784,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1822
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797945311.0,
-      "hash": "1ffe9cee0f966e768db407a4",
-      "norm_text": "روزی رو می بینم که ترامپ توی ویدیو میگه یه دقیقه اسکرول نکن، چهارتا ایده دارم که مطمینم ار شنیدن آخریش شگفت زده می شی _چی_",
-      "channel": "uttweet",
-      "msg_id": 133503,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1823
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797946021.0,
-      "hash": "49c263c990a9acf6e52515e4",
-      "norm_text": "به طرز وحشتناکی از کسایی که میگن دسخوش دشخوس متنفرم 𝑴",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540786,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1824
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797946142.0,
       "hash": "b5cba11744d75f51ca76c57c",
@@ -4533,14 +4219,14 @@
       "has_media": false
     },
     {
-      "ts": 1798008712.0,
-      "hash": "644715fe72a3bb1aea7517f2",
-      "norm_text": "ایران برای دور زدن محاصره دریای عرب توسط ایالات متحده، به بنادر خود در دریای خزر روی آورده است مجموع واردات از روسیه، قزاقستان، ترکمنستان و آذربایجان از ماه جولای سال 2026 به طور چشمگیری افزایش یافته است",
-      "channel": "mazene",
-      "msg_id": 125164,
+      "ts": 1798023547.0,
+      "hash": "51cecdbb56b68da59bb4e432",
+      "norm_text": "ایران بخش زیادی از تجارت خود را از خلیج فارس به دریای خزر منتقل کرده تا محاصره دریایی ایالات متحده را دور بزند بلومبرگ گزارش داد که ایران واردات مواد غذایی و خوراک دام از روسیه را از طریق دریای خزر افزایش داده است واردات از طریق بنادر دریای خزر 76 درصد افزایش یافته است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40576,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        857
+        900
       ],
       "has_media": true
     },
@@ -6099,50 +5785,324 @@
         898
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798023012.0,
+      "hash": "947a1411f0922f35dd4f1d6c",
+      "norm_text": "breaking uk pension giant fidelity international which manages 120 billion for 1 7 million customers confirms cyberattack as hackers steal customers personal data",
+      "channel": "insiderpaper",
+      "msg_id": 46662,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        899
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798023023.0,
+      "hash": "122d91440adec85cf78c0b88",
+      "norm_text": "زیر لباس خانم ها چه خبر بوده؟ این ویدیو تو 25 ثانیه نشون میده زیر لباسهای خانمها تو دوره های مختلف تاریخی چه سازه هایی بوده این خانمها علاوه بر ابنکه باید تصمیم بگیرن چی بپوشن باید انتخاب هم میکردن که فنر بپوشن، سبد حصیری و از صفحه her hidden story _mobogart_",
+      "channel": "uttweet",
+      "msg_id": 133556,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2147
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798023246.0,
+      "hash": "7bd5dbe8ecc1dcbf6d873f5e",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45104,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2148
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798023248.0,
+      "hash": "004a08316a67605267578749",
+      "norm_text": "غذای ایرانی نه فقط از نظر سلامتی برای آدم ضرر دارد، بلکه در دنیای امروز دو سه ساعت زمان صرف پخت وپز کردن عملا نشدنی ست اگر ما به این طعم ها عادت داریم دستکم با صدای بلند نگوییم بهترین غذای دنیاست چون قرمه سبزی برای دیگران صرفا سس سیاهی ست روی برنج، پر از روغن قلب خراب کن armin ebrahimi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540953,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2149
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798023311.0,
+      "hash": "c9a80870bb2099ce7d76a76d",
+      "norm_text": "هوس حلوا کردم و الکی به مامانم گفتم خواب بابا رو دیدم براش یه حلوا درست می کنی؟ گفت این دهمین بار تو این هفته س که یه چیز هوس می کنی و می گی خواب بابا رو دیدی درست نمی کنم مامان درست نیست دل بچه یتیم رو اینجوری بشکونی the t",
+      "channel": "sut_tw",
+      "msg_id": 157161,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2150
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798023318.0,
+      "hash": "c8e63301791c72d87910b3a4",
+      "norm_text": "والحبیب یفعل ما یشاء و معشوق هر چه خواهد کند رساله قشیریه نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13113,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        426
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798023558.0,
+      "hash": "13fca079df9f6e5e974e1824",
+      "norm_text": "وقتی فکر می کنی 40 رو بگی 39 و 150 رو بگی 147 دیگه کسی فکر نمی کنه هر عددی که از فلسطین میاد بیرون سیکیم خیاریه",
+      "channel": "aqvalanam",
+      "msg_id": 35428,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        427
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798023668.0,
+      "hash": "15639be8d3a021d3885c0725",
+      "norm_text": "الناز شاکر دوست به یک سال حبس تعزیری و محرومیت از فعالیت های سیاسی، مجازی و هنری محکوم شد دادگاه تجدیدنظر استان تهران، حکم بدوی یکسال حبس تعزیری و دوسال محرومیت، صادره از دادگاه انقلاب علیه الناز شاکردوست، بازیگر سینما را به دلیل انتشار یک استوری دل نوشته",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540954,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2151
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798023839.0,
+      "hash": "a6b33caed2a447816066f7c9",
+      "norm_text": "حکومت علی ساختاری نداشت که خواهر مخالف را بازداشت کنند تا برادر خودش را معرفی کند",
+      "channel": "aqvalanam",
+      "msg_id": 35429,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        428
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798023839.0,
+      "hash": "9faa5f9f9457f192da9848a7",
+      "norm_text": "واتساپ رمزنگاری پیام ها را در برابر کامپیوترهای کوانتومی مقاوم می کند یکی از نگرانی های کارشناسان امنیت سایبری این است که هکرها از همین امروز اطلاعات رمزنگاری شده ی کاربران را جمع آوری و ذخیره کنند تا چند سال دیگر، با کمک کامپیوترهای کوانتومی قدرتمند، رمز آن ها را بشکنند به این شیوه ی حمله امروز ذخیره کن، فردا رمزگشایی کن store now decrypt later می گویند حالا شرکت متا اعلام کرده که ارتقای رمزنگاری سرتاسری end to end encryption پیام های واتساپ را برای مقابله با همین تهدید آغاز کرده است در روش جدید که به آن رمزنگاری ترکیبی پساکوانتومی می گویند، الگوریتم های مقاوم در برابر کامپیوترهای کوانتومی در",
+      "channel": "nooshdaroo_web",
+      "msg_id": 1813,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        429,
+        430
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798023909.0,
+      "hash": "b059f2300aac63d1fb8624ae",
+      "norm_text": "همسرم هستن chimich",
+      "channel": "sut_tw",
+      "msg_id": 157163,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2152
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798023916.0,
+      "hash": "432eeafaa0df36ccc1acc561",
+      "norm_text": "spacex is on track to buy 250 billion in nvidia chips in 2027 nyt",
+      "channel": "insiderpaper",
+      "msg_id": 46663,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        901
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798024028.0,
+      "hash": "a627d5d0645a994f87310973",
+      "norm_text": "بدترین مدل کمک کردن، پرسیدنه، آب میخوای، غذا میخوای، کمک میخوای، کمک خواستی خبرم کن و کمک کردن پرسیدنی نیست، ارایه کردنی و زورکیه، حتی به غلط، حتی به پس زده شدن، قبل از اینکه اون آدم بین غرور و استیصالش مجبور به انتخاب شه کمک یعنی دستمو بگیر نه میخوای دستتو بگیرم؟ کتابشاه سوم",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540957,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2153
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798024064.0,
+      "hash": "9ca5c70f8cc54cf2b0010c3d",
+      "norm_text": "عکس جدید از مجتبی خامنه ای که رسانه های داخلی منتشر کردن",
+      "channel": "rapkiingnews",
+      "msg_id": 105547,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2154
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798024090.0,
+      "hash": "1e4bbb4d030130a2ec417f63",
+      "norm_text": "ماجراهای ناگوارتر کلیف بوث 2026 احتمالا فیلم روزی روزگاری در هالیوود ساخته کویینتین تارانتیو 2019 با بازی لیوناردو دیکاپریو، براد پیت ، ماگو رابی و را دیده باشید تارانتینو پیشنهاد داد ادامه ای بر آن ساخته بشه با بازی براد پیت در همان کاراکتر کلیف بوث و فیلمنامه ای برای نوشت و البته دیوید فینچر هم آن را کارگردانی کرد که شد این فیلم جدید فیلمی که گفته می شود آخرین ساخته دیوید فینچر خواهد بود و او کارگردانی را احتمالا کنار خواهد گذاشت داستان فیلم درباره کلیف بوث است که در نقش یک فیکسر حل وفصل کننده مشکلات پشت پرده این بار در استودیوهای هالیوود فعالیت می کند فیلم خیلی مورد توجه ووتبلیغ بود و به دل",
+      "channel": "mohem_mat",
+      "msg_id": 148233,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        902
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798024183.0,
+      "hash": "28dc6b7d2dc0abc0545952bf",
+      "norm_text": "کشف تراشه های شرکت آمریکایی انویدیا در پهپادهای ایرانی سازمان های اطلاعاتی ایالات متحده در پهپادهای ایرانی تراشه های شرکت آمریکایی انویدیا را شناسایی کرده اند مقام های دفاعی آمریکا می گویند این قطعات از طریق شبکه ای از واسطه ها در جنوب شرق آسیا و چین به ایران رسیده اند",
+      "channel": "mamlekate",
+      "msg_id": 105703,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        903
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798024215.0,
+      "hash": "0bdca13fd20ff2f074b27fd1",
+      "norm_text": "حرام زادگی برای طرفداران جمهوری اسلامی فحش نیست ، سبک زندگیشونه",
+      "channel": "dirty_kids",
+      "msg_id": 409912,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2155
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798024216.0,
+      "hash": "a601e8f30b422c7f50ad6b77",
+      "norm_text": "جمهوری اسلامی اینطوری دلقک هاش بر یه گواهی نامه موتور به دختران و زنان فعال کرده واسش آهنگ و کلیپ ساخته اونم با حجاب بدبختی اینجاست این زنه رو 2 5 میلیون فالو دارن و همین ویدیو در اینستا 2 میل بازدید داشته است",
+      "channel": "dirty_kids",
+      "msg_id": 409913,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2156
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798024373.0,
+      "hash": "03c60db6ae4988feca8093e0",
+      "norm_text": "یه دختر و پسر 10 و 11 ساله این صحنه های رمانتیک رو تو تیک تاک پست کردن",
+      "channel": "dirty_kids",
+      "msg_id": 409914,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2157,
+        2158,
+        2159
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798024448.0,
+      "hash": "496c4d0a5040daa923a80ba3",
+      "norm_text": "خود خمسه هم آقای خلوت کنید رو تا الان ندیده بود فقط اونجاش که گفت ای تو روووووووووحت سباستین",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540958,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2160
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798024737.0,
+      "hash": "9ad0ae3c895b49ccda70ddd9",
+      "norm_text": "بچه که بودم فکر می کردم زندگی چقدر آسونه، بزرگتر که شدم فهمیدم بابا آسونش کرده بود روز پدر مبارک باباجون",
+      "channel": "rapkiingnews",
+      "msg_id": 105548,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2161
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798024819.0,
+      "hash": "3eb911c5bb199ab4ed2ac167",
+      "norm_text": "حس بعد اینکه درس خوندی و فهمیدی که درسو فهمیدی از اسامی دارای ناز",
+      "channel": "sut_tw",
+      "msg_id": 157164,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2162
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798024858.0,
+      "hash": "d8560adea0416feaeaffd042",
+      "norm_text": "جهش 34 درصدی تجارت چین و کشورهای عرب منطقه در نوامبر؛ سقوط تجارت با ایران تجارت دوجانبه چین و کشورهای عرب حوزه خلیج فارس و عمان در ماه نوامبر به 38 میلیارد و 430 میلیون دلار رسید که 34 درصد بالاتر از نوامبر پارسال است رقمی نزدیک به بودجه عمومی کل سال 1405",
+      "channel": "mamlekate",
+      "msg_id": 105704,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        904
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798024868.0,
+      "hash": "f514d8c05eb829ede65d254c",
+      "norm_text": "مردم براش جان اسمیت",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540960,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2163
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798024916.0,
+      "hash": "b780b94830e2e43de52f5136",
+      "norm_text": "مناسبتهای ایرانی نه براساس تولد و مرگ کسیه، نه عروج و مروج یا هجرت کسی، کاملا based on natur _derselbesia_",
+      "channel": "uttweet",
+      "msg_id": 133558,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2164
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798025110.0,
+      "hash": "9f6159ecc8b4acd3fcdbd356",
+      "norm_text": "چرا به مراجعه کنندگان بیمارستان میگن مریض ولی به مراجعه کنندگان رستوران نمیگن گشنه ؟ یگانه",
+      "channel": "sut_tw",
+      "msg_id": 157165,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2165
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/409680",
-    "dirty_kids/409681",
-    "dirty_kids/409682",
-    "dirty_kids/409683",
-    "dailyofethnicjokes/8365",
-    "dailyofethnicjokes/8366",
-    "hooshvand/807",
-    "dailyofethnicjokes/8367",
-    "dailyofethnicjokes/8368",
-    "dailyofethnicjokes/8369",
-    "dailyofethnicjokes/8370",
-    "dailyofethnicjokes/8371",
-    "dailyofethnicjokes/8372",
-    "dailyofethnicjokes/8373",
-    "persiannbloomberg/74086",
-    "dailyofethnicjokes/8374",
-    "dailyofethnicjokes/8375",
-    "dailyofethnicjokes/8376",
-    "rapkiingnews/105432",
-    "dailyofethnicjokes/8377",
-    "dailyofethnicjokes/8378",
-    "dailyofethnicjokes/8379",
-    "dailyofethnicjokes/8380",
-    "bbtoday/99886",
-    "chehreye_shahrestan/44397",
-    "dailyofethnicjokes/8381",
-    "dailyofethnicjokes/8382",
-    "dailyofethnicjokes/8383",
-    "dailyofethnicjokes/8384",
-    "chehreye_shahrestan/44398",
-    "dailyofethnicjokes/8385",
-    "dailyofethnicjokes/8386",
-    "dailyofethnicjokes/8387",
-    "persiannbloomberg/74087",
-    "mamlekate/105669",
-    "persiannbloomberg/74088",
-    "dailyofethnicjokes/8388",
-    "hooshvand/813",
-    "rapkiingnews/105434",
-    "mamlekate/105670",
-    "rapkiingnews/105435",
     "mohem_mat/148069",
     "mohem_mat/148070",
     "startup360/10588",
@@ -8101,6 +8061,47 @@
     "sut_tw/157159",
     "officialpersiatwiter/540951",
     "chehreye_shahrestan/44446",
-    "twitter_neviss/62533"
+    "twitter_neviss/62533",
+    "insiderpaper/46662",
+    "uttweet/133556",
+    "footfun2020/202194",
+    "officialpersiatwiter/540952",
+    "comentive/45104",
+    "officialpersiatwiter/540953",
+    "sut_tw/157161",
+    "negaaraan_ac/13113",
+    "aqvalanam/35427",
+    "ir_breakingnews/40576",
+    "aqvalanam/35428",
+    "sut_tw/157162",
+    "ir_breakingnews/40577",
+    "officialpersiatwiter/540954",
+    "aqvalanam/35429",
+    "nooshdaroo_web/1813",
+    "koz_lism/31771",
+    "sut_tw/157163",
+    "officialpersiatwiter/540955",
+    "insiderpaper/46663",
+    "footfun2020/202195",
+    "officialpersiatwiter/540957",
+    "rapkiingnews/105547",
+    "mohem_mat/148233",
+    "aqvalanam/35430",
+    "mamlekate/105703",
+    "dirty_kids/409912",
+    "dirty_kids/409913",
+    "uttweet/133557",
+    "dirty_kids/409914",
+    "officialpersiatwiter/540958",
+    "masoudsharings/1295",
+    "officialpersiatwiter/540959",
+    "rapkiingnews/105548",
+    "dirty_kids/409917",
+    "sut_tw/157164",
+    "mamlekate/105704",
+    "officialpersiatwiter/540960",
+    "uttweet/133558",
+    "sut_tw/157165",
+    "officialpersiatwiter/540961"
   ]
 }
