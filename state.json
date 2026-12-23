@@ -47,7 +47,7 @@
     "rapkiingnews": 105600,
     "koz_lism": 31780,
     "comentive": 45111,
-    "dailyofethnicjokes": 8453,
+    "dailyofethnicjokes": 8458,
     "chehreye_shahrestan": 44454,
     "shaantaazhgar": 12264,
     "gamenei": 459,
@@ -60,42 +60,6 @@
     "footfun2020": 202230
   },
   "recent_posts": [
-    {
-      "ts": 1798006361.0,
-      "hash": "39402722998bc1ff125cd4c6",
-      "norm_text": "اتاق خاتم، کاخ مرمر 𝔼𝕃şəℕ ξ",
-      "channel": "mohem_mat",
-      "msg_id": 148208,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        851
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798006390.0,
-      "hash": "954dfacce163b1c37c90175e",
-      "norm_text": "ترامپ درباره ایران ایرانی ها خودشان بهتر رفتار کنند این آخرین هشدار است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74181,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        852
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798006447.0,
-      "hash": "08cc1b9e70f4a99204e4198f",
-      "norm_text": "به بابام میگم دوس داری روز پدر برات چی بگیرم؟ میگه از خونه برو بیرون، همینکه یه مدت نبینمت بهترین کادوعه پسرم واکی باباشی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540899,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2051
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798020364.0,
       "hash": "92d14055f3a03570c19a7364",
@@ -6121,14 +6085,45 @@
         2415
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798065522.0,
+      "hash": "bc0e7950b3c572b759b7b3eb",
+      "norm_text": "دریای لارپ ساحل نداره، بازار پروانه و کافه برف همشو آسفالت کردن",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8454,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2416
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798066809.0,
+      "hash": "9acef08327b1925662687031",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8456,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2417
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798066825.0,
+      "hash": "0d84ae07b85bdacdbf34362c",
+      "norm_text": "تا به حال با هیچکس به اندازه اون پسره که فیلمبردار نیست احساس نزدیکی و هم فکری نکرده بودم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8457,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2418
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "sut_tw/157029",
-    "officialpersiatwiter/540613",
-    "officialpersiatwiter/540614",
-    "sut_tw/157030",
-    "officialpersiatwiter/540615",
     "caulfild/12726",
     "caulfild/12727",
     "bbtoday/99893",
@@ -8123,6 +8118,11 @@
     "uttweet/133607",
     "codecloude/2728",
     "koz_lism/31780",
-    "dailyofethnicjokes/8453"
+    "dailyofethnicjokes/8453",
+    "dailyofethnicjokes/8454",
+    "dailyofethnicjokes/8455",
+    "dailyofethnicjokes/8456",
+    "dailyofethnicjokes/8457",
+    "dailyofethnicjokes/8458"
   ]
 }
