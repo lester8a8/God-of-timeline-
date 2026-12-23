@@ -14,7 +14,7 @@
     "disclosetv": 22465,
     "mohem_mat": 148274,
     "persiannbloomberg": 74206,
-    "mazene": 125172,
+    "mazene": 125173,
     "negaaraan_ac": 13119,
     "aqvalanam": 35439,
     "factnameh": 6670,
@@ -41,14 +41,14 @@
     "wbnet": 108179,
     "nooshdaroo_web": 1817,
     "sut_tw": 157206,
-    "dirty_kids": 409968,
+    "dirty_kids": 409978,
     "jebhe_parsi": 44160,
     "futballbadtv": 275798,
-    "rapkiingnews": 105588,
-    "koz_lism": 31778,
-    "comentive": 45110,
+    "rapkiingnews": 105590,
+    "koz_lism": 31779,
+    "comentive": 45111,
     "dailyofethnicjokes": 8452,
-    "chehreye_shahrestan": 44453,
+    "chehreye_shahrestan": 44454,
     "shaantaazhgar": 12264,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -56,238 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133601,
-    "officialpersiatwiter": 541089,
-    "footfun2020": 202226
+    "officialpersiatwiter": 541097,
+    "footfun2020": 202228
   },
   "recent_posts": [
-    {
-      "ts": 1797978473.0,
-      "hash": "4b393112cc5cb9f93c3013d9",
-      "norm_text": "larp it till you make it",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8431,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2020
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797978560.0,
-      "hash": "cfc78b697f00159aeeebd15d",
-      "norm_text": "بیانیه دولت عراق کمیته ای به ریاست هادی العامری برای سفر به ایران و بررسی دلایل حملات به نفتکش های عراق تشکیل شد",
-      "channel": "bbtoday",
-      "msg_id": 99902,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        822
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797978629.0,
-      "hash": "ce8b97965052a192cc6ed6ec",
-      "norm_text": "قدیما شبا کصشر میگفتم مردم لفت میدادن الان جوین میدن اینا همش بخاطر اینه شبانه شروع کردم بگم کیرم تو مشهد",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8432,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2021
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797978630.0,
-      "hash": "ca7caaae9faf6dcf2fc4970b",
-      "norm_text": "گاهی یادشون میره که قبلا گفتن اسلام به تنهایی کامله",
-      "channel": "aqvalanam",
-      "msg_id": 35413,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        401
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797978916.0,
-      "hash": "96ecc9f83620120809556930",
-      "norm_text": "متالیکا خیلی حوصله سر بره هربار می خوام گوشش بدم خوابم میگیره",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8433,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2022
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797979176.0,
-      "hash": "200329a6ed2fcb77e0387d67",
-      "norm_text": "انقدر بدم میاد یه آهنگ خوب تموم میشه باید پنجاه تا اسکیپ کنی تا آهنگ خوب بعدی پلی بشه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8436,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2023
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797979277.0,
-      "hash": "0d53caa2551b47865d3b36ee",
-      "norm_text": "حتی موزیک گوش کردنم تو هوای سرد بیشتر حال میده",
-      "channel": "rapkiingnews",
-      "msg_id": 105537,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2024
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797979377.0,
-      "hash": "d05638f04a85ef91283e70ea",
-      "norm_text": "مرد روز نمی خواد، کیر کمتر می خواد",
-      "channel": "rapkiingnews",
-      "msg_id": 105538,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2025
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797979467.0,
-      "hash": "0f39036d8072e3bf6ed00330",
-      "norm_text": "music is just a form of self expression and idk what this expresses but i fuck with it heavily",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8438,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2026
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797979679.0,
-      "hash": "0f97e8327fd474daa210827b",
-      "norm_text": "من معذرت میخوام که شبا آهنگ میذارم اینجا به هرحال چنل خودمه اکشولی معذرت نمیخوام همین که هست اگه خانوما اذیت شدن معذرت میخوام پسرا هم اذیت شدن که شدن بکیرم میخواستن اذیت نشن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8440,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2027
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797979800.0,
-      "hash": "e5c0ef81bc72fe78a5b2882c",
-      "norm_text": "امید با پروفایل مسی لفت داد",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8442,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2028
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797979944.0,
-      "hash": "52998e76ac047daebc046dea",
-      "norm_text": "همه اونایی که آهنگای منو فوروارد میکنن دوست دارم عاشقشونم الهی کل مشهد فداتون بشن خوشگلای خوش سلیقه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8443,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2029
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797980021.0,
-      "hash": "c56be9354208eb1125124c07",
-      "norm_text": "نیما با پروفایل داریوش تریاکی و یکی با پروفایل خامنه ای لفت دادن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8444,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2030
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797980072.0,
-      "hash": "aebc6577e7323b6e55f18f50",
-      "norm_text": "اگه اونی که فوروارد کرده خودش مشهدی باشه چی؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8446,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2032
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797980147.0,
-      "hash": "c21f4fe19a44777213924a54",
-      "norm_text": "خوابمون میاد یه جوک آخر شبی بگو بریم بخوابیم فردا کار و زندگی داریم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8447,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2033
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797980157.0,
-      "hash": "bbc4913548078ed0df997b44",
-      "norm_text": "ترکه میره خواستگاری، بابای عروس بهش میگه اون گلی که زدی به یقت خارش اذیتت نمیکنه؟ ترکه میگه خارش که نه ولی گلدونش که تو لباسمه بیچارم کرده",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8448,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2034
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797980170.0,
-      "hash": "275e3c3de2663ab066b1839f",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44438,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2035
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797980538.0,
-      "hash": "7460e6651780a3b828234419",
-      "norm_text": "شب مشهدیای چنل بخیر باقی نه not",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8449,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2036
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797981929.0,
-      "hash": "b84d2afddfb68cb1bc20ecbd",
-      "norm_text": "داشی خنده نداره اگر خونده باشی فردوسی داخل کتابش ب تورک ها توهین میکنه ک بعدش امیر تیمور میبره سر قبرش ک اسبش میرینه رو قبرش و میگه چشم هایت را باز کن و ببین من یک تورک هستم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44439,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2037
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797983126.0,
       "hash": "adc4c87cf5f069e25922eda7",
@@ -6108,29 +5880,243 @@
         2358
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798056334.0,
+      "hash": "45c9eed458a2cbb3db2f4036",
+      "norm_text": "در مورد این تفکر چیزهای زیادی میشه گفت نداشتن ادب،نداشتن فرهنگ،نداشتن همدلی اما مهمترین چیزی که میشه گفت اینه که قدیمی ها می گفتند هر خرجی برای زنت می کنی بکن اما خونه بنامش نزن امید جان این کار رو کرده و الان باید پاسخش رو بگیره star",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541090,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2359
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798056621.0,
+      "hash": "6b40e8f651ac8e36529d7053",
+      "norm_text": "آرنایو مارتینز، خبرنگار اسپانیایی کیلیان امباپه و استر اکسپوزیتو بعد از چند ماه رابطه میخوان با هم زندگی کنن گفته می شه استر قراره تو عمارت 11 میلیون یورویی امباپه تو منطقه لا فینکای مادرید زندگی کنه؛ این ملک قبلا متعلق به گرت بیل بوده و یکی از محله های لوکس و اختصاصی اسپانیاست البته این خبر هنوز از طرف امباپه یا استر رسما تایید نشده nas",
+      "channel": "footfun2020",
+      "msg_id": 202227,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2360
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798056721.0,
+      "hash": "dccc2bee34d4bc4284066574",
+      "norm_text": "اتفاقا اونجایی که دخترای پیجشو آنفالو کرد باید بترسی اون زمین بازیش پیجش نیست yc",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541092,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2361
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798056988.0,
+      "hash": "ec50a61df8ed8854db229684",
+      "norm_text": "شبکه 15 تلویزیون اسراییل گزارش داد که آیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح های شیمیایی را در کنار مهار برنامه هسته ای و موشک های بالستیک، در فهرست اهداف مشترک خود قرار داده اند همچنین رایزنی ها درباره احتمال حمله نظامی به ایران همچنان ادامه دارد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541093,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2362
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798057081.0,
+      "hash": "e1517ef94f26123cecf13b4f",
+      "norm_text": "دیلی میل بانک های کانادایی چند روز پس از هشدار دولت در مورد حمله سایبری، با کمبود نقدینگی مواجه شدند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541094,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2363
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798057172.0,
+      "hash": "feff7f27fda82546371f9d32",
+      "norm_text": "من عاشق اینم که یکی واسم آهنگ بفرسته، مخصوصا وقتی که حرف دلش رو در قالب آهنگ بزنه",
+      "channel": "rapkiingnews",
+      "msg_id": 105589,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2364
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798057261.0,
+      "hash": "daf8bc682aae8fb5de546805",
+      "norm_text": "کیفیت ویدیو کال من با داداشم تو ایران nima",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541095,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2365
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798057621.0,
+      "hash": "00e6027779970ef265f114e5",
+      "norm_text": "من دقت کردم همیشه دنبال راه های برون رفت از وضعیت فعلی بودم نه راه های درون رفت به وضعیت مطلوب ho𝕄a𝕏",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541096,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2366
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798057808.0,
+      "hash": "8b5e5f2ba9717095cd3653cd",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45111,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2367
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798057853.0,
+      "hash": "7216b27bab2da5b769400741",
+      "norm_text": "سلامتی همه ی پدرهای بی اعصاب",
+      "channel": "dirty_kids",
+      "msg_id": 409969,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2368
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798057854.0,
+      "hash": "87f69140dc872ddf47e4d19b",
+      "norm_text": "پاسخ حجت الاسلام محمدی گلپایگانی درباره وصیت نامه رهخر ش هید",
+      "channel": "dirty_kids",
+      "msg_id": 409970,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2369
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798057994.0,
+      "hash": "3513d65f8db3f49c662a412f",
+      "norm_text": "واقعا بوی حسادت میزنه بالا عکسای خودشونو باید ببینید",
+      "channel": "dirty_kids",
+      "msg_id": 409971,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2370,
+        2371,
+        2372,
+        2373,
+        2374,
+        2375,
+        2376
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798057994.0,
+      "hash": "4966f40b3d6bec76259408e4",
+      "norm_text": "وقتی فقط میشنوم و سعی میکنم راهکار ندم",
+      "channel": "dirty_kids",
+      "msg_id": 409978,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2377
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798058191.0,
+      "hash": "ccaaf5aef8d56f28a82a22b5",
+      "norm_text": "خونه مجردی اینجوریه که نشستی داری کارتو می کنی یهویی یادت میفته که عه دو هفته ست میوه نخوردی mohammad shahverdi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541097,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2378
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798058284.0,
+      "hash": "b6551e08a07a588727d762d4",
+      "norm_text": "یکی از بانوان ساکن اصفهان به این شکل رفت تو فست فودی و یه پیتزا قارچ وگوشت سفارش داد",
+      "channel": "koz_lism",
+      "msg_id": 31779,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2379
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798058356.0,
+      "hash": "d2e16714e9215163c14e729e",
+      "norm_text": "ویناک میخواد دیس بدههه",
+      "channel": "rapkiingnews",
+      "msg_id": 105590,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2380
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798058378.0,
+      "hash": "816e039243c31beeb8eadadd",
+      "norm_text": "مهدی رباطی به نظر جمعبندی سفر این بود که تا تکمیل اثر محاصره جنگ را شروع نمی کنند و ظاهرا علی رغم صحبت هایی که می شود ایران هم اقدامی برای شکست حداقل با داده های تا امروز نخواهد کرد اسفند ماه حساسی خواهد بود برای کشور",
+      "channel": "mazene",
+      "msg_id": 125173,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        978
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798058411.0,
+      "hash": "ec5983f4be3d16661fbf5098",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44454,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2381
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798058525.0,
+      "hash": "87a2a0fc9e9f62bedcd15912",
+      "norm_text": "تورنیکه، برادر کوچیک تر خویچا کواراتسخلیا، پیشنهاد پاریسن ژرمن رو رد کرده و می خواد به تیم دیگه ای بره rgh",
+      "channel": "footfun2020",
+      "msg_id": 202228,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2382
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "vahidonline/79525",
-    "uttweet/133431",
-    "hooshvand/815",
-    "vahidonline/79526",
-    "footfun2020/202140",
-    "dirty_kids/409725",
-    "hooshvand/816",
-    "dirty_kids/409726",
-    "insiderpaper/46615",
-    "dirty_kids/409727",
-    "uttweet/133432",
-    "rapkiingnews/105452",
-    "officialpersiatwiter/540604",
-    "twitter_neviss/62508",
-    "twitter_neviss/62509",
-    "sut_tw/157020",
-    "koz_lism/31748",
-    "uttweet/133434",
-    "officialpersiatwiter/540605",
-    "persiannbloomberg/74106",
     "dirty_kids/409728",
     "sut_tw/157021",
     "rapkiingnews/105453",
@@ -8110,6 +8096,26 @@
     "officialpersiatwiter/541089",
     "rapkiingnews/105588",
     "dirty_kids/409965",
-    "dirty_kids/409968"
+    "dirty_kids/409968",
+    "officialpersiatwiter/541090",
+    "officialpersiatwiter/541091",
+    "footfun2020/202227",
+    "officialpersiatwiter/541092",
+    "officialpersiatwiter/541093",
+    "officialpersiatwiter/541094",
+    "rapkiingnews/105589",
+    "officialpersiatwiter/541095",
+    "officialpersiatwiter/541096",
+    "comentive/45111",
+    "dirty_kids/409969",
+    "dirty_kids/409970",
+    "dirty_kids/409971",
+    "dirty_kids/409978",
+    "officialpersiatwiter/541097",
+    "koz_lism/31779",
+    "rapkiingnews/105590",
+    "mazene/125173",
+    "chehreye_shahrestan/44454",
+    "footfun2020/202228"
   ]
 }
