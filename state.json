@@ -11,7 +11,7 @@
     "mamlekate": 105700,
     "twitter_neviss": 62531,
     "insiderpaper": 46654,
-    "disclosetv": 22464,
+    "disclosetv": 22465,
     "mohem_mat": 148186,
     "persiannbloomberg": 74175,
     "mazene": 125163,
@@ -60,18 +60,6 @@
     "footfun2020": 202181
   },
   "recent_posts": [
-    {
-      "ts": 1797919701.0,
-      "hash": "5860b5849ce7f7bec641e526",
-      "norm_text": "افزایش 2 هزار تومانی دلار هرات در شب گذشته",
-      "channel": "mazene",
-      "msg_id": 125154,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        695
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797919802.0,
       "hash": "b56d09062b12e3ea985c908c",
@@ -6100,10 +6088,21 @@
         2038
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797990561.0,
+      "hash": "0452286317d260701fdadccf",
+      "norm_text": "just in clint eastwood dies at 96 read here",
+      "channel": "disclosetv",
+      "msg_id": 22465,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        825
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "mohem_mat/148047",
     "hooshvand/804",
     "nooshdaroo_web/1793",
     "uttweet/133377",
@@ -8102,6 +8101,7 @@
     "vahidonline/79548",
     "rapkiingnews/105539",
     "chehreye_shahrestan/44442",
-    "chehreye_shahrestan/44443"
+    "chehreye_shahrestan/44443",
+    "disclosetv/22465"
   ]
 }
