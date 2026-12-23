@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40568,
+    "ir_breakingnews": 40572,
     "geopoliticintel": 13606,
-    "bbtoday": 99908,
+    "bbtoday": 99909,
     "vahidonline": 79550,
     "mamlekate": 105702,
-    "twitter_neviss": 62531,
+    "twitter_neviss": 62532,
     "insiderpaper": 46659,
     "disclosetv": 22465,
-    "mohem_mat": 148224,
+    "mohem_mat": 148231,
     "persiannbloomberg": 74194,
     "mazene": 125164,
     "negaaraan_ac": 13112,
-    "aqvalanam": 35425,
+    "aqvalanam": 35426,
     "factnameh": 6668,
     "hooshvand": 827,
     "masoudsharings": 1294,
@@ -40,328 +40,26 @@
     "startup360": 10601,
     "wbnet": 108172,
     "nooshdaroo_web": 1811,
-    "sut_tw": 157144,
-    "dirty_kids": 409899,
-    "jebhe_parsi": 44153,
+    "sut_tw": 157152,
+    "dirty_kids": 409905,
+    "jebhe_parsi": 44154,
     "futballbadtv": 275798,
-    "rapkiingnews": 105542,
-    "koz_lism": 31769,
-    "comentive": 45098,
+    "rapkiingnews": 105545,
+    "koz_lism": 31770,
+    "comentive": 45099,
     "dailyofethnicjokes": 8450,
-    "chehreye_shahrestan": 44444,
-    "shaantaazhgar": 12263,
+    "chehreye_shahrestan": 44445,
+    "shaantaazhgar": 12264,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133546,
-    "officialpersiatwiter": 540935,
-    "footfun2020": 202191
+    "uttweet": 133550,
+    "officialpersiatwiter": 540942,
+    "footfun2020": 202192
   },
   "recent_posts": [
-    {
-      "ts": 1797935276.0,
-      "hash": "2459b1913db964b77398eb43",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45081,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1771
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797935304.0,
-      "hash": "17baeb8d824abfe3bf2e3198",
-      "norm_text": "میشه ازتون خواهش کنم موزیکای دوپس دوپسی و مخصوص gym همون باشگاه رو پیوی برای بنده بفرستید؟ ریمیکس خوبم داشتید اوکیه",
-      "channel": "koz_lism",
-      "msg_id": 31760,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1772
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797935418.0,
-      "hash": "6f61db136d3c770fe41285e1",
-      "norm_text": "هشدار lastpass درباره سرقت رمزهای عبور کاربران با ایمیل های جعلی اگر از سرویس مدیریت رمز عبور لست پس lastpass استفاده می کنید و ایمیلی مبنی بر تلاش فردی برای تغییر رمز عبور یا ورود غیرمجاز به حساب تان دریافت کردید، برای کلیک روی لینک داخل ایمیل عجله نکنید لست پس هشدار داده که هکرها با ارسال چنین ایمیل هایی، کاربران را به صفحه ای جعلی هدایت می کنند که با صفحه ورود اصلی این سرویس مو نمی زند و حتی آدرس ایمیل کاربر هم از قبل در آن وارد شده است اگر رمز عبور اصلی و کد تایید دومرحله ای را در این صفحه وارد کنید، هکرها همان لحظه از آن ها برای ورود به حساب واقعی شما استفاده می کنند و ممکن است به تمام رم",
-      "channel": "nooshdaroo_web",
-      "msg_id": 1803,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        349,
-        350,
-        351
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797935420.0,
-      "hash": "432d206ba22d33779e35dbe9",
-      "norm_text": "مامان بزرگم کاملا جدی قبل مهمونی یلدا زنگ زده و از دهن مامان من حرف زده و دعوا راه انداخته حالا حدس بزنید کی صدای ضبط شدش رو داره و امشب میخواد اسپیکر ببره و پختو پز کنه؟ شب طولانی میپخمت مامان بزرگ این دیگه پایان توعه گربه سیاه",
-      "channel": "sut_tw",
-      "msg_id": 157077,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1773
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797935714.0,
-      "hash": "5572b7bafb5dea978e35f5f4",
-      "norm_text": "خب دوست پسرم شوهرعمه ی خوبی می شه user",
-      "channel": "sut_tw",
-      "msg_id": 157078,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1774
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797936001.0,
-      "hash": "b298b31384b9b2b6b3012dd9",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45086,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1775
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797936017.0,
-      "hash": "280023b3fec930f20a90668b",
-      "norm_text": "خواهرم یه روز جوگیرشد ارشد بخونه از روی آگهی کتاب دست دوم خرید از یه آقا و دو هفته بعد آقا ازش خواستگاری کرد به همین سادگی ازدواج کردن، واسه ارشدم اصلا نخوند مهتاب",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540759,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1776
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797936241.0,
-      "hash": "e7bb545014b8dd26b4b1a843",
-      "norm_text": "هم یلدا رو جشن می گیریم،برای نوروز حوصله داریم، هالووین عجیب ترین استایل ها رو می زنیم، با کریسمس حال می کنیم، هم زندگی می کنیم و هم یادمونه با این مردم چیکار کردید از تک تک امام ها و مراسم های مذهبی شماهم متنفریم و احترام نمی ذاریم هرکاری که آتیشتون بزنه انجام می دیم",
-      "channel": "dirty_kids",
-      "msg_id": 409817,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1777
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797936242.0,
-      "hash": "b00b3520cda626e3e99bfb03",
-      "norm_text": "دی شد",
-      "channel": "dirty_kids",
-      "msg_id": 409818,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1778
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797936289.0,
-      "hash": "901ef9985d3c8a82a5e91423",
-      "norm_text": "new a japanese court sentenced a man to 18 months in prison for killing at least 50 hamsters a court official said on tuesday read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46632,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        727
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797936301.0,
-      "hash": "ca74a44221af38ed59fe223b",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45087,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1779
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797936309.0,
-      "hash": "d3d040dc20820e291d6c797d",
-      "norm_text": "فقط یکی بگه این ها رو چطور تربیت کرده؟ rozhan",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540760,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1780
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797936421.0,
-      "hash": "5e793b15d289dfb9f8decee1",
-      "norm_text": "ترکه با یکی تصادف مبکنه، افسر میاد و می پرسه کدومتون مقصر بودید؟ ترکه میگه والله من خواب بودم، ندیدم از ایشون بپرسید",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8402,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1781
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797937005.0,
-      "hash": "c7de91ce8ffcce3c9d7892ec",
-      "norm_text": "گاتزتا دلو اسپورت آیندهوون برای خرید کوین دی بروینه یه پیشنهاد 5 میلیون یورویی جدید به ناپولی داده ناپولی 7 میلیون می خواد ولی به احتمال زیاد دو باشگاه با هم کنار میان و این انتقال انجام می شه rgh",
-      "channel": "footfun2020",
-      "msg_id": 202161,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1782
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797937267.0,
-      "hash": "c9bb8c2c39a97d08ddd2a9ca",
-      "norm_text": "چندتا دختر که به خاطر یه پسر سر یه دختر دیگه رو میزنن به تیر چراغ برق واقعا چی باعث میشه که چندتا همجنس اینجوری بیوفتن به جون هم؟ s e y s",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540763,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1783
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797937292.0,
-      "hash": "e49d63b9526cfe08e0666d21",
-      "norm_text": "فایننشیال تایمز چین سال 2019 سالی یک میلیون خودرو صادر کرد حالا ماهی یک میلیون خودرو صادر می کند ظرفیت خودروسازهای چین معادل نیمی از تقاضای جهانی خودرو است، در حالی که بقیه خودروسازها دست و پا می زنند چگونه این اتفاق افتاد؟ in 2019 china was exporting a million cars per year now it is exporting one million per month the country s factories have the capacity to supply half of the world s car demand while carmakers elsewhere are struggling how did this happen financial times",
-      "channel": "mohem_mat",
-      "msg_id": 148163,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        728
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797937321.0,
-      "hash": "e6da5b3b0d14346dd02e1485",
-      "norm_text": "حالا نمک افشاندن یعنی چی؟ گریه کردن نمک افشان شوم از دیده کنون شکر افشان شوم انشاالله خاقانی نگاران",
-      "channel": "negaaraan_ac",
-      "msg_id": 13104,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        352
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797937574.0,
-      "hash": "9504800dcd3098c94cd5612c",
-      "norm_text": "زلنسکی برای اولین بار با موشک بالستیک اوکراینی به روسیه حمله کردیم بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74151,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        729
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797937582.0,
-      "hash": "2accbd21e29794c4e8dac1ff",
-      "norm_text": "sammy دوستان ایرانی ساکن لندن که تو همه تظاهرات این راست های افراطی رفته بودن و سال ها میرفتن میرقصیدن براشون الان رییس حزبش میگه ایرانی رو کلا باید از ممنوع کنیم بزاریم تو لیست labour s and the tories open border policies have created a migrant crime emergency in britain a reform government will create a red list banning visas to nationals of countries with the highest crime rates these will include somalia iraq iran albania and afghanistan enough is enough nigel farage",
-      "channel": "mohem_mat",
-      "msg_id": 148164,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        730
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797937627.0,
-      "hash": "da28a33e3483e3171bf0f6b7",
-      "norm_text": "چشم به هم می ذاری شده آخر هفته، شده عید، شده تولدت، شده 30 سالگیت، 70 سالگیت، شده تاریکی، سرما، تجزیه، پوسیدگی اجدعا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540764,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1784
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797937999.0,
-      "hash": "4c3fcc329fe4c74cec275241",
-      "norm_text": "بی گمان، هر نسلی خود را مامور بازساختن جهان می پندارد اما نسل من می داند که جهان را از نو نخواهد ساخت بااین همه، رسالتش شاید بزرگ تر باشد جلوگیری از فروپاشی جهان آلبر کامو",
-      "channel": "mohem_mat",
-      "msg_id": 148165,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        731
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797938047.0,
-      "hash": "eebc46d1345ddb9ae51725df",
-      "norm_text": "تا سنتون کمه و اسگل مسگلید ازدواج کنید، وگرنه بزرگ میشید و عاقل، دیگه خیلی بعیده واکی باباشی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540765,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1785
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797938117.0,
-      "hash": "21cbe5941e6c9775ea2af697",
-      "norm_text": "ظاهرا شایعاتی هست که عارفه عظیمی ، رهبر 13 ساله زن زندگی آزادی ، با اجازه پدربزرگش سرتیپ پاسدار محمدنظر عظیمی پریده وسط استادیوم و بعدش هم خاله ها بردنش اون پشت بهش جایزه شیرکاکایو و کیک دادند",
-      "channel": "dirty_kids",
-      "msg_id": 409823,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1786
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797938129.0,
-      "hash": "f176a71f01fd14c48f0ae689",
-      "norm_text": "offshore criminals and not state actors are behind a wave of cyberattacks on australia s businesses and organizations intelligence officials said read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46633,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        732
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797938222.0,
-      "hash": "d5f9dfebf4ff9aaff4b06c45",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44434,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1787
-      ],
-      "has_media": true
-    },
     {
       "ts": 1797938408.0,
       "hash": "73566cfc5784cb0bd5a30091",
@@ -6101,53 +5799,309 @@
         880
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798017612.0,
+      "hash": "1842c06efbb2a8757b79a7fc",
+      "norm_text": "من وقتی ی مرد راجب زایمان و پریودی نظر میده sunshine",
+      "channel": "sut_tw",
+      "msg_id": 157145,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2109
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798017615.0,
+      "hash": "6e53b32a46474b69c0bbe97f",
+      "norm_text": "گوزن دقیق تا کنارش اومد، چون مطمین بود که کمکش میکنه حتی ذره ای ترس هم نداشت واقعا شگفت انگیز محمد",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540936,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2110
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798017683.0,
+      "hash": "f428c2a98204da12c0a78bf2",
+      "norm_text": "این ژانر زبان بدن داره به سمت تام و جری پیش میره البته اینجا وینی پو هم داریم",
+      "channel": "aqvalanam",
+      "msg_id": 35426,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        423
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798018027.0,
+      "hash": "5e62454bd039d4fbe0cf378b",
+      "norm_text": "وقتی adhd در کودکی درمان نمیشه، اثری که در بزرگسالی میذاره فراتر از مشکل تمرکزه بیماران بسیاری داشتم که سالها فکر میکردند تنبل و بی عرضه هستند، هیچ وقت نمیتونن برنامه ریزی کنند، مدیر موفقی باشند و این طرز فکر زندگیشونو تحت تاثیر قرار داده arghavan shafiee",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540937,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2111
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798018229.0,
+      "hash": "35ec730af34acef6e31c15ce",
+      "norm_text": "شرافت اگر شکل داشت قطعا این شکل میشد دکتر مراد ویسی حاضر نشده هیچ سودی از اسامی جاوید ناما ببره چقد شما پاکی",
+      "channel": "dirty_kids",
+      "msg_id": 409900,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2112
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798018229.0,
+      "hash": "48867912d0f2f9b68aa87b4c",
+      "norm_text": "مهسای قدر نشناس",
+      "channel": "dirty_kids",
+      "msg_id": 409901,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2113
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798018309.0,
+      "hash": "a0f0b656dd895ddb26a81498",
+      "norm_text": "دود ناشی از اعتراضات طرفداران حزب الله در بیروت p_raetorio",
+      "channel": "twitter_neviss",
+      "msg_id": 62532,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        881
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798018338.0,
+      "hash": "721ecbfb8c137d8306d38b6a",
+      "norm_text": "مسی rgh",
+      "channel": "footfun2020",
+      "msg_id": 202192,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2114
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798018741.0,
+      "hash": "2883e17a247501890d1f134d",
+      "norm_text": "جامعه یجوری شده تا استوری نکنی فکر میکنن نه جایی رفتی نه چیزی خوردی نه چیزی دیدی _m_",
+      "channel": "uttweet",
+      "msg_id": 133548,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2115
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798018801.0,
+      "hash": "fdba1b5767822e1309dccb9e",
+      "norm_text": "وقتی پیش بابام کار میکردم برای اینکه پول کمتری به بیمه بده منو کارگر ساده رد میکرد کارگر ماهر گرونتره سهم بیمش آخر مامور بیمه خودش شخصا اومد کارگاهمون بهم گفت پفیوز یه ذره کار یاد بگیر دیگه هشت ساله کارگر ساده ای the 1",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540939,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2116
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798018815.0,
+      "hash": "89895727f67f2b6ba8d0c34b",
+      "norm_text": "آنلاین شاپ داره روز به روز جالب تر میشه، الان همینجوری یه سر توالت نشسته بودم یه چی فروختم و واریزی داشتم، واقعا کار موردعلاقه مه آیدین داش آغلو",
+      "channel": "sut_tw",
+      "msg_id": 157148,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2117
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798018836.0,
+      "hash": "6ee1a4a852416b5cbe1e5038",
+      "norm_text": "دیکتاتور حانیه میزان رضایت مردم ونزویلا از ترامپ که در ژانویه 92 2 درصد بود، در نوامبر به 6 4 درصد سقوط کرد و میزان نارضایتی ازش به 83 8 درصد رسید venezuela trump s approval among venezuelans collapsed from 92 2 in january to 6 4 in november while disapproval rose to 83 8 runrun es latinometrics",
+      "channel": "mohem_mat",
+      "msg_id": 148227,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        882
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798018920.0,
+      "hash": "c7153370614e80d913d5ef35",
+      "norm_text": "هیچ لذتی بالاتر از این نیست که ببینی کیسه ی تحریم آمریکا داره به تن اروپا می خوره کنگره بدون حتی یک رای مخالف قانونی تصویب کرده که اگر اجرا بشه احتمالا مهم ترین شرکت تکنولوژی اروپا، asml هلند، نابود می شه هدف هم دقیقا همینه، که ارزش سهامش سقوط کنه و بعد مثلا nvidia بخردش imān mohammadi",
+      "channel": "mohem_mat",
+      "msg_id": 148229,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        883
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798018971.0,
+      "hash": "c4eed2d90b72faf126e508cd",
+      "norm_text": "توی آمریکا یه ربات انسان نما که وظیفه پذیرایی از مهمونا رو داشت یه دفعه از کنترل خارج شد و به سمت مهمونا حمله کرد",
+      "channel": "dirty_kids",
+      "msg_id": 409905,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2118
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798019111.0,
+      "hash": "64f6954bfd165bfd260dbe1e",
+      "norm_text": "این فاکتور رو تو وسایلم پیدا کردم سال 90 یه لباسشویی و ماکروفر الجی خریدیم 1 میلیون تومن ساید هم شد دو و سیصد hadi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540940,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2119
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798019231.0,
+      "hash": "02aff0526395b3b31ca62319",
+      "norm_text": "ترکیه از ژانویه حداقل دستمزد خالص خود را با 30 درصد افزایش به 710 دلار 200 میلیون تومان در ماه می رساند، در حالی که تورم سالانه نیز 30 درصد است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40570,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        884
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798019385.0,
+      "hash": "0ef588924729e1639fc546a8",
+      "norm_text": "arbi چرا ما ارمنی ها 25 دسامبر کریسمس رو جشن نمی گیریم؟ هر سال با نزدیک شدن به کریسمس، یکی از سوالاتی که از ما ارمنی ها پرسیده میشه اینه که مگه شما مسیحی نیستید؟ پس چرا تولد مسیح رو ششم ژانویه جشن می گیرید؟ خیلی ها تصور می کنن دلیلش تفاوت تقویم هاست اما ماجرا خیلی جالب تر از این حرف هاست اول از همه اینکه در هیچ کدوم از چهار انجیل، تاریخ دقیق تولد مسیح ذکر نشده حتی با اطمینان نمی دونیم مسیح در چه فصلی از سال به دنیا اومده در قرون اولیه مسیحیت، در بخش بزرگی از جهان مسیحی، تولد مسیح و غسل تعمیدش در رود اردن رو در روز ششم ژانویه و در قالب یک جشن به نام تیوفانی، به معنای تجلی خداوند، برگزار می کردن",
+      "channel": "mohem_mat",
+      "msg_id": 148230,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        885
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798019495.0,
+      "hash": "3589e20b201c992cd2d53fac",
+      "norm_text": "قیمت نفت به زیر 82 دلار کاهش یافت، زیرا ترامپ می گوید هیچ برنامه فوری برای حمله جدید به ایران ندارد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40571,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        886
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798019581.0,
+      "hash": "479babe5cd9235edd2930589",
+      "norm_text": "هر پسری باید دانشگاه تک جنسیتی، سربازی یا محیط کار مردونه رو تجربه کنه تا بفهمه هر فضایی بدون حضور زن، چقدر چندش و مزخرف و غیرقابل تحمله و تفکیک فقط برای زباله ست eh sun",
+      "channel": "officialpersiatwiter",
+      "msg_id": 540941,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2120
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798019713.0,
+      "hash": "5ec2964741c0a635355a51a2",
+      "norm_text": "یکی انتخابت میکنه چون کسی رو نداره؛ یکی انتخابت میکنه چون هیچکس جز تورو نمیخواد یک دنیا فرق بین این دوتا جملست",
+      "channel": "sut_tw",
+      "msg_id": 157151,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2121
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798019752.0,
+      "hash": "b2abb3729d666439fe81cf62",
+      "norm_text": "امیرعلی ابوالفتح، کارشناس مسایل سیاست خارجی با تاکید بر نقش رییس جمهور آمریکا گفت در نهایت باید منتظر ماند و دید رویکرد دولت ترامپ به کجا می رسد تصمیم گیرنده نهایی در آمریکا رییس جمهور این کشور است و اگر ترامپ تصمیم بگیرد بار دیگر به ایران حمله کند، آمریکا وارد جنگ خواهد شد بنابراین، نمی توان صرفا با استناد به اظهارات مقام های اسراییلی درباره وقوع یا عدم وقوع حمله آینده قضاوت کرد وی افزود باید منتظر ماند و دید رایزنی ها و دیدار های پیش رو به چه نتیجه ای می رسد معمولا بخشی از اطلاعات این گفت و گو ها از طریق خبرنگارانی که به ترامپ و محافل نزدیک به او دسترسی دارند، منتشر می شود و ممکن است از خلال",
+      "channel": "mohem_mat",
+      "msg_id": 148231,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        887
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798019774.0,
+      "hash": "c6332dc4a94785aed15816a5",
+      "norm_text": "وقتی یکیو دوباره میبخشی دیگه شوخیاش برات بامزه نیست صداش رومخت میره دیگه خوشگل نیست و حتی حضورش دیگه راضیت نمیکنه _sajad_",
+      "channel": "uttweet",
+      "msg_id": 133549,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2122
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798020025.0,
+      "hash": "e4e2c9b11669b2ef7f0de96b",
+      "norm_text": "واکنش من وقتی مامانم میگه اصلا برو هر غلطی دلت میخواد بکن خانم دارابی",
+      "channel": "sut_tw",
+      "msg_id": 157152,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2123
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798020062.0,
+      "hash": "78ac31007725725c8a896518",
+      "norm_text": "خونواده ایرانی بزرگ ترین پرابلمی که داره اینه که بچه رو ول نمی کنه، دودستی می چسبه بهش و باعث می شه نه خودش زندگی کنه نه بذاره بچه زندگی کنه کغوسان",
+      "channel": "uttweet",
+      "msg_id": 133550,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2124
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798020093.0,
+      "hash": "e6eefe5c4062de90d0984c9a",
+      "norm_text": "یک منبع سیاسی لبنانی به شبکه المیادین لبنان وابسته به این سازمان گفت که حزب الله به زودی اعلام خواهد کرد که به احترام تعطیلات سال نو، اعتراضات در لبنان را به مدت دو روز متوقف خواهد کرد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40572,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        888
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540469",
-    "uttweet/133395",
-    "footfun2020/202112",
-    "comentive/45046",
-    "officialpersiatwiter/540470",
-    "sut_tw/156969",
-    "ir_breakingnews/40528",
-    "uttweet/133396",
-    "uttweet/133397",
-    "dirty_kids/409658",
-    "uttweet/133398",
-    "ir_breakingnews/40529",
-    "officialpersiatwiter/540471",
-    "footfun2020/202113",
-    "dirty_kids/409659",
-    "dirty_kids/409660",
-    "uttweet/133399",
-    "jebhe_parsi/44121",
-    "officialpersiatwiter/540472",
-    "rapkiingnews/105423",
-    "ir_breakingnews/40530",
-    "officialpersiatwiter/540473",
-    "jebhe_parsi/44122",
-    "ir_breakingnews/40531",
-    "officialpersiatwiter/540474",
-    "rapkiingnews/105425",
-    "officialpersiatwiter/540475",
-    "dirty_kids/409661",
-    "dirty_kids/409662",
-    "rapkiingnews/105426",
-    "mohem_mat/148062",
-    "officialpersiatwiter/540476",
-    "mohem_mat/148063",
-    "rapkiingnews/105427",
-    "disclosetv/22458",
-    "officialpersiatwiter/540477",
-    "aqvalanam/35346",
-    "mohem_mat/148064",
-    "mohem_mat/148065",
-    "mohem_mat/148066",
-    "aqvalanam/35347",
-    "mazene/125112",
-    "mohem_mat/148067",
-    "dirty_kids/409663",
     "mohem_mat/148068",
     "caulfild/12725",
     "mazene/125113",
@@ -8103,6 +8057,50 @@
     "sut_tw/157144",
     "officialpersiatwiter/540935",
     "aqvalanam/35425",
-    "insiderpaper/46659"
+    "insiderpaper/46659",
+    "sut_tw/157145",
+    "officialpersiatwiter/540936",
+    "aqvalanam/35426",
+    "officialpersiatwiter/540937",
+    "mohem_mat/148225",
+    "chehreye_shahrestan/44445",
+    "dirty_kids/409900",
+    "dirty_kids/409901",
+    "sut_tw/157147",
+    "officialpersiatwiter/540938",
+    "twitter_neviss/62532",
+    "footfun2020/202192",
+    "bbtoday/99909",
+    "jebhe_parsi/44154",
+    "mohem_mat/148226",
+    "shaantaazhgar/12264",
+    "ir_breakingnews/40569",
+    "uttweet/133548",
+    "officialpersiatwiter/540939",
+    "sut_tw/157148",
+    "mohem_mat/148227",
+    "mohem_mat/148228",
+    "dirty_kids/409902",
+    "dirty_kids/409903",
+    "mohem_mat/148229",
+    "dirty_kids/409904",
+    "dirty_kids/409905",
+    "officialpersiatwiter/540940",
+    "sut_tw/157149",
+    "ir_breakingnews/40570",
+    "koz_lism/31770",
+    "mohem_mat/148230",
+    "sut_tw/157150",
+    "ir_breakingnews/40571",
+    "officialpersiatwiter/540941",
+    "comentive/45099",
+    "rapkiingnews/105545",
+    "sut_tw/157151",
+    "mohem_mat/148231",
+    "uttweet/133549",
+    "sut_tw/157152",
+    "officialpersiatwiter/540942",
+    "uttweet/133550",
+    "ir_breakingnews/40572"
   ]
 }
