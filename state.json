@@ -7,11 +7,11 @@
     "ir_breakingnews": 40568,
     "geopoliticintel": 13606,
     "bbtoday": 99902,
-    "vahidonline": 79547,
+    "vahidonline": 79548,
     "mamlekate": 105700,
     "twitter_neviss": 62531,
     "insiderpaper": 46654,
-    "disclosetv": 22463,
+    "disclosetv": 22464,
     "mohem_mat": 148186,
     "persiannbloomberg": 74175,
     "mazene": 125163,
@@ -60,30 +60,6 @@
     "footfun2020": 202181
   },
   "recent_posts": [
-    {
-      "ts": 1797919261.0,
-      "hash": "b8e7588f445b6dffc0fc76c9",
-      "norm_text": "در ایران باستان فردای شب یلدا ، روز میلاد خورشید، روز برابری بود و همه از جمله پادشاه لباس ساده ای میپوشیدند تا یکسان باشند و کسی حق دستور دادن به دیگری را نداشت و کارها داوطلبانه انجام میگرفت دانستنیها",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540704,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1671
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797919381.0,
-      "hash": "9dee2ac21a9234cbed43844e",
-      "norm_text": "مهندس ببین قرار نیست با پایان نامه ات مرزهای علمو جا به جا کنی، کمال گرایی رو کنار بذار شروع کن سگ اصحاب کهف",
-      "channel": "uttweet",
-      "msg_id": 133472,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1672
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797919621.0,
       "hash": "7a16328c7fb4b2915271de41",
@@ -6100,11 +6076,33 @@
         2037
       ],
       "has_media": false
+    },
+    {
+      "ts": 1797983126.0,
+      "hash": "adc4c87cf5f069e25922eda7",
+      "norm_text": "now trump says israel does not expect to get u s money anymore",
+      "channel": "disclosetv",
+      "msg_id": 22464,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        823
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797983860.0,
+      "hash": "ac472e2301e3383696783cdc",
+      "norm_text": "دونالد ترامپ، رییس جمهوری آمریکا، روز سه شنبه در نشست خبری مشترک با گادی آیزنکوت، نخست وزیر اسراییل، در اقامتگاه مارالاگو در فلوریدا اعلام کرد که درباره ایران هیچ برنامه فوری ای در کار نیست و آمریکا به دنبال هیچ اقدام فوری نیست او با توصیف شرایط داخلی ایران گفت ایران در وضعیت بسیار بدی قرار دارد نرخ تورم آن ها به 301 درصد رسیده است ترامپ افزود آن ها پولی ندارند، نفت ندارند تنها برای یک هفته دیگر نفت دارند و پس از آن هیچ نفتی نخواهند داشت گادی آیزنکوت، نخست وزیر اسراییل، دونالد ترامپ، رییس جمهوری آمریکا، را بهترین دوست اسراییل خواند و از نقش او در تامین امنیت و رفاه این کشور قدردانی کرد آیزنکوت",
+      "channel": "vahidonline",
+      "msg_id": 79548,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        824
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "footfun2020/202097",
-    "uttweet/133376",
     "officialpersiatwiter/540425",
     "mohem_mat/148046",
     "persiannbloomberg/74071",
@@ -8102,6 +8100,8 @@
     "dailyofethnicjokes/8449",
     "persiannbloomberg/74175",
     "chehreye_shahrestan/44439",
-    "chehreye_shahrestan/44440"
+    "chehreye_shahrestan/44440",
+    "disclosetv/22464",
+    "vahidonline/79548"
   ]
 }
