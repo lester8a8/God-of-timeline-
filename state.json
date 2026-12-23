@@ -7,13 +7,13 @@
     "ir_breakingnews": 40568,
     "geopoliticintel": 13606,
     "bbtoday": 99902,
-    "vahidonline": 79548,
-    "mamlekate": 105700,
+    "vahidonline": 79550,
+    "mamlekate": 105701,
     "twitter_neviss": 62531,
     "insiderpaper": 46654,
     "disclosetv": 22465,
     "mohem_mat": 148186,
-    "persiannbloomberg": 74175,
+    "persiannbloomberg": 74177,
     "mazene": 125163,
     "negaaraan_ac": 13109,
     "aqvalanam": 35413,
@@ -60,42 +60,6 @@
     "footfun2020": 202181
   },
   "recent_posts": [
-    {
-      "ts": 1797919802.0,
-      "hash": "b56d09062b12e3ea985c908c",
-      "norm_text": "اگه توی 5 تا مهد کودک تا پ کشور نیستید، خودتون رعایت کنید و از سخت بودن تمرین های نقاشی چیزی نگید، اگر آزادید که کلا در مورد نقاشی و خمیربازی و اینا صحبت نکنید بهمن پناه فرهاد",
-      "channel": "uttweet",
-      "msg_id": 133473,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1674
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1797919929.0,
-      "hash": "c0b7295a75784bc6253de49d",
-      "norm_text": "ایالت مینه سوتا تنها ایالت آمریکاست که در پی انتخابات کنگره و فرمانداری ها از روز نخست سال 2027 هم فرماندارش یک زن است هم هر دو سناتورش زن هستند بهمن کلباسی",
-      "channel": "mohem_mat",
-      "msg_id": 148139,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        696
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1797919978.0,
-      "hash": "31f9e1012fc0e506648888a8",
-      "norm_text": "اکونومیست خاویر میلی در مصاحبه ای تاکید می کند هنوز هزینه های بسیار بیشتری برای کاهش دادن و مالیات های بیشتری برای پایین آوردن وجود دارد اما در شرایطی که میزان محبوبیت خالص او به شدت منفی است، سرنوشت تجربه اقتصاد بازار آزاد او در هاله ای از ابهام قرار گرفته است there s so much more spending to cut and so many more taxes to lower argentina s president emphasises in an interview but with his personal net approval rating deeply negative javier milei s free market experiment hangs in the balance the economist",
-      "channel": "mohem_mat",
-      "msg_id": 148140,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        697
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797920041.0,
       "hash": "6daf6b082ee90d484dec3f5d",
@@ -6100,13 +6064,45 @@
         825
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797994331.0,
+      "hash": "c45f60249a67465beb58f3ac",
+      "norm_text": "ترامپ پس از دیدار با آیزنکوت جمهوری اسلامی اگر عملا تسلیم نشود درباره آن تصمیم گیری می کنیم؛ برنامه فوری نداریم",
+      "channel": "mamlekate",
+      "msg_id": 105701,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        826
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1797994564.0,
+      "hash": "a89c3fb52423e562cd3584d9",
+      "norm_text": "ترامپ درباره ایران ما تصمیمی خواهیم گرفت اگر آنها تسلیم نشوند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74176,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        827
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1797994730.0,
+      "hash": "e3f9911ef8bb207de1b2858d",
+      "norm_text": "کلینت ایستوود، بازیگر و کارگردان سرشناس آمریکایی، در 96 سالگی درگذشت سوزی آرونز، نماینده ایستوود، سه شنبه شب 22 دسامبر اول دی در بیانیه ای گفت او در آرامش و در مزرعه اش در کارمل کالیفرنیا، در میان تپه های سرسبز و درختان کهنسال بلوط، مادرون و کاج درگذشت او افزود دوران فعالیت حرفه ای ایستوود هفت دهه را در بر گرفت؛ از نخستین نقشی که نامش در تیتراژ آن در سال 1955 ثبت شد تا کارگردانی و بازی در فیلم هایی که تا دهه نود زندگی اش ادامه داشت او چهار جایزه اسکار برای کارگردانی و تهیه کنندگی دو فیلم وسترن تجدیدنظرطلبانه نابخشوده و دختر میلیون دلاری دریافت کرد ایستوود در سال های پایانی فعالیتش نیز با فیلم ",
+      "channel": "vahidonline",
+      "msg_id": 79550,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        828
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "hooshvand/804",
-    "nooshdaroo_web/1793",
-    "uttweet/133377",
-    "uttweet/133378",
     "officialpersiatwiter/540426",
     "bbtoday/99881",
     "mohem_mat/148048",
@@ -8102,6 +8098,10 @@
     "rapkiingnews/105539",
     "chehreye_shahrestan/44442",
     "chehreye_shahrestan/44443",
-    "disclosetv/22465"
+    "disclosetv/22465",
+    "mamlekate/105701",
+    "persiannbloomberg/74176",
+    "persiannbloomberg/74177",
+    "vahidonline/79550"
   ]
 }
