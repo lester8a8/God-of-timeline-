@@ -8,12 +8,12 @@
     "geopoliticintel": 13606,
     "bbtoday": 99909,
     "vahidonline": 79557,
-    "mamlekate": 105710,
+    "mamlekate": 105714,
     "twitter_neviss": 62538,
-    "insiderpaper": 46674,
-    "disclosetv": 22465,
+    "insiderpaper": 46675,
+    "disclosetv": 22467,
     "mohem_mat": 148274,
-    "persiannbloomberg": 74206,
+    "persiannbloomberg": 74207,
     "mazene": 125174,
     "negaaraan_ac": 13121,
     "aqvalanam": 35443,
@@ -44,7 +44,7 @@
     "dirty_kids": 409981,
     "jebhe_parsi": 44160,
     "futballbadtv": 275798,
-    "rapkiingnews": 105595,
+    "rapkiingnews": 105599,
     "koz_lism": 31779,
     "comentive": 45111,
     "dailyofethnicjokes": 8452,
@@ -60,66 +60,6 @@
     "footfun2020": 202230
   },
   "recent_posts": [
-    {
-      "ts": 1798004347.0,
-      "hash": "0986131388c064d3d929ab09",
-      "norm_text": "ترامپ در واکنش به حملات گزارش شده ایران به کویت ایران بهتر است رفتارش را کنترل کند ادعای ترامپ درباره حمله اخیر به کویت درباره این موضوع با ایزنکوت صحبت نکردیم نه اما ایران بهتر است رفتارش را اصلاح کند متوجه شدید چه گفتم؟ بهتر است رفتارشان را اصلاح کنند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540890,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2042
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798004527.0,
-      "hash": "9770dd33ad9be5607dc528a4",
-      "norm_text": "ترامپ فکر نمی کنم نتانیاهو بدون ما به ایران حمله می کرد، با وجود اینکه گفته بود شاید چنین کاری انجام دهد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540891,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2043
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798004647.0,
-      "hash": "4180ef92a03044a333d0511b",
-      "norm_text": "ترامپ رییس جمهور جدید سوریه یکی از بزرگ ترین موفقیت های خاورمیانه است من نقش زیادی در به قدرت رسیدن الشرع داشتم اردوغان نیز در این زمینه نقش داشت سوریه درحال حاضر وضعیت بسیار خوبی دارد ما به او افتخار می کنیم opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540892,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2044
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798004767.0,
-      "hash": "5cc1951535c5d09bcc532a43",
-      "norm_text": "ترامپ ترکیه در قبال اسراییل عالی عمل خواهد کرد اسراییل چندان به ترکیه نزدیک نیست، اما من به ترکیه نزدیک هستم و احترام زیادی برای اردوغان قایلم او دوست من است و معتقدم ترکیه در رابطه با اسراییل عالی عمل خواهد کرد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540893,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2045
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798005093.0,
-      "hash": "bd7feb6fa0f9b9807c4cc91e",
-      "norm_text": "ادعای نیویورک تایمز پهپادهای ایرانی مورد استفاده علیه آمریکا از تراشه های انویدیا استفاده می کنند خبرگزاری نیویورک تایمز به نقل از مقام های دفاعی آمریکا که در جریان این موضوع قرار گرفته اند، ادعا کرد که نهادهای اطلاعاتی ایالات متحده تراشه های شرکت انویدیا را در پهپادهای ساخت ایران که در خاورمیانه رهگیری شده اند، پیدا کرده اند طبق ادعای نیویورک تایمز، ایران تراشه های انویدیا را که طی سال های اخیر عرضه شده اند، از طریق شبکه ای از واسطه ها به دست آورده است؛ واسطه هایی که ادعا می شود امسال این تراشه ها را از مسیر جنوب شرق آسیا و چین به ایران منتقل کرده اند",
-      "channel": "mohem_mat",
-      "msg_id": 148200,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        844
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798005296.0,
       "hash": "2bc39cb3bc138189a061ca82",
@@ -6116,17 +6056,71 @@
         2401
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798060944.0,
+      "hash": "3a6c7affd13c485ad991db04",
+      "norm_text": "breaking at least three people are dead and two are injured after a warehouse collapses in south texas",
+      "channel": "insiderpaper",
+      "msg_id": 46675,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        983
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798061221.0,
+      "hash": "91179d99243d6d0ab67a32e2",
+      "norm_text": "اولین سایبرکب تسلا برای استفاده شخصی فروخته شد و جالب اینجاست که خودش بدون راننده رفت در خونه مشتری",
+      "channel": "rapkiingnews",
+      "msg_id": 105597,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2402
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798061954.0,
+      "hash": "40d684612bf8f01135d7e5fd",
+      "norm_text": "now trump announces the creation of the department of seafood",
+      "channel": "disclosetv",
+      "msg_id": 22467,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        984
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798061971.0,
+      "hash": "754f66d558ae44a50bde766d",
+      "norm_text": "راجع به میرزای شیرازی، توی اون خیابون یک درخت کهن سال کاج بود که هر سال نزدیک کریسمس تزیینش میکردن و مردم باهاش خوشحال بودن، امسال خشکش کردن چون چشم دیده خوشحالی مردم رو ندارن وحشتناکه ما که اونجاییم هرروز با دیدن این درخت احساسات عجیبی از خشم و نفرت و یاس رو تجربه میکنیم که گیر این بیشرف های دوپا افتادیم",
+      "channel": "mamlekate",
+      "msg_id": 105711,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        985,
+        986,
+        987
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798062328.0,
+      "hash": "c1d23ba93829b2a1c29f24ba",
+      "norm_text": "گزارش کامل تر این پست کانال، درباره سوتی شهرابی و انتشار اسناد کاری توی وبسایتش اسناد نقش رضا شهرابی فراهانی در برنامه های مخفی هسته ای و موشکی ایران؛ هدف ترور که بود؟ این شهرابی البته هدف اصلی ترور نبوده، یکی دیگه بنام اصغر ابهری لاهیجان هدف اصلی بوده همسایه ما بعد از انفجار سر صحنه بود و می خواست عکس ها رو بهم نشونم بده که من نخواستم تصویر آدم سوخته ببینم اما فقط در این حد بهم گفت که چطوری ترکوندن و اسم نفر دوم رو هم ابهری گفت",
+      "channel": "mamlekate",
+      "msg_id": 105714,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        988
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "vahidonline/79528",
-    "ir_breakingnews/40544",
-    "persiannbloomberg/74107",
-    "officialpersiatwiter/540608",
-    "insiderpaper/46616",
-    "ir_breakingnews/40545",
-    "sut_tw/157024",
-    "bbtoday/99892",
     "sut_tw/157025",
     "officialpersiatwiter/540609",
     "ir_breakingnews/40546",
@@ -8118,6 +8112,14 @@
     "aqvalanam/35443",
     "dirty_kids/409981",
     "rapkiingnews/105595",
-    "footfun2020/202230"
+    "footfun2020/202230",
+    "insiderpaper/46675",
+    "rapkiingnews/105597",
+    "disclosetv/22466",
+    "disclosetv/22467",
+    "mamlekate/105711",
+    "mamlekate/105714",
+    "rapkiingnews/105599",
+    "persiannbloomberg/74207"
   ]
 }
