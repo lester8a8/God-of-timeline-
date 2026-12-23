@@ -47,7 +47,7 @@
     "rapkiingnews": 105600,
     "koz_lism": 31780,
     "comentive": 45111,
-    "dailyofethnicjokes": 8458,
+    "dailyofethnicjokes": 8465,
     "chehreye_shahrestan": 44454,
     "shaantaazhgar": 12264,
     "gamenei": 459,
@@ -60,42 +60,6 @@
     "footfun2020": 202230
   },
   "recent_posts": [
-    {
-      "ts": 1798020364.0,
-      "hash": "92d14055f3a03570c19a7364",
-      "norm_text": "نخستین حضور دیپلماتیک ناشیانه و شرم آور آیزنکوت به گفته یک روزنامه نگار اسراییلی که اخبار دیدار با ترامپ را پوشش می داد، آیزنکوت شخصا درخواست کرده بود که هیچ گونه پرسشی از سوی رسانه های آمریکایی مطرح نشود، با این ادعا که مسایل حساسی مورد بحث قرار گرفته است با این حال، تنها 30 دقیقه بعد، او به پرسش های روزنامه نگاران اسراییلی پاسخ داد این بهانه به هیچ وجه قانع کننده نیست به نظر می رسد مشکل اصلی، تسلط محدود آیزنکوت بر زبان انگلیسی باشد تماشای نخست وزیر اسراییل که حدود 15 دقیقه تقریبا ساکت نشسته بود و شبیه دانش آموز تازه واردی در کلاس درس به نظر می رسید، شرم آور بود ترامپ ارشدترین مقامات دولت خود",
-      "channel": "ir_breakingnews",
-      "msg_id": 40573,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        890
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798006585.0,
-      "hash": "3fee1c87422c9b6d54dbdcbb",
-      "norm_text": "ترامپ من ممکن است در جلوگیری از دستیابی ایران به سلاح هسته ای، از نتانیاهو و آیزنکوت سخت گیرتر باشم بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74182,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        854
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798006607.0,
-      "hash": "f8ee98ed548c4b02aca13ff2",
-      "norm_text": "بندر بریس، چابهار 𝔼𝕃şəℕ ξ",
-      "channel": "mohem_mat",
-      "msg_id": 148210,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        855
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798006808.0,
       "hash": "c3d5cde79da3b7507e69341b",
@@ -6121,16 +6085,45 @@
         2418
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798068733.0,
+      "hash": "a771dd84c0aa004ed27c0daa",
+      "norm_text": "یکی لفت داد بیوش ما به دنیا امدیم که رنج ها بی صاحب نباشند بود",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8462,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2419
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798069340.0,
+      "hash": "835c0c93c936dc977120b91b",
+      "norm_text": "انتقام جویی به تعویق انداختن خواب یا revenge bedtime procrastination به رفتاری گفته میشه که شما از خواب خود میزنید و صرف کار هایی که میخواید انجام بدید میکنید چونکه احساس میکنید توی روز به اندازه کافی برای خودتون وقت نذاشتید",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8464,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2420
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798069387.0,
+      "hash": "b337b851bc70e0bbb0a64f29",
+      "norm_text": "پیشوند انتقام برای اولین بار در اواخر سال 2010 در چین دیده شد که احتمالا مربوط به سیستم ساعت کاری 996 72 ساعت در هفته است انتقام زیرا بسیاری احساس می کنند که این تنها راهی است که می توانند کنترل خود را در طول روز به دست بگیرند بر اساس یک مطالعه سال 2014 در هلند، اصطلاح طفره رفتن از خواب رایج شد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8465,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2421
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "caulfild/12726",
-    "caulfild/12727",
-    "bbtoday/99893",
-    "uttweet/133435",
-    "officialpersiatwiter/540616",
-    "wbnet/108156",
-    "wbnet/108157",
     "jebhe_parsi/44134",
     "dirty_kids/409734",
     "dirty_kids/409735",
@@ -8123,6 +8116,13 @@
     "dailyofethnicjokes/8455",
     "dailyofethnicjokes/8456",
     "dailyofethnicjokes/8457",
-    "dailyofethnicjokes/8458"
+    "dailyofethnicjokes/8458",
+    "dailyofethnicjokes/8459",
+    "dailyofethnicjokes/8460",
+    "dailyofethnicjokes/8461",
+    "dailyofethnicjokes/8462",
+    "dailyofethnicjokes/8463",
+    "dailyofethnicjokes/8464",
+    "dailyofethnicjokes/8465"
   ]
 }
