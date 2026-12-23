@@ -44,11 +44,11 @@
     "dirty_kids": 409890,
     "jebhe_parsi": 44150,
     "futballbadtv": 275798,
-    "rapkiingnews": 105538,
+    "rapkiingnews": 105539,
     "koz_lism": 31768,
     "comentive": 45097,
     "dailyofethnicjokes": 8449,
-    "chehreye_shahrestan": 44440,
+    "chehreye_shahrestan": 44443,
     "shaantaazhgar": 12263,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,18 +60,6 @@
     "footfun2020": 202181
   },
   "recent_posts": [
-    {
-      "ts": 1797919621.0,
-      "hash": "7a16328c7fb4b2915271de41",
-      "norm_text": "ولی من همش فک میکنم اینستاگرام مردایی که برا هر مناسبت شب یلدا، تولد ، سالگرد و یه عکس از زنشون میذارن و یه متن بلند بالا در توصیف خوبیاش مینویسن توسط خانومشون اداره میشه سایو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540705,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        1673
-      ],
-      "has_media": false
-    },
     {
       "ts": 1797919701.0,
       "hash": "5860b5849ce7f7bec641e526",
@@ -6100,12 +6088,21 @@
         824
       ],
       "has_media": true
+    },
+    {
+      "ts": 1797985199.0,
+      "hash": "7f59fb3a6357104376da8b02",
+      "norm_text": "دخترای روس رو جلو پای دختر ایرانی قربونی میکنم",
+      "channel": "rapkiingnews",
+      "msg_id": 105539,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2038
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540425",
-    "mohem_mat/148046",
-    "persiannbloomberg/74071",
     "mohem_mat/148047",
     "hooshvand/804",
     "nooshdaroo_web/1793",
@@ -8102,6 +8099,9 @@
     "chehreye_shahrestan/44439",
     "chehreye_shahrestan/44440",
     "disclosetv/22464",
-    "vahidonline/79548"
+    "vahidonline/79548",
+    "rapkiingnews/105539",
+    "chehreye_shahrestan/44442",
+    "chehreye_shahrestan/44443"
   ]
 }
