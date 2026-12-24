@@ -7,16 +7,16 @@
     "ir_breakingnews": 40593,
     "geopoliticintel": 13606,
     "bbtoday": 99920,
-    "vahidonline": 79570,
+    "vahidonline": 79571,
     "mamlekate": 105724,
     "twitter_neviss": 62538,
     "insiderpaper": 46688,
     "disclosetv": 22467,
-    "mohem_mat": 148309,
-    "persiannbloomberg": 74266,
-    "mazene": 125187,
-    "negaaraan_ac": 13129,
-    "aqvalanam": 35468,
+    "mohem_mat": 148312,
+    "persiannbloomberg": 74272,
+    "mazene": 125188,
+    "negaaraan_ac": 13130,
+    "aqvalanam": 35470,
     "factnameh": 6672,
     "hooshvand": 834,
     "masoudsharings": 1295,
@@ -38,349 +38,28 @@
     "mohammadaleph": 3647,
     "socialmediaanalysis": 1224,
     "startup360": 10610,
-    "wbnet": 108186,
+    "wbnet": 108187,
     "nooshdaroo_web": 1821,
-    "sut_tw": 157295,
-    "dirty_kids": 410072,
-    "jebhe_parsi": 44178,
+    "sut_tw": 157296,
+    "dirty_kids": 410074,
+    "jebhe_parsi": 44181,
     "futballbadtv": 275798,
-    "rapkiingnews": 105632,
+    "rapkiingnews": 105634,
     "koz_lism": 31794,
-    "comentive": 45135,
+    "comentive": 45140,
     "dailyofethnicjokes": 8472,
-    "chehreye_shahrestan": 44468,
+    "chehreye_shahrestan": 44472,
     "shaantaazhgar": 12265,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133666,
-    "officialpersiatwiter": 541279,
-    "footfun2020": 202252
+    "uttweet": 133673,
+    "officialpersiatwiter": 541287,
+    "footfun2020": 202253
   },
   "recent_posts": [
-    {
-      "ts": 1798056988.0,
-      "hash": "ec50a61df8ed8854db229684",
-      "norm_text": "شبکه 15 تلویزیون اسراییل گزارش داد که آیزنکوت و ترامپ، جلوگیری از دستیابی ایران به سلاح های شیمیایی را در کنار مهار برنامه هسته ای و موشک های بالستیک، در فهرست اهداف مشترک خود قرار داده اند همچنین رایزنی ها درباره احتمال حمله نظامی به ایران همچنان ادامه دارد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541093,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2362
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798057081.0,
-      "hash": "e1517ef94f26123cecf13b4f",
-      "norm_text": "دیلی میل بانک های کانادایی چند روز پس از هشدار دولت در مورد حمله سایبری، با کمبود نقدینگی مواجه شدند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541094,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2363
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798057172.0,
-      "hash": "feff7f27fda82546371f9d32",
-      "norm_text": "من عاشق اینم که یکی واسم آهنگ بفرسته، مخصوصا وقتی که حرف دلش رو در قالب آهنگ بزنه",
-      "channel": "rapkiingnews",
-      "msg_id": 105589,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2364
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798057261.0,
-      "hash": "daf8bc682aae8fb5de546805",
-      "norm_text": "کیفیت ویدیو کال من با داداشم تو ایران nima",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541095,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2365
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798057621.0,
-      "hash": "00e6027779970ef265f114e5",
-      "norm_text": "من دقت کردم همیشه دنبال راه های برون رفت از وضعیت فعلی بودم نه راه های درون رفت به وضعیت مطلوب ho𝕄a𝕏",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541096,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2366
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798057808.0,
-      "hash": "8b5e5f2ba9717095cd3653cd",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45111,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2367
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798057853.0,
-      "hash": "7216b27bab2da5b769400741",
-      "norm_text": "سلامتی همه ی پدرهای بی اعصاب",
-      "channel": "dirty_kids",
-      "msg_id": 409969,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2368
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798057854.0,
-      "hash": "87f69140dc872ddf47e4d19b",
-      "norm_text": "پاسخ حجت الاسلام محمدی گلپایگانی درباره وصیت نامه رهخر ش هید",
-      "channel": "dirty_kids",
-      "msg_id": 409970,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2369
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798057994.0,
-      "hash": "3513d65f8db3f49c662a412f",
-      "norm_text": "واقعا بوی حسادت میزنه بالا عکسای خودشونو باید ببینید",
-      "channel": "dirty_kids",
-      "msg_id": 409971,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2370,
-        2371,
-        2372,
-        2373,
-        2374,
-        2375,
-        2376
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798057994.0,
-      "hash": "4966f40b3d6bec76259408e4",
-      "norm_text": "وقتی فقط میشنوم و سعی میکنم راهکار ندم",
-      "channel": "dirty_kids",
-      "msg_id": 409978,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2377
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798058191.0,
-      "hash": "ccaaf5aef8d56f28a82a22b5",
-      "norm_text": "خونه مجردی اینجوریه که نشستی داری کارتو می کنی یهویی یادت میفته که عه دو هفته ست میوه نخوردی mohammad shahverdi",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541097,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2378
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798058284.0,
-      "hash": "b6551e08a07a588727d762d4",
-      "norm_text": "یکی از بانوان ساکن اصفهان به این شکل رفت تو فست فودی و یه پیتزا قارچ وگوشت سفارش داد",
-      "channel": "koz_lism",
-      "msg_id": 31779,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2379
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798058356.0,
-      "hash": "d2e16714e9215163c14e729e",
-      "norm_text": "ویناک میخواد دیس بدههه",
-      "channel": "rapkiingnews",
-      "msg_id": 105590,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2380
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798058378.0,
-      "hash": "816e039243c31beeb8eadadd",
-      "norm_text": "مهدی رباطی به نظر جمعبندی سفر این بود که تا تکمیل اثر محاصره جنگ را شروع نمی کنند و ظاهرا علی رغم صحبت هایی که می شود ایران هم اقدامی برای شکست حداقل با داده های تا امروز نخواهد کرد اسفند ماه حساسی خواهد بود برای کشور",
-      "channel": "mazene",
-      "msg_id": 125173,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        978
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798058411.0,
-      "hash": "ec5983f4be3d16661fbf5098",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44454,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2381
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798058525.0,
-      "hash": "87a2a0fc9e9f62bedcd15912",
-      "norm_text": "تورنیکه، برادر کوچیک تر خویچا کواراتسخلیا، پیشنهاد پاریسن ژرمن رو رد کرده و می خواد به تیم دیگه ای بره rgh",
-      "channel": "footfun2020",
-      "msg_id": 202228,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2382
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798058590.0,
-      "hash": "dedb0a45784eed5784ed63a3",
-      "norm_text": "توی نقاشی های مونه از زمستون، سرما فقط توی منظره نیست، انگار واقعا اون جا وایسادی و هوای سرد رو نفس می کشی sadaf seyed",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541098,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2383,
-        2384,
-        2385,
-        2386
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798058641.0,
-      "hash": "005c9d44b02a4f2b6d72ddd7",
-      "norm_text": "به بار خودتون باور کنید حرف خودتون رو ما ببینیم یاد بگیریم farzadfakhrizadeh",
-      "channel": "uttweet",
-      "msg_id": 133603,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2387
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059009.0,
-      "hash": "182dfc47be9a60b492ff9d5b",
-      "norm_text": "یه قسمت از بیگ بنگ، پنی به شلدون میگه بیا یکی از رازهایی که هیچ کس در موردمون نمیدونه رو به هم بگیم شلدون میگه از تغییر لایک یوتیوب از ستاره به علامت شست ناراحته، اما همیشه وانمود می کنه که باهاش مشکلی نداره بعد پنی بهش میخنده بعد شلدون میگه تو منو ناراحت کردی، چون من باهات درد دل کردم و چیزی رو باهات در میون گذاشتم که عمیقا آزارم میده، ولی تو طوری باهاش برخورد کردی که انگار اصلا چیزی نبوده پنی میگه فکر نمی کردم موضوع مهمی باشه شلدون میگه برای من مهمه نکته دقیقا همینه این دقیقا چیزی که تو روابط عاطفی باید حواسمون بهش باشه، یه موضوعی بنظر ما ممکنه خنده دار و بی اهمیت باشه ولی برای پارتنرمون عمی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541102,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2388
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798059181.0,
-      "hash": "232fce8f9acd7c33b08a81f6",
-      "norm_text": "اگر این کلیپ رو در 20 سالگی می دیدم و مفهوم و معناش رو می فهمیدم زندگی بهتری رو تجربه می کردم امیرآریان ارجمند",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541103,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2389
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059223.0,
-      "hash": "57015102bccda91439cb84ae",
-      "norm_text": "startup360 pinned a video",
-      "channel": "startup360",
-      "msg_id": 10607,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        472
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798059258.0,
-      "hash": "fd760d3da602bd43a0c521a4",
-      "norm_text": "بسنت وزیر خزانه داری ایالات متحده ایالات متحده و چین توافق کرده اند که مدت اعتبار توافقنامه بوسان را به مدت شش ماه تمدید کنند، به طوری که این توافقنامه تا تاریخ 10 جولای 2027 معتبر خواهد بود",
-      "channel": "mazene",
-      "msg_id": 125174,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        979
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059285.0,
-      "hash": "9d17a35a3bd5fb08f3c28ccd",
-      "norm_text": "سازمان ملل متحد انتصاب دیپلمات کاترین پولارد را به عنوان دبیرکل تا پایان فوریه تصویب کرد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40580,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        980
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059332.0,
-      "hash": "0340428848e4a4896db78102",
-      "norm_text": "کاش می شد به جای ارشد ادم هر 4 سال یه لیسانس جدید بگیره لیسانس یعنی عشق لیسانس یعنی زندگی لعنت به ارشد و مشتقاتش pretty scene girl",
-      "channel": "uttweet",
-      "msg_id": 133605,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2390
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798059376.0,
-      "hash": "fb2f02f863744a99705ab96d",
-      "norm_text": "رومانو احتمال خیلی زیادی وجود داره که ریال مادرید تو ژانویه فرانکو ماستانتونو رو از انتقال قرضیش برگردونه و به یک باشگاه دیگه قرض بده یه سری باشگاه درباره شرایطش پرس وجو کردن nas",
-      "channel": "footfun2020",
-      "msg_id": 202229,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2391
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059421.0,
-      "hash": "0c11899dd767a92425794a13",
-      "norm_text": "یه جا خوندم نوشته بود حال من خوب است، نه عاشقم نه غمگینم نه دلتنگ جای هیچ کس خالی نیست، در بی تفاوت ترین حالت ممکن قرار دارم خیلی زیاد منو توصیف کرد",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541104,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2392
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798059486.0,
       "hash": "8ed973b380ed2f6fdb0693dd",
@@ -5900,16 +5579,16 @@
       "has_media": false
     },
     {
-      "ts": 1798138552.0,
-      "hash": "b9b19335ba63ed860ad32d56",
-      "norm_text": "منابع امنیتی به رویترز گفتند 5 نفر در حمله به دو خودرو متعلق به گروه کتایب حزب الله در منطقه جرف الصخر کشته شدند",
-      "channel": "mazene",
-      "msg_id": 125187,
-      "target": "-1005935478040",
+      "ts": 1798140352.0,
+      "hash": "bef982d86dbaf3c76cd57546",
+      "norm_text": "الجزیره به نقل از یک منبع امنیتی عراقی حمله هوایی دو خودرو را در منطقه جرف در شمال استان بابل هدف قرار داد طبق گزارشات منابع عراقی، این حمله توسط یک فروند پهپاد تهاجمی mq 9a reaper انجام شده است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541280,
+      "target": "-1005939504325",
       "sent_msg_ids": [
-        1087
+        2738
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1798137579.0,
@@ -6114,54 +5793,323 @@
         2737
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798140321.0,
+      "hash": "fa3c99205b15b717bfe99a57",
+      "norm_text": "اگه سیستم عامل کامپیوترت خراب شده و به کامپیوتر دیگه ای برای ساخت فلش بوتیبل دسترسی نداری، می تونی از گوشی اندرویدیت کمک بگیری etchdroid یه اپلیکیشن متن باز و رایگانه که بهت اجازه می ده فایل ایمیج سیستم عامل رو مستقیما از طریق گوشی روی فلش usb بنویسی و بدون نیاز به روت، فلش بوتیبل بسازی قابلیت ها ساخت فلش بوتیبل مستقیما با گوشی اندرویدی پشتیبانی از توزیع های لینوکس مثل ubuntu، debian، fedora، arch و linux mint پشتیبانی از ایمیج های raspberry pi پشتیبانی از فریمور uf2 برای بردهای rp2040 و rp2350 بدون نیاز به روت و بدون تبلیغات چند نکته مهم برای اتصال فلش به گوشی به مبدل otg نیاز داری از هارد و ",
+      "channel": "wbnet",
+      "msg_id": 108187,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        542
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140357.0,
+      "hash": "2d999f59af37c81656153abd",
+      "norm_text": "وضعیت درآمدها به جوریه که انگار برگشتیم به دوران دبستان و از ننه بابامون پول توجیبی میگیریم یک ماه سگدو میزنی، درآمد به زور کفاف یه قاقالی لی و کرایه ماشینت رو میده _mehdi rezapour_",
+      "channel": "uttweet",
+      "msg_id": 133667,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2739
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798140397.0,
+      "hash": "81141f64ff29d347b7dd34f9",
+      "norm_text": "سردار الان که آمریکایی ها تو عراق نیستن پس برای این انفجارهای ماشین کجا رو وعده صادق کنیم؟ ملوان هندی بزنید",
+      "channel": "aqvalanam",
+      "msg_id": 35469,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        543
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798140423.0,
+      "hash": "8bd8ae6f1346fd6a49b60ca2",
+      "norm_text": "siavash ardalan روزی نیست که وزیر دارایی آمریکا از وخامت اوضاع در ایران مطلبی پست نکنه در یکسال گذشته 30 پست راجع به اقتصاد آمریکا نوشته و بیش از 100 پست راجع به اقتصاد ایران کامنتهای کاربران امریکایی زبر این پست خواندنیست why does iran have an oil minister when they have no crude oil on the water and rolling blackouts treasury secretary scott bessent",
+      "channel": "mohem_mat",
+      "msg_id": 148310,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1091
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140479.0,
+      "hash": "a21a06ba51585a965f8a0b06",
+      "norm_text": "اینقد خوشحالم سردمه ،صورتم سرخ شده از سرما، نوک انگشتای پام یخ زدن، چن لایه لباس پوشیدم ولی سگ این هوا به تابستون شرف داره، درود بر سرما درود بر برف درود بر یخ زدگی داش سیا",
+      "channel": "uttweet",
+      "msg_id": 133668,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2740
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798140519.0,
+      "hash": "dbd73a57949dabe393f9aa01",
+      "norm_text": "آینده مرجعیت شیعه از قم تا نجف گفت وگوی رضا تاران و محمدکاظم حقانی رضا تاران در دوران جمهوری اسلامی، نهادهای مذهبی را از مراجع گرفتند و سپس گفتند مراجع را هم ما اعلام می کنیم پیامد این روند، خواسته یا ناخواسته، شکل گیری دین دولتی بود یکی از تبعات دولتی شدن دین، دین گریزی است اگر اجازه می دادند روحانیت به عنوان یک نهاد مدنی، از موضعی مستقل دین را تبلیغ کند، مردم تورم 85درصدی را به دین نسبت نمی دادند جامعه مدرسین که متولی معرفی افراد برای مرجعیت شده است، نماینده کل حوزه نیست، چون صرفا از میان حوزویان انقلابی عضو می پذیرد به همین دلیل ممکن است مرجعی به دلیل مخالفت با حکومت از مرجعیت ساقط شود این ",
+      "channel": "mohem_mat",
+      "msg_id": 148311,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1092,
+        1093
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140631.0,
+      "hash": "c45410f419f8a8024c1963a2",
+      "norm_text": "پلی استیشن 5 پرو، نیم میلیارد تومان، معادل حدود 30 ماه حداقل دستمزد پایه کارگر ایرانی، به شرط اینکه نه غذا بخوره نه اجاره بدهد و نه زندگی کنه الان یکی میاد میگه بدون پلی استیشن هم میشه زندگی کرد اما مسیله سقوط قدرت خرید و تبدیل رفاه متعارف به تجملات دست نیافتنیه ehsan",
+      "channel": "uttweet",
+      "msg_id": 133669,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2741
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140635.0,
+      "hash": "98f32b7c0bcc311727cf41b2",
+      "norm_text": "اگه امضات قشنگه که هیچ اگه نه بیا تو چنلم تا امضای خاص خودتو طراحی کنم و به صورت مهر جیبی برات بفرستم تا همه جا همراهت باشه برای داشتنش بیا اینجا امضای خاص تو",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541282,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2742
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140694.0,
+      "hash": "a4962cbb579495b3a799b090",
+      "norm_text": "پست اسکات بسنت، وزیر خزانه داری آمریکا ترجمه و توضیح ماشین رهبری در حال فروپاشی سپاه پاسداران انقلاب اسلامی وقتی ادعا می کند که نفتکش ها در تنگه هرمز به مین برخورد می کنند، دروغ می گوید عملیات خشم حماسی تمام نیروی دریایی ایران را غرق کرد ناوگان عظیم دریایی ایران از قایق های ماهیگیری محلی تشکیل شده است تنها ماین های موجود در ایران در انگلیسی، mine هم به معنای مین است و هم معدن همان معادن زیرزمینی اند که سران سپاه پاسداران 10 ماه است مثل موش های توی لوله فاضلاب، از ترس در آن ها کز کرده اند تنگه هرمز به روی همه باز است جز سپاه پاسداران که دهه ها از درآمد صادرات نفت برای تامین مالی تروریسم، اخاذی ",
+      "channel": "vahidonline",
+      "msg_id": 79571,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1094
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798140846.0,
+      "hash": "20e00a032c745edf6f38ffd0",
+      "norm_text": "هر کسی که ازدواج نمیکنه الان",
+      "channel": "dirty_kids",
+      "msg_id": 410073,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2743
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140846.0,
+      "hash": "2646a0e64457bfb30514a854",
+      "norm_text": "ادا رو ببین ها حتی مهره ها رو هم اشتباه چیدن سفید تقریبا بازی رو داره تموم می کنه، سیاه داره حاضر می شه بازی کنن جفتشون با هم دست بە مهرە شدن در طول تاریخ بنظرم هیچوقت چنین اتفاقی نیفتاده",
+      "channel": "dirty_kids",
+      "msg_id": 410074,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2744
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140856.0,
+      "hash": "dab9a02081ddc88872acdced",
+      "norm_text": "قطر اینجوریه که پول میده به تاکر تا تو پادکست ها بگه اسراییل اخ است، بعد سیستم ضدموشک دوش پرتاب اسراییلی نصب میکنه رو هواپیمای سلطنتیش سیرک فلسطین اینجوری کار میکنه",
+      "channel": "aqvalanam",
+      "msg_id": 35470,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        544
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140888.0,
+      "hash": "b33d8a300e57beb071e97097",
+      "norm_text": "اینجا از چیزهایی می گم که واقعا دوستشون دارم از زبان ، فیلم و سریال، کتاب، موسیقی و تدریس اگه شما هم دوستشون دارید، خوشحال می شم تشریف بیارید دور هم باشیم",
+      "channel": "negaaraan_ac",
+      "msg_id": 13130,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        545
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798140901.0,
+      "hash": "c47d6df90e9dfd9402e0fe38",
+      "norm_text": "واکنش جدیدم نسبت به مسایل ملیکا",
+      "channel": "comentive",
+      "msg_id": 45139,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2745
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140911.0,
+      "hash": "904724341c9c081a13b3a37e",
+      "norm_text": "من وقتی میخواهم جلو فروشنده طوری رفتار کنم که اصلا قیمتی که گفت برام اهمیت نداره و علت نخریدنم چیز دیگه ایه hasti",
+      "channel": "uttweet",
+      "msg_id": 133670,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2746
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798140926.0,
+      "hash": "493be0c1de829025c13886d3",
+      "norm_text": "فعالیت 8 سوخت رسان در کنار یک هواپیما گشت دریایی p 8 آمریکا در منطقه بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74269,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1095,
+        1096
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798141159.0,
+      "hash": "0ee74686f0758fae557c7fa0",
+      "norm_text": "عیدی من به شما",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44470,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2747
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798141173.0,
+      "hash": "958149aef285e19cb6155da7",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44471,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2748
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798141209.0,
+      "hash": "9e21a67477b866996a2f4177",
+      "norm_text": "آلمان چند روز آینده تعطیله بعد همه چرخ دستی لب تا لب پر داشتن خرید میکردن من یک نون با حمص برداشته بودم رفتم حساب کنم سه نفر همینجوری رندوم بهم میگفتن میدونستی چند روز آینده تعطیله و دیگه نمیتونی خرید کنی hey yo",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541283,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2749
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798141267.0,
+      "hash": "ff59fa244230b635ab90fe6a",
+      "norm_text": "درس امشب هیچوقت به خاطر آدما تغییر نکنید، بالاخره یکی پیدا میشه شما رو همون جوری که هستین دوست داشته باشه",
+      "channel": "rapkiingnews",
+      "msg_id": 105633,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2750
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798141386.0,
+      "hash": "7bbff5e80ee30a373d598709",
+      "norm_text": "امروز همون روزی بود که باید درس میخوندم ولی نمیدونم چرا هیچی نخوندم nazli",
+      "channel": "uttweet",
+      "msg_id": 133672,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2751
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798141503.0,
+      "hash": "fbe7b77d59601c7594e036fc",
+      "norm_text": "چون ایرانی بودیم بنمون کردن حمله کنید لطفا",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44472,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2752
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798141701.0,
+      "hash": "a219e335247d913523f2d0be",
+      "norm_text": "بیزنس اینسایدر گزارش داده بعضی از مدیران ارشد و شرکت های بزرگ در سیلیکون ولی هر ماه تا 10 هزار دلار به جادوگران، طالع بین ها و افرادی که ادعای قدرت های ماورایی دارن پول می دن تا درباره موضوعاتی مثل استخدام نیرو، زمان مناسب عرضه محصولات و حتی انرژی محیط کار بهشون مشاوره بدن یک جادوگر در شهر سدونا حاضر نیست اسم مشتری های فناوری خودش رو فاش کنه و دلیلش رو محرمانگی رابطه جادوگر و مشتری می دونه یکی از مدیران سابق مایکروسافت هم حالا به عنوان مشاور ماورایی سازمانی فعالیت می کنه و با افرادی در شرکت های متا، تیک تاک و پی پل همکاری داره بخش جالب تر گزارش به openai مربوط می شه طبق این ادعا، یک تیم 26 نفر",
+      "channel": "mohem_mat",
+      "msg_id": 148312,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1097
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798141810.0,
+      "hash": "29669f41846480c89d94b0bc",
+      "norm_text": "خواهرم کیک پخته و امروز برده سر خاک بابام، عکس گذاشته که چون روز مرده براش کیک پختم و فکر میکنم که اون مرحومم کیکا رو خورده؛ چون ما دیگه کیکی ندیدیم yazdoon",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541285,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2753
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798141996.0,
+      "hash": "49cfa3a00c34bc11e70de04d",
+      "norm_text": "یه روزی متوجه میشی که همین چیزای چرت و پرت کوچیک چقدر زندگی رو قابل زیستن می کنن سعید",
+      "channel": "comentive",
+      "msg_id": 45140,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2754
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798142107.0,
+      "hash": "739acba60be8a983c05c2391",
+      "norm_text": "انگار آدم ها یادشون رفته برای خودشون زندگی کنن از ورزش و درس خوندن گرفته تا لباس پوشیدن، تفریح و انتخاب سبک زندگی؛ همه چیز شده وسیله ای برای دیده شدن و تایید گرفتن انگار داشتن سلیقه و استایل شخصی سخت شده؛ همه دنبال ترندها و شبیه هم شدنن milad",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541286,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2755
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "uttweet/133489",
-    "rapkiingnews/105490",
-    "twitter_neviss/62525",
-    "officialpersiatwiter/540767",
-    "bbtoday/99897",
-    "officialpersiatwiter/540768",
-    "dirty_kids/409824",
-    "dirty_kids/409825",
-    "uttweet/133491",
-    "dirty_kids/409826",
-    "jebhe_parsi/44145",
-    "officialpersiatwiter/540769",
-    "persiannbloomberg/74152",
-    "persiannbloomberg/74153",
-    "persiannbloomberg/74154",
-    "persiannbloomberg/74155",
-    "officialpersiatwiter/540770",
-    "dirty_kids/409827",
-    "insiderpaper/46634",
-    "uttweet/133492",
-    "twitter_neviss/62526",
-    "twitter_neviss/62527",
-    "footfun2020/202162",
-    "mohem_mat/148166",
-    "officialpersiatwiter/540771",
-    "twitter_neviss/62528",
-    "twitter_neviss/62529",
-    "mohem_mat/148167",
-    "nooshdaroo_web/1805",
-    "officialpersiatwiter/540772",
-    "dirty_kids/409829",
-    "dirty_kids/409830",
-    "sut_tw/157079",
-    "officialpersiatwiter/540773",
-    "mohem_mat/148171",
-    "jebhe_parsi/44146",
-    "twitter_neviss/62530",
-    "twitter_neviss/62531",
-    "sut_tw/157080",
-    "uttweet/133493",
-    "insiderpaper/46635",
-    "uttweet/133494",
-    "officialpersiatwiter/540774",
-    "uttweet/133495",
-    "rapkiingnews/105492",
     "officialpersiatwiter/540775",
     "uttweet/133496",
     "insiderpaper/46636",
@@ -8116,6 +8064,51 @@
     "rapkiingnews/105631",
     "rapkiingnews/105632",
     "officialpersiatwiter/541279",
-    "uttweet/133666"
+    "uttweet/133666",
+    "footfun2020/202253",
+    "wbnet/108187",
+    "officialpersiatwiter/541280",
+    "uttweet/133667",
+    "aqvalanam/35469",
+    "persiannbloomberg/74267",
+    "officialpersiatwiter/541281",
+    "mohem_mat/148310",
+    "persiannbloomberg/74268",
+    "uttweet/133668",
+    "mohem_mat/148311",
+    "comentive/45137",
+    "comentive/45138",
+    "jebhe_parsi/44180",
+    "uttweet/133669",
+    "officialpersiatwiter/541282",
+    "sut_tw/157296",
+    "vahidonline/79571",
+    "dirty_kids/410073",
+    "dirty_kids/410074",
+    "aqvalanam/35470",
+    "negaaraan_ac/13130",
+    "comentive/45139",
+    "uttweet/133670",
+    "persiannbloomberg/74269",
+    "persiannbloomberg/74271",
+    "persiannbloomberg/74272",
+    "chehreye_shahrestan/44469",
+    "chehreye_shahrestan/44470",
+    "chehreye_shahrestan/44471",
+    "officialpersiatwiter/541283",
+    "rapkiingnews/105633",
+    "uttweet/133671",
+    "uttweet/133672",
+    "uttweet/133673",
+    "mazene/125188",
+    "chehreye_shahrestan/44472",
+    "officialpersiatwiter/541284",
+    "mohem_mat/148312",
+    "officialpersiatwiter/541285",
+    "comentive/45140",
+    "rapkiingnews/105634",
+    "officialpersiatwiter/541286",
+    "jebhe_parsi/44181",
+    "officialpersiatwiter/541287"
   ]
 }
