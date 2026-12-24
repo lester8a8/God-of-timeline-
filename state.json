@@ -6,21 +6,21 @@
     "iliaen": 4760,
     "ir_breakingnews": 40582,
     "geopoliticintel": 13606,
-    "bbtoday": 99909,
+    "bbtoday": 99910,
     "vahidonline": 79557,
-    "mamlekate": 105715,
+    "mamlekate": 105716,
     "twitter_neviss": 62538,
     "insiderpaper": 46675,
     "disclosetv": 22467,
     "mohem_mat": 148288,
-    "persiannbloomberg": 74221,
+    "persiannbloomberg": 74224,
     "mazene": 125180,
-    "negaaraan_ac": 13122,
-    "aqvalanam": 35444,
+    "negaaraan_ac": 13124,
+    "aqvalanam": 35446,
     "factnameh": 6671,
     "hooshvand": 829,
     "masoudsharings": 1295,
-    "codecloude": 2730,
+    "codecloude": 2731,
     "caulfild": 12744,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -41,253 +41,25 @@
     "wbnet": 108179,
     "nooshdaroo_web": 1817,
     "sut_tw": 157221,
-    "dirty_kids": 409997,
+    "dirty_kids": 410000,
     "jebhe_parsi": 44165,
     "futballbadtv": 275798,
-    "rapkiingnews": 105605,
-    "koz_lism": 31780,
+    "rapkiingnews": 105606,
+    "koz_lism": 31783,
     "comentive": 45111,
     "dailyofethnicjokes": 8469,
-    "chehreye_shahrestan": 44456,
+    "chehreye_shahrestan": 44457,
     "shaantaazhgar": 12264,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133615,
-    "officialpersiatwiter": 541129,
-    "footfun2020": 202233
+    "uttweet": 133617,
+    "officialpersiatwiter": 541148,
+    "footfun2020": 202235
   },
   "recent_posts": [
-    {
-      "ts": 1798016785.0,
-      "hash": "5c4b90b3032adfff595b820f",
-      "norm_text": "عرضه میوه به قیمت میدان بار در باراندازهای شهرداری مشهد مهدی یعقوبی، معاون محیط زیست و خدمات شهری شهرداری مشهد هدف از راه اندازی این مراکز، عرضه مستقیم محصولات کشاورزی از تولیدکنندگان و باغداران به شهروندان، با حذف واسطه ها و به قیمت میدان بار است اقدامی در راستای حمایت از تولیدکنندگان و کاهش فشار اقتصادی بر خانواده ها طرحی که رضایت شهروندان از قیمت ها را نیز به همراه داشته است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540933,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2105
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798016790.0,
-      "hash": "f770b9a42bb3fd72a91a56c2",
-      "norm_text": "حضرت آدم وقتی هبوط کرد، در رامسر فرود آمد، تا کمتر برای بهشت دلتنگی کند",
-      "channel": "aqvalanam",
-      "msg_id": 35424,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        422
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798016821.0,
-      "hash": "567170b509103f73ebb9b338",
-      "norm_text": "یه لپتاپ رو توی دیجی کالا چند شبه دنبال میکنم در عرض 16 ساعت قیمتش 8 میلیون بالاتر رفت، حقیقتا حس میکنم از یه جایی به بعد فارغ از مسیله ی دلار که قیمتش طی یک ماه اخیر تقریبا ثابت بوده بوده و بالا نرفته یه عده ای دارن تو پاچه ی ملت میکننن کاش میشد این چیزا رو گزارش کرد که انقدر راحت نتونن هرچیزی رو گرون کنن seyyed mohammad fathilou",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540934,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2106
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798017011.0,
-      "hash": "ff7f2683e03aead1cdad4af8",
-      "norm_text": "موقع پریود نه کالری مهمه نه مقدار شکری که میخورم نه ساعتی که درس میخونم فقط زنده موندن هدفه گل سا",
-      "channel": "sut_tw",
-      "msg_id": 157144,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2107
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798017241.0,
-      "hash": "ae02f5c7249bdab14e11fe63",
-      "norm_text": "معاشرت با آدمای خیلی خوش خنده هم سخته نمیفهمی تو بامزه ای یا اون اسکله peanut butter",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540935,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2108
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798017369.0,
-      "hash": "6948ea216a53f05a1e539c27",
-      "norm_text": "breaking kenya officially declared free of the ebola virus",
-      "channel": "insiderpaper",
-      "msg_id": 46659,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        880
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798017612.0,
-      "hash": "1842c06efbb2a8757b79a7fc",
-      "norm_text": "من وقتی ی مرد راجب زایمان و پریودی نظر میده sunshine",
-      "channel": "sut_tw",
-      "msg_id": 157145,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2109
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798017615.0,
-      "hash": "6e53b32a46474b69c0bbe97f",
-      "norm_text": "گوزن دقیق تا کنارش اومد، چون مطمین بود که کمکش میکنه حتی ذره ای ترس هم نداشت واقعا شگفت انگیز محمد",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540936,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2110
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798017683.0,
-      "hash": "f428c2a98204da12c0a78bf2",
-      "norm_text": "این ژانر زبان بدن داره به سمت تام و جری پیش میره البته اینجا وینی پو هم داریم",
-      "channel": "aqvalanam",
-      "msg_id": 35426,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        423
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798018027.0,
-      "hash": "5e62454bd039d4fbe0cf378b",
-      "norm_text": "وقتی adhd در کودکی درمان نمیشه، اثری که در بزرگسالی میذاره فراتر از مشکل تمرکزه بیماران بسیاری داشتم که سالها فکر میکردند تنبل و بی عرضه هستند، هیچ وقت نمیتونن برنامه ریزی کنند، مدیر موفقی باشند و این طرز فکر زندگیشونو تحت تاثیر قرار داده arghavan shafiee",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540937,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2111
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798018229.0,
-      "hash": "35ec730af34acef6e31c15ce",
-      "norm_text": "شرافت اگر شکل داشت قطعا این شکل میشد دکتر مراد ویسی حاضر نشده هیچ سودی از اسامی جاوید ناما ببره چقد شما پاکی",
-      "channel": "dirty_kids",
-      "msg_id": 409900,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2112
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798018229.0,
-      "hash": "48867912d0f2f9b68aa87b4c",
-      "norm_text": "مهسای قدر نشناس",
-      "channel": "dirty_kids",
-      "msg_id": 409901,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2113
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798021141.0,
-      "hash": "400407aa04e610d7234acbb1",
-      "norm_text": "آتش زدن سطل آشغال و مسدود کردن مسیر آمبولانس در بیروت نکته هیچی گلوله ای توسط نیروهای پلیس به معترضان حزب الله شلیک نشده است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74196,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        895
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798018338.0,
-      "hash": "721ecbfb8c137d8306d38b6a",
-      "norm_text": "مسی rgh",
-      "channel": "footfun2020",
-      "msg_id": 202192,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2114
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798018741.0,
-      "hash": "2883e17a247501890d1f134d",
-      "norm_text": "جامعه یجوری شده تا استوری نکنی فکر میکنن نه جایی رفتی نه چیزی خوردی نه چیزی دیدی _m_",
-      "channel": "uttweet",
-      "msg_id": 133548,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2115
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798018801.0,
-      "hash": "fdba1b5767822e1309dccb9e",
-      "norm_text": "وقتی پیش بابام کار میکردم برای اینکه پول کمتری به بیمه بده منو کارگر ساده رد میکرد کارگر ماهر گرونتره سهم بیمش آخر مامور بیمه خودش شخصا اومد کارگاهمون بهم گفت پفیوز یه ذره کار یاد بگیر دیگه هشت ساله کارگر ساده ای the 1",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540939,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2116
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798018815.0,
-      "hash": "89895727f67f2b6ba8d0c34b",
-      "norm_text": "آنلاین شاپ داره روز به روز جالب تر میشه، الان همینجوری یه سر توالت نشسته بودم یه چی فروختم و واریزی داشتم، واقعا کار موردعلاقه مه آیدین داش آغلو",
-      "channel": "sut_tw",
-      "msg_id": 157148,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2117
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798018836.0,
-      "hash": "6ee1a4a852416b5cbe1e5038",
-      "norm_text": "دیکتاتور حانیه میزان رضایت مردم ونزویلا از ترامپ که در ژانویه 92 2 درصد بود، در نوامبر به 6 4 درصد سقوط کرد و میزان نارضایتی ازش به 83 8 درصد رسید venezuela trump s approval among venezuelans collapsed from 92 2 in january to 6 4 in november while disapproval rose to 83 8 runrun es latinometrics",
-      "channel": "mohem_mat",
-      "msg_id": 148227,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        882
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798018920.0,
-      "hash": "c7153370614e80d913d5ef35",
-      "norm_text": "هیچ لذتی بالاتر از این نیست که ببینی کیسه ی تحریم آمریکا داره به تن اروپا می خوره کنگره بدون حتی یک رای مخالف قانونی تصویب کرده که اگر اجرا بشه احتمالا مهم ترین شرکت تکنولوژی اروپا، asml هلند، نابود می شه هدف هم دقیقا همینه، که ارزش سهامش سقوط کنه و بعد مثلا nvidia بخردش imān mohammadi",
-      "channel": "mohem_mat",
-      "msg_id": 148229,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        883
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798018971.0,
       "hash": "c4eed2d90b72faf126e508cd",
@@ -6116,39 +5888,240 @@
         2468
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798097719.0,
+      "hash": "d7a1a9631325b07785325686",
+      "norm_text": "طرف توی سوریه دنبال کشتن مردم سوریه و حروم کردن میلیاردها دلار پول مردم ایران بوده بعد سوریه سقوط کرده اومده عراق عراق هم که زدنش میگن اینا رفته بودن زیارت ایز دیس دموکراسی؟",
+      "channel": "mamlekate",
+      "msg_id": 105716,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1017
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798097922.0,
+      "hash": "f8082d9870782342c9f6602b",
+      "norm_text": "تیک تاک فارسی رو منحل کنید",
+      "channel": "koz_lism",
+      "msg_id": 31783,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2469,
+        2470,
+        2471
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798098014.0,
+      "hash": "c75ba9e432ff179110c3a413",
+      "norm_text": "دیشب شوهرم اومد خونمون بعد از شام و بازی و فلان، دراز کشیدم با گوشیم ور میرفتیم بابام رد شد گف دخترم جلو شوهرت دراز نکش زشته زن انبه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541130,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2472
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798098063.0,
+      "hash": "d55409408535d6b0e6613fc2",
+      "norm_text": "وقتی با پارتی پدر کسخلتر از خودت وارد حرفه بازیگری میشی این لحن محاوره ای چیه؟ اون واژگان ادبی و سنگین تو این لحن محاوه ای چیه؟ این چه عنیه آخه؟",
+      "channel": "dirty_kids",
+      "msg_id": 409999,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2473
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798098072.0,
+      "hash": "e738f48cf8e39c8ac3c3aa50",
+      "norm_text": "10 اسکیل رایگان ویدیو و موشن برای ایجنت ها میتونی بدی به کلاود کد کدکس آنتی گرویتی، خودش با کد ویدیو می سازه؛ بدون مدل ویدیویی گرون لینک و دستور نصب هر 10 تا اینجاست 1 lemo opuscar 99 سبک فیلم آماده، داستان و سبک بده فیلم کوتاه بگیر 32 7k، لایسنس خاص خودش نصب claude plugin marketplace add lemomo ai lemo opuscar claude plugin install lemo opuscar 2 claude animation skills 16 اسکیل انیمیشن ریلز ps2، سیمز، ماینکرفت، وکسل 3 7k، mit نصب مک و لینوکس، ffmpeg و node و python می خواد git clone claude animation skills cd claude animation skills install sh 3 brag پروژه ت رو ویدیوی لانچ کن 24 8k، mit همین",
+      "channel": "codecloude",
+      "msg_id": 2731,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        489,
+        490
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798098721.0,
+      "hash": "b8f6035f7aaddc5263a2eed4",
+      "norm_text": "امروز تو کافه یه پسره اومد شمارمو بگیره گفتم نه مرسی بلند داد زد مگه شکلات تارف کردمو پاشد رفت، و من موندمو نگاه سنگین همه، پسرا واقعا دیوانن سین حا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541141,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2474
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798098826.0,
+      "hash": "61754ad4c97fe777dba5903a",
+      "norm_text": "لازم نیست به خودت بگی یارو بگو از کامنتی که برام نوشتی ناراحت شدم سپاه برای ناوهای آمریکا هم کروز به تعداد کافی نداشت، بعد هرروز پنج تا خرج نفتکش کنه؟ پهپاد بهترین گزینه ای که دارن چین و آمریکا یه نتورک بزرگ از ماهواره ها دارن برای زدن اهداف متحرک",
+      "channel": "aqvalanam",
+      "msg_id": 35445,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        491
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798098914.0,
+      "hash": "ba57c5f4a81d1519ed379f3a",
+      "norm_text": "ترکیب شیر مرغ برای بیان آرزوی ناممکن یا چیز نادر به کار می رود باغ داری به ترک باغ مگوی مرغ با توست شیر مرغ مجوی نظامی نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13124,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        492
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798099040.0,
+      "hash": "f850907905ebaeecedbec461",
+      "norm_text": "نمایشگاه چین خودروی haval رو در کشور خودشون فقط 2000 دلار گذاشتن اما درایران این خودرو 20 هزار دلار فروش میره و اما کامنت ها و تعجب فروشنده ی چینی از این قیمت ها در ایران _terminator_",
+      "channel": "uttweet",
+      "msg_id": 133616,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2475
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798099228.0,
+      "hash": "afeaf6bc7c8406c9541ff496",
+      "norm_text": "از ما زعفران میکاریم اسپانیا سودشو میبره رسیدیم به ما خرما داریم سودشو تبریز میبره",
+      "channel": "aqvalanam",
+      "msg_id": 35446,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        493
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798099579.0,
+      "hash": "8f5ac2dd648089833dac08ca",
+      "norm_text": "آداب می خوردن از دیدگاه گر باده خوری تو با خردمندان خور یا با صنمی، لاله رخی خندان خور بسیار مخور، ورد مکن، فاش مساز اندک خور و گهگاه خور و پنهان خور _خسرو معصومی_",
+      "channel": "uttweet",
+      "msg_id": 133617,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2476
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798099599.0,
+      "hash": "b49ce7ddb9fc76946759465d",
+      "norm_text": "من وقتی صبرم تموم شده ولی باید مودب باشم dorsa",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541142,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2477
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798099621.0,
+      "hash": "fd473404d1d24feebfd3a8b2",
+      "norm_text": "هدیه هایی که من به مناسبت روز پدر نصیبم شده است 1 نشستن ظرف های صبحانه و نهار 2 نپختن نهار 3 پاسخگو نبودن به پرسش ها مکرر و درخواست های پی درپی نوه ها سومی دلپذیرترین و خوشایندترین هدیه است behrooz zhaleh",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541143,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2478
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798099921.0,
+      "hash": "5dedc3eb8c01622a51bfbe04",
+      "norm_text": "دیشب تا صبح درد پریود داشتم، صبح به بابا گفتم در اتاقو ببند، صدا نشنوم، خوابم میاد یه ساعت پیش اومده، بازومو ناز میکنه یواش میگه پا نمیشی برات صبحونه چیدم، نیمرو، مربا پاشو بابا من عاشق بابامم، نه الان که منو میفهمه و درکم میکنه، از بچگیم عاشقشم و بهش افتخار میکنم anemoia",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541145,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2479
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798100467.0,
+      "hash": "d1af9e23493cd238fdc65930",
+      "norm_text": "وضعیت این روزای مردم برای خرید گوجه فرنگی pedram",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541146,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2480
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798100638.0,
+      "hash": "5fb18f05e2b570371769f42d",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44457,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2481
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798100821.0,
+      "hash": "18e3852f615731b0a684aef8",
+      "norm_text": "بزرگسالی یعنی تمیز کردن خونه برات حکم تراپی داره amirheydar",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541147,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2482
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798100915.0,
+      "hash": "101b341db2fad414d0466bf5",
+      "norm_text": "دروازه بان های چلسی بعد از 12 بازی اولشون تو پرمیرلیگ rgh",
+      "channel": "footfun2020",
+      "msg_id": 202235,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2483
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798101106.0,
+      "hash": "2d6dace43df611a78f1565b3",
+      "norm_text": "نه اینستاگرام عزیز نمیخوام اون آدم مودی و روانی رو دوباره فالو کنم ممنون از پیشنهادت",
+      "channel": "rapkiingnews",
+      "msg_id": 105606,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2484
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540634",
-    "dirty_kids/409748",
-    "officialpersiatwiter/540635",
-    "insiderpaper/46619",
-    "officialpersiatwiter/540636",
-    "dirty_kids/409749",
-    "dirty_kids/409751",
-    "dirty_kids/409752",
-    "officialpersiatwiter/540637",
-    "uttweet/133445",
-    "officialpersiatwiter/540638",
-    "caulfild/12728",
-    "uttweet/133446",
-    "rapkiingnews/105468",
-    "uttweet/133447",
-    "chehreye_shahrestan/44418",
-    "jebhe_parsi/44135",
-    "caulfild/12729",
-    "officialpersiatwiter/540639",
-    "uttweet/133448",
-    "sut_tw/157033",
-    "officialpersiatwiter/540640",
-    "uttweet/133449",
-    "startup360/10596",
-    "mazene/125138",
-    "koz_lism/31749",
-    "mazene/125139",
-    "officialpersiatwiter/540641",
-    "mazene/125140",
-    "rapkiingnews/105469",
     "officialpersiatwiter/540642",
     "jebhe_parsi/44136",
     "insiderpaper/46620",
@@ -8118,6 +8091,36 @@
     "officialpersiatwiter/541129",
     "mazene/125180",
     "rapkiingnews/105605",
-    "jebhe_parsi/44165"
+    "jebhe_parsi/44165",
+    "mamlekate/105716",
+    "koz_lism/31783",
+    "officialpersiatwiter/541130",
+    "footfun2020/202234",
+    "dirty_kids/409998",
+    "dirty_kids/409999",
+    "dirty_kids/410000",
+    "codecloude/2731",
+    "negaaraan_ac/13123",
+    "officialpersiatwiter/541131",
+    "officialpersiatwiter/541141",
+    "aqvalanam/35445",
+    "negaaraan_ac/13124",
+    "uttweet/133616",
+    "aqvalanam/35446",
+    "uttweet/133617",
+    "officialpersiatwiter/541142",
+    "officialpersiatwiter/541143",
+    "officialpersiatwiter/541144",
+    "persiannbloomberg/74222",
+    "officialpersiatwiter/541145",
+    "persiannbloomberg/74223",
+    "bbtoday/99910",
+    "officialpersiatwiter/541146",
+    "persiannbloomberg/74224",
+    "chehreye_shahrestan/44457",
+    "officialpersiatwiter/541147",
+    "footfun2020/202235",
+    "rapkiingnews/105606",
+    "officialpersiatwiter/541148"
   ]
 }
