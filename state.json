@@ -41,12 +41,12 @@
     "wbnet": 108189,
     "nooshdaroo_web": 1821,
     "sut_tw": 157296,
-    "dirty_kids": 410078,
+    "dirty_kids": 410080,
     "jebhe_parsi": 44181,
     "futballbadtv": 275798,
-    "rapkiingnews": 105635,
+    "rapkiingnews": 105639,
     "koz_lism": 31795,
-    "comentive": 45141,
+    "comentive": 45142,
     "dailyofethnicjokes": 8483,
     "chehreye_shahrestan": 44472,
     "shaantaazhgar": 12265,
@@ -56,96 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133673,
-    "officialpersiatwiter": 541294,
-    "footfun2020": 202255
+    "officialpersiatwiter": 541304,
+    "footfun2020": 202256
   },
   "recent_posts": [
-    {
-      "ts": 1798060944.0,
-      "hash": "3a6c7affd13c485ad991db04",
-      "norm_text": "breaking at least three people are dead and two are injured after a warehouse collapses in south texas",
-      "channel": "insiderpaper",
-      "msg_id": 46675,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        983
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798061221.0,
-      "hash": "91179d99243d6d0ab67a32e2",
-      "norm_text": "اولین سایبرکب تسلا برای استفاده شخصی فروخته شد و جالب اینجاست که خودش بدون راننده رفت در خونه مشتری",
-      "channel": "rapkiingnews",
-      "msg_id": 105597,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2402
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798061954.0,
-      "hash": "40d684612bf8f01135d7e5fd",
-      "norm_text": "now trump announces the creation of the department of seafood",
-      "channel": "disclosetv",
-      "msg_id": 22467,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        984
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798061971.0,
-      "hash": "754f66d558ae44a50bde766d",
-      "norm_text": "راجع به میرزای شیرازی، توی اون خیابون یک درخت کهن سال کاج بود که هر سال نزدیک کریسمس تزیینش میکردن و مردم باهاش خوشحال بودن، امسال خشکش کردن چون چشم دیده خوشحالی مردم رو ندارن وحشتناکه ما که اونجاییم هرروز با دیدن این درخت احساسات عجیبی از خشم و نفرت و یاس رو تجربه میکنیم که گیر این بیشرف های دوپا افتادیم",
-      "channel": "mamlekate",
-      "msg_id": 105711,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        985,
-        986,
-        987
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798062328.0,
-      "hash": "c1d23ba93829b2a1c29f24ba",
-      "norm_text": "گزارش کامل تر این پست کانال، درباره سوتی شهرابی و انتشار اسناد کاری توی وبسایتش اسناد نقش رضا شهرابی فراهانی در برنامه های مخفی هسته ای و موشکی ایران؛ هدف ترور که بود؟ این شهرابی البته هدف اصلی ترور نبوده، یکی دیگه بنام اصغر ابهری لاهیجان هدف اصلی بوده همسایه ما بعد از انفجار سر صحنه بود و می خواست عکس ها رو بهم نشونم بده که من نخواستم تصویر آدم سوخته ببینم اما فقط در این حد بهم گفت که چطوری ترکوندن و اسم نفر دوم رو هم ابهری گفت",
-      "channel": "mamlekate",
-      "msg_id": 105714,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        988
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798063210.0,
-      "hash": "56b47b7ac1dc08cab2f23e20",
-      "norm_text": "تهدید آشکار دوباره مزدور رادان علیه مردم با معترضان مثل دشمن برخورد می کنیم فرمانده انتظامی جمهوری اسلامی معترضان را به برخورد شدید تهدید کرد؛ هشداری که حتی حامیان حکومت را نیز از پیامدهای سرکوب مصون نمی داند",
-      "channel": "dirty_kids",
-      "msg_id": 409983,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2403
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798063331.0,
-      "hash": "daef5743610b004d2b9df8d2",
-      "norm_text": "مردم شریف ایران باورم کنید هیچ جای دنیا همچین مردمی ندیدم دقت کنید ایشون خارج کشور نیست",
-      "channel": "dirty_kids",
-      "msg_id": 409985,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2404
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798063411.0,
       "hash": "fbbde52f61be2060446ee110",
@@ -5471,16 +5385,16 @@
       "has_media": true
     },
     {
-      "ts": 1798138288.0,
-      "hash": "363034f8f476b96d8e54722f",
-      "norm_text": "تصاویری از بمباران هوایی که دو خودرو متعلق به گروه های حزب الله را در منطقه جرف النصر هدف قرار داد، در حالی که هواپیماهای جنگی و پهپادها در آسمان عراق پرواز می کنند opt",
+      "ts": 1798145752.0,
+      "hash": "78c07b037ae31be676d598a8",
+      "norm_text": "بخش اطلاع رسانی امنیتی دفتر علی الزیدی نخست وزیر عراق، ضمن رد تلویحی حمله به این دو خودرو، اعلام کرد این خودروها دچار انفجار شده، ولی علت آن، هنوز مشخص نیست این نهاد عراقی خبر داد این خودروها در محدوده تیپ 72 الحشد الشعبی در منطقه جرف النصر، دچار انفجار",
       "channel": "officialpersiatwiter",
-      "msg_id": 541272,
+      "msg_id": 541301,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        2730
+        2772
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1798138324.0,
@@ -6107,26 +6021,93 @@
         2765
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798144561.0,
+      "hash": "33399bb2a0b2a052aacd4c53",
+      "norm_text": "صدای خانم هایده هم عجیبه؛ رو ویدیوی عروسی، عزاداری، ورزشی و عرق خوری میشینه، حالت بد باشه میشینه، خوب باشه هم میشینه؛ این صدا کلا با تمام سناریوهای زندگی ما مچ میشه ژنرال",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541295,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2766
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798144801.0,
+      "hash": "254047f2b9abc0264a2ed6cf",
+      "norm_text": "ماه کامل و سرخ امشب، در قاب برج آزادی تهران iman",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541296,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2767
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798144981.0,
+      "hash": "4a3a53559f8061d73b3bbce2",
+      "norm_text": "گزارش های اولیه از حمله هوایی آمریکا به یک خودرو در منطقه جرف النصر، استان بابل عراق حکایت دارند به گزارش منابع محلی، این خودرو هدف حمله قرار گرفته و در نتیجه آن 6 عضو نیروهای حشد شعبی کشته شده اند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541297,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2768
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798145108.0,
+      "hash": "407d0888a51366f4c14b2355",
+      "norm_text": "واقعا زندگی با یک حیوان شگفت انگیزه؛ بهت نشون میده سالها در این باره اشتباه کردی که انسان بهترین هم نشینه حیوانات بی نظیرن، فکر کن جدی جدی یه موجودی که دم داره و پشمالوعه هرجا میری دنبالته، از بیرون که میای میاد استقبالت، تو هر شکل و حال و اخلاقی عاشقته واقعا پت لیاقت میخواد همون دیگه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541298,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2769
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798145461.0,
+      "hash": "93db9fb03869dbbc80bd01b9",
+      "norm_text": "میلان به اندریک گفته نمی خوایم تو این بن بست تو مذاکرات با ریال دخالت کنیم خودت یه کاریش بکن و اگه حلش کردی بیا nas",
+      "channel": "footfun2020",
+      "msg_id": 202256,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2770
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798145461.0,
+      "hash": "32466b65755890f0ed882ac0",
+      "norm_text": "وضعیت هوای همدان arami",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541300,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2771
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798146298.0,
+      "hash": "6e71efbeffe1718f42bda78e",
+      "norm_text": "داریوش از کمپ برگشته",
+      "channel": "rapkiingnews",
+      "msg_id": 105639,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2773
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "uttweet/133501",
-    "officialpersiatwiter/540782",
-    "dirty_kids/409833",
-    "dirty_kids/409834",
-    "officialpersiatwiter/540783",
-    "uttweet/133502",
-    "insiderpaper/46638",
-    "mamlekate/105686",
-    "officialpersiatwiter/540784",
-    "uttweet/133503",
-    "persiannbloomberg/74156",
-    "officialpersiatwiter/540785",
-    "rapkiingnews/105494",
-    "rapkiingnews/105495",
-    "officialpersiatwiter/540786",
-    "sut_tw/157090",
-    "officialpersiatwiter/540787",
     "chehreye_shahrestan/44435",
     "nooshdaroo_web/1806",
     "dirty_kids/409835",
@@ -8109,6 +8090,23 @@
     "dirty_kids/410077",
     "dirty_kids/410078",
     "officialpersiatwiter/541294",
-    "footfun2020/202255"
+    "footfun2020/202255",
+    "officialpersiatwiter/541295",
+    "rapkiingnews/105636",
+    "officialpersiatwiter/541296",
+    "officialpersiatwiter/541297",
+    "officialpersiatwiter/541298",
+    "officialpersiatwiter/541299",
+    "dirty_kids/410079",
+    "footfun2020/202256",
+    "officialpersiatwiter/541300",
+    "dirty_kids/410080",
+    "officialpersiatwiter/541301",
+    "officialpersiatwiter/541302",
+    "rapkiingnews/105637",
+    "officialpersiatwiter/541303",
+    "officialpersiatwiter/541304",
+    "rapkiingnews/105639",
+    "comentive/45142"
   ]
 }
