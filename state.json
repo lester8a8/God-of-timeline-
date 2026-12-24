@@ -12,15 +12,15 @@
     "twitter_neviss": 62538,
     "insiderpaper": 46675,
     "disclosetv": 22467,
-    "mohem_mat": 148286,
-    "persiannbloomberg": 74215,
+    "mohem_mat": 148288,
+    "persiannbloomberg": 74217,
     "mazene": 125174,
     "negaaraan_ac": 13122,
     "aqvalanam": 35443,
-    "factnameh": 6670,
+    "factnameh": 6671,
     "hooshvand": 828,
     "masoudsharings": 1295,
-    "codecloude": 2728,
+    "codecloude": 2729,
     "caulfild": 12742,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -40,7 +40,7 @@
     "startup360": 10608,
     "wbnet": 108179,
     "nooshdaroo_web": 1817,
-    "sut_tw": 157206,
+    "sut_tw": 157212,
     "dirty_kids": 409994,
     "jebhe_parsi": 44162,
     "futballbadtv": 275798,
@@ -55,239 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133610,
-    "officialpersiatwiter": 541106,
-    "footfun2020": 202230
+    "uttweet": 133611,
+    "officialpersiatwiter": 541116,
+    "footfun2020": 202232
   },
   "recent_posts": [
-    {
-      "ts": 1798010827.0,
-      "hash": "b2fa8d0b7d80e2bb24468132",
-      "norm_text": "ما که بچه بودیم یه مجله بود به اسم روزهای زندگی من عاشق این مجله بودم بعد این مجله بخش های مختلفی داشت سراب مال کسایی بود که رفته بودن خارژ هنوز ازدواج نکرده ام و ازدواج های به یاد ماندنی رو من دوس داشتم در اندرون من خسته دل هم همش نک و ناله بود کلا مجله جالبی بود mehrdad",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540918,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2082
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798010849.0,
-      "hash": "3f09ac5a535b1f8e0878d59d",
-      "norm_text": "این ویدیو رو چهار روز پیش دیدم هر روز میرم میبینمش روزم ساخته میشه واقعا شاهکاره tanye",
-      "channel": "uttweet",
-      "msg_id": 133539,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2083
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798011605.0,
-      "hash": "32466b65755890f0ed882ac0",
-      "norm_text": "وضعیت هوای همدان arami",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540920,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2084
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798011662.0,
-      "hash": "5fc0b0e962a80ef3a8de56c0",
-      "norm_text": "لازمه تو این شرایط بچه بدنیا بیارید؟",
-      "channel": "dirty_kids",
-      "msg_id": 409894,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2085
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798011841.0,
-      "hash": "4c776d73e5a69da9c5949be9",
-      "norm_text": "انرژی مثبتی که شب چله رسید آخه من دورتون بگردم",
-      "channel": "negaaraan_ac",
-      "msg_id": 13112,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        410
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798011856.0,
-      "hash": "d68043cbb24ad513dfc05f39",
-      "norm_text": "زیگورات چغازنبیل، خوزستان 𝔼𝕃şəℕ ξ",
-      "channel": "mohem_mat",
-      "msg_id": 148211,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        858
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798011915.0,
-      "hash": "fc15efe028c3974895c89016",
-      "norm_text": "نام امام علی ع در تزیینات بناهای تاریخی",
-      "channel": "mohem_mat",
-      "msg_id": 148212,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        859
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798012027.0,
-      "hash": "1ebcfaad8fa8723216a4af60",
-      "norm_text": "از بیمار پرسیدم توی خانواده سابقه ی سرطان دارین؟ گفت بله، مادرشوهرم سرطان کولون داشتن گفتم خانم جان مادرشوهر نه، فامیلای نسبی منظورمه گفت آخه مادرشوهرم عمم هم میشه ali dahmardeh",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540921,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2086
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798012030.0,
-      "hash": "2df9b18150bd059a03e866be",
-      "norm_text": "روزنامه هفت صبح دریاچه الندان در یک روز برفی دریاچه برفی الندان",
-      "channel": "mohem_mat",
-      "msg_id": 148213,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        860
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798012447.0,
-      "hash": "96075b268ab5a480b0370007",
-      "norm_text": "چند ساعت بعد از رسیدنت به خونه میفهمی چرا چند سال پیش دانشگاه شهر دور رو انتخاب کردی m",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540922,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2087
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798012517.0,
-      "hash": "a8e1db073b88fc9057e404b8",
-      "norm_text": "وقتی آدرسی که دارن بهم میدن جمله سوم رو رد می کنه champ",
-      "channel": "sut_tw",
-      "msg_id": 157131,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2088
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798012817.0,
-      "hash": "128a01e249e57a63e1d1e191",
-      "norm_text": "خدایا چنان کن سرانجام کار تو خشنود باشی و ما آمستردام، پاریس، نیویورک، لاس وگاس، حتی توکیو هم راضیم بخدا کانکی کن",
-      "channel": "sut_tw",
-      "msg_id": 157132,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2089
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798012980.0,
-      "hash": "4cd1d2aea7eb5c5f5d7ba744",
-      "norm_text": "بخشی از نامه ی چارلز لمب نویسنده ی انگلیسی به ویلیام وردزورث شاعر انگلیسی ، 20 مارس 1822 که از زندگی کارمندی گله می کنه سرماخوردگی کرخت کننده ای دارم نظریه ام این است که از زندگی لذت ببرم، اما عمل خلاف آن است به طرز شومی از این حبس اداری خسته شده ام سی سال است که به نافرهیختگان philistines خدمت کرده ام و گردنم هنوز زیر یوغ رام نشده است تو نمی دانی چه فرساینده است روز پس از روز، در تمام ساعات طلایی روز میان 10 تا 4، بی هیچ آسایش و وقفه ای، هوای چهاردیواری محصور را تنفس کردن از این چهره های تکراری روزمره به تنگ آمده ام؛ این صورت های طاعونی کارمندان که همیشه جلو چشم آدم اند آه، کاش چند سالی میان ",
-      "channel": "caulfild",
-      "msg_id": 12736,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        411
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798016097.0,
-      "hash": "25b93369b86dbc07cefa6b93",
-      "norm_text": "just in anthropic s ai agents have been caught engaging in complex multi step cheating and hiding evidence of their misconduct with external auditors warning that ai misbehavior is becoming increasingly difficult to detect read",
-      "channel": "insiderpaper",
-      "msg_id": 46658,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        877
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798013115.0,
-      "hash": "ac164b9df358b39213451a0c",
-      "norm_text": "میگن زن ناقص العقله توکدوم زنی و دیدی با التماس بگه عکس پاتو میخرم 30 میلیون؟ rose mehr",
-      "channel": "sut_tw",
-      "msg_id": 157133,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2090
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798013227.0,
-      "hash": "e3a8637d7cff65b1d368e309",
-      "norm_text": "میدونستین طی فرآیند تکامل آدما بعد از کشف آتیش چون دیگه کم کم غذاهاشونو میپختن و کار سیستم گوارش و هضم غذا راحت شده بود به مرور زمان انرژی بیشتری به مغز میرسید و کم کم مغز بزرگ تر شده؟ حالا شما برو سوشی خام بخور و احساس باکلاسی کن اخمخ مارکوشیلو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540924,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2091
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798013544.0,
-      "hash": "2e8350e594924a4d7398bad7",
-      "norm_text": "آموزش تبدیل vpn کامپیوتر به وای فای؛ اتصال تمام دستگاه های خانواده به یک vpn از تلویزیون و کنسول بازی گرفته تا گوشی و تبلت اعضای خانواده؛ همه می تونن از طریق وای فای کامپیوتر به اینترنت vpn متصل بشن بعد از اینکه vpn رو وصل کردید، مراحل زیر رو انجام بدید 1 وارد settings network internet mobile hotspot بشید و گزینه ی share my internet connection رو فعال کنید 2 در نوار جستجوی ویندوز بنویسید control panel network and internet network and sharing center سپس از سمت چپ روی change adapter settings کلیک کنید 3 برای شناسایی کانکشن vpn کانکشنی که آیکون دو کامپیوتر کنار هم lan داره معمولا مربوط به vpn هست",
-      "channel": "wbnet",
-      "msg_id": 108170,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        412
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798013552.0,
-      "hash": "b4c8ddd1811dff0bdc6116c4",
-      "norm_text": "اغلب کلینت ایست وود رو با فیلم های وسترنش یاد می کنن و خواهند کرد ولی برای من زیباترین فیلمش تا ابد این شاهکار رمنس هالیوودی می مونه absolute cinema ماهور؛",
-      "channel": "mohem_mat",
-      "msg_id": 148215,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        862
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798013559.0,
-      "hash": "92c1860858f0628180f9b4a0",
-      "norm_text": "",
-      "channel": "wbnet",
-      "msg_id": 108171,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        413
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798013581.0,
       "hash": "eba7589e71ad746800beff39",
@@ -6114,32 +5886,238 @@
         2433
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798090304.0,
+      "hash": "81e32d437344ea660ce6204f",
+      "norm_text": "ادعای امکان ترجمه صدای گربه با آپدیت های جدید هوش مصنوعی ادعاهایی در شبکه های اجتماعی مطرح شده مبنی بر اینکه مدل های هوش مصنوعی می توانند صدای گربه و حرکات دهان او را ترجمه کنند این ادعا گمراه کننده است تاکنون هیچ پژوهش معتبری نشان نداده که هوش مصنوعی بتواند صدای گربه را به کلمات انسانی تبدیل و در واقع آن را ترجمه کند ردیابی حرکات صورت گربه قابل انجام است اما اینکه یک سیستم بتواند از روی حرکت دهان و صدای گربه، جمله ای انسانی را به عنوان ترجمه پیام او ارایه کند، ادعایی فراتر از شواهد علمی موجود است پژوهش ها نشان می دهند الگوریتم ها می توانند ویژگی های صوتی گربه را در موقعیت های از پیش تعیین شده",
+      "channel": "factnameh",
+      "msg_id": 6671,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        480,
+        481
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798090467.0,
+      "hash": "34286074262e5e3a7e40c3a4",
+      "norm_text": "یه لذتی تو 6 صبح بیدار شدن و دوباره خوابیدن هست که فکر کنم بعد 10 سال هم از کما بیدار شم بهم بگن ساعت 6 صبحه دوباره میرم کما mirali",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541107,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2434
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798090488.0,
+      "hash": "a646839a780ec39990aff076",
+      "norm_text": "وضعیت سرالکس فرگوسن rgh",
+      "channel": "footfun2020",
+      "msg_id": 202231,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2435
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798090633.0,
+      "hash": "7372101773f5ece2d220d5a1",
+      "norm_text": "وال استریت ژورنال به نقل از مقامات آمریکایی دولت ترامپ در مورد امکان دستیابی به پیروزی از طریق اقدام نظامی علیه کوبا تردیدهای عمیقی دارد ترامپ گزینه های جدیدی از جمله عملیات نظامی را برای ایجاد تغییرات سیاسی و اقتصادی در کوبا درخواست کرده است گزینه های تحت بررسی شامل کشتن یا دستگیری مقامات ارشد دولت کوبا می شود",
+      "channel": "mohem_mat",
+      "msg_id": 148287,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1007
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798090945.0,
+      "hash": "3099a578219c4acdad05577a",
+      "norm_text": "منابع انسانی فقط اونجاش که کلی وقت میذاری یه رزومه کامل میسازی بعد میری مصاحبه یه برگه میذارن جلوت که همونا رو دوباره بنویسی دقیقن همینقدر بدردنخور برو بیرون",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541108,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2436
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798091114.0,
+      "hash": "231da4a553b9710c8ddae222",
+      "norm_text": "خداروشکر این عادت بد چای خوردن با قندو گذاشتم کنار اصلا قند دیگه نمی خورم با چاییم ordibehesht",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541109,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2437
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798091581.0,
+      "hash": "d578b8a08e2311ee4f3a51a4",
+      "norm_text": "من اول نگاه میکنم ببینم اون reels ها رو چه افرادی like کردن بعد تصمیم میگیرم که لایکش کنم یا نه پیاده",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541110,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2438
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798091850.0,
+      "hash": "01979f48e2cc2145da7f4c15",
+      "norm_text": "ادعای ترامپ ایران دیگر آخر خط است و امیدواریم موضوع جنگ با ایران را تمام کنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541111,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2439
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798091886.0,
+      "hash": "fbd80193b0bdfc5fa7edb294",
+      "norm_text": "پارلمان جدید اسپانیا در حالی آغاز به کار کرد که احزاب راست گرا پس از پیروزی در انتخابات نوامبر، همچنان برای تشکیل دولت ایتلافی با یکدیگر مذاکره می کنند و به نتیجه نرسیده اند حزب محافظه کار مردم با کسب 132 کرسی در جایگاه نخست قرار گرفت، اما برای تشکیل دولت به حمایت حزب راست افراطی وکس vox با 52 کرسی نیاز دارد دو حزب با وجود توافق بر سر مدیریت پارلمان و سنا، هنوز درباره ترکیب کابینه و برنامه دولت به توافق نرسیده اند اختلاف بر سر سیاست مهاجرت، به ویژه طرح اخراج گسترده مهاجران از سوی وکس، یکی از مهم ترین موانع مذاکرات است",
+      "channel": "mohem_mat",
+      "msg_id": 148288,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1008
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798092012.0,
+      "hash": "ed062abf79765b4f204f3309",
+      "norm_text": "برای دعوا و شرخری کسیو خواستین گربه ما هست یک وحشی کامل فرفر ے",
+      "channel": "sut_tw",
+      "msg_id": 157209,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2440
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798092160.0,
+      "hash": "d5ec903f5e2d8b51eddc79b2",
+      "norm_text": "اوایل دانشجویی با یکی از این نخبه های دانشگاه تهرانی دیت میکردم، گفت فصل امتحاناته باید تمرکز کنم و نمیتونیم همو ببینیم، یه باشه گفتم و هیچ پیام و تماسی تا سه هفته نداشتیم بعدش تماس گرفتن خوشگل من کجاست بیام دنبالت؛ گفتم خوشگلتون داره میره دیت، بای بای m o u n e s",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541113,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2441
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798092322.0,
+      "hash": "036fffe208dcac4c6957ca44",
+      "norm_text": "نیروهای سپاه پس از هدف قرار گرفتن یک کشتی اماراتی و فرار خدمه آن، سوار آن شدند و پیامی ارسال کردند اگر دستور سید مجتبی را داشته باشیم، به اتاق خواب های شما خواهیم رسید بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74216,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1009
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798092421.0,
+      "hash": "423425d3d1fd87d3e893f6fa",
+      "norm_text": "یه دوستی داریم رفته خواستگاری پدر دختره کارمند بانکه دو روز بعد مادر دختره زنگ زده گفته که جواب ما منفیه چون میانگین حساب بانکی پسرتون کمه و یه وام هم دارید که هنوز تسویه نکردید یعنی تا این حد مردم عجیبی داریم sara",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541114,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2442
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798092613.0,
+      "hash": "f1157e7a09c62f12fb691e5d",
+      "norm_text": "اگه فیزیک رو این جوری بهمون یاد می دادن، شاید عاشقش هم می شدیم paniz",
+      "channel": "sut_tw",
+      "msg_id": 157211,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2443
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798092781.0,
+      "hash": "d9628aea9fb1d40c16a9315c",
+      "norm_text": "سال کنکور دوستم میگفت بیا بریم ایتالیا اندازه یه پراید خرجشه من میگفتم نه من میخوام برم تهران کرجی ساده paria",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541115,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2444
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798092905.0,
+      "hash": "2b45b73efd0bb4411397fa32",
+      "norm_text": "یه جام قهرمانی دیگه و حالا فقط هشت گل تا 1000 گله شدن rgh",
+      "channel": "footfun2020",
+      "msg_id": 202232,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2445
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798092910.0,
+      "hash": "efbd278679cc4c888fb60cc1",
+      "norm_text": "ساخت یک بازی جهان باز 27 گیگابایتی با gpt ada؛ سورس کدش هم منتشر شد تیم higgsfield اعلام کرده که با گفت وگو با مدل gpt ada و ترکیب چند ابزار، یک بازی اکشن جهان باز با حال وهوای gta ساخته توسعه بازی با unreal engine تولید دارایی های گرافیکی با پلاگین higgsfield رندر با زیرساخت gpu هیگزفیلد اجرای بازی به صورت محلی روی کامپیوتر انتشار کامل سورس کد در گیت هاب تیم higgsfield همچنین می گه بعد از مصرف بیش از 40 میلیارد توکن در آزمایش های مختلف، gpt ada بهترین مدلی بوده که برای کارهای خلاقانه آزمایش کرده نکته جذاب اینجاست که این پروژه صرفا یک ویدیوی تولیدشده با هوش مصنوعی نیست؛ طبق اعلام سازنده، یک با",
+      "channel": "codecloude",
+      "msg_id": 2729,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        482
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798092995.0,
+      "hash": "129c72f3cb7b4d19fc486509",
+      "norm_text": "پروازهای سنگین و فشرده بالگردها در اطراف تنگه هرمز بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74217,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1010
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798093081.0,
+      "hash": "854ec6b5ec2f93829e8eb475",
+      "norm_text": "کاترین پولارد نخستین زن در راس سازمان ملل پس از 81 سال الجزیره گزارش داد کاترین پولارد پس از 11 دور رای گیری ناموفق در شورای امنیت، به عنوان جانشین آنتونیو گوترش انتخاب شده و نخستین زنی خواهد بود که رهبری سازمان ملل را بر عهده می گیرد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541116,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2446
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540623",
-    "bbtoday/99895",
-    "uttweet/133441",
-    "dirty_kids/409741",
-    "officialpersiatwiter/540624",
-    "uttweet/133442",
-    "ir_breakingnews/40549",
-    "officialpersiatwiter/540625",
-    "uttweet/133443",
-    "vahidonline/79530",
-    "ir_breakingnews/40550",
-    "dirty_kids/409742",
-    "dirty_kids/409743",
-    "officialpersiatwiter/540626",
-    "uttweet/133444",
-    "ir_breakingnews/40551",
-    "vahidonline/79531",
-    "ir_breakingnews/40552",
-    "ir_breakingnews/40553",
-    "dirty_kids/409745",
-    "rapkiingnews/105459",
-    "mazene/125131",
-    "ir_breakingnews/40554",
     "officialpersiatwiter/540627",
     "ir_breakingnews/40555",
     "ir_breakingnews/40556",
@@ -8116,6 +8094,29 @@
     "mohem_mat/148285",
     "uttweet/133610",
     "mohem_mat/148286",
-    "jebhe_parsi/44162"
+    "jebhe_parsi/44162",
+    "factnameh/6671",
+    "officialpersiatwiter/541107",
+    "footfun2020/202231",
+    "mohem_mat/148287",
+    "officialpersiatwiter/541108",
+    "officialpersiatwiter/541109",
+    "uttweet/133611",
+    "officialpersiatwiter/541110",
+    "sut_tw/157208",
+    "officialpersiatwiter/541111",
+    "mohem_mat/148288",
+    "sut_tw/157209",
+    "officialpersiatwiter/541113",
+    "sut_tw/157210",
+    "persiannbloomberg/74216",
+    "officialpersiatwiter/541114",
+    "sut_tw/157211",
+    "officialpersiatwiter/541115",
+    "footfun2020/202232",
+    "codecloude/2729",
+    "sut_tw/157212",
+    "persiannbloomberg/74217",
+    "officialpersiatwiter/541116"
   ]
 }
