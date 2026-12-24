@@ -4,7 +4,7 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40593,
+    "ir_breakingnews": 40594,
     "geopoliticintel": 13606,
     "bbtoday": 99920,
     "vahidonline": 79571,
@@ -14,7 +14,7 @@
     "disclosetv": 22467,
     "mohem_mat": 148312,
     "persiannbloomberg": 74272,
-    "mazene": 125188,
+    "mazene": 125192,
     "negaaraan_ac": 13130,
     "aqvalanam": 35470,
     "factnameh": 6672,
@@ -38,16 +38,16 @@
     "mohammadaleph": 3647,
     "socialmediaanalysis": 1224,
     "startup360": 10610,
-    "wbnet": 108187,
+    "wbnet": 108189,
     "nooshdaroo_web": 1821,
     "sut_tw": 157296,
-    "dirty_kids": 410074,
+    "dirty_kids": 410078,
     "jebhe_parsi": 44181,
     "futballbadtv": 275798,
-    "rapkiingnews": 105634,
-    "koz_lism": 31794,
-    "comentive": 45140,
-    "dailyofethnicjokes": 8472,
+    "rapkiingnews": 105635,
+    "koz_lism": 31795,
+    "comentive": 45141,
+    "dailyofethnicjokes": 8483,
     "chehreye_shahrestan": 44472,
     "shaantaazhgar": 12265,
     "gamenei": 459,
@@ -56,190 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133673,
-    "officialpersiatwiter": 541287,
-    "footfun2020": 202253
+    "officialpersiatwiter": 541294,
+    "footfun2020": 202255
   },
   "recent_posts": [
-    {
-      "ts": 1798059486.0,
-      "hash": "8ed973b380ed2f6fdb0693dd",
-      "norm_text": "عشق واقعی اینجوریه",
-      "channel": "rapkiingnews",
-      "msg_id": 105591,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2393
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059554.0,
-      "hash": "914d49d20f1895fdb4e0e0ef",
-      "norm_text": "مثل پدرش که کارشناس ذخایر نفت آمریکا و کارشناس واکسن بود",
-      "channel": "aqvalanam",
-      "msg_id": 35440,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        473
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059608.0,
-      "hash": "1d628904f07151669e66aa9b",
-      "norm_text": "اگه هنوز برای دانلود گیف های ترند توییتری مشکل داری از این ربات استفاده کن",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541105,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2394
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059617.0,
-      "hash": "e3ec551338c9b4fd7f5c6b0e",
-      "norm_text": "آخر ماه نمی دونی پولت کجا رفت؟ با کوپولا دیگه نیاز به یادداشت دستی نداری؛ از پیامک های بانکیت، حساب کتاب دقیق، گزارش هزینه های ضروری غیرضروری و اهداف سرمایه گذاری می سازه کاملا آفلاین روی گوشی خودت قفل اثر انگشت و بکاپ ابری امن نصب رایگان از کافه بازار نصب رایگان از کافه بازار",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541106,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2395
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059842.0,
-      "hash": "0930928627199e943b2f3246",
-      "norm_text": "وضعیت روانیم اگه نتونم از این کشور زیبای چهارفصل و مردم خون گرم و مهربانش فرار کنم",
-      "channel": "dirty_kids",
-      "msg_id": 409979,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2396
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059894.0,
-      "hash": "3da3ddae4487bd3de9f27e7b",
-      "norm_text": "دیگه نبینم سرورتو گرون بخری مطمنم این قیمتا رو باورتون نمیشه نامحدود یک ماهه تک کاربر 100 تومن نامحدود یک ماه سه کاربر 200 تومن یعنی خودتو خانوادتو با 200 تومن یک ماه وصل میکنی تازه نمیدونی که 20 تا هم لوکیشن متفاوت دارن همین الان از طریق رباتشون خریدتو انجام بده و زیر 1 دقیقه سرورتو تحویل بگیر",
-      "channel": "rapkiingnews",
-      "msg_id": 105593,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2397
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798059934.0,
-      "hash": "71cf348b7d66190d5c83617a",
-      "norm_text": "اون لحظه ای که داری تست می زنی و یهو چشمت به جواب سوال بعدی توی پاسخ نامه می افته، ولی خودتو می زنی به ندیدن و سعی می کنی ذهنتو گول بزنی که اصلا چیزی ندیدی؛ دقیقا دارم همین کارو با درد و غمای زندگیم می کنم یاسمینولوژے",
-      "channel": "uttweet",
-      "msg_id": 133606,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2398
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798060024.0,
-      "hash": "aa5dac15bb5fba8e96b42c2d",
-      "norm_text": "لعنتیا درباره شیعه استالین پرست چیزی بهتر ازین نمیشد درست کرد",
-      "channel": "aqvalanam",
-      "msg_id": 35442,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        474
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798060085.0,
-      "hash": "b153515e0f7e6a1e24876f61",
-      "norm_text": "آتش بس کریسمس روسیه و اوکراین اجرایی شد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40581,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        981
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798060225.0,
-      "hash": "cee231f9654b45416883edff",
-      "norm_text": "اینجا از روز هام می نویسم کانال خودمه",
-      "channel": "negaaraan_ac",
-      "msg_id": 13121,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        475
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798060316.0,
-      "hash": "9b7629cb6a0aea15371ee790",
-      "norm_text": "سهام شرکت آنتروپیک امروز تقریبا 11 درصد افزایش یافت و 200 میلیارد دلار به ارزش بازار آن در یک روز اضافه شد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40582,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        982
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798060358.0,
-      "hash": "1c42a6a364293c46728901c7",
-      "norm_text": "دقیقا برای همین اف35 تا تهران اومد",
-      "channel": "aqvalanam",
-      "msg_id": 35443,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        476
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798060407.0,
-      "hash": "2dcaf1cfde04a0ffaf811707",
-      "norm_text": "سویه کشنده و خطرناک کرونا، بعد از 11 سال دوباره به چین برگشت کرونای مرس، از هر 3 نفر که بهش مبتلا شدن، یه نفر فوت کرده و حالا دوباره به چین برگشته و باعث شده بیمارستانا پر بشه با توجه به آغاز سال نو میلادی و افزایش پروازها، احتمال اینکه این ویروس به سرعت در سراسر دنیا شیوع پیدا کنه به شدت بالاست",
-      "channel": "dirty_kids",
-      "msg_id": 409981,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2399
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798060441.0,
-      "hash": "45fd5269232baca1084ee627",
-      "norm_text": "اینستاگرام داره یوتیوب می شه با فرمت جدید features ویدیوی افقی و بلند تا 90 دقیقه میشه گذاشت، با تب جدا روی پروفایل فعلا فقط کریتورهای منتخب آمریکا و برزیل می تونن منتشر کنن و توی اروپا میشه تماشا کرد",
-      "channel": "rapkiingnews",
-      "msg_id": 105595,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2400
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798060515.0,
-      "hash": "4414f59a55f5be0ac66acf75",
-      "norm_text": "آموزش فعال سازی 2 برابر شدن ظرفیت کلاد هدیه سال نو میلادی آنتروپیک توی این ویدیو 35 ثانیه ای یاد می گیرید چطور توی claude و claude code مصرفتون رو نصف کنید، لیمیت رو دستی صفر کنید؛ و اگر اکانتتون بن شده یا شامل این آفر نمی شه، آخر ویدیو راه حلش رو هم براتون گفتیم راهنمای کامل",
-      "channel": "footfun2020",
-      "msg_id": 202230,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2401
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798060944.0,
       "hash": "3a6c7affd13c485ad991db04",
@@ -6107,35 +5927,189 @@
         2755
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798142621.0,
+      "hash": "0056f55b2e7aca99f9aea6ed",
+      "norm_text": "آن هتوی، بازیگر معروف مسی به پسرم کمک کرد یه دوست پیدا کنه، اون یه پل به سمت کلی اتفاق قشنگه پسرم داشت با یه نفر جدید آشنا می شد و خجالت می کشید برای همین به اون بچه گفتم مسی رو دوست داری؟ اون گفت اوه، آره بعد پسرم گفت منم مسی رو دوست دارم بعد از اون، با هم دوستای صمیمی شدن nas",
+      "channel": "footfun2020",
+      "msg_id": 202254,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2756
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798142716.0,
+      "hash": "fbeb304f5cb7531232b055db",
+      "norm_text": "ای کاش یه کم از خرجای صورتتو صرف شخصیت و ذات کثیفت می کردی",
+      "channel": "dirty_kids",
+      "msg_id": 410076,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2757
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798142821.0,
+      "hash": "101acee5e0b3817466cd201b",
+      "norm_text": "از یه پسره خوشم میومد یه مدت حرف زدیم دیدم هنوز اکسشو دوست داره، بهش گفتم بره باهاش حرف بزنه اگه میتونن دوباره اوکی شن یه درصدم فک نمیکردم قبول کنه ، هیچی دیگه با کله به حرفم گوش کرد و اوکی شدن melika",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541289,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2758
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798143084.0,
+      "hash": "19ed70a50b839a888be8befa",
+      "norm_text": "خبرگزاری عراق به نقل از یک منبع آتش سوزی در دو واگن ناشی از تلاش گروهی برای نزدیک شدن به خط لوله نفتی عبور کرده از منطقه الجرف است",
+      "channel": "mazene",
+      "msg_id": 125190,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1098
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798143234.0,
+      "hash": "904acac19e2514773cf920a9",
+      "norm_text": "شبکه خبری اسراییلی i24 مدعی شده است که یک مقام آمریکایی گفته است حمله به دو خودرو در عراق توسط نیروهای آمریکایی انجام نشده است",
+      "channel": "mazene",
+      "msg_id": 125191,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1099
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798143454.0,
+      "hash": "76008341af5e09542a475fe1",
+      "norm_text": "هاست و سرور رایگان با 4 گیگ رم و 15 گیگ فضای ذخیره سازی سرویس altare یه پلن رایگان برای میزبانی سرور و اجرای اپلیکیشن، ربات و سرویس های مختلف ارایه می ده امکانات پلن رایگان 4 گیگابایت ram 15 گیگابایت فضای ذخیره سازی 125٪ پردازنده معادل 1 25 هسته اشتراکی یک اسلات سرور بدون نیاز به کارت بانکی یا اطلاعات پرداخت بدون دوره آزمایشی و تاریخ انقضا باهاش می تونید سرور بازی مثل minecraft، ربات های پایتون و node js، اپلیکیشن و سرویس های مختلف رو اجرا کنید ورود و ثبت نام",
+      "channel": "wbnet",
+      "msg_id": 108188,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        546
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798143608.0,
+      "hash": "436fea785f59e40cffa60ac7",
+      "norm_text": "یکی از چیزایی که ایرانی جماعت میتونه باهاش به تمام جهان فخر بفروشه، شاهکار خیام و رفیقاش، تقویم جلالیه برای مقایسه میزان خطای تقویم میلادی 1 روز در 3،236 سال میزان خطای تقویم جلالی 1 روز در 110،000 سال هزار سال پیش یه چیزی طراحی کردن که کل دنیا انگشت به سوراخ بمونه 𐬉𐬮𐬯𐬀𐬥𐬛𐬌𐬉𐬔𐬊",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541291,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2759
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798143781.0,
+      "hash": "507386c2881cda9d78820abf",
+      "norm_text": "العربیه به نقل از سخنگوی دولت عراق هییتی عراقی طی دو روز آینده به ایران سفر خواهد کرد انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541292,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2760
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798144162.0,
+      "hash": "6de5fbd5cbe46c8f20f84e22",
+      "norm_text": "مدل kimi k3 2 flash سه روز رایگان شد تا 26 دسامبر 2026 می تونید بدون مصرف کردیت، از مدل kimi k3 2 flash در نسخه بین المللی workbuddy استفاده کنید برای استفاده کافیه وارد نسخه دسکتاپ workbuddy بشید و این مدل رو از فهرست مدل ها انتخاب کنید دانلود و ورود فرصت محدوده، تا قبل از پایان کمپین امتحانش کنید",
+      "channel": "wbnet",
+      "msg_id": 108189,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        547
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798144206.0,
+      "hash": "fd374dfa42701c0496456fc2",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45141,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2761
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798144251.0,
+      "hash": "ebb6687e982f205df509e49b",
+      "norm_text": "christmas songs baf religion 2013",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8473,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2762
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798144260.0,
+      "hash": "43b8225f7a8267e0bfdefc9a",
+      "norm_text": "مناسبتی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8483,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2763
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798144283.0,
+      "hash": "a077b5eb722b37415306e2bd",
+      "norm_text": "کریسمس مبارک بر همه",
+      "channel": "ir_breakingnews",
+      "msg_id": 40594,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1100
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798144287.0,
+      "hash": "33a6ff4af42e964068b58813",
+      "norm_text": "چشم چشم از این دفعه مجتبی خامنه ای صداش میکنم",
+      "channel": "dirty_kids",
+      "msg_id": 410078,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2764
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798144327.0,
+      "hash": "81dec206a4d8a7367b87cfee",
+      "norm_text": "بنظرم کسایی که دوستی های عمیق رو تجربه کردن باید با آدم های شبیه خودشون وارد رابطه بشن تا اذیت نشن چون نگاهشون به ارتباط یه چیز فراتر از وقت گذروندن های معمولی و چای و قهوه صرف کردن کنار همدیگه ست ورژن دختر ایوان کارامازوف",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541294,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2765
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540775",
-    "uttweet/133496",
-    "insiderpaper/46636",
-    "sut_tw/157083",
-    "insiderpaper/46637",
-    "officialpersiatwiter/540776",
-    "uttweet/133497",
-    "sut_tw/157086",
-    "officialpersiatwiter/540777",
-    "koz_lism/31762",
-    "mazene/125156",
-    "uttweet/133498",
-    "sut_tw/157087",
-    "sut_tw/157088",
-    "officialpersiatwiter/540778",
-    "uttweet/133499",
-    "dirty_kids/409831",
-    "dirty_kids/409832",
-    "officialpersiatwiter/540779",
-    "sut_tw/157089",
-    "footfun2020/202163",
-    "uttweet/133500",
-    "rapkiingnews/105493",
-    "officialpersiatwiter/540780",
-    "officialpersiatwiter/540781",
-    "footfun2020/202164",
     "uttweet/133501",
     "officialpersiatwiter/540782",
     "dirty_kids/409833",
@@ -8109,6 +8083,32 @@
     "rapkiingnews/105634",
     "officialpersiatwiter/541286",
     "jebhe_parsi/44181",
-    "officialpersiatwiter/541287"
+    "officialpersiatwiter/541287",
+    "koz_lism/31795",
+    "mazene/125189",
+    "officialpersiatwiter/541288",
+    "footfun2020/202254",
+    "dirty_kids/410075",
+    "dirty_kids/410076",
+    "officialpersiatwiter/541289",
+    "officialpersiatwiter/541290",
+    "mazene/125190",
+    "mazene/125191",
+    "mazene/125192",
+    "wbnet/108188",
+    "officialpersiatwiter/541291",
+    "officialpersiatwiter/541292",
+    "officialpersiatwiter/541293",
+    "rapkiingnews/105635",
+    "wbnet/108189",
+    "comentive/45141",
+    "dailyofethnicjokes/8473",
+    "dailyofethnicjokes/8474",
+    "dailyofethnicjokes/8483",
+    "ir_breakingnews/40594",
+    "dirty_kids/410077",
+    "dirty_kids/410078",
+    "officialpersiatwiter/541294",
+    "footfun2020/202255"
   ]
 }
