@@ -48,7 +48,7 @@
     "koz_lism": 31780,
     "comentive": 45111,
     "dailyofethnicjokes": 8468,
-    "chehreye_shahrestan": 44454,
+    "chehreye_shahrestan": 44455,
     "shaantaazhgar": 12264,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,18 +60,6 @@
     "footfun2020": 202230
   },
   "recent_posts": [
-    {
-      "ts": 1798008661.0,
-      "hash": "216b4ff7cfbe1b8f2473085b",
-      "norm_text": "شرکتمون به مناسب روز زن، 7 تومن به خانوما پول داد دیروز واسه روز مرد هم، 5 تومن به آقایون داد و واسه اینکه خانوما قهر نکنن، 3 تومن هم به مناسبت روز مرد، به خانوما پول داد پرسپکتیو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540909,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2066
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798023547.0,
       "hash": "51cecdbb56b68da59bb4e432",
@@ -6117,10 +6105,21 @@
         2426
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798081175.0,
+      "hash": "b68e8da0f49ef53c7282070a",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44455,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2427
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "mazene/125127",
     "startup360/10595",
     "uttweet/133438",
     "officialpersiatwiter/540619",
@@ -8119,6 +8118,7 @@
     "persiannbloomberg/74213",
     "persiannbloomberg/74214",
     "persiannbloomberg/74215",
-    "rapkiingnews/105602"
+    "rapkiingnews/105602",
+    "chehreye_shahrestan/44455"
   ]
 }
