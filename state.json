@@ -16,7 +16,7 @@
     "persiannbloomberg": 74272,
     "mazene": 125192,
     "negaaraan_ac": 13130,
-    "aqvalanam": 35471,
+    "aqvalanam": 35473,
     "factnameh": 6672,
     "hooshvand": 835,
     "masoudsharings": 1295,
@@ -44,11 +44,11 @@
     "dirty_kids": 410096,
     "jebhe_parsi": 44181,
     "futballbadtv": 275798,
-    "rapkiingnews": 105639,
-    "koz_lism": 31797,
+    "rapkiingnews": 105640,
+    "koz_lism": 31799,
     "comentive": 45142,
-    "dailyofethnicjokes": 8483,
-    "chehreye_shahrestan": 44472,
+    "dailyofethnicjokes": 8519,
+    "chehreye_shahrestan": 44473,
     "shaantaazhgar": 12265,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,270 +60,6 @@
     "footfun2020": 202257
   },
   "recent_posts": [
-    {
-      "ts": 1798066809.0,
-      "hash": "9acef08327b1925662687031",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8456,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2417
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798066825.0,
-      "hash": "0d84ae07b85bdacdbf34362c",
-      "norm_text": "تا به حال با هیچکس به اندازه اون پسره که فیلمبردار نیست احساس نزدیکی و هم فکری نکرده بودم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8457,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2418
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798068733.0,
-      "hash": "a771dd84c0aa004ed27c0daa",
-      "norm_text": "یکی لفت داد بیوش ما به دنیا امدیم که رنج ها بی صاحب نباشند بود",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8462,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2419
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798069340.0,
-      "hash": "835c0c93c936dc977120b91b",
-      "norm_text": "انتقام جویی به تعویق انداختن خواب یا revenge bedtime procrastination به رفتاری گفته میشه که شما از خواب خود میزنید و صرف کار هایی که میخواید انجام بدید میکنید چونکه احساس میکنید توی روز به اندازه کافی برای خودتون وقت نذاشتید",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8464,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2420
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798069387.0,
-      "hash": "b337b851bc70e0bbb0a64f29",
-      "norm_text": "پیشوند انتقام برای اولین بار در اواخر سال 2010 در چین دیده شد که احتمالا مربوط به سیستم ساعت کاری 996 72 ساعت در هفته است انتقام زیرا بسیاری احساس می کنند که این تنها راهی است که می توانند کنترل خود را در طول روز به دست بگیرند بر اساس یک مطالعه سال 2014 در هلند، اصطلاح طفره رفتن از خواب رایج شد",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8465,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2421
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798069440.0,
-      "hash": "d456bf080d86e3d2ae64d02d",
-      "norm_text": "چرا همیشه یه لر بیداره؟ بابا بخواب دیگه احساس راحتی نمیکنم اه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8466,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2422
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798070305.0,
-      "hash": "1124ee5903dc60eb96233abf",
-      "norm_text": "جوک امشب شهرستان چاراویماق، استان آذربایجان شرقی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8467,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2423
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798070375.0,
-      "hash": "ba5db753806bbea8b0f85076",
-      "norm_text": "شبتون خوش و خرم و به دور از هرگونه مشهدی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8468,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2424
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798071561.0,
-      "hash": "19b14e641a27113b5ac71fd5",
-      "norm_text": "",
-      "channel": "rapkiingnews",
-      "msg_id": 105601,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2425
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798071896.0,
-      "hash": "743f1c9dd8e2b35d1b446ba1",
-      "norm_text": "برخی رسانه های عراقی مدعی شدند سپاه قصد داشته مقتدی صدر رهبر اکثر شیعیان عراق را در عراق ترور کند و با اینکار یکی از بزرگترین حامیان علی الزیدی، نخست وزیر عراق را حذف کند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74209,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        989
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798071896.0,
-      "hash": "975515a6f97845ff203f74d5",
-      "norm_text": "حزب الله از ترور شدن یک عضو سازمان خود در حملات هوایی امروز اسراییل به دره بقاع در مرکز لبنان خبر داد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74210,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        990
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798071896.0,
-      "hash": "9b6d91aa093c4f5abff1af07",
-      "norm_text": "المانیتور به نقل از یک منبع نزدیک به نخست وزیر اسراییل آیزنکوت و ترامپ درباره تمام مسایل مرتبط با ایران به توافق کامل رسیدند هر دو بر پروژه هسته ای متمرکز هستند و می دانند که سرنگونی رژیم ایران نمی تواند هدف باشد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74211,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        991
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798072232.0,
-      "hash": "32a4583ccc6d0c81f628d028",
-      "norm_text": "ترامپ سیاست ما در مورد تراشه ها بسیار ساده است ما قصد داریم این تراشه ها را در آمریکا تولید کنیم و پیشرفته ترین تراشه ها، مانند تراشه های بلک ول و غیره، را برای خودمان نگه داریم، در حالی که سایر تراشه های بسیار خوب را به سراسر جهان صادر خواهیم کرد، از جمله آن تراشه های باکیفیت بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74213,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        992
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798072232.0,
-      "hash": "541f9db37b93add3a0987841",
-      "norm_text": "ترامپ اگر ما قصد داریم از یک کشور محافظت کنیم، آن کشور باید محصولات ما را خریداری کند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74214,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        993
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798072493.0,
-      "hash": "c914a1d809427f13b90570fe",
-      "norm_text": "چین تایید کرد یه سویه از کرونا بعد از 10 سال با درصد مرگ 1 به 3 برگشته است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74215,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        994
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798072642.0,
-      "hash": "97bbb6dcdec8dcc589319a65",
-      "norm_text": "سپاه به پایگاه آمریکا تو بحرین حمله کرده",
-      "channel": "rapkiingnews",
-      "msg_id": 105602,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2426
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798081175.0,
-      "hash": "b68e8da0f49ef53c7282070a",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44455,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2427
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798084287.0,
-      "hash": "f5a3c5cbe5150330279fb620",
-      "norm_text": "بزرگسالی فقط اونجا که شعله گاز مورد علاقه داری داشتون",
-      "channel": "uttweet",
-      "msg_id": 133608,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2428
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798086686.0,
-      "hash": "0e7b86f99645044b881c0d78",
-      "norm_text": "پنجشنبه 3 دی 1405 سرتیتر اخبار استارتاپی روز وام بازی سازی تا سقف 5 میلیارد تومان ارایه می شود استارتاپ360 آیا طلای خریداری شده در پلتفرم های آنلاین بیمه است؟ استارتاپ360 پیش بینی خالق کلاد کد؛ ساخت نرم افزار سریع تر از برنامه ریزی می شود استارتاپ360 چرا مردم از اینفلوینسرها خسته شده اند؟ استارتاپ360 پدرو پاسکال هنوز در خانه ای زندگی می کند که سال 2020 از ایربی ان بی اجاره کرد استارتاپ360 درآمد نجومی مهندسان و مدیران تیم سبز؛ کارکنان انویدیا چقدر حقوق می گیرند؟ دیجیاتو آینده اقتصاد دیجیتال از زیر زمین می گذرد دنیای اقتصاد حادثه امنیتی در یکی از بزرگ ترین صرافی های رمزارز ترکیه؛ برداشت متوقف شد",
-      "channel": "startup360",
-      "msg_id": 10608,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        478
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798086770.0,
-      "hash": "de87f081b8f5f3e8541651b7",
-      "norm_text": "قرصامو می ریزم تو ظرفای شیشه ای کوچیک که مثلا الان قرن 19 عه منم نویسنده ای تنها و بیمارم mo",
-      "channel": "uttweet",
-      "msg_id": 133609,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2429
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798086782.0,
-      "hash": "c3a4399188817968136bc903",
-      "norm_text": "صبحدمی که برکنم، دیده به روشناییت بر در آسمان زنم، حلقه آشناییت حافظ",
-      "channel": "mohem_mat",
-      "msg_id": 148275,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        995
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798087339.0,
-      "hash": "75da29e501083261b29b7f34",
-      "norm_text": "به گزارش شبکه 13 اسراییل فرمانده سنتکام فرماندهی مرکزی ایالات متحده در روز تحلیف دولت جدید، به مقامات ارشد اسراییلی گفته ما تصمیم گرفته ایم در آینده ای نزدیک، نیروهایمان را در خاورمیانه کاهش دهیم این اظهارنظر، بسیار فراتر از آن است که صرفا گفته شود اگر تصمیم به حمله بگیرید، تنها خواهید بود و ما به شما ملحق نخواهیم شد در واقع، این فرمانده تلویحا می گوید احتمالا دیگر مدت زیادی اینجا نخواهیم بود در اسراییل، این اظهارات به عنوان نشانه ای تلقی می شود که دولت ترامپ در مقطع کنونی، تمایلی به درگیر شدن در یک مناقشه تمام عیار با ایران ندارد شایان ذکر است که در ماه ژانویه، دموکرات ها کنترل کنگره را در دس",
-      "channel": "mohem_mat",
-      "msg_id": 148276,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        996
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798087355.0,
       "hash": "29926ad4c852600ff1855ff2",
@@ -6103,34 +5839,273 @@
         549
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798151239.0,
+      "hash": "418c8e087f89c7f5ba3403ae",
+      "norm_text": "ولکام تو خاورمیانه سرزمین لوپ های اترنال",
+      "channel": "aqvalanam",
+      "msg_id": 35472,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        550
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798151360.0,
+      "hash": "2cbf11c352b35bb18a957179",
+      "norm_text": "",
+      "channel": "aqvalanam",
+      "msg_id": 35473,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        551
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798152129.0,
+      "hash": "aa117c74266f89c81eb0d955",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44473,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2781
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798152466.0,
+      "hash": "46388d7427f1f1024b45646b",
+      "norm_text": "این مامور مالیاتی ها هم حوصلشون سر میره به ما ناشناس میدن",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8500,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2782
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152567.0,
+      "hash": "7f7d55a9d2ca2e4d1dde7cdf",
+      "norm_text": "یه جوک درمورد مهاباد بگو",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8501,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2783
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152571.0,
+      "hash": "904fac56b03fc2aa26539279",
+      "norm_text": "مهاباد خودش جوکه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8502,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2784
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152652.0,
+      "hash": "fc1b03d9d8d6573c4e17f44f",
+      "norm_text": "اگه هربار که ازم میپرسیدن قومیتت چیه هزار تومن به حسابم واریز میشد تا الان پنج کوادریلیون تومن داشتم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8503,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2785
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152729.0,
+      "hash": "2abd6a538f15f0592e05dd7d",
+      "norm_text": "یک روز زندگی در تبریز یا پنج سال مبارزه پی در پی هفت خوان رستم ؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8504,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2786
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152796.0,
+      "hash": "a3114416f8746f3f0ad7eb2a",
+      "norm_text": "سلام چرا میگید سمنان وجود نداره من اونجا دانشگاهش قبول شدم امسال",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8506,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2787
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152806.0,
+      "hash": "ccd888b53abb02827ef78a8e",
+      "norm_text": "داداشمون میخواد بره خارج رندر دیستنس",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8507,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2788
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152917.0,
+      "hash": "c765e821c0d2d7dddebd3400",
+      "norm_text": "خدایی احساس میکنم ریج بیت میکنن وقتی میگن از اسم شهر کوچیک با چهل هزار نفر جوک بگو",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8508,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2789
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152931.0,
+      "hash": "c55fb711992f4c068af842df",
+      "norm_text": "خب چی بگم آخه اون کیری مکان رو اصلا کی میشناسه؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8509,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2790
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152991.0,
+      "hash": "d6c1daf01ec2137b6c25eabb",
+      "norm_text": "ناموسا چرا در مورد ایذه چیزی نمیگی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8510,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2791
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152991.0,
+      "hash": "b5194ce2e501d60038c86fe2",
+      "norm_text": "اقا برای خراسان شمالی بجنورد یه چیز بگو",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8511,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2792
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152991.0,
+      "hash": "dd2f7fa66c5007c4a179180a",
+      "norm_text": "یه جوک بگو درباره بندر عباس",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8512,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2793
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152991.0,
+      "hash": "e3458211ea660f0deaa27d49",
+      "norm_text": "چرا از ایلام چیزی نمیگی؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8513,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2794
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152991.0,
+      "hash": "10ff567c75b2d161394e8890",
+      "norm_text": "به سبزوار هم بپرداز",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8514,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2795
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152991.0,
+      "hash": "500365c934c244519ccd3ebf",
+      "norm_text": "چرا نسبت به اراک نفرت پراکنی نمیکنی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8515,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2796
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798152997.0,
+      "hash": "cba73bc69f0ff8bc974ce2df",
+      "norm_text": "اخه من چی بگم به اینا؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8516,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2797
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798153023.0,
+      "hash": "b03312ac88d5453d4387a6b9",
+      "norm_text": "آقا کیرم تو ایذه کیرم تو خراسان شمالی کیرم تو بندر عباس کیرم تو ایلام کیرم تو سبزوار کیرم تو اراک",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8517,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2798
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798153028.0,
+      "hash": "6712e5fbe907cad11d5ab2f7",
+      "norm_text": "راضی شدید؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8518,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2799
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798153364.0,
+      "hash": "bcb50adb31e7972e1ca0f428",
+      "norm_text": "سمنان یه دروغ توسط وزارت کشوره که به کارمندای استانداری و فرمانداری و که وجود خارجی ندارن حقوق بده و پولشویی کنه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8519,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2800
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "wbnet/108160",
-    "mohem_mat/148173",
-    "mohem_mat/148174",
-    "rapkiingnews/105497",
-    "officialpersiatwiter/540795",
-    "koz_lism/31763",
-    "ir_breakingnews/40562",
-    "wbnet/108161",
-    "dirty_kids/409837",
-    "dirty_kids/409840",
-    "officialpersiatwiter/540796",
-    "officialpersiatwiter/540797",
-    "insiderpaper/46640",
-    "rapkiingnews/105498",
-    "sorkhesiah/810",
-    "officialpersiatwiter/540798",
-    "officialpersiatwiter/540799",
-    "mohem_mat/148175",
-    "officialpersiatwiter/540800",
-    "insiderpaper/46641",
-    "wbnet/108162",
-    "officialpersiatwiter/540801",
-    "rapkiingnews/105503",
-    "sut_tw/157091",
-    "socialmediaanalysis/1224",
     "officialpersiatwiter/540802",
     "uttweet/133504",
     "footfun2020/202165",
@@ -8105,6 +8080,31 @@
     "dirty_kids/410095",
     "dirty_kids/410096",
     "bbtoday/99921",
-    "aqvalanam/35471"
+    "aqvalanam/35471",
+    "aqvalanam/35472",
+    "aqvalanam/35473",
+    "koz_lism/31799",
+    "rapkiingnews/105640",
+    "chehreye_shahrestan/44473",
+    "dailyofethnicjokes/8500",
+    "dailyofethnicjokes/8501",
+    "dailyofethnicjokes/8502",
+    "dailyofethnicjokes/8503",
+    "dailyofethnicjokes/8504",
+    "dailyofethnicjokes/8505",
+    "dailyofethnicjokes/8506",
+    "dailyofethnicjokes/8507",
+    "dailyofethnicjokes/8508",
+    "dailyofethnicjokes/8509",
+    "dailyofethnicjokes/8510",
+    "dailyofethnicjokes/8511",
+    "dailyofethnicjokes/8512",
+    "dailyofethnicjokes/8513",
+    "dailyofethnicjokes/8514",
+    "dailyofethnicjokes/8515",
+    "dailyofethnicjokes/8516",
+    "dailyofethnicjokes/8517",
+    "dailyofethnicjokes/8518",
+    "dailyofethnicjokes/8519"
   ]
 }
