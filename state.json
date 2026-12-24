@@ -47,7 +47,7 @@
     "rapkiingnews": 105600,
     "koz_lism": 31780,
     "comentive": 45111,
-    "dailyofethnicjokes": 8465,
+    "dailyofethnicjokes": 8468,
     "chehreye_shahrestan": 44454,
     "shaantaazhgar": 12264,
     "gamenei": 459,
@@ -60,43 +60,6 @@
     "footfun2020": 202230
   },
   "recent_posts": [
-    {
-      "ts": 1798006808.0,
-      "hash": "c3d5cde79da3b7507e69341b",
-      "norm_text": "در اتفاقی کاملا عجیب، قیمت محصولات ایران خودرو در دی 405 هیچ فرقی با آذر نکرده و فقط دنا پلاس دستی ef7p با گیربکس mt6 و رینگ فولادی حدود هزار تومن گرونتر شده تبریک به ملت ایران pooriya khaki",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540900,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2052,
-        2053
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798007230.0,
-      "hash": "3e305bf4ac54d28990f9c703",
-      "norm_text": "از سری اطلاعات به درد نخور تعداد حالت های برخوردن یک پاسور میشه جایگشت 52 میشه 52 فاکتور یل که یه عدد 68 رقمیه تصور کن از ابتدای پیدایش جهان، میلیاردها انسان هم زمان مشغول چیدن 52 کارت پاسور باشند و هرکدام در هر ثانیه یک چیدمان جدید انجام دهند؛ برای اینکه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540902,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2054
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798007455.0,
-      "hash": "fac660ff4b3dc7d73ea5d6d8",
-      "norm_text": "rgh",
-      "channel": "footfun2020",
-      "msg_id": 202186,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2055
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798007459.0,
       "hash": "6e68b16e837a098eeb7dad3b",
@@ -6121,12 +6084,45 @@
         2421
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798069440.0,
+      "hash": "d456bf080d86e3d2ae64d02d",
+      "norm_text": "چرا همیشه یه لر بیداره؟ بابا بخواب دیگه احساس راحتی نمیکنم اه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8466,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2422
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798070305.0,
+      "hash": "1124ee5903dc60eb96233abf",
+      "norm_text": "جوک امشب شهرستان چاراویماق، استان آذربایجان شرقی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8467,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2423
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798070375.0,
+      "hash": "ba5db753806bbea8b0f85076",
+      "norm_text": "شبتون خوش و خرم و به دور از هرگونه مشهدی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8468,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2424
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "jebhe_parsi/44134",
-    "dirty_kids/409734",
-    "dirty_kids/409735",
     "officialpersiatwiter/540617",
     "rapkiingnews/105456",
     "mazene/125126",
@@ -8123,6 +8119,9 @@
     "dailyofethnicjokes/8462",
     "dailyofethnicjokes/8463",
     "dailyofethnicjokes/8464",
-    "dailyofethnicjokes/8465"
+    "dailyofethnicjokes/8465",
+    "dailyofethnicjokes/8466",
+    "dailyofethnicjokes/8467",
+    "dailyofethnicjokes/8468"
   ]
 }
