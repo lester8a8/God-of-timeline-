@@ -4,7 +4,7 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40588,
+    "ir_breakingnews": 40590,
     "geopoliticintel": 13606,
     "bbtoday": 99920,
     "vahidonline": 79567,
@@ -13,10 +13,10 @@
     "insiderpaper": 46688,
     "disclosetv": 22467,
     "mohem_mat": 148308,
-    "persiannbloomberg": 74251,
+    "persiannbloomberg": 74254,
     "mazene": 125183,
     "negaaraan_ac": 13128,
-    "aqvalanam": 35461,
+    "aqvalanam": 35465,
     "factnameh": 6672,
     "hooshvand": 834,
     "masoudsharings": 1295,
@@ -39,411 +39,27 @@
     "socialmediaanalysis": 1224,
     "startup360": 10610,
     "wbnet": 108186,
-    "nooshdaroo_web": 1820,
-    "sut_tw": 157285,
-    "dirty_kids": 410058,
-    "jebhe_parsi": 44173,
+    "nooshdaroo_web": 1821,
+    "sut_tw": 157293,
+    "dirty_kids": 410065,
+    "jebhe_parsi": 44174,
     "futballbadtv": 275798,
-    "rapkiingnews": 105625,
-    "koz_lism": 31791,
+    "rapkiingnews": 105626,
+    "koz_lism": 31792,
     "comentive": 45134,
     "dailyofethnicjokes": 8472,
-    "chehreye_shahrestan": 44467,
+    "chehreye_shahrestan": 44468,
     "shaantaazhgar": 12265,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133655,
-    "officialpersiatwiter": 541255,
-    "footfun2020": 202250
+    "uttweet": 133662,
+    "officialpersiatwiter": 541262,
+    "footfun2020": 202251
   },
   "recent_posts": [
-    {
-      "ts": 1798048291.0,
-      "hash": "87eee725b5cfe8e20b4e7786",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44452,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2288
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798048482.0,
-      "hash": "664900d3bc43e39a9bb9d0e8",
-      "norm_text": "سپاه امروز چهارتا نفتکش تو تنگه هرمز رو زد",
-      "channel": "rapkiingnews",
-      "msg_id": 105572,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2289
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798048515.0,
-      "hash": "74f1270ec2f34d98c0745050",
-      "norm_text": "wow میگه یک هیولا رو قبل از اینکه داستانش رو بشنوی بکش وگرنه شروع به دوست داشتنش خواهی کرد smile",
-      "channel": "sut_tw",
-      "msg_id": 157196,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2290
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798048516.0,
-      "hash": "da864e3fc6ada8adc25bac15",
-      "norm_text": "تناقض روابط امروزی",
-      "channel": "dirty_kids",
-      "msg_id": 409949,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2291
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798048516.0,
-      "hash": "e4f57c4a84ab0e30c319bd06",
-      "norm_text": "ایده های تولید محتوا توی مجازی ایران رابطه مستقیم با میزان حشری بودن تیم تولید محتوا داره",
-      "channel": "dirty_kids",
-      "msg_id": 409950,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2292
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798048681.0,
-      "hash": "57c418dc451fca2e8577601f",
-      "norm_text": "آری، قاعده چنین رفته است هر کس که عشق را منکرتر بود، چون عاشق شود، در عشق غالی تر گردد غالی هم به معنی گران بهاست و هم به معنی غلوکننده منکر انکار کننده مرصاد العباد نگاران",
-      "channel": "negaaraan_ac",
-      "msg_id": 13117,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        467
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798048682.0,
-      "hash": "6061d4445ef82614153d7648",
-      "norm_text": "واقعا تجربه برک آپ باعث تقویت مبحث مثلثات توی آدم میشه به این شکل که 3 4 روز حالت به شدت کثافت و بده یهو 2 روز خوب میشی بعد دوباره شب میشه یه خوابی میبینی دوباره از فرداش حالت بد میشه نمودار سینوس رو با تمام وجود دارم درک می کنم کیان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541038,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2293
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798048764.0,
-      "hash": "0e8d13b1770d0241c7599bef",
-      "norm_text": "آیسان رو برق گرفته",
-      "channel": "rapkiingnews",
-      "msg_id": 105573,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2294
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798048817.0,
-      "hash": "4b8ffe702b7f6597e9a067fb",
-      "norm_text": "این هفته اگه تو کتابخونه دانشگاه یه دختری رو دیدید که پشت لپتاپش نشسته و هم زمان با تایپ کردن داره گریه می کنه؛ می تونید مطمین باشید که منم لطفا هم باهام صحبت نکنید چون من عاشق معاشرتم و ددلاینم خیلی خیلی نزدیکه melicat",
-      "channel": "sut_tw",
-      "msg_id": 157197,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2295
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798048921.0,
-      "hash": "be46ad0b197cb14aea2198a2",
-      "norm_text": "امروز یه بیمار کره ای داشتیم اسمش تسو بود هرچی میگفتم داداشت چطوره تعجب میکرد وا مگه اونا جومونگ براشون پخش نمیشه؟ bettercalldoctor",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541039,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2296
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798049033.0,
-      "hash": "a38a07f68e43808a0c38c6ca",
-      "norm_text": "سردار رادان تعارفی در کار نیست؛ با سرباز و جاسوس دشمن می دانیم چگونه برخورد کنیم اجازه نخواهیم داد فتنه در سر کسی پرورانده شود",
-      "channel": "mohem_mat",
-      "msg_id": 148268,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        970
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798049245.0,
-      "hash": "e49dd0588adc5272f4997ddc",
-      "norm_text": "ترامپ به آکسیوس من در حال بررسی امکان حمله به ایران هستم، اما در حال حاضر هیچ چیز فوری نیست من قصد ندارم به زودی به ایران حمله کنم",
-      "channel": "mazene",
-      "msg_id": 125171,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        973
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798049114.0,
-      "hash": "2986c6ebd47a1037960bf98d",
-      "norm_text": "دوستم آزمایشگاه ژنتیک زده میگه میخوام یه شعر برای ورودی بنویسم گفتم فقط به ذهنم میرسه بنویسی فرزند ادب باش نه فرزند پدر mozzarella",
-      "channel": "sut_tw",
-      "msg_id": 157198,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2297
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798049165.0,
-      "hash": "12bc0289b7a0b5df70103039",
-      "norm_text": "آقای دیپلماسی؛ اتهام زنی شیمیایی علیه ایران توسط آمریکا را جدی بگیرید آمریکا با همین اتهامات علیه عراق و سوریه هم اجماع دلخواه و مشروعیت تجاوز را ایجاد کرد باور کنید قدرت رسانه ای بین المللی و دیپلماسی امنیتی قوی هم دارند برای بی اثر کردن این اتهام ایجاد یک دیپلماسی وسیع و هدفمند ضروری است بدون توجه به صداهای موهوم و افراطی، از تمامی ظرفیت ها و سرمایه های دیپلماتیک سابق و فعلی برای ایجاد شبکه دیپلماسی و بی اثر کردن این توطیه خطرناک استفاده کنید حتی دعوت از کارشناسان و دیپلمات های غیردولتی آمریکا وظیفه شما توجه به دغدغه و مطالبه مردم است نه ایدیولوژی موهوم یک اقلیت پرهیاهو روح الله جمعه ای",
-      "channel": "mohem_mat",
-      "msg_id": 148270,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        972
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798049416.0,
-      "hash": "f605d12233576d08c64267dd",
-      "norm_text": "قرار صبحانه با دوستات یعنی قراره از گرسنگی بمیری تا برسن arman",
-      "channel": "sut_tw",
-      "msg_id": 157199,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2298
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798050414.0,
-      "hash": "ef9232bfdeae480f11306664",
-      "norm_text": "کانال 12 اسراییل به نقل از منابع آیزنکوت و ترامپ بر سر چندین خط قرمز در مورد ایران توافق کردند اگر ایران از خطوط قرمز عبور کند، ممکن است حمله نظامی رخ دهد خطوط قرمز، توسعه سلاح های شیمیایی یا کلاهک های جنگی و غنی سازی اورانیوم تا 90 درصد است آیزنکوت به کانال 12 اسراییل گفت ایران به قابلیت های هسته ای بسنده نمی کند بلکه در تلاش برای توسعه قابلیت های غیرمتعارف است و این یک تحول خطرناک است",
-      "channel": "mohem_mat",
-      "msg_id": 148272,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        976
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798049599.0,
-      "hash": "af3ab792562ff9d99f00cfb4",
-      "norm_text": "شهیر شهیدثالث shahir shahidsaless کاترین کریک کشیش آمریکایی، 35 ساله، بنیان گذار کلیسای فایو فولد در لس آنجلس، در حال جن گیری و شفا دادن به اصحاب کلیسای خود و واکنش رفقا در حال خروج شیاطین و اجنه از بدنشان kathryn krick claims to be expelling demons from people but what do you notice the gulag",
-      "channel": "mohem_mat",
-      "msg_id": 148271,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        975
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798049716.0,
-      "hash": "f7d8e90fa556e91690e0ea23",
-      "norm_text": "ماشین ایرانی عالیه تو تابستون آمپرش بالاس نمیتونی کولر بگیری تو زمستونم آمپرش پایینه بخاریش گرم نمیشه arash",
-      "channel": "sut_tw",
-      "msg_id": 157200,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2299
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798049822.0,
-      "hash": "79ca161f27af6125c1122d17",
-      "norm_text": "جام مقدس موشک سازی دیروز پیشرفتی بزرگ در صنعت و فناوری فضانوردی حاصل شد روی ویدیو توضیح دادم که قضیه چیه تصور کنید هواپیمایی بسازید که پس از هر پرواز، به جای اینکه نابود شه یا دور انداخته شه، به همون فرودگاهی برگرده که ازش برخاسته و دوباره آماده پرواز شه؛ با این تفاوت که این بار درباره موشکی صحبت می کنیم که تا مدار زمین رفته اگر این فناوری عملیاتی و اقتصادی شه هزینه پرتاب محموله به فضا به شدت کاهش پیدا می کنه امکان پرتاب های بسیار پرتعداد فراهم می شه ساخت پایگاه روی ماه و حتی سفر به مریخ عملی تر می شود اسپیس ایکس پیش تر هم موشک های فالکون 9 رو با موفقیت فرود می آورد؛ اما دستاورد استارشیپ بازیا",
-      "channel": "uttweet",
-      "msg_id": 133589,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2300
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798049881.0,
-      "hash": "2cefe45118388a9a9ac77a0e",
-      "norm_text": "سانسور عجیب صداوسیما میز برنامه مانع دیده شدن ساز می شود opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541041,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2301
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798049938.0,
-      "hash": "567b72d99660e99accd9b408",
-      "norm_text": "این لایک نکردن استوری رو نمی فهمم، آخه تو دوست منی، کلی باهم حرف می زنیم و وقت می گذرونیم؛ چطور وقتی قیافم میاد توی گوشیت اون قلب کوچیک پایین سمت راست رو نمی زنی؟ اسی ایت سلف",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541042,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2302
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798050020.0,
-      "hash": "d97ccc02ee707bd3c8bcb6f7",
-      "norm_text": "عجب مطالب جالبی کاش در طول ترم مطالعه میکردم eli",
-      "channel": "sut_tw",
-      "msg_id": 157201,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2303
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798050121.0,
-      "hash": "d56bf10f7f244e4b013cccdd",
-      "norm_text": "من یه پیراهن کادو کنم نیم ساعت طول می کشه و آخرش هم کج و کوله میشه اینجا بیست ثانیه ای تموم شد zahra",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541044,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2304
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798050543.0,
-      "hash": "8e20e742098a86c50c9c0ef1",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44453,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2305
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798050617.0,
-      "hash": "2c90047a8fba411866e792ff",
-      "norm_text": "برید لذت ببرید ؛ کامپایلر react با rust؛ تا 16 برابر سریع تر تیم react رسما اعلام کرد که پروژه oxc react compiler به سازمان react منتقل شده و قراره به عنوان کامپایلر رسمی react منتشر بشه بازنویسی کامپایلر با زبان rust استفاده از زیرساخت oxc سرعت کامپایل 12 تا 16 برابر بیشتر از نسخه مبتنی بر babel کاهش زمان کامپایل و بهینه سازی کدها خبر بسیار خوبی برای توسعه دهندگان پروژه های بزرگ react که با زمان طولانی کامپایل سروکار دارن کد کلاد x com instagram youtube",
-      "channel": "codecloude",
-      "msg_id": 2726,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        468
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798050774.0,
-      "hash": "8c0f82a7b3ad6d012448a2cf",
-      "norm_text": "دروازه بان تبانی کرده nas",
-      "channel": "footfun2020",
-      "msg_id": 202225,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2306
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798050902.0,
-      "hash": "16b6b6cf4ac0ac46f16eeedf",
-      "norm_text": "",
-      "channel": "rapkiingnews",
-      "msg_id": 105578,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2307
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798050939.0,
-      "hash": "1049f5cbfa34785b9c441cd0",
-      "norm_text": "چرنوبیلی به نام تهران _farhad مرگ آرام_",
-      "channel": "uttweet",
-      "msg_id": 133590,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2308
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798051226.0,
-      "hash": "569baa6ad3c1bcb831e5ea43",
-      "norm_text": "کاش حداقل یه ارشدپی میذاشتید برای ثبت نام maryam",
-      "channel": "sut_tw",
-      "msg_id": 157203,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2309
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798051261.0,
-      "hash": "b56272e1c98217ed79c47da5",
-      "norm_text": "مملکت تو شرایط انقلابیه بعد طرف ای مرد ویسی پرسیده تو فوتبال طرفدار چه تیمی هستی",
-      "channel": "dirty_kids",
-      "msg_id": 409954,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2310
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798051261.0,
-      "hash": "9f01eb37dd0de35404f12601",
-      "norm_text": "لطفا جعبه شیرینی تر رو جلوی من نگیرید که یدونه بردارم خودتون از هر مدل یدونه برام بچینید تو بشقاب من نمی تونم تبعیض قایل شم دخو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541047,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2311
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798051522.0,
-      "hash": "f55e899a8de3db09b4f73b40",
-      "norm_text": "برای اینکه تفاوت همت هزار میلیارد تومن و ممت میلیون میلیارد تومن رو بهتر درک کنید باید تبدیل به ارزش دلاری بشن حدودا هر همت 3 میلیون و 300 هزاردلار هر ممت 3 میلیارد و 300 میلیون دلار البته ما یه واحد دیگه داریم که قدرت خرید مارو نشون میده به اسم عمت عن میلیارد تومن آقا ایمان",
-      "channel": "sut_tw",
-      "msg_id": 157204,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2312
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798051810.0,
       "hash": "9f1e46b5bee9476b42c6615e",
@@ -6129,53 +5745,393 @@
         2692
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798132611.0,
+      "hash": "813dee1675cf25a754818533",
+      "norm_text": "برخلاف پوسترهای ولیعصر، چادر مشکی پنگوینی لباس اهل بیت نبود اونا یه چیز دیگه می پوشیدن، و وقتی پیاده میشدن ممکن بود یه جاهایی رونمایی بشه اینکه دورش رو بگیرن که دیده نشه برای همینه اما چون مذهب شون رو با همون پوسترها شناختن متوجه روایت نمیشن و به ناچار قصه سایه رو بش اضافه میکنن عقل ستیزی با عواقبی همراه است",
+      "channel": "aqvalanam",
+      "msg_id": 35462,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        533
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798132682.0,
+      "hash": "50d68b176ec9d33751b3bb3a",
+      "norm_text": "ببین مربع شوته، دایره سانتره، مثلث پاسه مغزم ninam",
+      "channel": "sut_tw",
+      "msg_id": 157286,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2693
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798132812.0,
+      "hash": "6739624111754ca266a3fa62",
+      "norm_text": "عجب گربه دیوثی برای موش تله گذاشته غضنفر سامتینگ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541256,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2694
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798132821.0,
+      "hash": "70c39367b6d0bac504191a71",
+      "norm_text": "آقا جمع کنید همگی باهم بریم روسیه",
+      "channel": "dirty_kids",
+      "msg_id": 410059,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2695
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798132855.0,
+      "hash": "1442398848b57dc94a260cfb",
+      "norm_text": "بعد مدت ها یه فیلم منو گرفت و با خودم گفتم پس هنوز میتونم از سینما لذت ببرم quinn",
+      "channel": "uttweet",
+      "msg_id": 133656,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2696
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798132979.0,
+      "hash": "ccddc89773d59432e1381a00",
+      "norm_text": "بدشانسی یهودیا اینجوریه که حتی وقتی قصد کار خاصی ندارن یه جوری میشه که به نظر میاد قصد کار خاصی دارن قصد این رو نداشتن نخست وزیری رو بیارن جای نتانیاهو که یه کلمه هم نمیتونه انگلیسی حرف بزنه اما اینکه درست بعد از نخست وزیری که عین بلبل انگلیسی حرف میزد یکی بیاد که یک کلمه هم نمیتونه انگلیسی حرف بزنه باعث میشه فکر کنند قصدشون این بوده یکی رو بیارن که زیاد تو رسانه ها دیده نشه و وضعیت آنتی نتانیاهو اینترنت برطرف بشه",
+      "channel": "aqvalanam",
+      "msg_id": 35463,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        534
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798133001.0,
+      "hash": "d08df074398bed63213ce7e1",
+      "norm_text": "به جای مطالبه جهت افزایش قدرت خرید مردم، کاهش خواسته های مردم را تجویز می کنند، به جای مبارزه با فقر، سازگاری با فقر را آموزش می دهند و محرومیت اقتصادی را به فضیلتی اخلاقی تبدیل می کنند من اسم این سازوکار را مهندسی انتظارات و عادی سازی محرومیت می نامم ehsan",
+      "channel": "uttweet",
+      "msg_id": 133657,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2697
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798133162.0,
+      "hash": "af7b50dc63df619ecdf72b46",
+      "norm_text": "من با موزیک خیلی فلش بک می شم قشنگ یادم میاد با چه حالی در فصل چندم زندگیم اینو گوش دادم، پرت می شم قشنگ تو اون بازه ی زمانی ܩࡅ ߺܠߊ ܥ",
+      "channel": "sut_tw",
+      "msg_id": 157287,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2698
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798133221.0,
+      "hash": "627ca8bb5fc6b5338cc4b383",
+      "norm_text": "آدم با قلب پاک پیدا کردن چه به عنوان دوست، چه به عنوان پارتنر، به همون بچسبید احتمال اینکه دوباره همچین آدمی بیاد تو زندگیتون نزدیک به صفره قلب آدما خیلی سیاه شده اگه یکیو با قلب بزرگ پیدا کردین، هیچ وقت هیچ وقت از دستش ندین؛ اون نوره بین تمام این سیاهی ها milad",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541257,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2699
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798133376.0,
+      "hash": "a1f19fb17fc09c77f7c96f39",
+      "norm_text": "نتانیاهو به هوادارانش به کسی حمله نکنید او از آن ها خواست شعار مرگ بر عرب ها یا شعار مرگ برای هیچ کس سر ندهند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74253,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1074
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798133391.0,
+      "hash": "08595b1986ae96859623cee3",
+      "norm_text": "من یدونه اسلحه میخوام باید با اخوند تسویه کنم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44468,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2700
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798133419.0,
+      "hash": "74dda443bcb389f77889d3ad",
+      "norm_text": "نه لاسی نه دیتی نه رابطه ای زندگیم عین ساقه طلایی داره پیش میره آیس لته کاراملی",
+      "channel": "sut_tw",
+      "msg_id": 157288,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2701
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798133474.0,
+      "hash": "56e8d34cd05bc69b9a482684",
+      "norm_text": "زمستون رو با دست پر شروع کن فقط تا فرداشب فرصت باقی مونده تو جشنواره 7 روزه یلدا تا روز پدر انتشارات نوآور همه چی تخفیف خورده کتب پارسیا توسعه فردی تا 30٪ کتب تخصصی نوآور 25٪ مباحث مقررات ملی 12٪ فیلم های آموزشی 30٪ 500 هزار تومن هدیه کلاس ها کد تخفیف ypf کانال سایت noavarpub com",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541258,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2702
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798133509.0,
+      "hash": "5fbfeaf0f1bbac2aac9d08a5",
+      "norm_text": "نیسان آبی علاوه بر مشکلات امنیتی در حوزه فرهنگی هم داره اختلال وارد میکنه",
+      "channel": "dirty_kids",
+      "msg_id": 410061,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2703
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798133659.0,
+      "hash": "b2ef3af69881d5a85ffead40",
+      "norm_text": "روس اگه رفتار حیوان رو نشون نده باید سوپرایز شد، ولی برای جنبه آموزشی نگاه کنید به تخریبی که این موشک گرون و سنگین ایجاد کرد و تخریب جراحی طوری که آمریکا به بلندترین پل خاورمیانه وارد کرد تا مزیت حمله هوایی با هواپیما به حمله با موشک بالستیک رو ببینید",
+      "channel": "aqvalanam",
+      "msg_id": 35464,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        535
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798133714.0,
+      "hash": "f4217f0203c21f717f543697",
+      "norm_text": "یه خانومی اینجا نوشته بود پشت هر افسردگی یهویی مردها یه دختر جدیده داشتم فکر می کردم اون 4 ماهی که به بهونه بحران 30 سالگی ول کرد رفت و دقیقا وقتی من کاملا داشتم مووآن می کردم، روز تولدم با گریه و پشیمونی برگشت احتمالا داشته یک رابطه جدید رو امتحان می کرده و من ساده negin",
+      "channel": "sut_tw",
+      "msg_id": 157289,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2704
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798133882.0,
+      "hash": "132cec4402d8da6e22bb5c54",
+      "norm_text": "نسخه جدید آوردم ببینین ، اینم خیلی خوب روش نشسته sina",
+      "channel": "uttweet",
+      "msg_id": 133659,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2705
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798133887.0,
+      "hash": "7d390c6558d6295ca6925d02",
+      "norm_text": "یدونه گوژیدم",
+      "channel": "koz_lism",
+      "msg_id": 31792,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2706
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798134010.0,
+      "hash": "dd254c03401e35d822ebd101",
+      "norm_text": "من تورو با همه نقص هات دوست دارم من که باور دارم نقصی ندارم etmoon",
+      "channel": "sut_tw",
+      "msg_id": 157290,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2707
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798134181.0,
+      "hash": "d5aec5de15ed361fd74d1e16",
+      "norm_text": "بعضی از والدین که از خونه موندن بچه هاشون خسته شدن و میخوان هرچه سریع بچه ها برن مدرسه کارزار حضوری شدن مدارس رو راه انداختن parvar",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541260,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2708
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798134218.0,
+      "hash": "fa22f9346badbde02b5cc81c",
+      "norm_text": "قیافه بابام وقتی بهش میگم نمیخوام استخدام تامین اجتماعی شم _thebiga_",
+      "channel": "uttweet",
+      "msg_id": 133660,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2709
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798134310.0,
+      "hash": "8f37906da9b6c6cdf643f50a",
+      "norm_text": "رفتم مکانیکی سلام کردم شد 20 میلیون داش علی",
+      "channel": "sut_tw",
+      "msg_id": 157291,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2710
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798134361.0,
+      "hash": "4635317458d8f2c1e9cb3d3b",
+      "norm_text": "تو صف اشتباهی وایساده بودن behdad",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541261,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2711
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798134868.0,
+      "hash": "54f33fdc23075ba11b017c9b",
+      "norm_text": "به گزارش nbc، ترامپ تصمیم گرفته است لایحه ممنوعیت فروش تراشه های هوش مصنوعی به چین را امضا کند همین دو روز پیش، او هشدار داد که این امر می تواند سهام تراشه ها را به شدت کاهش دهد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40590,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1077
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798134459.0,
+      "hash": "0f17c6c8151beb13738124e6",
+      "norm_text": "نتانیاهو، درباره ایران ایران در تلاش است تا برنامه هسته ای خود را احیا کند و توانایی هایی را توسعه دهد که برای اسراییل تهدیدآمیز است من از هر اقدامی علیه ایران، حتی اگر دیر انجام شود، حمایت خواهم کرد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74254,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1076
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798134498.0,
+      "hash": "d33f2a63b850d967bb9e7768",
+      "norm_text": "آموزش وپرورش مدارس سراسر کشور شنبه 5 دی ماه حضوری است",
+      "channel": "rapkiingnews",
+      "msg_id": 105626,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2712
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798134542.0,
+      "hash": "3c253375aa1a08a71c4bcaff",
+      "norm_text": "اینکه چیزی نیست طالب تو یه سوراخ تو کوه زندگی میکرد و سی سال یه دست لباس می پوشید وقتی آمریکا اومد افغانستان رو گرفت گفت خدا لعنت شون کنه",
+      "channel": "aqvalanam",
+      "msg_id": 35465,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        536
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798134614.0,
+      "hash": "376eedd2967b282966c040aa",
+      "norm_text": "توی دفترمون یه دختره هست، یه روز مثل پرنسسا میاد سرکار، یه روز مثل یه بی خانمان های خیابونی، هر جوری دلش بخواد میاد پیاده",
+      "channel": "sut_tw",
+      "msg_id": 157292,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2713
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798134662.0,
+      "hash": "d1ae1ae9baf68da45af55d2d",
+      "norm_text": "زیباترین گربه های دنیا",
+      "channel": "dirty_kids",
+      "msg_id": 410064,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2714
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798134662.0,
+      "hash": "a972be759232818913a9376d",
+      "norm_text": "آرزوی هر پسری داشتن همچین دختریه",
+      "channel": "dirty_kids",
+      "msg_id": 410065,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2715
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798134781.0,
+      "hash": "a306b1b9e1df645b206840ce",
+      "norm_text": "بابام و مامانم با سگمون و مرغ مینامون دارن میرن شمال بعد زنگ زده به عموم میگه؛ نه بچه ها نیستن، ماییم و وحوش و طیور the shack",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541262,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2716
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798134902.0,
+      "hash": "86e0988b7651afc0a2a337cf",
+      "norm_text": "درس نمیخونم اما کار دیگه ای هم نمیتونم بکنم چون عذاب وجدان میگیرم 𝐓𝐚𝐫𝐚",
+      "channel": "uttweet",
+      "msg_id": 133662,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2717
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "sut_tw/157069",
-    "officialpersiatwiter/540734",
-    "officialpersiatwiter/540735",
-    "mohem_mat/148154",
-    "officialpersiatwiter/540736",
-    "mamlekate/105680",
-    "sut_tw/157070",
-    "mamlekate/105681",
-    "footfun2020/202158",
-    "uttweet/133484",
-    "mamlekate/105682",
-    "footfun2020/202159",
-    "rapkiingnews/105487",
-    "mohem_mat/148155",
-    "officialpersiatwiter/540745",
-    "aqvalanam/35398",
-    "insiderpaper/46630",
-    "officialpersiatwiter/540746",
-    "dirty_kids/409806",
-    "dirty_kids/409807",
-    "officialpersiatwiter/540747",
-    "jebhe_parsi/44144",
-    "ir_breakingnews/40560",
-    "officialpersiatwiter/540748",
-    "insiderpaper/46631",
-    "mohem_mat/148156",
-    "chehreye_shahrestan/44431",
-    "chehreye_shahrestan/44432",
-    "persiannbloomberg/74144",
-    "persiannbloomberg/74145",
-    "twitter_neviss/62524",
-    "uttweet/133485",
-    "wbnet/108159",
-    "officialpersiatwiter/540749",
-    "persiannbloomberg/74148",
-    "chehreye_shahrestan/44433",
-    "ir_breakingnews/40561",
-    "mohem_mat/148157",
-    "uttweet/133486",
-    "officialpersiatwiter/540750",
-    "persiannbloomberg/74149",
-    "uttweet/133487",
-    "persiannbloomberg/74150",
-    "officialpersiatwiter/540751",
     "footfun2020/202160",
     "mohem_mat/148158",
     "dirty_kids/409808",
@@ -8131,6 +8087,50 @@
     "sut_tw/157285",
     "footfun2020/202250",
     "uttweet/133655",
-    "officialpersiatwiter/541255"
+    "officialpersiatwiter/541255",
+    "aqvalanam/35462",
+    "sut_tw/157286",
+    "officialpersiatwiter/541256",
+    "dirty_kids/410059",
+    "dirty_kids/410060",
+    "uttweet/133656",
+    "aqvalanam/35463",
+    "uttweet/133657",
+    "sut_tw/157287",
+    "officialpersiatwiter/541257",
+    "uttweet/133658",
+    "persiannbloomberg/74252",
+    "persiannbloomberg/74253",
+    "chehreye_shahrestan/44468",
+    "sut_tw/157288",
+    "officialpersiatwiter/541258",
+    "dirty_kids/410061",
+    "nooshdaroo_web/1821",
+    "aqvalanam/35464",
+    "sut_tw/157289",
+    "dirty_kids/410062",
+    "uttweet/133659",
+    "koz_lism/31792",
+    "officialpersiatwiter/541259",
+    "sut_tw/157290",
+    "footfun2020/202251",
+    "officialpersiatwiter/541260",
+    "uttweet/133660",
+    "jebhe_parsi/44174",
+    "sut_tw/157291",
+    "officialpersiatwiter/541261",
+    "dirty_kids/410063",
+    "ir_breakingnews/40589",
+    "persiannbloomberg/74254",
+    "rapkiingnews/105626",
+    "aqvalanam/35465",
+    "uttweet/133661",
+    "sut_tw/157292",
+    "dirty_kids/410064",
+    "dirty_kids/410065",
+    "officialpersiatwiter/541262",
+    "ir_breakingnews/40590",
+    "uttweet/133662",
+    "sut_tw/157293"
   ]
 }
