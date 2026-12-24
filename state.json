@@ -8,13 +8,13 @@
     "geopoliticintel": 13606,
     "bbtoday": 99912,
     "vahidonline": 79557,
-    "mamlekate": 105716,
+    "mamlekate": 105717,
     "twitter_neviss": 62538,
     "insiderpaper": 46677,
     "disclosetv": 22467,
     "mohem_mat": 148292,
     "persiannbloomberg": 74231,
-    "mazene": 125180,
+    "mazene": 125181,
     "negaaraan_ac": 13124,
     "aqvalanam": 35448,
     "factnameh": 6671,
@@ -39,279 +39,27 @@
     "socialmediaanalysis": 1224,
     "startup360": 10609,
     "wbnet": 108181,
-    "nooshdaroo_web": 1817,
-    "sut_tw": 157246,
-    "dirty_kids": 410009,
+    "nooshdaroo_web": 1818,
+    "sut_tw": 157256,
+    "dirty_kids": 410018,
     "jebhe_parsi": 44166,
     "futballbadtv": 275798,
-    "rapkiingnews": 105606,
-    "koz_lism": 31786,
-    "comentive": 45112,
+    "rapkiingnews": 105609,
+    "koz_lism": 31787,
+    "comentive": 45115,
     "dailyofethnicjokes": 8470,
-    "chehreye_shahrestan": 44464,
+    "chehreye_shahrestan": 44465,
     "shaantaazhgar": 12264,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133622,
-    "officialpersiatwiter": 541165,
-    "footfun2020": 202237
+    "uttweet": 133623,
+    "officialpersiatwiter": 541183,
+    "footfun2020": 202238
   },
   "recent_posts": [
-    {
-      "ts": 1798024448.0,
-      "hash": "496c4d0a5040daa923a80ba3",
-      "norm_text": "خود خمسه هم آقای خلوت کنید رو تا الان ندیده بود فقط اونجاش که گفت ای تو روووووووووحت سباستین",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540958,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2160
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798024737.0,
-      "hash": "9ad0ae3c895b49ccda70ddd9",
-      "norm_text": "بچه که بودم فکر می کردم زندگی چقدر آسونه، بزرگتر که شدم فهمیدم بابا آسونش کرده بود روز پدر مبارک باباجون",
-      "channel": "rapkiingnews",
-      "msg_id": 105548,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2161
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798024819.0,
-      "hash": "3eb911c5bb199ab4ed2ac167",
-      "norm_text": "حس بعد اینکه درس خوندی و فهمیدی که درسو فهمیدی از اسامی دارای ناز",
-      "channel": "sut_tw",
-      "msg_id": 157164,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2162
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798024858.0,
-      "hash": "d8560adea0416feaeaffd042",
-      "norm_text": "جهش 34 درصدی تجارت چین و کشورهای عرب منطقه در نوامبر؛ سقوط تجارت با ایران تجارت دوجانبه چین و کشورهای عرب حوزه خلیج فارس و عمان در ماه نوامبر به 38 میلیارد و 430 میلیون دلار رسید که 34 درصد بالاتر از نوامبر پارسال است رقمی نزدیک به بودجه عمومی کل سال 1405",
-      "channel": "mamlekate",
-      "msg_id": 105704,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        904
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798024868.0,
-      "hash": "f514d8c05eb829ede65d254c",
-      "norm_text": "مردم براش جان اسمیت",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540960,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2163
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798024916.0,
-      "hash": "b780b94830e2e43de52f5136",
-      "norm_text": "مناسبتهای ایرانی نه براساس تولد و مرگ کسیه، نه عروج و مروج یا هجرت کسی، کاملا based on natur _derselbesia_",
-      "channel": "uttweet",
-      "msg_id": 133558,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2164
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798025110.0,
-      "hash": "9f6159ecc8b4acd3fcdbd356",
-      "norm_text": "چرا به مراجعه کنندگان بیمارستان میگن مریض ولی به مراجعه کنندگان رستوران نمیگن گشنه ؟ یگانه",
-      "channel": "sut_tw",
-      "msg_id": 157165,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2165
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798025426.0,
-      "hash": "7c3c984a73612df231218e7a",
-      "norm_text": "ی مهندس ب کونمون بستن و اندازه تراکتور ازمون کار میکشن در جست و جوی حال خش",
-      "channel": "sut_tw",
-      "msg_id": 157167,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2166
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798025481.0,
-      "hash": "130a170f732abc2d45f20d4a",
-      "norm_text": "",
-      "channel": "dirty_kids",
-      "msg_id": 409918,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2167
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798025591.0,
-      "hash": "84ad1227033067c5bd7c07aa",
-      "norm_text": "ریزش 4 درصدی نفت",
-      "channel": "mazene",
-      "msg_id": 125166,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        905
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798025993.0,
-      "hash": "204b2e1789342d88f1f44ac7",
-      "norm_text": "این یه سری ملک دارم تو ایران بذارید اینارو تعیین تکلیف کنم بعد وضع رو بهم بریزید رو خیلی ادیبانه بیان میکنن",
-      "channel": "aqvalanam",
-      "msg_id": 35431,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        431
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798026000.0,
-      "hash": "a99e42cd5ab5c48f09a83715",
-      "norm_text": "آیزنکوت پس از دیدار با ترامپ حملات هوایی نمی تواند جمهوری اسلامی را سرنگون کند گادی آیزنکوت، نخست وزیر اسراییل، جلوگیری از دستیابی جمهوری اسلامی به توان ساخت سلاح هسته ای را اولویت اصلی خود در قبال تهران خواند و اعلام کرد حملات هوایی به سرنگونی حکومت ایران منجر نمی شود",
-      "channel": "mamlekate",
-      "msg_id": 105705,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        906
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798026004.0,
-      "hash": "8a890e748db9431633c67828",
-      "norm_text": "وزیر جنگ آمریکا این مطلب کاملا کذب و یک تهمت زنی بی شرمانه علیه من و همسرم است ما با افتخار به این کشور، رزمندگانمان و این رییس جمهور خدمت می کنیم؛ بدون هیچ گونه ترس، جانبداری یا چشم داشت مالی ضمنا تاکر هم این موضوع را می داند مشکل اصلی اینجاست که عده ای دست به درز دادن این مزخرفات ساختگی می زنند",
-      "channel": "mazene",
-      "msg_id": 125167,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        907
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798026272.0,
-      "hash": "3267eb4bf3573fa48306a1a9",
-      "norm_text": "روی چهل نفر قمه کشیده و به قول خودش نوکش رو گذاشته زیر دنده شون، چهار پنج تا سابقه هم داره که اونا هم همه زورگیری با همین روش بودن، یعنی به بالای صد نفر یه ترومای ابدی وارد کرده ولی انقدر خیالش راحته از اینکه چهار روز دیگه بیرونه که زده ش به کسکلک و خنده و شیرین بازی چه مملکتی",
-      "channel": "twitter_neviss",
-      "msg_id": 62534,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        908
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798026428.0,
-      "hash": "d5d6ef52bccbd1e1acd8742c",
-      "norm_text": "من خیلی زندگی کردنو دوس دارم، خیلی براش ایده دارم، خیلی ذوق تو وجودمه، ولی داره مثل شن از بین انگشتام سر میخوره و میره نیوشکا در کرانه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540965,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2168
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798026494.0,
-      "hash": "2c3c042774006dd3d579bb75",
-      "norm_text": "تسنیم عراق ابتکاراتی را برای پیشبرد مذاکرات بین ایران و آمریکا و رسیدن به توافق ها آغاز کرده است",
-      "channel": "mazene",
-      "msg_id": 125168,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        909
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798026847.0,
-      "hash": "7f52c62add31da39af5a657d",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44447,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2169
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798026848.0,
-      "hash": "1e72901644a9d327599cd7d5",
-      "norm_text": "روابط زن و شوهری همیشه مثل تو اینستا گوگولی نیست یادمه چند سال پیش که عقد بودیم، شوهرم اصلا اهل ابراز احساسات نبود،یه شب ساعت 11 شب بهم پیام داد دلم برات تنگ شده آماده شو میام سراغت بریم بچرخیم منه احمق رو میگی انقد خوشحال شدم که اصن نفهمیدم چطور آماده شدم و منتظر بودم بیاد ، وقتی اومد ، رفت سمت خونه مامانش گفت باید خواهرمو بزارم خونه خودش، تو دلم گفت خب باشه چه اشکالی داره بعدش میریم میچرخیم حتما، رفتیم خواهرشو گذاشتیم، دیدم دوباره مستقیم داره میره سمت خونه مامانش اینا، چیزی نگفتم، گفتم لابد کاری داره، گفت بریم داخل یه چایی بخوریم، رفتیم تو، چایی خوردیم ، گفت چقدر خوابم گرفته، بریم بخوابیم، ر",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540966,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2170
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798026878.0,
-      "hash": "fc69ee42968692b9a993e5d4",
-      "norm_text": "جان بولتون ترامپ اهل استراتژی نیست می دانم که تحلیلگران و رهبران دولت ها دایما تلاش می کنند بفهمند استراتژی او چیست او هیچ استراتژی ای ندارد هر روز برای او روز تازه ای است این وضعیت در دو سال آینده نیز تغییر نخواهد کرد big news",
-      "channel": "twitter_neviss",
-      "msg_id": 62535,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        910
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798026910.0,
-      "hash": "c5663dfa98c016a9b9ae0639",
-      "norm_text": "برای تغییر رژیم در به معنای واقعی، به معنای نابودی کامل رژیم و بازگشت شاهزاده رضا پهلوی به به امید نبندید خواهیم دید چه خواهد شد حسین آقایی",
-      "channel": "twitter_neviss",
-      "msg_id": 62536,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        911
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798027021.0,
-      "hash": "8bc2d6f7047781d5375a8032",
-      "norm_text": "باور کن هوش مصنوعی هست اینقدر قربون صدقه ش نرید تو کامنتا",
-      "channel": "dirty_kids",
-      "msg_id": 409920,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2171
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798027022.0,
       "hash": "4fe695878a18862e300aceb2",
@@ -6113,43 +5861,270 @@
         2530
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798107214.0,
+      "hash": "60d2c405e07ef2d22f94e6bb",
+      "norm_text": "تتر 293 000",
+      "channel": "mazene",
+      "msg_id": 125181,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1030
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798107325.0,
+      "hash": "bcfeef167d05ef93a0a862fc",
+      "norm_text": "خواندن زیاد، اگر به تغییر زیستن نینجامد، فقط دکوراسیون شیک تری برای جهل می سازد sahar",
+      "channel": "sut_tw",
+      "msg_id": 157248,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2531
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798107334.0,
+      "hash": "a29e5f7642c45853b3b5db94",
+      "norm_text": "آبجیمون کارش درسته",
+      "channel": "koz_lism",
+      "msg_id": 31787,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2532
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798107614.0,
+      "hash": "1b5d5ead337d4f2d5b29c5e2",
+      "norm_text": "یه هفته از روتین مطالعه خارج میشی و یک ماه باید بجنگی تا برگردی به نقطه قبلی blue",
+      "channel": "sut_tw",
+      "msg_id": 157249,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2533
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798107664.0,
+      "hash": "df572a6d36f8a0f4dabd263b",
+      "norm_text": "برنامه نویسی عملا تموم شد از نسخه جدید هوش مصنوعی claude opus 5 6 رونمایی شد فقط در کمتر از 48 ساعت، بیش از هزاران نفر که حتی خیلیاشون ذره ای از برنامه نویسی شناخت نداشتن، با کمک این هوش مصنوعی تونستن بازی و فیلم بسازن نکته ترسناک کیفیت بالا و جزییات بازیه که نسبت به اینکه فقط توی چند ساعت ساخته شدن، به شدت عجیبه با این روند خیلی از مشاغل تا چند سال دیگه عملا جای خودشون رو به هوش مصنوعی میدن و دنیا روز به روز ترسناک تر میشه",
+      "channel": "dirty_kids",
+      "msg_id": 410010,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2534
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798107911.0,
+      "hash": "71edc9f72f4b4cc07eb39a27",
+      "norm_text": "من غنی ام، غنی از اضطراب، شاش، بدبختی، بی پولی sardar",
+      "channel": "sut_tw",
+      "msg_id": 157250,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2535
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798108021.0,
+      "hash": "018cebaa1530c22e76cf7074",
+      "norm_text": "تازه فهمیدم که به لیمو یه درخته و دمنوش به لیمو ترکیب به و لیمو نیست یعنی چی واقعا lumina",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541176,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2536
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798108224.0,
+      "hash": "e6865b20284b4ea68ba8c152",
+      "norm_text": "اول اول باید لیوان و فنجون ها رو بشورید aynaz",
+      "channel": "sut_tw",
+      "msg_id": 157251,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2537
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798108264.0,
+      "hash": "b9c607b8df425130bf5c24e0",
+      "norm_text": "سرقت واتس اپ بدون نیاز به رمز و پیامک؛ وقتی یک فایل ناشناس اطلاعات مرورگرتان را می دزدد برای سرقت حساب واتس اپ شما همیشه به کد پیامک شده نیازی نیست پژوهشگران امنیتی حملاتی را شناسایی کرده اند که با ارسال یک فایل آلوده در پوشش فاکتور یا سند کاری آغاز می شوند هنگام اجرای فایل، ویندوز برای ایجاد تغییرات در رایانه اجازه می خواهد؛ در برخی نمونه ها این درخواست حتی تا 100 بار تکرار می شود با تایید درخواست، مهاجمان می توانند اطلاعاتی را که شما را به واتس اپ وب متصل نگه می دارد، کپی کنند و بدون نیاز به کد تایید، از رایانه خودشان به نام شما پیام بفرستند اطلاعات رمزهای عبور ذخیره شده در مرورگرهای کروم و ",
+      "channel": "nooshdaroo_web",
+      "msg_id": 1818,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        500,
+        501
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798108744.0,
+      "hash": "4401cd02c689777f0b8da0cc",
+      "norm_text": "تا آخر سال وضع مالیم همینجوری بمونه تو تلگرام به همه پیام میدم سلام داداش داری یه مبلغ برام بزنی، آخر شب برات کارت به کارت میکنم، بعدش به همشون میگم تلگرامم هک شده بود، برین پلیس فتا پیگیری کنین مشتبا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541178,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2538
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798108810.0,
+      "hash": "60df95bb2c88e5d352a5f9a3",
+      "norm_text": "به یه پسر امیدوار شو maallaariii",
+      "channel": "sut_tw",
+      "msg_id": 157253,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2539
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109041.0,
+      "hash": "444bb732a792d528b6ea9aec",
+      "norm_text": "از زود زود تا دیر دیر آسانا",
+      "channel": "comentive",
+      "msg_id": 45115,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2540,
+        2541,
+        2542,
+        2543,
+        2544,
+        2545,
+        2546,
+        2547
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109101.0,
+      "hash": "d60760d76b8e0bea9b24d9b6",
+      "norm_text": "نگاهی به خاص ترین و غیرمنتظره ترین خودروهای وارداتی با پلاک ملی andreas",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541179,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2548
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109113.0,
+      "hash": "046040d513ee52afe840eafc",
+      "norm_text": "گازی؟ سع",
+      "channel": "sut_tw",
+      "msg_id": 157254,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2549
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109423.0,
+      "hash": "5f435240ce0c89d8ecb77940",
+      "norm_text": "سقوط مرگبار پژو 207 در استخر سیاه ورود فومن یک دستگاه پژو 207 با دو سرنشین به داخل استخر سقوط کرد جسد سرنشین زن پیدا شده و جست وجو برای یافتن مرد مفقود به دلیل گل ولای زیاد ادامه دارد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541180,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2550,
+        2551
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109498.0,
+      "hash": "7b4eae8d36c7f8099e4125d4",
+      "norm_text": "روز پدر رو تبریک میگی، یادت باشه این مادرجنده ها حیدر حیدرکنان به بچه های ما شلیک کردن",
+      "channel": "dirty_kids",
+      "msg_id": 410015,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2552
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109581.0,
+      "hash": "52d2bd18a6b6220a7afcb1a4",
+      "norm_text": "تو گیلان ما یوسف نداریم ایسوف ییسوب هیسوف یوسوب داریم حامد گیلک",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541183,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2553
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798109584.0,
+      "hash": "f53439619f895b55f1c73d6a",
+      "norm_text": "عکس جدید شایع و پسرش",
+      "channel": "rapkiingnews",
+      "msg_id": 105609,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2554
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109668.0,
+      "hash": "296cec9ad0e0790b0408382c",
+      "norm_text": "کرونا دوباره به سرعت شیوع پیدا کرده و امروز توی یونان 9 نفر بر اثر کرونا کشته و 372 نفر بستری شدن",
+      "channel": "dirty_kids",
+      "msg_id": 410017,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2555
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109693.0,
+      "hash": "58b08d022809722c39809c51",
+      "norm_text": "توی تهران، یه نفر از اعضای گارد جاویدان، با شلیک 5 گلوله یه آخوند رو مورد حمله قرار داد و به قتل رسوندش گویا اسم این آخوند فرجی بوده و در سرکوب معترضین دی ماه نقش داشته",
+      "channel": "dirty_kids",
+      "msg_id": 410018,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2556
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798109713.0,
+      "hash": "ba3837535ece9c1dbb41c6c8",
+      "norm_text": "مغزم دو ثانیه اول وقتی کسی از کلمه عمودی و افقی استفاده میکنه miss cherry",
+      "channel": "sut_tw",
+      "msg_id": 157256,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2557
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540663",
-    "officialpersiatwiter/540664",
-    "sut_tw/157034",
-    "persiannbloomberg/74111",
-    "officialpersiatwiter/540665",
-    "sut_tw/157035",
-    "comentive/45059",
-    "persiannbloomberg/74112",
-    "mazene/125144",
-    "sut_tw/157036",
-    "officialpersiatwiter/540666",
-    "comentive/45060",
-    "comentive/45061",
-    "persiannbloomberg/74113",
-    "persiannbloomberg/74114",
-    "mazene/125145",
-    "persiannbloomberg/74115",
-    "comentive/45062",
-    "sut_tw/157037",
-    "officialpersiatwiter/540667",
-    "mazene/125146",
-    "comentive/45063",
-    "uttweet/133461",
-    "officialpersiatwiter/540668",
-    "koz_lism/31753",
-    "uttweet/133462",
-    "jebhe_parsi/44139",
-    "sut_tw/157038",
-    "codecloude/2717",
-    "uttweet/133463",
-    "mazene/125147",
-    "startup360/10597",
-    "uttweet/133464",
-    "codecloude/2718",
     "uttweet/133465",
     "uttweet/133466",
     "twitter_neviss/62519",
@@ -8115,6 +8090,40 @@
     "chehreye_shahrestan/44464",
     "mohem_mat/148292",
     "sut_tw/157246",
-    "uttweet/133622"
+    "uttweet/133622",
+    "officialpersiatwiter/541166",
+    "mazene/125181",
+    "sut_tw/157248",
+    "koz_lism/31787",
+    "sut_tw/157249",
+    "officialpersiatwiter/541167",
+    "dirty_kids/410010",
+    "dirty_kids/410014",
+    "officialpersiatwiter/541169",
+    "sut_tw/157250",
+    "rapkiingnews/105607",
+    "officialpersiatwiter/541176",
+    "sut_tw/157251",
+    "nooshdaroo_web/1818",
+    "officialpersiatwiter/541177",
+    "sut_tw/157252",
+    "mamlekate/105717",
+    "uttweet/133623",
+    "chehreye_shahrestan/44465",
+    "officialpersiatwiter/541178",
+    "sut_tw/157253",
+    "footfun2020/202238",
+    "comentive/45115",
+    "officialpersiatwiter/541179",
+    "sut_tw/157254",
+    "sut_tw/157255",
+    "officialpersiatwiter/541180",
+    "dirty_kids/410015",
+    "dirty_kids/410016",
+    "officialpersiatwiter/541183",
+    "rapkiingnews/105609",
+    "dirty_kids/410017",
+    "dirty_kids/410018",
+    "sut_tw/157256"
   ]
 }
