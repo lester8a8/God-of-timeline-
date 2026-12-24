@@ -13,7 +13,7 @@
     "insiderpaper": 46689,
     "disclosetv": 22467,
     "mohem_mat": 148312,
-    "persiannbloomberg": 74272,
+    "persiannbloomberg": 74273,
     "mazene": 125192,
     "negaaraan_ac": 13130,
     "aqvalanam": 35473,
@@ -47,8 +47,8 @@
     "rapkiingnews": 105640,
     "koz_lism": 31799,
     "comentive": 45142,
-    "dailyofethnicjokes": 8519,
-    "chehreye_shahrestan": 44473,
+    "dailyofethnicjokes": 8522,
+    "chehreye_shahrestan": 44474,
     "shaantaazhgar": 12265,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,30 +60,6 @@
     "footfun2020": 202257
   },
   "recent_posts": [
-    {
-      "ts": 1798087355.0,
-      "hash": "29926ad4c852600ff1855ff2",
-      "norm_text": "خر و خرما در اسراییل آقای یعقوب آشر معاون وزیر کشور و رهبر حزب مذهبی یهودیت هتورا ، از مخالفان دولت خواسته، یکی دو ساعت زمان اعتراضات هفتگی خود را عقب بیندازند، تا از هتک حرمت روز شبات شنبه جلوگیری شده و به ماموران شرکت راه آهن و اتوبوس رانی فرصت دهد تا مهیای آماده سازی خود شوند گفتنی است که با توجه به تعطیلی اسراییل، از غروب جمعه تا غروب شنبه تعطیل، حمل و نقل نیز به تبع آن، تعطیل می شود و اگر فعالیتی هم انجام شود، غالبا بدست اعراب یا سایر اقلیتها صورت می پذیرد حالا طرفداران نتانیاهو که با شعارهای ضد عرب، شبها به خیابانها میروند، انتظار دارند تا ساعتها قبل از شروع مراسم، این ناوگان شهری آماده ",
-      "channel": "mohem_mat",
-      "msg_id": 148277,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        997
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798087364.0,
-      "hash": "925aa3c5474ccfac30396a22",
-      "norm_text": "حمایت دوباره رایفی پور از تتلو حمایت علی اکبر رایفی پور در اجتماعات شبانه از تتلو؛ چرا محسن نامجو رو بخشیدید ولی تتلو رو نه؟",
-      "channel": "mohem_mat",
-      "msg_id": 148278,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        998
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798087422.0,
       "hash": "516f0664f1fb95ae58abaea4",
@@ -6103,12 +6079,33 @@
         2800
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798154118.0,
+      "hash": "c99c2642fc5c82ef59c80ddb",
+      "norm_text": "وقتی دیلدو تو کون کردن سلاحه با بات پلاگ عادتش دادن هم سلاحه",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44474,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2801
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798154559.0,
+      "hash": "42d4bab2c7013f2e0f55ebb6",
+      "norm_text": "ترکه با لره شب میرن خونه آخونده می خوابن، لره به ترکه میگه صبح واسه نماز بیدارم کن؛ صبح که ترکه بیدارش می کنه، لره بجای کلاهش اشتباهی عمامه آخونده رو سرش میذاره میره دستشویی تو آینه خودشو می بینه میگه عجب ترک خریه گفتم منو بیدار کن حاج آقا رو بیدار کرده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8522,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2802
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540802",
-    "uttweet/133504",
-    "footfun2020/202165",
     "dirty_kids/409841",
     "dirty_kids/409842",
     "mazene/125157",
@@ -8105,6 +8102,9 @@
     "dailyofethnicjokes/8516",
     "dailyofethnicjokes/8517",
     "dailyofethnicjokes/8518",
-    "dailyofethnicjokes/8519"
+    "dailyofethnicjokes/8519",
+    "persiannbloomberg/74273",
+    "chehreye_shahrestan/44474",
+    "dailyofethnicjokes/8522"
   ]
 }
