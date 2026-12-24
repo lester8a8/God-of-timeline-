@@ -6,7 +6,7 @@
     "iliaen": 4760,
     "ir_breakingnews": 40594,
     "geopoliticintel": 13606,
-    "bbtoday": 99920,
+    "bbtoday": 99921,
     "vahidonline": 79571,
     "mamlekate": 105724,
     "twitter_neviss": 62538,
@@ -16,7 +16,7 @@
     "persiannbloomberg": 74272,
     "mazene": 125192,
     "negaaraan_ac": 13130,
-    "aqvalanam": 35470,
+    "aqvalanam": 35471,
     "factnameh": 6672,
     "hooshvand": 835,
     "masoudsharings": 1295,
@@ -41,7 +41,7 @@
     "wbnet": 108189,
     "nooshdaroo_web": 1821,
     "sut_tw": 157296,
-    "dirty_kids": 410086,
+    "dirty_kids": 410096,
     "jebhe_parsi": 44181,
     "futballbadtv": 275798,
     "rapkiingnews": 105639,
@@ -60,67 +60,6 @@
     "footfun2020": 202257
   },
   "recent_posts": [
-    {
-      "ts": 1798063464.0,
-      "hash": "c462784ef2e38da7e1df014d",
-      "norm_text": "بگیر بخواب فردا درست می شه نمی شه",
-      "channel": "rapkiingnews",
-      "msg_id": 105600,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2412
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798063504.0,
-      "hash": "92f46a6549908ce49ba63da0",
-      "norm_text": "نه استاد ببخشید 568855تا مقاله ای که گفتی رو توی 3روز نخوندم متاسفانه sahar",
-      "channel": "uttweet",
-      "msg_id": 133607,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2413
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798064033.0,
-      "hash": "4e92515541e7bd7e4375e33d",
-      "norm_text": "با claude ویجت اختصاصی گوشی خودت رو بساز آنتروپیک قابلیت ساخت ویجت های شخصی سازی شده در اندروید و آیفون رو ارتقا داده حالا با توضیح متنی به claude opus 5 6، ویجت دلخواهت با طراحی موردنظرت ساخته می شه ساخت ویجت بدون کدنویسی شخصی سازی ظاهر و سبک طراحی اتصال به اپلیکیشن ها و دریافت اطلاعات به روز تغییر تنظیمات ویجت بعد از ساخت پشتیبانی از lock screen، control center و action button در آیفون مثلا از claude بخواه یه ویجت اختصاصی برای نمایش جلسات روزانه، وضعیت آب وهوا یا مدیریت کارهات بسازه برای امتحان کردن این قابلیت، اپلیکیشن claude رو به آخرین نسخه به روزرسانی کنید کد کلاد x com instagram youtube",
-      "channel": "codecloude",
-      "msg_id": 2728,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        477
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798064277.0,
-      "hash": "8d61d75c395d89aa95c342cc",
-      "norm_text": "پریسا فدوی بلاگر که شهروند ایرانه و یه تایم تو آلمان زندگی میکرد؛ حالا برگشته ایران و تو صداوسیما مصاحبه کرده و گفته من اونجا کلا حجاب داشتم و پوششم رو رعایت میکردم حالا یکی از بچه ها ی پادشاهی خواه مقیم آلمان یه فیلم از پیج پریسا فدوی گذاشته و یه سری جملات حق هم در وصف این شخص میگه",
-      "channel": "koz_lism",
-      "msg_id": 31780,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2414,
-        2415
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798065522.0,
-      "hash": "bc0e7950b3c572b759b7b3eb",
-      "norm_text": "دریای لارپ ساحل نداره، بازار پروانه و کافه برف همشو آسفالت کردن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8454,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2416
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798066809.0,
       "hash": "9acef08327b1925662687031",
@@ -6104,20 +6043,69 @@
         548
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798149544.0,
+      "hash": "aed00d7a9eae4234475d25bf",
+      "norm_text": "اگه کسی بهت گفت نمیشه؛ یادت باشه، ورودی ناسا نوشته علم آیرودینامیک ثابت کرده زنبور به دلیل سایز و وزنش نمیتونه پرواز کنه ولی خود زنبور اینو نمیدونه",
+      "channel": "dirty_kids",
+      "msg_id": 410090,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2778
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798149678.0,
+      "hash": "7957ebaaed6e783d9f6e53e3",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 410094,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2779
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798149689.0,
+      "hash": "9e767610aba3103efbacea3c",
+      "norm_text": "کنید و 0 0 3 درصد بیشتر حسابت شارژ بشه پولت رو 0 0 3 درصد بیشتر کن در اندوبت شانس مال کساییه که ریسک می کنن؛ برد مال کساییه که هوشمندانه انتخاب می کنن اگر در 24 ساعت اول برنده نشدی، طبق شرایط طرح ضرر شما تضمین می شود همین حالا",
+      "channel": "dirty_kids",
+      "msg_id": 410096,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2780
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798150661.0,
+      "hash": "392f8a079a4b1e0ea4e22416",
+      "norm_text": "برآمدن خورشید اول دی ماه از میل رادکان، نشان پایان شب چله و آغاز انقلاب زمستانی در ایرانشهر اورمزد دی فرخنده باد درگاه های برج رادکان دقیقا بر اساس تغییر محل طلوع و غروب خورشید ساخته شده است",
+      "channel": "bbtoday",
+      "msg_id": 99921,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1102
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798151070.0,
+      "hash": "7d6b5d2062ddfb70b233c0ed",
+      "norm_text": "بعد کسی که از سیاست داخلی ایران چیزی می داند فکر میکنه چنین بدل شدنی ممکنه؟",
+      "channel": "aqvalanam",
+      "msg_id": 35471,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        549
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "insiderpaper/46639",
-    "mohem_mat/148172",
-    "rapkiingnews/105496",
-    "persiannbloomberg/74160",
-    "persiannbloomberg/74161",
-    "officialpersiatwiter/540788",
-    "persiannbloomberg/74162",
-    "persiannbloomberg/74163",
-    "officialpersiatwiter/540789",
-    "officialpersiatwiter/540793",
-    "officialpersiatwiter/540794",
     "wbnet/108160",
     "mohem_mat/148173",
     "mohem_mat/148174",
@@ -8106,6 +8094,17 @@
     "dirty_kids/410082",
     "dirty_kids/410086",
     "koz_lism/31797",
-    "hooshvand/835"
+    "hooshvand/835",
+    "dirty_kids/410087",
+    "dirty_kids/410088",
+    "dirty_kids/410090",
+    "dirty_kids/410091",
+    "dirty_kids/410092",
+    "dirty_kids/410093",
+    "dirty_kids/410094",
+    "dirty_kids/410095",
+    "dirty_kids/410096",
+    "bbtoday/99921",
+    "aqvalanam/35471"
   ]
 }
