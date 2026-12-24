@@ -13,7 +13,7 @@
     "insiderpaper": 46675,
     "disclosetv": 22467,
     "mohem_mat": 148274,
-    "persiannbloomberg": 74208,
+    "persiannbloomberg": 74215,
     "mazene": 125174,
     "negaaraan_ac": 13121,
     "aqvalanam": 35443,
@@ -44,7 +44,7 @@
     "dirty_kids": 409994,
     "jebhe_parsi": 44160,
     "futballbadtv": 275798,
-    "rapkiingnews": 105600,
+    "rapkiingnews": 105602,
     "koz_lism": 31780,
     "comentive": 45111,
     "dailyofethnicjokes": 8468,
@@ -60,105 +60,6 @@
     "footfun2020": 202230
   },
   "recent_posts": [
-    {
-      "ts": 1798007459.0,
-      "hash": "6e68b16e837a098eeb7dad3b",
-      "norm_text": "خرید فیلترشکن پر سرعت و ارزان",
-      "channel": "jebhe_parsi",
-      "msg_id": 44152,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2056
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798007588.0,
-      "hash": "d4419c76a2e894f06cc88ba7",
-      "norm_text": "صدای راحتیران شنیدنی شد",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540903,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2057
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798008005.0,
-      "hash": "ae5c524a1239e1a47d2611d1",
-      "norm_text": "کلینت ایستوود، بازیگر و کارگردان سرشناس هالیوود، در خانه و مزرعه شخصی اش در منطقه کالیفرنیای آمریکا در 96سالگی درگذشت",
-      "channel": "dirty_kids",
-      "msg_id": 409891,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2058
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798008006.0,
-      "hash": "bcd5fd29c8bf511b50491763",
-      "norm_text": "این داستان در مورد دربند شدن ضحاک ماردوش یکی از با کیفیت ترین محتواهاییه که میتونین ببینین",
-      "channel": "dirty_kids",
-      "msg_id": 409892,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2059
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798008006.0,
-      "hash": "d5d6539e6a28810cac20c422",
-      "norm_text": "شما اگه تونستی مامان و از دخترش تشخیص بدی یه دونه گرین کارت امریکا از من هدیه داری",
-      "channel": "dirty_kids",
-      "msg_id": 409893,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2060
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798008121.0,
-      "hash": "968f038d2bab5af059f1d806",
-      "norm_text": "یک شعری بهرنگ قاسمی داره که اتفاقا من رو یاد مادربزرگم هم می اندازه مادرم پیامبری بود با یک زنبیل پر از معجزه یادم هست در اولین سوز زمستانی النگویش را به بخاری تبدیل کرد بهاره نامقدس",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540904,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2061
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798008370.0,
-      "hash": "967fc2a049ec8ce9a4b0074a",
-      "norm_text": "تمام راه های منتهی به پایتخت لبنان، بیروت، و ورودی فرودگاه، به طور ناگهانی توسط نیروهای حزب الله مسدود شد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74183,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        856
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798008421.0,
-      "hash": "65c2368049161988a2cd83c4",
-      "norm_text": "کلینت ایستوود 95 ساله شد توریست افکار",
-      "channel": "officialpersiatwiter",
-      "msg_id": 540905,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2062,
-        2063,
-        2064,
-        2065
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798008661.0,
       "hash": "216b4ff7cfbe1b8f2473085b",
@@ -6120,18 +6021,105 @@
         2424
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798071561.0,
+      "hash": "19b14e641a27113b5ac71fd5",
+      "norm_text": "",
+      "channel": "rapkiingnews",
+      "msg_id": 105601,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2425
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798071896.0,
+      "hash": "743f1c9dd8e2b35d1b446ba1",
+      "norm_text": "برخی رسانه های عراقی مدعی شدند سپاه قصد داشته مقتدی صدر رهبر اکثر شیعیان عراق را در عراق ترور کند و با اینکار یکی از بزرگترین حامیان علی الزیدی، نخست وزیر عراق را حذف کند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74209,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        989
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798071896.0,
+      "hash": "975515a6f97845ff203f74d5",
+      "norm_text": "حزب الله از ترور شدن یک عضو سازمان خود در حملات هوایی امروز اسراییل به دره بقاع در مرکز لبنان خبر داد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74210,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        990
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798071896.0,
+      "hash": "9b6d91aa093c4f5abff1af07",
+      "norm_text": "المانیتور به نقل از یک منبع نزدیک به نخست وزیر اسراییل آیزنکوت و ترامپ درباره تمام مسایل مرتبط با ایران به توافق کامل رسیدند هر دو بر پروژه هسته ای متمرکز هستند و می دانند که سرنگونی رژیم ایران نمی تواند هدف باشد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74211,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        991
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798072232.0,
+      "hash": "32a4583ccc6d0c81f628d028",
+      "norm_text": "ترامپ سیاست ما در مورد تراشه ها بسیار ساده است ما قصد داریم این تراشه ها را در آمریکا تولید کنیم و پیشرفته ترین تراشه ها، مانند تراشه های بلک ول و غیره، را برای خودمان نگه داریم، در حالی که سایر تراشه های بسیار خوب را به سراسر جهان صادر خواهیم کرد، از جمله آن تراشه های باکیفیت بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74213,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        992
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798072232.0,
+      "hash": "541f9db37b93add3a0987841",
+      "norm_text": "ترامپ اگر ما قصد داریم از یک کشور محافظت کنیم، آن کشور باید محصولات ما را خریداری کند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74214,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        993
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798072493.0,
+      "hash": "c914a1d809427f13b90570fe",
+      "norm_text": "چین تایید کرد یه سویه از کرونا بعد از 10 سال با درصد مرگ 1 به 3 برگشته است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74215,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        994
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798072642.0,
+      "hash": "97bbb6dcdec8dcc589319a65",
+      "norm_text": "سپاه به پایگاه آمریکا تو بحرین حمله کرده",
+      "channel": "rapkiingnews",
+      "msg_id": 105602,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2426
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540617",
-    "rapkiingnews/105456",
-    "mazene/125126",
-    "officialpersiatwiter/540618",
-    "footfun2020/202143",
-    "uttweet/133436",
-    "chehreye_shahrestan/44409",
-    "chehreye_shahrestan/44410",
-    "uttweet/133437",
     "mazene/125127",
     "startup360/10595",
     "uttweet/133438",
@@ -8122,6 +8110,15 @@
     "dailyofethnicjokes/8465",
     "dailyofethnicjokes/8466",
     "dailyofethnicjokes/8467",
-    "dailyofethnicjokes/8468"
+    "dailyofethnicjokes/8468",
+    "rapkiingnews/105601",
+    "persiannbloomberg/74209",
+    "persiannbloomberg/74210",
+    "persiannbloomberg/74211",
+    "persiannbloomberg/74212",
+    "persiannbloomberg/74213",
+    "persiannbloomberg/74214",
+    "persiannbloomberg/74215",
+    "rapkiingnews/105602"
   ]
 }
