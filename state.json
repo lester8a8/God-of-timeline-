@@ -55,23 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133607,
+    "uttweet": 133608,
     "officialpersiatwiter": 541106,
     "footfun2020": 202230
   },
   "recent_posts": [
-    {
-      "ts": 1798023547.0,
-      "hash": "51cecdbb56b68da59bb4e432",
-      "norm_text": "ایران بخش زیادی از تجارت خود را از خلیج فارس به دریای خزر منتقل کرده تا محاصره دریایی ایالات متحده را دور بزند بلومبرگ گزارش داد که ایران واردات مواد غذایی و خوراک دام از روسیه را از طریق دریای خزر افزایش داده است واردات از طریق بنادر دریای خزر 76 درصد افزایش یافته است",
-      "channel": "ir_breakingnews",
-      "msg_id": 40576,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        900
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798008867.0,
       "hash": "908b9889bce4710f36c09638",
@@ -6117,10 +6105,21 @@
         2427
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798084287.0,
+      "hash": "f5a3c5cbe5150330279fb620",
+      "norm_text": "بزرگسالی فقط اونجا که شعله گاز مورد علاقه داری داشتون",
+      "channel": "uttweet",
+      "msg_id": 133608,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2428
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "startup360/10595",
     "uttweet/133438",
     "officialpersiatwiter/540619",
     "uttweet/133439",
@@ -8119,6 +8118,7 @@
     "persiannbloomberg/74214",
     "persiannbloomberg/74215",
     "rapkiingnews/105602",
-    "chehreye_shahrestan/44455"
+    "chehreye_shahrestan/44455",
+    "uttweet/133608"
   ]
 }
