@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40592,
+    "ir_breakingnews": 40593,
     "geopoliticintel": 13606,
     "bbtoday": 99920,
-    "vahidonline": 79569,
+    "vahidonline": 79570,
     "mamlekate": 105724,
     "twitter_neviss": 62538,
     "insiderpaper": 46688,
     "disclosetv": 22467,
-    "mohem_mat": 148308,
-    "persiannbloomberg": 74254,
-    "mazene": 125183,
+    "mohem_mat": 148309,
+    "persiannbloomberg": 74266,
+    "mazene": 125187,
     "negaaraan_ac": 13129,
-    "aqvalanam": 35467,
+    "aqvalanam": 35468,
     "factnameh": 6672,
     "hooshvand": 834,
     "masoudsharings": 1295,
@@ -41,12 +41,12 @@
     "wbnet": 108186,
     "nooshdaroo_web": 1821,
     "sut_tw": 157295,
-    "dirty_kids": 410067,
+    "dirty_kids": 410072,
     "jebhe_parsi": 44178,
     "futballbadtv": 275798,
-    "rapkiingnews": 105629,
-    "koz_lism": 31793,
-    "comentive": 45134,
+    "rapkiingnews": 105632,
+    "koz_lism": 31794,
+    "comentive": 45135,
     "dailyofethnicjokes": 8472,
     "chehreye_shahrestan": 44468,
     "shaantaazhgar": 12265,
@@ -55,238 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133664,
-    "officialpersiatwiter": 541268,
+    "uttweet": 133666,
+    "officialpersiatwiter": 541279,
     "footfun2020": 202252
   },
   "recent_posts": [
-    {
-      "ts": 1798054561.0,
-      "hash": "5ba6169c56a705f50a7abc1f",
-      "norm_text": "اینم ببینین جالبه _ned stark_",
-      "channel": "uttweet",
-      "msg_id": 133596,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2333
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798054621.0,
-      "hash": "99537046796e17a768e52ce3",
-      "norm_text": "رمان بخونید به چهارتا علت افزایش ظرفیت تجربه ی زیسته، بالا رفتن قدرت قضاوت، شناخت خود از طریق دیگران و یادگیری زبان مادری _francium_",
-      "channel": "uttweet",
-      "msg_id": 133597,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2334
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798054681.0,
-      "hash": "8bc8d9d1822624385ed9f2e3",
-      "norm_text": "صیدی که تو را گشته گرفتار، منم من یاری که مرا کرده فراموش، تویی تو رهی معیری آن؛",
-      "channel": "uttweet",
-      "msg_id": 133598,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2335
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798054742.0,
-      "hash": "2f409d834e45654e3a3d8893",
-      "norm_text": "لوگان کیلپاتریک از google deepmind خوش بین هستم که سال 2027 سرطان درمان بشه isegar0",
-      "channel": "uttweet",
-      "msg_id": 133599,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2336
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798054816.0,
-      "hash": "6be89c6f199957ea80b26c0c",
-      "norm_text": "نه واقعا ببنید امروز زنجان چه شکلی بود دوربین نمیتونست و نمیتونه این حجم از زیبایی رو نشون بده _mardetanha_",
-      "channel": "uttweet",
-      "msg_id": 133600,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2337
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798054861.0,
-      "hash": "489da5345939f403b7dd2a0a",
-      "norm_text": "واقعا این زندگی در شان کسی که در کودکی کتاب مورد علاقه ش دایره المعارف بود و گاهی شبکه 4 رو هم می دید نیست بی نا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541070,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2338
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798054904.0,
-      "hash": "ab46267ab68002b33ed12d95",
-      "norm_text": "ریال بالاخره یه جا رونالدو رو گردن گرفت و قهرمانی تو سوپرجام عربستان رو بهش تبریک گفت rgh",
-      "channel": "footfun2020",
-      "msg_id": 202226,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2339
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798055089.0,
-      "hash": "f7649ac9304d98ff120333f3",
-      "norm_text": "دومین دوره تخصصی توانبخشی شناختی در مدرسه علوم اعصاب بالینی ایران از شناخت اختلال تا طراحی و اجرای مداخله آموزش اصول علمی و کاربرد بالینی توانبخشی شناختی؛ از شناخت اختلال و تحلیل نیازهای عملکردی تا تعیین اهداف، انتخاب راهبردها و طراحی مداخلات مبتنی بر شواهد 55 ساعت آموزش تخصصی 13 هفته پنجشنبه ها 24 دی 1405 تا 23 اردیبهشت 1406 محورهای آموزش عملی تحلیل کیس های بالینی و تعیین اهداف توانبخشی طراحی تمرین ها و تکالیف شناختی انتخاب راهبردهای مداخله و تدوین برنامه توانبخشی تمرین موقعیت های بالینی role play مشاهده و تحلیل عملکرد حل مسیله و تصمیم گیری بالینی بررسی انتقال مهارت ها به فعالیت های روزمره جل",
-      "channel": "uttweet",
-      "msg_id": 133601,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2340,
-        2341,
-        2342
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798055115.0,
-      "hash": "d2e7f73f8c2f2953a250219e",
-      "norm_text": "امشب نزدیک ترین ماه کامل به زمین تو 9 سال اخیر رو شاهد خواهید بود",
-      "channel": "rapkiingnews",
-      "msg_id": 105587,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2343
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798055161.0,
-      "hash": "e3e225ebdf1b415b94189a78",
-      "norm_text": "سرو، واقعا ایرانی ترین درخت دنیاست mithridates ii of parthia",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541079,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2344,
-        2345,
-        2346,
-        2347,
-        2348,
-        2349,
-        2350,
-        2351,
-        2352
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798055581.0,
-      "hash": "8e614ddc0c73bbf2dfad4bb1",
-      "norm_text": "ملت اندازه یه تیمارستان کامل، روانی ن مسافر زدم، اونی که براش اسنپ گرفته میگه داداش رسوندی ش بهم زنگ بزن که سالم رسیده گفتم باشه رسوندم بهش زنگ زدم میگم مسافرت رسید میگه خب چیکار کنم حامد",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541088,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2353
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798056061.0,
-      "hash": "da58702688f8592ebe7cad80",
-      "norm_text": "شبکه سه یه سری پسری نوجوون رو آورده برای نماز، اونام این شاهکارو خلق کردن کریمخان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541089,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2354
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798056220.0,
-      "hash": "dbfc78ccd3247e349f2bda0a",
-      "norm_text": "عجب نمای بی نظیری پسر حقیقتا مگه می شه مگه داریم؟",
-      "channel": "rapkiingnews",
-      "msg_id": 105588,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2355
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798056281.0,
-      "hash": "49f53c5d80826e8b9d2cd4d3",
-      "norm_text": "جایگاه زنان در اسلام بررسی و نقد تاریخی منابع الکافی، جلد 5، صفحه 518، باب 157، حدیث 11 من لا یحضره الفقیه، جلد 3، صفحه 468، حدیث 4624 وسایل الشیعه، جلد 20، باب 94 مستدرک حاکم، جلد 4، صفحه 291، حدیث 7789 مسند احمد، جلد 34، صفحه 106، حدیث 20455 المعجم الاوسط، حدیث 425 الکامل فی ضعفاء الرجال، جلد 2، صفحه 43 صحیح بخاری 29، 1052، 3241، 5197 صحیح مسلم 907، 2737 الکافی، جلد 5، صفحه 514، حدیث 3 سنن ترمذی 1159 سنن ابوداود 2140 سنن ابن ماجه 1853 مسند احمد 19403 صحیح ابن حبان 4162 سنن بیهقی، جلد 7، صفحه 291 صحیح مسلم 510، 511 صحیح بخاری 511، 514 سنن ابن ماجه 950 مسند احمد 7983 الکافی، جلد 5، صفحه 518، ب",
-      "channel": "dirty_kids",
-      "msg_id": 409965,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2356,
-        2357
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798056281.0,
-      "hash": "7f157dcea4bc4e630aa3587c",
-      "norm_text": "اینجا ریحانه پارسا شده سارن و سارن شده ریحانه پارسا",
-      "channel": "dirty_kids",
-      "msg_id": 409968,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2358
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798056334.0,
-      "hash": "45c9eed458a2cbb3db2f4036",
-      "norm_text": "در مورد این تفکر چیزهای زیادی میشه گفت نداشتن ادب،نداشتن فرهنگ،نداشتن همدلی اما مهمترین چیزی که میشه گفت اینه که قدیمی ها می گفتند هر خرجی برای زنت می کنی بکن اما خونه بنامش نزن امید جان این کار رو کرده و الان باید پاسخش رو بگیره star",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541090,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2359
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798056621.0,
-      "hash": "6b40e8f651ac8e36529d7053",
-      "norm_text": "آرنایو مارتینز، خبرنگار اسپانیایی کیلیان امباپه و استر اکسپوزیتو بعد از چند ماه رابطه میخوان با هم زندگی کنن گفته می شه استر قراره تو عمارت 11 میلیون یورویی امباپه تو منطقه لا فینکای مادرید زندگی کنه؛ این ملک قبلا متعلق به گرت بیل بوده و یکی از محله های لوکس و اختصاصی اسپانیاست البته این خبر هنوز از طرف امباپه یا استر رسما تایید نشده nas",
-      "channel": "footfun2020",
-      "msg_id": 202227,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2360
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798056721.0,
-      "hash": "dccc2bee34d4bc4284066574",
-      "norm_text": "اتفاقا اونجایی که دخترای پیجشو آنفالو کرد باید بترسی اون زمین بازیش پیجش نیست yc",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541092,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2361
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798056988.0,
       "hash": "ec50a61df8ed8854db229684",
@@ -6125,50 +5898,225 @@
         2728
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798138552.0,
+      "hash": "b9b19335ba63ed860ad32d56",
+      "norm_text": "منابع امنیتی به رویترز گفتند 5 نفر در حمله به دو خودرو متعلق به گروه کتایب حزب الله در منطقه جرف الصخر کشته شدند",
+      "channel": "mazene",
+      "msg_id": 125187,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1087
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798137579.0,
+      "hash": "72c89dc04e2fef630c3b8625",
+      "norm_text": "ارتش سرخ در جنگ جهانی انقدر داوطلب داشت که کاغذ برای نوشتن اسم هاشون کم میاوردن، و نهایتا ده میلیون کشته داد مجموعا از هر 5 مردی که در سن کار یا خدمت بود 1 مرد کشته شد",
+      "channel": "aqvalanam",
+      "msg_id": 35468,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        541
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798137608.0,
+      "hash": "9c6a39172d098f1b92bd064a",
+      "norm_text": "میگه بازارچه کریسمس زدن تو تهران، غرفه هاش یکی درمیون آش رشته و ذرت مکزیکیه، یکی شونم از کرمانشاه، کاک آورده می فروشه ببخشید پس چی بفروشن؟ دنبلان گوزن؟ ایرانی اگه مسیحی هم می بود همین آش و کاک بود خورد و خوراکش میسانا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541270,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2729
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798137750.0,
+      "hash": "c06bd0c71ee080dc015586b4",
+      "norm_text": "تایید نشده فرماندهان سپاه پاسداران و کتایب حزب الله مجددا در عراق ترور شدند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74255,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1083
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798137786.0,
+      "hash": "523136942286f78c4489b531",
+      "norm_text": "در 8 روز معاملاتی گذشته 6 تریلیون دلار به بازار سهام ایالات متحده اضافه شده است بازار به مناسبت شب کریسمس زودتر از موعد بسته شد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40593,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1084
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798138111.0,
+      "hash": "6034199d6d5ec7fdaea2b933",
+      "norm_text": "این سومین ترور است که اسراییل و ایالات متحده در طول هفته گذشته انجام داده اند ایران هنوز به هیچ یک از ترورهای قبلی واکنش نشان نداده است",
+      "channel": "mazene",
+      "msg_id": 125186,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1085
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798138288.0,
+      "hash": "363034f8f476b96d8e54722f",
+      "norm_text": "تصاویری از بمباران هوایی که دو خودرو متعلق به گروه های حزب الله را در منطقه جرف النصر هدف قرار داد، در حالی که هواپیماهای جنگی و پهپادها در آسمان عراق پرواز می کنند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541272,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2730
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798138324.0,
+      "hash": "3a9e52ab816ec05766b2d93c",
+      "norm_text": "تصاویر بیشتر از عملیات ترور توسط پهپاد آمریکایی بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74260,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1086
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798138562.0,
+      "hash": "7a55bb88952080f4c2e718a1",
+      "norm_text": "یکی از کالچرشاک های من توی تهران این بوده که آدم هایی هستن که می تونن خونه بخرن ولی نمی خرن و اجاره نشین هستن اینکه بگی با پولش کار می کنن هم بنظرم شر و وره، آدم ها کار می کنن که خونه و ماشین و وسایل منزل بخرن دیگه 11thmoon",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541275,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2731
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798138637.0,
+      "hash": "d3acde86c1e0b58c7a21aa03",
+      "norm_text": "نتانیاهو حالا دیدیم که حکومت فعلی ایران نه تنها به دنبال بازسازی توانمندی های هسته ای خودشه، بلکه تلاش می کنه توانمندی های دیگه ای رو هم توسعه بده که برای امنیت اسراییل بسیار خطرناکن ما تصمیم گرفتیم عملیات مشترک دیگه ای رو آغاز کنیم، اما این عملیات بارها و بارها به تعویق افتاد در همین حال، توسعه این توانمندی های ویژه همچنان ادامه داره حتی در برخورد با نزدیک ترین متحدانمون، و ما هیچ دوستی بزرگ تر از آمریکا نداریم، نخست وزیر اسراییل باید هر جا ممکنه بله بگه و هر جا لازمه نه بگه راستی، فرقی نمی کنه از چه زبانی استفاده کنید؛ هم در عبری و هم در انگلیسی، کلمه نه فقط دو حرفه بله، من به تنهایی هم علیه",
+      "channel": "persiannbloomberg",
+      "msg_id": 74262,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1088
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798138899.0,
+      "hash": "05a80f1201dc8b647945f462",
+      "norm_text": "الحدث یک مستشار ایرانی در حمله کشته شده است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74263,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1089
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798138914.0,
+      "hash": "961a2a0a07b0e3938c7707f0",
+      "norm_text": "از اون چیزهایی که واقعا هوش مصنوعی قادر به تولیدش نیست",
+      "channel": "dirty_kids",
+      "msg_id": 410070,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2732
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798138921.0,
+      "hash": "2d0f0d57ddba466ace70a177",
+      "norm_text": "آسایش ریشه های ضعیفی می پروراند محمد",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541276,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2733
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798139221.0,
+      "hash": "296bede1e8fc6c99be62fc0a",
+      "norm_text": "این داستان از چشم افتادن آدم ها هم واقعا ترسناکه چه کردی با اون همه احترامی که برات قایل بودم احمق آیسد ناکافی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541277,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2734
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798139581.0,
+      "hash": "f2bef278a5a76437b692000a",
+      "norm_text": "آدمای بد غذا از خانواده های فقیری میان، چون هیچوقت فرصت نداشتن غذا های متفاوت و جدیدی رو تجربه بکنن و محدود بودن به یه سری غذا های همیشگی nick",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541278,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2735
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798139695.0,
+      "hash": "0289e2c69dc910f8a3a01918",
+      "norm_text": "الجزیره 9 نفتکش در فاصله 24 آذر تا 2 دی ماه در آب های سرزمینی عراق هدف حمله قرار گرفتند بیشتر حملات به نفتکش هایی شده که در زمینه انتقال نفت کوره از یک کشتی به کشتی دیگر فعالیت می کنند یک منبع امنیتی می گوید در روز چهارشنبه عراق به علت حملات نتوانست نفت صادر کند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74266,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1090
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798139949.0,
+      "hash": "9c646f86169a01614ace9902",
+      "norm_text": "ترک و موزیک ویدیو جدید نام jingle bells منتشر شد youtube",
+      "channel": "rapkiingnews",
+      "msg_id": 105632,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2736
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798140030.0,
+      "hash": "772f250f410f139fa8402b71",
+      "norm_text": "مامان من هنوز قیمت های آلمان رو درک نمیکنه لینک فرستاده برام که برو این کاپشنه رو برای خودت بخر قیمت کاپشن 250 یورو ماماااان _hey yo_",
+      "channel": "uttweet",
+      "msg_id": 133666,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2737
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/409813",
-    "dirty_kids/409814",
-    "officialpersiatwiter/540757",
-    "comentive/45081",
-    "koz_lism/31760",
-    "nooshdaroo_web/1803",
-    "sut_tw/157077",
-    "dirty_kids/409815",
-    "dirty_kids/409816",
-    "officialpersiatwiter/540758",
-    "sut_tw/157078",
-    "comentive/45084",
-    "comentive/45085",
-    "comentive/45086",
-    "officialpersiatwiter/540759",
-    "mohem_mat/148162",
-    "dirty_kids/409817",
-    "dirty_kids/409818",
-    "rapkiingnews/105489",
-    "insiderpaper/46632",
-    "comentive/45087",
-    "officialpersiatwiter/540760",
-    "dailyofethnicjokes/8402",
-    "officialpersiatwiter/540761",
-    "dirty_kids/409819",
-    "footfun2020/202161",
-    "officialpersiatwiter/540762",
-    "officialpersiatwiter/540763",
-    "mohem_mat/148163",
-    "negaaraan_ac/13104",
-    "persiannbloomberg/74151",
-    "mohem_mat/148164",
-    "officialpersiatwiter/540764",
-    "koz_lism/31761",
-    "mohem_mat/148165",
-    "officialpersiatwiter/540765",
-    "dirty_kids/409820",
-    "dirty_kids/409823",
-    "insiderpaper/46633",
-    "chehreye_shahrestan/44434",
-    "officialpersiatwiter/540766",
     "uttweet/133489",
     "rapkiingnews/105490",
     "twitter_neviss/62525",
@@ -8127,6 +8075,47 @@
     "ir_breakingnews/40592",
     "officialpersiatwiter/541266",
     "aqvalanam/35467",
-    "officialpersiatwiter/541268"
+    "officialpersiatwiter/541268",
+    "officialpersiatwiter/541269",
+    "mazene/125184",
+    "aqvalanam/35468",
+    "officialpersiatwiter/541270",
+    "dirty_kids/410068",
+    "dirty_kids/410069",
+    "koz_lism/31794",
+    "mazene/125185",
+    "persiannbloomberg/74255",
+    "persiannbloomberg/74256",
+    "ir_breakingnews/40593",
+    "officialpersiatwiter/541271",
+    "persiannbloomberg/74257",
+    "persiannbloomberg/74258",
+    "mazene/125186",
+    "persiannbloomberg/74259",
+    "rapkiingnews/105630",
+    "officialpersiatwiter/541272",
+    "persiannbloomberg/74260",
+    "officialpersiatwiter/541274",
+    "persiannbloomberg/74261",
+    "mazene/125187",
+    "officialpersiatwiter/541275",
+    "persiannbloomberg/74262",
+    "mohem_mat/148309",
+    "persiannbloomberg/74263",
+    "dirty_kids/410070",
+    "dirty_kids/410071",
+    "officialpersiatwiter/541276",
+    "comentive/45135",
+    "officialpersiatwiter/541277",
+    "persiannbloomberg/74264",
+    "persiannbloomberg/74265",
+    "officialpersiatwiter/541278",
+    "persiannbloomberg/74266",
+    "dirty_kids/410072",
+    "vahidonline/79570",
+    "rapkiingnews/105631",
+    "rapkiingnews/105632",
+    "officialpersiatwiter/541279",
+    "uttweet/133666"
   ]
 }
