@@ -10,18 +10,18 @@
     "vahidonline": 79567,
     "mamlekate": 105719,
     "twitter_neviss": 62538,
-    "insiderpaper": 46687,
+    "insiderpaper": 46688,
     "disclosetv": 22467,
     "mohem_mat": 148308,
-    "persiannbloomberg": 74242,
+    "persiannbloomberg": 74248,
     "mazene": 125182,
     "negaaraan_ac": 13128,
-    "aqvalanam": 35456,
+    "aqvalanam": 35460,
     "factnameh": 6671,
-    "hooshvand": 831,
+    "hooshvand": 834,
     "masoudsharings": 1295,
     "codecloude": 2732,
-    "caulfild": 12750,
+    "caulfild": 12751,
     "geekalerts": 4144,
     "kalamebazi": 1586,
     "gamaanresearch": 277,
@@ -40,14 +40,14 @@
     "startup360": 10610,
     "wbnet": 108186,
     "nooshdaroo_web": 1820,
-    "sut_tw": 157275,
-    "dirty_kids": 410040,
+    "sut_tw": 157279,
+    "dirty_kids": 410045,
     "jebhe_parsi": 44173,
     "futballbadtv": 275798,
     "rapkiingnews": 105621,
     "koz_lism": 31791,
-    "comentive": 45129,
-    "dailyofethnicjokes": 8471,
+    "comentive": 45132,
+    "dailyofethnicjokes": 8472,
     "chehreye_shahrestan": 44467,
     "shaantaazhgar": 12265,
     "gamenei": 459,
@@ -55,240 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133647,
-    "officialpersiatwiter": 541243,
+    "uttweet": 133653,
+    "officialpersiatwiter": 541248,
     "footfun2020": 202248
   },
   "recent_posts": [
-    {
-      "ts": 1798044542.0,
-      "hash": "ecfee67f3cc06d1776183283",
-      "norm_text": "breaking bangladesh ex pm hasina to return home saturday via land aide read follow for more news",
-      "channel": "insiderpaper",
-      "msg_id": 46672,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        964
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798044575.0,
-      "hash": "60d8bbced1106b29d1ca271e",
-      "norm_text": "بعد از کلی محاسبات مهندسی پیشرفته، تونست رو صندلی فرود بیاد اسحاق",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541021,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2261
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798044689.0,
-      "hash": "9cc7a73f24f8dbefe043aa64",
-      "norm_text": "هیلاری کلینتون، وزیر خارجه اسبق آمریکا من فکر می کنم آن ها قصد دارند به سراغ کوبا بروند و به نظرم این اتفاق در فاصله ای بین دو تا چهار هفته آینده رخ خواهد داد خبرگزاری ایران ویو24",
-      "channel": "mohem_mat",
-      "msg_id": 148265,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        965
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798044825.0,
-      "hash": "9658246aca60cc3a206a624e",
-      "norm_text": "تحلیل منتشر شده در فارن افرز محتمل ترین نتیجه ادامه جنگ، افزایش هزینه ها برای امریکاست این جنگ ایالات متحده را با دشمنی بی ثبات تر و غیرقابل پیش بینی تر روبه رو کرده هزینه های سیاسی و اقتصادی جنگ برای ایالات متحده حتی از بدبینانه ترین پیش بینی ها نیز فراتر رفته واشنگتن نمی تواند بدون در نظر گرفتن پیامد های سیاست هایش در داخل آمریکا، به دنبال سرنگونی دشمن دیرینه خود باشد انتخاب",
-      "channel": "mohem_mat",
-      "msg_id": 148266,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        966
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798045099.0,
-      "hash": "e30c63502f41b8d3265e687c",
-      "norm_text": "رفیقم مطمینه خونش جن داره دلیلش هم اینه که تا حالا چندین بار گربه خودشو همزمان تو دو جا از خونه دیده حالا گیر داده من یه شب برم پیشش که وقتی دوتایی دیدیمش بگیریمشون ببینیم کی به کیه، ملت رفیقاشون پارتی دعوتشون میکنه مال ما اینجوری well written",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541023,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2262
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798045141.0,
-      "hash": "a94c03f241108534bdcd7b77",
-      "norm_text": "just in turkey s president erdogan says his country stands tall amid this ring of fire citing the russia ukraine war israel s actions attacks on iran and conflicts across the middle east",
-      "channel": "insiderpaper",
-      "msg_id": 46673,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        967
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798045236.0,
-      "hash": "668da1301d5c5456840a0cd1",
-      "norm_text": "سنه لامنس درباره اینکه چرا بازیکنان معتقدن منچستریونایتد سقوط نمی کنه فصل گذشته سوم شدیم و از اون موقع تا الان واقعا تغییر زیادی توی تیم ایجاد نشده البته که یه سری بازیکن رفتن و یه سری بازیکن جدید اومدن، اما از نظر کیفی اصلا افت نکردیم درباره تغییراتی که زیر نظر مایوریسیو پوچتینو ایجاد شده جلسات تمرینی خیلی فرق کرده بعضی وقت ها هم تمرینات دو نوبته داریم قبلا تمرینات بدنسازی یه مقدار بیشتر انفرادی بود و هر کس برای آماده کردن خودش برای مسابقه، کاری که دوست داشت رو انجام می داد الان تمرینات بیشتر گروهیه تا اون هماهنگی و ارتباط تیمی شکل بگیره؛ نه فقط توی زمین، بلکه بیرون از زمین هم همین طوره nas",
-      "channel": "footfun2020",
-      "msg_id": 202216,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2263,
-        2264
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798045342.0,
-      "hash": "53564dcbb9332e28f880bdea",
-      "norm_text": "بعضیا هستند که بیش از یه دونه پل تو بروکلین رو میشه بشون فروخت پل سانفرانسیسکو هم میشه کلا یه پکیج از پل ها رو میشه بشون انداخت",
-      "channel": "aqvalanam",
-      "msg_id": 35433,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        457
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798045380.0,
-      "hash": "f5a9e2fb7d7c027338a738ca",
-      "norm_text": "درس امشب با خودتون مثل کسی که دوستش دارید برخورد کنید",
-      "channel": "rapkiingnews",
-      "msg_id": 105569,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2265
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798045442.0,
-      "hash": "be4dfc89b797247f95ca6f35",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8452,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2266
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798045931.0,
-      "hash": "316d100d7090d9db61fca83a",
-      "norm_text": "سال هاست دارم زر زدن های ایرانی ها رو تماشا میکنم، هیچوقت نشده بگن ما فارابی داریم ابن سینا رو دهه شصتی ها میگفتن، اونم چون سریالش رو دیده بودن، که نسل جدید ندیده و اونم نمیگه و تازه فارابی معروفه، چون اسمش رو از بیمارستان ها شنیدن و گرنه کمال الدین فارسی",
-      "channel": "aqvalanam",
-      "msg_id": 35434,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        458
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798046057.0,
-      "hash": "abde68d09c37800de344629f",
-      "norm_text": "با جستجوگر طی کردیم اگر چیزی پیدا کند خودش مفقود خواهد شد",
-      "channel": "aqvalanam",
-      "msg_id": 35435,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        459
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798046203.0,
-      "hash": "ea6eac5fb95d22c6bc71a136",
-      "norm_text": "breaking ottawa summons russia envoy after canada diplomatic building struck in kyiv read follow for more news",
-      "channel": "insiderpaper",
-      "msg_id": 46674,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        968
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798046276.0,
-      "hash": "3086eec75709a84df5bcd234",
-      "norm_text": "وقتی فکر می کنی از روی تقوا و پرهیزکاری کسی کاری به مهندسان لاکهید نداره",
-      "channel": "aqvalanam",
-      "msg_id": 35436,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        460
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798046401.0,
-      "hash": "7a79c8bab6b3475549274fe1",
-      "norm_text": "دوستم می گفت یکی از رفیقای کارگردانم اطلاعات ریخته تو خونه ش و وقتی مامورا کشوها رو می ریختن بیرون و می گشتن این گربه ش می پریده تو کشوها و باهاشون بازی می کرده، یارو هم باهاش بدفاز شده چون با اطلاعاتیا بازی کرده این بچه رو داده دست رفیقم تا دو سه هفته جلو چشمش نباشه _حشمت کرایست_",
-      "channel": "uttweet",
-      "msg_id": 133582,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2267
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798046448.0,
-      "hash": "15e9f8f214961642bbc2e50d",
-      "norm_text": "2394 مسموم و 143 جانباخته با مونوکسیدکربن از ابتدای پاییز تا 30 آذر رییس مرکز روابط عمومی وزارت بهداشت 2394 نفر از ابتدای پاییز تا 30 آذر دچار مسمومیت با مونوکسیدکربن شده اند تعداد جانباختگان ناشی از این مسمومیت 143 نفر است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541030,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2268
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798046495.0,
-      "hash": "a7c22bf75aff257f9a623c36",
-      "norm_text": "اثر هنری با نی bahar",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541031,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2269
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798046561.0,
-      "hash": "445b2fd8e7a7b3fd6010109b",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44448,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2270
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798046568.0,
-      "hash": "bae6da35f90a3f27e24ea26a",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44449,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2271
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798046581.0,
       "hash": "7bdddf9175e86ee9836f15dc",
@@ -6130,47 +5901,237 @@
         2667
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798127910.0,
+      "hash": "4e50ec21a752d809c15d6e21",
+      "norm_text": "فراموش می شوی گویی هرگز 36 عنصر اول جدول تناوبی را حفظ نبودی _kiddo_",
+      "channel": "uttweet",
+      "msg_id": 133648,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2668
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798127921.0,
+      "hash": "6b456b81e165dedc61262d11",
+      "norm_text": "روح سربازان ساسانی وقتی فهمیدن یه عده تو ایران برای سلمان فارسی سریال ساختند alef",
+      "channel": "uttweet",
+      "msg_id": 133649,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2669
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798128061.0,
+      "hash": "cde40b7cf5965615ae088af9",
+      "norm_text": "دو تا بچه داشتن آدم برفی می ساختن که یه نفر خواست کرم بریزه و با ماشین آدم برفی شون رو خراب کنه که همچین بلایی سرش اومد mahsaw",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541244,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2670
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798128181.0,
+      "hash": "0e94853402d9944d75cd33db",
+      "norm_text": "جالبه بدونید که تورم نقطه به نقطه انرژی در مرداد 1405 حدود 120 درصد بوده حالا چرا جالبه؟ هیچی، همین طوری مثلا شاید یکی گفت که تو در نظر نمی گیری که در سبد خانوار ایرانی، هزینه انرژی تورم نداره ولی توی اروپا بخش مهمی از افزایش هزینه های خانواره farzad fakhrizadeh",
+      "channel": "uttweet",
+      "msg_id": 133650,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2671
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798128224.0,
+      "hash": "ae712cbf905f0056393024bf",
+      "norm_text": "هشدار آلتمن و کاهش سرعت ارتقای مدل ها در openai برای تمرکز بر ایمنی سم آلتمن مدیرعامل openai اعلام کرد مدل های هوش مصنوعی اکنون در برخی ابعاد مهم از انسان ها باهوش تر شده اند و این تحول کیفی نیازمند توجه ویژه دولت فدرال است او تاکید کرد که تعهد این شرکت به ایمنی وابسته به قوانین دولتی نیست و openai به ابتکار خود سرعت ارتقای قابلیت های مدل های جدید را به طور چشمگیری کاهش داده تا تمرکز اصلی را بر ایمنی و امنیت بگذارد به گفته وی، ادامه توسعه مدل های هوشمندتر در سراسر این صنعت پیش از هر چیز به ارزیابی دقیق پرونده های ایمنی بستگی دارد هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 832,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        524
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798128241.0,
+      "hash": "84a31f5953f8342700ef125a",
+      "norm_text": "کرده میره حج، ازش می پرسن نظرت درباره خانه خدا چیه؟ کرده میگه خوبه ها ولی هیچجا خونه خود ادم نمیشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8472,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2672
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798128249.0,
+      "hash": "737d9f6bfb3371b249eecac2",
+      "norm_text": "بررسی ممنوعیت کامل صادرات عناصر کمیاب خاکی از چین به آمریکا در پی تصویب لایحه ای در کنگره ایالات متحده که دسترسی چین به تراشه های پیشرفته هوش مصنوعی را محدود می کند، پکن در حال بررسی ممنوعیت کامل صادرات عناصر کمیاب خاکی به آمریکا است این تصمیم در صورت اجرایی شدن می تواند زنجیره تامین بخش های حساس فناوری و زیرساخت های پردازشی غربی را با شوک جدی مواجه کند این رخداد گواهی بر گسترش تنش های ژیوپلیتیک دو ابرقدرت بر سر سلطه بر حوزه نیمه رساناها است هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 833,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        525
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798128421.0,
+      "hash": "ed610c93ff26a4bda7dd792a",
+      "norm_text": "از خرافه خوشم میاد از تاروت، از فال حافظ، از انگور خوردن زیر میز، از گردنبند کریستال داشتن، از دستبند نخ قرمز دوست دارم فکر کنم تو این دنیای کثافت و ریال، یه چیز جادویی و ماورایی وجود داره که زندگی رو بهتر می کنه زن پیکر فرهاد",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541245,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2673
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798128579.0,
+      "hash": "d34a4a2075fc08d23c944073",
+      "norm_text": "یه لش بودن خاصی در همه کارهای ایرانیان هست که حتی به پروپاگاندا هم سرایت میکنه به نظر میاد غیرممکن باشه که پروپاگاندا هم با حالت لش بودن و بی تفاوتی انجام بشه، اما اینجا همه چی ممکنه",
+      "channel": "aqvalanam",
+      "msg_id": 35458,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        526
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798128933.0,
+      "hash": "0edeb371b6840521a926a159",
+      "norm_text": "و یکی از تلخ ترین ویژگی های آدم های آسیب دیده اینه که محبت رو دیر باور می کنن اما بی توجهی رو همون لحظه مدلی لنس",
+      "channel": "uttweet",
+      "msg_id": 133651,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2674
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798129142.0,
+      "hash": "c1cc2f8b3dad62c0754b5226",
+      "norm_text": "این ذهنیت که خوشگلی چون هزارتا مرد باهات حرف میزنن،غلطه با زن های واقعا خوشگل هیچکس حرف نمیزنه، چون حس در دسترس بودن رو منتقل نمیکنن رضا",
+      "channel": "sut_tw",
+      "msg_id": 157278,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2675
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798129233.0,
+      "hash": "cf9a1261d79bb22186e11474",
+      "norm_text": "تسلا نخستین خودروی سایبرکب تاکسی خودران خود را به یک مشتری خصوصی تحویل داده است؛ خودرویی الکتریکی و دو نفره که فاقد فرمان و پدال است تسلا این خودرو را با قیمت 29 990 دلار و اشتراک ماهانه 299 دلاری برای قابلیت های رانندگی خودکار عرضه کرده، اما استفاده از آن محدود به مناطقی است که برای عملیات رباتاکسی تسلا تایید شده اند ماسک رانندگی خودکار را محور آینده تسلا می داند و معتقد است رباتاکسی ها و هوش مصنوعی می توانند این شرکت را متحول کنند این ویدیو رو اولین مشتری گرفته طبعا خودرو خودش اومده دم خونه garajetadayoni",
+      "channel": "uttweet",
+      "msg_id": 133652,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2676
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798129456.0,
+      "hash": "b5e9423fc8158dcc96b972de",
+      "norm_text": "ممنوعیت فروش عینک های هوشمند meta در هلند به دلیل نقض حریم خصوصی بر اساس حکم یک قاضی در هلند، عینک های هوشمند meta تهدیدی غیرقابل قبول برای حریم خصوصی تشخیص داده شده و فروش این محصول ممنوع اعلام شده است این تصمیم نشان دهنده تشدید فشارهای حقوقی و نظارتی بر تجهیزات پوشیدنی مجهز به هوش مصنوعی در اروپا است هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 834,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        527
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798129584.0,
+      "hash": "c3a61248640e4ecf3cf65193",
+      "norm_text": "بسه دیگه زیاد کار کردیم",
+      "channel": "caulfild",
+      "msg_id": 12751,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        528
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798129622.0,
+      "hash": "4a75d74101858bfe325c31da",
+      "norm_text": "این جماعت اینستا کی میخوان از این ویدیو مرد هندونه خور آخر ریلزا مووان کنن هنآ آدامز",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541248,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2677
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798129684.0,
+      "hash": "3fbce443f3f55a2416498290",
+      "norm_text": "گوفمن رییس موساد آقای نخست وزیر، ما آماده ایم و می خواهیم بجنگیم ایزنکوت شما تغییر نمی کنید بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74246,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1066
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798129686.0,
+      "hash": "d3669acf3c5c9c3e58973e1d",
+      "norm_text": "breaking putin says christmas truce with ukraine being observed by both sides read follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46688,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1067
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798129742.0,
+      "hash": "05a0209761f54730b08e94c3",
+      "norm_text": "اسکات بسنت چرا ایران وزیر نفت دارد، در حالی که هیچ نفت خامی روی آب برای صادرات ندارد و با قطعی های چرخشی برق مواجه است؟ بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74248,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1068
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798129767.0,
+      "hash": "8d0636b124815ff50b06bcb6",
+      "norm_text": "خیلی از آنارشیست ها با خود دولت مشکل ندارند، با انتخاب هایی که دولت انجام میده درباره اینکه زندگی چه کسانی رو نابود کنه، مشکل دارند",
+      "channel": "aqvalanam",
+      "msg_id": 35460,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        529
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "footfun2020/202156",
-    "officialpersiatwiter/540716",
-    "sut_tw/157057",
-    "mohem_mat/148147",
-    "negaaraan_ac/13103",
-    "dirty_kids/409794",
-    "aqvalanam/35394",
-    "sut_tw/157058",
-    "officialpersiatwiter/540717",
-    "uttweet/133478",
-    "officialpersiatwiter/540718",
-    "jebhe_parsi/44143",
-    "persiannbloomberg/74142",
-    "mohem_mat/148148",
-    "officialpersiatwiter/540719",
-    "dirty_kids/409795",
-    "dirty_kids/409796",
-    "dirty_kids/409797",
-    "dirty_kids/409798",
-    "mohem_mat/148149",
-    "officialpersiatwiter/540720",
-    "chehreye_shahrestan/44429",
-    "officialpersiatwiter/540721",
-    "uttweet/133479",
-    "mohem_mat/148150",
-    "persiannbloomberg/74143",
-    "officialpersiatwiter/540722",
-    "dirty_kids/409799",
-    "dirty_kids/409800",
-    "mohem_mat/148151",
-    "comentive/45070",
-    "officialpersiatwiter/540723",
-    "caulfild/12730",
-    "uttweet/133480",
-    "insiderpaper/46629",
-    "sut_tw/157059",
-    "uttweet/133481",
-    "officialpersiatwiter/540724",
     "sut_tw/157060",
     "koz_lism/31756",
     "mohem_mat/148152",
@@ -8132,6 +8093,44 @@
     "comentive/45129",
     "mohem_mat/148307",
     "mohem_mat/148308",
-    "officialpersiatwiter/541243"
+    "officialpersiatwiter/541243",
+    "comentive/45130",
+    "aqvalanam/35457",
+    "uttweet/133648",
+    "uttweet/133649",
+    "comentive/45131",
+    "officialpersiatwiter/541244",
+    "uttweet/133650",
+    "hooshvand/832",
+    "dailyofethnicjokes/8472",
+    "hooshvand/833",
+    "comentive/45132",
+    "sut_tw/157276",
+    "officialpersiatwiter/541245",
+    "aqvalanam/35458",
+    "sut_tw/157277",
+    "officialpersiatwiter/541246",
+    "dirty_kids/410041",
+    "dirty_kids/410042",
+    "dirty_kids/410043",
+    "dirty_kids/410045",
+    "uttweet/133651",
+    "aqvalanam/35459",
+    "sut_tw/157278",
+    "officialpersiatwiter/541247",
+    "persiannbloomberg/74243",
+    "persiannbloomberg/74244",
+    "uttweet/133652",
+    "persiannbloomberg/74245",
+    "hooshvand/834",
+    "uttweet/133653",
+    "caulfild/12751",
+    "officialpersiatwiter/541248",
+    "persiannbloomberg/74246",
+    "persiannbloomberg/74247",
+    "insiderpaper/46688",
+    "persiannbloomberg/74248",
+    "aqvalanam/35460",
+    "sut_tw/157279"
   ]
 }
