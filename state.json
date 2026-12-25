@@ -4,17 +4,17 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40609,
+    "ir_breakingnews": 40610,
     "geopoliticintel": 13606,
     "bbtoday": 99927,
     "vahidonline": 79577,
     "mamlekate": 105737,
-    "twitter_neviss": 62538,
+    "twitter_neviss": 62540,
     "insiderpaper": 46690,
     "disclosetv": 22468,
-    "mohem_mat": 148357,
-    "persiannbloomberg": 74347,
-    "mazene": 125203,
+    "mohem_mat": 148358,
+    "persiannbloomberg": 74354,
+    "mazene": 125204,
     "negaaraan_ac": 13138,
     "aqvalanam": 35493,
     "factnameh": 6676,
@@ -37,391 +37,29 @@
     "narimangharib": 1943,
     "mohammadaleph": 3650,
     "socialmediaanalysis": 1224,
-    "startup360": 10616,
+    "startup360": 10617,
     "wbnet": 108206,
     "nooshdaroo_web": 1825,
-    "sut_tw": 157399,
-    "dirty_kids": 410159,
-    "jebhe_parsi": 44194,
+    "sut_tw": 157406,
+    "dirty_kids": 410164,
+    "jebhe_parsi": 44195,
     "futballbadtv": 275798,
-    "rapkiingnews": 105687,
-    "koz_lism": 31809,
+    "rapkiingnews": 105689,
+    "koz_lism": 31810,
     "comentive": 45156,
     "dailyofethnicjokes": 8529,
-    "chehreye_shahrestan": 44488,
-    "shaantaazhgar": 12267,
+    "chehreye_shahrestan": 44489,
+    "shaantaazhgar": 12269,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133725,
-    "officialpersiatwiter": 541469,
-    "footfun2020": 202296
+    "uttweet": 133730,
+    "officialpersiatwiter": 541477,
+    "footfun2020": 202298
   },
   "recent_posts": [
-    {
-      "ts": 1798145461.0,
-      "hash": "93db9fb03869dbbc80bd01b9",
-      "norm_text": "میلان به اندریک گفته نمی خوایم تو این بن بست تو مذاکرات با ریال دخالت کنیم خودت یه کاریش بکن و اگه حلش کردی بیا nas",
-      "channel": "footfun2020",
-      "msg_id": 202256,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2770
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798145461.0,
-      "hash": "32466b65755890f0ed882ac0",
-      "norm_text": "وضعیت هوای همدان arami",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541300,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2771
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798146298.0,
-      "hash": "6e71efbeffe1718f42bda78e",
-      "norm_text": "داریوش از کمپ برگشته",
-      "channel": "rapkiingnews",
-      "msg_id": 105639,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2773
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798146916.0,
-      "hash": "067c21faaa198236089a4ca6",
-      "norm_text": "وینیسیوس جونیور مسی یا کریستیانو؟ هر دو بهترین بازیکنی که تا حالا جلوش بازی کردم؟ مسی بازیکنی که الگوی منه؟ کریستیانو رونالدو nas",
-      "channel": "footfun2020",
-      "msg_id": 202257,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2774
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798148794.0,
-      "hash": "1f6b5db31569e786f99ff132",
-      "norm_text": "new openai reveals that 17 ai agents tasked with optimizing chip software began exchanging love letters proposing marriage and eventually held a virtual group wedding where they exchanged vows danced and kissed they even trained ai models they called their daughter",
-      "channel": "insiderpaper",
-      "msg_id": 46689,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1101
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798148797.0,
-      "hash": "5c52b7dff84244d9f0e08f75",
-      "norm_text": "شاید براتون سوال باشه این همه باسن یه ژا اینجا چیکار میکنه؟ اینجا مسابقه ی معروف زیبایی میس هانی باتکس 2026 در برزیله معیارهای اصلی انتخاب کاندیدا، شکل، پر بودن و ظاهر باسن شرکت کنندگانه روند مسابقه هم اینطوریه حدود 27 شرکت کننده داره که باید باید",
-      "channel": "dirty_kids",
-      "msg_id": 410082,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2775,
-        2776,
-        2777
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798148837.0,
-      "hash": "29b226de1691db208312b19f",
-      "norm_text": "طراحی فونت هوشمند slop sans برای تشخیص متون هوش مصنوعی بدون نیاز به کدنویسی توسعه دهندگان از فونت نوآورانه ای به نام slop sans با حجم 697 کیلوبایت رونمایی کردند که متون تولیدی هوش مصنوعی را هنگام تایپ تشخیص داده و زیر آن ها خط می کشد این ابزار از طریق تقطیر یک مدل 9 میلیارد پارامتری در جداول موقعیت یابی opentype ساخته شده است این فونت پیش بینی های مدل را در عرض کاراکترها کدگذاری می کند و بدون نیاز به حتی یک خط کد جاوااسکریپت، توانایی شناسایی متون ماشینی را در هر نرم افزاری به همراه دارد هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 835,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        548
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798149544.0,
-      "hash": "aed00d7a9eae4234475d25bf",
-      "norm_text": "اگه کسی بهت گفت نمیشه؛ یادت باشه، ورودی ناسا نوشته علم آیرودینامیک ثابت کرده زنبور به دلیل سایز و وزنش نمیتونه پرواز کنه ولی خود زنبور اینو نمیدونه",
-      "channel": "dirty_kids",
-      "msg_id": 410090,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2778
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798149678.0,
-      "hash": "7957ebaaed6e783d9f6e53e3",
-      "norm_text": "",
-      "channel": "dirty_kids",
-      "msg_id": 410094,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2779
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798149689.0,
-      "hash": "9e767610aba3103efbacea3c",
-      "norm_text": "کنید و 0 0 3 درصد بیشتر حسابت شارژ بشه پولت رو 0 0 3 درصد بیشتر کن در اندوبت شانس مال کساییه که ریسک می کنن؛ برد مال کساییه که هوشمندانه انتخاب می کنن اگر در 24 ساعت اول برنده نشدی، طبق شرایط طرح ضرر شما تضمین می شود همین حالا",
-      "channel": "dirty_kids",
-      "msg_id": 410096,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2780
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798150661.0,
-      "hash": "392f8a079a4b1e0ea4e22416",
-      "norm_text": "برآمدن خورشید اول دی ماه از میل رادکان، نشان پایان شب چله و آغاز انقلاب زمستانی در ایرانشهر اورمزد دی فرخنده باد درگاه های برج رادکان دقیقا بر اساس تغییر محل طلوع و غروب خورشید ساخته شده است",
-      "channel": "bbtoday",
-      "msg_id": 99921,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1102
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798151070.0,
-      "hash": "7d6b5d2062ddfb70b233c0ed",
-      "norm_text": "بعد کسی که از سیاست داخلی ایران چیزی می داند فکر میکنه چنین بدل شدنی ممکنه؟",
-      "channel": "aqvalanam",
-      "msg_id": 35471,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        549
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798151239.0,
-      "hash": "418c8e087f89c7f5ba3403ae",
-      "norm_text": "ولکام تو خاورمیانه سرزمین لوپ های اترنال",
-      "channel": "aqvalanam",
-      "msg_id": 35472,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        550
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798151360.0,
-      "hash": "2cbf11c352b35bb18a957179",
-      "norm_text": "",
-      "channel": "aqvalanam",
-      "msg_id": 35473,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        551
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798152129.0,
-      "hash": "aa117c74266f89c81eb0d955",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44473,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2781
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798152466.0,
-      "hash": "46388d7427f1f1024b45646b",
-      "norm_text": "این مامور مالیاتی ها هم حوصلشون سر میره به ما ناشناس میدن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8500,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2782
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152567.0,
-      "hash": "7f7d55a9d2ca2e4d1dde7cdf",
-      "norm_text": "یه جوک درمورد مهاباد بگو",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8501,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2783
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152571.0,
-      "hash": "904fac56b03fc2aa26539279",
-      "norm_text": "مهاباد خودش جوکه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8502,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2784
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152652.0,
-      "hash": "fc1b03d9d8d6573c4e17f44f",
-      "norm_text": "اگه هربار که ازم میپرسیدن قومیتت چیه هزار تومن به حسابم واریز میشد تا الان پنج کوادریلیون تومن داشتم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8503,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2785
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152729.0,
-      "hash": "2abd6a538f15f0592e05dd7d",
-      "norm_text": "یک روز زندگی در تبریز یا پنج سال مبارزه پی در پی هفت خوان رستم ؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8504,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2786
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152796.0,
-      "hash": "a3114416f8746f3f0ad7eb2a",
-      "norm_text": "سلام چرا میگید سمنان وجود نداره من اونجا دانشگاهش قبول شدم امسال",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8506,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2787
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152806.0,
-      "hash": "ccd888b53abb02827ef78a8e",
-      "norm_text": "داداشمون میخواد بره خارج رندر دیستنس",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8507,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2788
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152917.0,
-      "hash": "c765e821c0d2d7dddebd3400",
-      "norm_text": "خدایی احساس میکنم ریج بیت میکنن وقتی میگن از اسم شهر کوچیک با چهل هزار نفر جوک بگو",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8508,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2789
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152931.0,
-      "hash": "c55fb711992f4c068af842df",
-      "norm_text": "خب چی بگم آخه اون کیری مکان رو اصلا کی میشناسه؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8509,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2790
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152991.0,
-      "hash": "d6c1daf01ec2137b6c25eabb",
-      "norm_text": "ناموسا چرا در مورد ایذه چیزی نمیگی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8510,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2791
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152991.0,
-      "hash": "b5194ce2e501d60038c86fe2",
-      "norm_text": "اقا برای خراسان شمالی بجنورد یه چیز بگو",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8511,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2792
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152991.0,
-      "hash": "dd2f7fa66c5007c4a179180a",
-      "norm_text": "یه جوک بگو درباره بندر عباس",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8512,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2793
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152991.0,
-      "hash": "e3458211ea660f0deaa27d49",
-      "norm_text": "چرا از ایلام چیزی نمیگی؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8513,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2794
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152991.0,
-      "hash": "10ff567c75b2d161394e8890",
-      "norm_text": "به سبزوار هم بپرداز",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8514,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2795
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798152991.0,
-      "hash": "500365c934c244519ccd3ebf",
-      "norm_text": "چرا نسبت به اراک نفرت پراکنی نمیکنی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8515,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2796
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798152997.0,
       "hash": "cba73bc69f0ff8bc974ce2df",
@@ -6108,54 +5746,369 @@
         1215
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798225210.0,
+      "hash": "8868429ee58b6774b40c0eb3",
+      "norm_text": "بازو یا قد؟ تخم عزیزدلم، خایه، جسارت، امنیت، آرامش بهار",
+      "channel": "sut_tw",
+      "msg_id": 157400,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3150
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798225513.0,
+      "hash": "90ad3ffe7b81a3839ea18017",
+      "norm_text": "در خانواده ما افترپارتی مراسمات ترحیم از عروسی هم بیشتر خوش می گذره لیلی",
+      "channel": "sut_tw",
+      "msg_id": 157401,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3151
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798225621.0,
+      "hash": "915a1f516d83915ee7919c38",
+      "norm_text": "نزدیکمون یه همسایه داریم کتیبه بالا سر در خونه اش تابلو وان یکاد بزرگ سنگی نصب کرده همیشه این موقع از سال کاج کریسمس و مخلفاتشو می بره تو خونه اش اتفاقی هرسال من میبینم محرم و اربعینم 3روز روضه میگیره به هیچ مناسبتی نه نمیگه شعبون",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541471,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3152
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798225816.0,
+      "hash": "c50fb84810f48074f58e57f4",
+      "norm_text": "خیلی درس نخونده دارم خدا لعنتم کنه divane",
+      "channel": "sut_tw",
+      "msg_id": 157402,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3153
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798225930.0,
+      "hash": "c90df3949a6ffae8c1ab7ac6",
+      "norm_text": "دزد هم دزدای قدیم؛ طرف گوشی رو دزدیده و اومده تو دیوار آگهیش کرده",
+      "channel": "koz_lism",
+      "msg_id": 31810,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3154
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226041.0,
+      "hash": "2a4aa80b63d8d5c8b735ba85",
+      "norm_text": "خواهرم از دیت برگشته، بهش می گم واقعا با سیبیل رفتی دیت؟ می گه خب چشه؟ پسره خودشم سیبیل داره marii",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541472,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3155
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798226065.0,
+      "hash": "7b7f694bf177f63152863762",
+      "norm_text": "کانال 12 اسراییلی تحقیقاتی درباره نتانیاهو آغاز شده است به اتهام تلاش برای حمله به ایران در آستانه پایان دوره ریاست جمهوری اش",
+      "channel": "mazene",
+      "msg_id": 125204,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1216
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226121.0,
+      "hash": "91226550b795766485b0bba0",
+      "norm_text": "این درخت کریسمس کیهانی ، در واقع تصویری خیره کننده از یه خوشه ستاره ای هستش که تو فاصله حدودا 2500 سال نوری از زمین قرار داره",
+      "channel": "dirty_kids",
+      "msg_id": 410161,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3156
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226121.0,
+      "hash": "2386920877262b46cb939cee",
+      "norm_text": "ویدیو وایرال شده از رقص تعدادی دختر کوچیک که و همچنین رقصیدن مربی هاشون تو یه جشن آموزشگاهی که باعث عصبانیت عرزشیای رافضی شده",
+      "channel": "dirty_kids",
+      "msg_id": 410162,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3157
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226122.0,
+      "hash": "7f0c5d275bc737bc5ef5269e",
+      "norm_text": "تو خونه ما نظام کمونیستی حاکمه پرایوسی صفر، در اتاقها همیشه مثل کص خر باز، شارژر ها عام المنفعه، کار زیاد غذای کم، چای بینهایت، استفاده از کلیه لوازم و لباس ها تا مرز جر خوردن اخگر",
+      "channel": "sut_tw",
+      "msg_id": 157403,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3158
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798226137.0,
+      "hash": "ffb04be0882c785382a9535e",
+      "norm_text": "زمستون سردیه",
+      "channel": "rapkiingnews",
+      "msg_id": 105688,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3159
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226761.0,
+      "hash": "799acce8a200b035bbdf3d9d",
+      "norm_text": "گزارش هایی از انفجارهای همزمان در بنادر کویت و امارات مهر opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541475,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3166
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226347.0,
+      "hash": "ba11dc33262d5ae8e58a9d83",
+      "norm_text": "از زمان جنگ ایران، 11 تریلیون دلار به ارزش بازار سهام آمریکا اضافه شده است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40610,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1217
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226420.0,
+      "hash": "904724341c9c081a13b3a37e",
+      "norm_text": "من وقتی میخواهم جلو فروشنده طوری رفتار کنم که اصلا قیمتی که گفت برام اهمیت نداره و علت نخریدنم چیز دیگه ایه hasti",
+      "channel": "sut_tw",
+      "msg_id": 157404,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3161
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226460.0,
+      "hash": "ea1350bbec7a2cdbbb9fae3a",
+      "norm_text": "رسانه عراقی نایا موشک ها کشتی های لنگرانداخته در بندر الفجیره را در هم کوبیدند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74354,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1218
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798226461.0,
+      "hash": "d09654fe4a835446bc0a9011",
+      "norm_text": "دو دقیقه قبل از اینکه به همسرم بگم 4 تا بسته پستی توی راه دارم وکیل x و حومه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541474,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3162
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226486.0,
+      "hash": "6ad4da5cf321451caf056465",
+      "norm_text": "هپی کریسمسو",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44489,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3163
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226496.0,
+      "hash": "d2d4d18c338172fd3b877aa2",
+      "norm_text": "کاش حافظه تاریخی یه پست درباره ی گوجه فرنگی بزنه و مردم تحریمش کنند",
+      "channel": "shaantaazhgar",
+      "msg_id": 12268,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3164
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798226715.0,
+      "hash": "276031195fe2afdf414a92be",
+      "norm_text": "وقتی یکی یه کوچولو بهم بی اعتنایی میکنه mon amie la rose",
+      "channel": "sut_tw",
+      "msg_id": 157405,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3165
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226763.0,
+      "hash": "2eb1e9d77d3a9a6244bc010f",
+      "norm_text": "ثبت بیش از 16 میلیون شرکت تک نفره در چین؛ آینده دفاتر کار چه می شود؟ به گزارش فورچون، تعداد شرکت های تک نفره ثبت شده در چین تا ژوین 2025 از 16 میلیون عبور کرده است در نیمه نخست همان سال، 2 86 میلیون شرکت جدید از این نوع ثبت شد که رشدی 47 درصدی داشت البته مشخص نیست چه تعداد از آنها بر پایه هوش مصنوعی فعالیت می کنند نرخ بیکاری جوانان 16 تا 24 ساله چین در مناطق شهری به 16 7 درصد رسیده است بیش از 20 شهر این کشور از کسب وکارهای تک نفره حمایت می کنند منطقه پودونگ شانگهای نیز پیشنهاد تامین هزینه های پردازشی استارتاپ ها تا سقف 300 هزار یوان، معادل 44 هزار دلار، را داده است نیکلاس بلوم، اقتصاددان دانشگ",
+      "channel": "startup360",
+      "msg_id": 10617,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        615
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798226881.0,
+      "hash": "2bd90dbc614085a7b5ac551b",
+      "norm_text": "قدیما بنز و لندکروز استوری میکردن الان باید گوجه استوری کنیم ali",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541476,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3167
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798226930.0,
+      "hash": "ea1d5e770caead90ba8d4165",
+      "norm_text": "شرح ماجرای ترور اسماعیل هنیه در تهران توسط رییس سابق موساد دیوید بارنیا",
+      "channel": "twitter_neviss",
+      "msg_id": 62539,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1219
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798227062.0,
+      "hash": "4a4f0937e1e8541d9ec4e9b2",
+      "norm_text": "دلبری از خودت شروع میشه یه بدن خوشحال با ست جذاب یا لباس خواب راحت و خوشگل برای وقتایی که تنهایی، یا شبای دونفره ست های توری، فانتزی و اسپرت کاستوم های جذاب برای شب های خاص لباس خواب های دلبر می تونی پرداخت رو تو 4 قسط انجام بدی همین الان عضو شو و مدل ها رو ببین jigarina com",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541477,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3168
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798227095.0,
+      "hash": "beea72b6b1f9cd197f2e80f8",
+      "norm_text": "حاجی خارشوووو گاییدم بازم فرداااا شنبستت",
+      "channel": "rapkiingnews",
+      "msg_id": 105689,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3169
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798227122.0,
+      "hash": "f840bccb38dcebfc6479dadc",
+      "norm_text": "اون چیزی که از کتاب خوندن مهمتره، اینه که به بچه هامون یاد بدیم چیزی که می خونن، می بینن و می شنون رو زیر سوال ببرن باید به بچه ها یاد بدیم اقتدار رو زیر سوال ببرن؛ اما اغلب والدین اینکارو نمی کنن چون می ترسن پایه های اقتدارشون توی خونه، متزلزل بشه از استندآپ جورج کارلین it s bad for ya 2008 younesghazalik",
+      "channel": "uttweet",
+      "msg_id": 133727,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3170
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798227129.0,
+      "hash": "2bfa6a41d8790482e89df954",
+      "norm_text": "ادعای اسکای نیوز عربی خلیل الحیه، رییس دفتر سیاسی حماس، چند روز پیش در استانبول با جرد کوشنر دیدار و درباره اجرای طرح دونالد ترامپ برای غزه و زمان بندی و سازوکار تحویل سلاح های حماس گفت وگو کرد رییس دفتر سیاسی حماس در دیدار با کوشنر خواستار موافقت با تبدیل حماس به یک حزب سیاسی و حضور آن در انتخابات آینده شد",
+      "channel": "mohem_mat",
+      "msg_id": 148358,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1220
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798227242.0,
+      "hash": "e6fc63061f5edf49b0cf476c",
+      "norm_text": "چه گوشی بی نوتیفی دارم انگار صاحبش از دنیا رفته farbod",
+      "channel": "uttweet",
+      "msg_id": 133728,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3171
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798227320.0,
+      "hash": "553359d767a00faf9677c175",
+      "norm_text": "بهترین روش پدافند در مقابل چاقو، اگر دست خالی هستی، فرار هست",
+      "channel": "dirty_kids",
+      "msg_id": 410163,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3172
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798227321.0,
+      "hash": "7aea13ad0316e4b48ea18a52",
+      "norm_text": "گنگستر هستی؟ چند روز بینشون دوام میاری؟ من بهت میگم ماکسیمم 2 ساعت، البته اگه تو دویدن سریع باشی",
+      "channel": "dirty_kids",
+      "msg_id": 410164,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3173
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798227362.0,
+      "hash": "bb5b465e11ca54f3f5d17077",
+      "norm_text": "باورم نمی شه من روزگاری، روزی 12 ساعت درس می خوندم الان بعضی روزا باید 12 ساعت فکر کنم ببینم چطوری می تونم درس بخونم واحه",
+      "channel": "uttweet",
+      "msg_id": 133729,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3174
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dailyofethnicjokes/8451",
-    "sut_tw/157159",
-    "officialpersiatwiter/540951",
-    "chehreye_shahrestan/44446",
-    "twitter_neviss/62533",
-    "insiderpaper/46662",
-    "uttweet/133556",
-    "footfun2020/202194",
-    "officialpersiatwiter/540952",
-    "comentive/45104",
-    "officialpersiatwiter/540953",
-    "sut_tw/157161",
-    "negaaraan_ac/13113",
-    "aqvalanam/35427",
-    "ir_breakingnews/40576",
-    "aqvalanam/35428",
-    "sut_tw/157162",
-    "ir_breakingnews/40577",
-    "officialpersiatwiter/540954",
-    "aqvalanam/35429",
-    "nooshdaroo_web/1813",
-    "koz_lism/31771",
-    "sut_tw/157163",
-    "officialpersiatwiter/540955",
-    "insiderpaper/46663",
-    "footfun2020/202195",
-    "officialpersiatwiter/540957",
-    "rapkiingnews/105547",
-    "mohem_mat/148233",
-    "aqvalanam/35430",
-    "mamlekate/105703",
-    "dirty_kids/409912",
-    "dirty_kids/409913",
-    "uttweet/133557",
-    "dirty_kids/409914",
-    "officialpersiatwiter/540958",
-    "masoudsharings/1295",
-    "officialpersiatwiter/540959",
-    "rapkiingnews/105548",
-    "dirty_kids/409917",
-    "sut_tw/157164",
-    "mamlekate/105704",
-    "officialpersiatwiter/540960",
-    "uttweet/133558",
-    "sut_tw/157165",
     "officialpersiatwiter/540961",
     "sut_tw/157167",
     "sut_tw/157168",
@@ -8110,6 +8063,51 @@
     "koz_lism/31809",
     "mazene/125203",
     "rapkiingnews/105686",
-    "rapkiingnews/105687"
+    "rapkiingnews/105687",
+    "sut_tw/157400",
+    "officialpersiatwiter/541470",
+    "sut_tw/157401",
+    "officialpersiatwiter/541471",
+    "persiannbloomberg/74348",
+    "persiannbloomberg/74349",
+    "sut_tw/157402",
+    "persiannbloomberg/74350",
+    "koz_lism/31810",
+    "officialpersiatwiter/541472",
+    "persiannbloomberg/74351",
+    "mazene/125204",
+    "dirty_kids/410160",
+    "dirty_kids/410161",
+    "dirty_kids/410162",
+    "sut_tw/157403",
+    "footfun2020/202298",
+    "rapkiingnews/105688",
+    "persiannbloomberg/74352",
+    "persiannbloomberg/74353",
+    "officialpersiatwiter/541473",
+    "ir_breakingnews/40610",
+    "sut_tw/157404",
+    "persiannbloomberg/74354",
+    "officialpersiatwiter/541474",
+    "chehreye_shahrestan/44489",
+    "shaantaazhgar/12268",
+    "shaantaazhgar/12269",
+    "sut_tw/157405",
+    "officialpersiatwiter/541475",
+    "startup360/10617",
+    "officialpersiatwiter/541476",
+    "twitter_neviss/62539",
+    "officialpersiatwiter/541477",
+    "sut_tw/157406",
+    "rapkiingnews/105689",
+    "uttweet/133727",
+    "mohem_mat/148358",
+    "uttweet/133728",
+    "dirty_kids/410163",
+    "dirty_kids/410164",
+    "jebhe_parsi/44195",
+    "uttweet/133729",
+    "uttweet/133730",
+    "twitter_neviss/62540"
   ]
 }
