@@ -6,19 +6,19 @@
     "iliaen": 4760,
     "ir_breakingnews": 40613,
     "geopoliticintel": 13606,
-    "bbtoday": 99928,
-    "vahidonline": 79578,
+    "bbtoday": 99929,
+    "vahidonline": 79579,
     "mamlekate": 105737,
     "twitter_neviss": 62548,
     "insiderpaper": 46690,
     "disclosetv": 22468,
     "mohem_mat": 148359,
-    "persiannbloomberg": 74358,
+    "persiannbloomberg": 74359,
     "mazene": 125206,
     "negaaraan_ac": 13140,
-    "aqvalanam": 35493,
+    "aqvalanam": 35494,
     "factnameh": 6676,
-    "hooshvand": 837,
+    "hooshvand": 839,
     "masoudsharings": 1296,
     "codecloude": 2734,
     "caulfild": 12756,
@@ -41,238 +41,25 @@
     "wbnet": 108206,
     "nooshdaroo_web": 1825,
     "sut_tw": 157406,
-    "dirty_kids": 410174,
+    "dirty_kids": 410176,
     "jebhe_parsi": 44195,
     "futballbadtv": 275798,
-    "rapkiingnews": 105697,
-    "koz_lism": 31810,
+    "rapkiingnews": 105699,
+    "koz_lism": 31811,
     "comentive": 45161,
-    "dailyofethnicjokes": 8574,
-    "chehreye_shahrestan": 44490,
+    "dailyofethnicjokes": 8581,
+    "chehreye_shahrestan": 44491,
     "shaantaazhgar": 12269,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133736,
+    "uttweet": 133740,
     "officialpersiatwiter": 541502,
     "footfun2020": 202310
   },
   "recent_posts": [
-    {
-      "ts": 1798182053.0,
-      "hash": "b17f7377d3f5bad9b7daa2c8",
-      "norm_text": "_erfan_",
-      "channel": "uttweet",
-      "msg_id": 133678,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2836
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798182091.0,
-      "hash": "1f8e21008f4782d7a34a972e",
-      "norm_text": "خوب ترینش نکردن من هیچوقت نمیگم nothing ever happens اون واسه نوجوانان ردیته برعکس، همیشه گفتم خیلی چیزها رخ خواهد داد چیزهایی که پشم و کرکی برای کسی باقی نگذاره اما چون مردم طراحش نیستند، یا کنترلش رو در اختیار ندارند، به هر مسیری میره غیر اونجایی که به نفع عمومه، و چون به نفع عموم نیست همیشه اکثریت مردم دلایل خوبی دارن که بگن خب، اندفعه هم درست نشد",
-      "channel": "aqvalanam",
-      "msg_id": 35477,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        560
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798182121.0,
-      "hash": "2c7e8b255474f4366ab708b1",
-      "norm_text": "دیگه هیچی سورپرایزم نمیکنه؛ بابانویل توی خلوت خودش داره نماز میخونه alireza",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541321,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2837
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798182126.0,
-      "hash": "2229117e59aa1f31d3dccab0",
-      "norm_text": "مسلمونا هر سال بابت اینکه صلاح کریسمس رو جشن می گیره و عکس می ذاره، ازش انتقاد می کنن و طبق رسم هر سال، اون امسال هم عکس گذاشت rgh",
-      "channel": "footfun2020",
-      "msg_id": 202262,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2838
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798182421.0,
-      "hash": "dfcb374fcf0a64c13ea065ae",
-      "norm_text": "خواهرم جزوه درسیش رو باز کرده درس بخونه بعد 5 دقیقه گفت نور جزوه اذیتم میکنه بست گذاشت کنار غزل؛",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541322,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2839
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798182611.0,
-      "hash": "a7418801b06167ea12b7eaa6",
-      "norm_text": "بچه برادرم میره کلاس زبان، معلمشون تو جلسه اول سیت داون و استندآپ رو یادشون داده و بعد پرسیده خبببب حالا وقتی میخوایم بلند شیم بایستیم چی میگیم؟یکی از بچه ها جواب داده میگیم یا علی پپر",
-      "channel": "uttweet",
-      "msg_id": 133679,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2840
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798182835.0,
-      "hash": "de2b0787e24cd8d2a8601b15",
-      "norm_text": "میگفتند انقدر اوپن مایند نباشید که مغزتون بریزه بیرون طبق همون قاعده میشه گفت انقدر ضدجنگ نباشید که بیفتید تو خیمه هیتلر ولی واقعیت داستان اینه که از زیادی پیشروی کردن نیست که میفتن تو اون خیمه از اول میخواستن تو کمپ هیتلر باشن، اما یه سری معذرویت ها نمیذاره بیانش کنند، بنابراین از طریق افه ضدجنگ انجامش میدن چه راست باشه چه چپ چپ هم وقتی تو جنگ با کمونیسم ضدجنگ بود، منظورش این بود که بذارید دیکتاتورهای کمونیست برنده بشن",
-      "channel": "aqvalanam",
-      "msg_id": 35479,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        561
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798182915.0,
-      "hash": "941daa69c1934fa13b0e27d5",
-      "norm_text": "دیگه دلاری تیغ میزنید چون ریال نمیصرفه yassè",
-      "channel": "sut_tw",
-      "msg_id": 157313,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2841
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798183081.0,
-      "hash": "a773cb52efee88a2f072c6d5",
-      "norm_text": "بعضی ها شغل شون اینه که هر هفته با یکی برن دیت و هزینه رستوران و کافه رو بندازن گردنش کادویی چیزی هم اگر شد بگیرن و خداحافظ بعضی ها هم مثل این قرارداد دایمی می نویسن مداوم می کنن زیر بار هیچ کدوم از این دو گروه نباید رفت اینهم که مدل دختر راه زن، مادر تیغ زن همین الان که این رو براش نوشتم پیامک برداشت از حساب برام اومد sep",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541324,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2842
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798183209.0,
-      "hash": "706b6080881b3eced7abdb02",
-      "norm_text": "انقدر از این مردایی که توی جمع دلقک بازی درمیارن بدم میاد سنگین باش مرد، زنت از خجالت آب شد خاک برسر یاشاری",
-      "channel": "sut_tw",
-      "msg_id": 157314,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2843
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798183215.0,
-      "hash": "1fb4fc780dd71e36b49311f5",
-      "norm_text": "سوگ بهایی است که ما برای شجاعت در عشق ورزیدن می پردازیم اروین یالوم _واحه؛_",
-      "channel": "uttweet",
-      "msg_id": 133680,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2844
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798183321.0,
-      "hash": "d3b02c125292ea9cd9f13ecc",
-      "norm_text": "انهدام هواگرد متخاصم آسمان کلیر بود نباید میومد hamidrezahs",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541325,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2845
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798183411.0,
-      "hash": "ffc97cd8eb593bf3e7a7fb82",
-      "norm_text": "امروز روز هری پاتره rgh",
-      "channel": "footfun2020",
-      "msg_id": 202263,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2846,
-        2847,
-        2848,
-        2849,
-        2850,
-        2851,
-        2852,
-        2853,
-        2854,
-        2855
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798183501.0,
-      "hash": "fc331c629c2bf23ec6dcf567",
-      "norm_text": "شطرنج تنها بازی ایه که بعد از باختش، به جای اینکه از حریفت متنفر بشی، از خودت، مغزت و تمام تصمیمات زندگیت متنفر می شی _مهندس استرنج_",
-      "channel": "uttweet",
-      "msg_id": 133681,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2856
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798183511.0,
-      "hash": "e87de34acb6b5193226c394d",
-      "norm_text": "بچم امروز به باباش گفت بابا تو پدری میکنی؟ باباش جواب داد بله بابا بچم گفت آفرین مادر پسرها",
-      "channel": "sut_tw",
-      "msg_id": 157315,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2857
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798183741.0,
-      "hash": "c7452efda80535b7062fe3a2",
-      "norm_text": "صبح همگی بخیر",
-      "channel": "rapkiingnews",
-      "msg_id": 105641,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2858
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798183801.0,
-      "hash": "a8768ce3f9176225a71b83eb",
-      "norm_text": "مشکل علیرضا قربانی با سقف چیه ابوطالب حسینی",
-      "channel": "uttweet",
-      "msg_id": 133682,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2859
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798183827.0,
       "hash": "79ad35836a74abb65f87a7da",
@@ -6108,30 +5895,213 @@
         3243
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798233832.0,
+      "hash": "349e00c531cd12d8ff192910",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8575,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3244
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798233906.0,
+      "hash": "ed5efcadf268432b1080014b",
+      "norm_text": "اولین باره که از یک یزدی حمایت میکنم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8576,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3245
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233989.0,
+      "hash": "15d6ce4baa2a070a0357feaa",
+      "norm_text": "داداش از کجا نسبت به بقیه جاها کمتر بدت میاد؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8577,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3246
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798234040.0,
+      "hash": "d0fbd11f74909b00eef75c19",
+      "norm_text": "چطور جریت می کنند سیرک خلیل عقاب ما را جدی نگیرند؟",
+      "channel": "aqvalanam",
+      "msg_id": 35494,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        616
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798234141.0,
+      "hash": "e62346bcd7ff44895876f2c2",
+      "norm_text": "امروز، روز تشکر کردنه توی این روز، از کسی که زندگی رو برات شیرین تر کرده و بخاطر اونه که داری ادامه میدی، تشکر کن",
+      "channel": "dirty_kids",
+      "msg_id": 410176,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3247
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798234142.0,
+      "hash": "09f5f4353173124727d67335",
+      "norm_text": "آدمها به اندازه کافی ذوق نمیکنن وقتی بهشون میگم الو به ژاپنی میشه موشی موشی گوشی رو برمیدارن و میگن موشی موشی خیلی بامزه ست mani",
+      "channel": "uttweet",
+      "msg_id": 133737,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3248
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798234170.0,
+      "hash": "591ec7371f1b9cfb976d91f4",
+      "norm_text": "خب عزیزان من میخوام کم کم برم بخوابم قبل از این یکی دوتا حرف بزنم بهتون اولا اینکه انقدر نپرسید من کجاییم هیچوقت بهتون نخواهم گفت، بگم چیکار کنید آخه؟ دوما اینکه اگر من جواب ندادم بهتون توی دایرکت مسیج ناراحت نشید از دستم دسته های گل، تعداد پیاما زیاده تو همین یک ساعت حدود سیصد تا پیام اومد منم نمیرسم جواب بدم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8579,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3249
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798234187.0,
+      "hash": "366fb5779ab94426391326cf",
+      "norm_text": "خب دیگه شبتون به زیبایی خرابه های مشهد، خوب بخوابید",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8580,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3250
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798234450.0,
+      "hash": "485a6591fa4982f1353a0578",
+      "norm_text": "ببخشید جواب تلفنتو ندادم رو کوه بودم کوهی از غم میتی",
+      "channel": "uttweet",
+      "msg_id": 133738,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3251
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798234457.0,
+      "hash": "e29e25c43b27bfd6cd6c8fdd",
+      "norm_text": "خروجی صوتی و تصویری کدنویسی شده با مدل opus 5 6 یکی از کاربران ایکس با ثبت پرامپتی با مضمون حس تکینگی را به من منتقل کن ، خروجی ارایه شده توسط مدل opus 5 6 پس از 3 ساعت پردازش را به نمایش گذاشته است به ادعای او، تمامی بخش های این دمو از جمله کدهای تصویری و حتی صداها به طور کامل با کدنویسی این مدل تولید شده اند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 838,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        617
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798234462.0,
+      "hash": "4e03b3f82529807533540a16",
+      "norm_text": "تصویرسازی خطرات آموزش هوش مصنوعی توسط هوش مصنوعی با یک انیمیشن در claude کاربری از claude خواسته است با ساخت یک انیمیشن کوتاه نشان دهد که چرا آموزش یک هوش مصنوعی توسط هوش مصنوعی دیگر می تواند خطرناک باشد این انیمیشن با وجود ترسناک بودن، پیام هشدارآمیز خود را درباره خطرات این روند به خوبی منتقل می کند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 839,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        618
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798234827.0,
+      "hash": "9d517f21a4072cdfcf580597",
+      "norm_text": "از خیرین مدرسه ساز خواهش میکنم، تمنا میکنم، التماس میکنم یک سالن کنسرت برای علیرضا قربانی بسازید تا مادر ایرانو نxاییده امیر سنا",
+      "channel": "uttweet",
+      "msg_id": 133739,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3252
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798234857.0,
+      "hash": "38c65a5a24efa3aefb264e11",
+      "norm_text": "کریسمس مبارک",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44491,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3253
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798235445.0,
+      "hash": "5fdfcc445881946ffc787a79",
+      "norm_text": "گادی آیزنکوت، نخست وزیر اسراییل، روز جمعه در پیامی در ایکس از توافق با آمریکا برای تشکیل یک مجمع راهبردی جهت بررسی اهداف محقق نشدۀ جنگ و برنامه ریزی بلندمدت فراتر از برنامه ریزی عملیاتی خبر داد او با اشاره به دیدار سه شنبه خود با دونالد ترامپ در فلوریدا، این مذاکرات را عالی و بسیار ارزشمند خواند و گفت بخش های علنی نشده آن بهتر است محرمانه بماند آیزنکوت افزود که پس از بازگشت به اسراییل، نشست های سیاسی و امنیتی برگزار شده و طی هفته های آینده وضعیت جبهه ها به دقت بررسی می شود تا برنامه ها برای تحقق اهداف باقی مانده جنگ بازنگری شوند نخست وزیر اسراییل تاکید کرد دولتش هنگام تصویب طرح های نظامی، علاو",
+      "channel": "vahidonline",
+      "msg_id": 79579,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1236
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798235491.0,
+      "hash": "6e2218619199a6ce95f364e5",
+      "norm_text": "ورود موج بارشی از بعدظهر روز دوشنبه آرامش جو همچنان تا اوایل دوشنبه ماندگار است وقفه بارشی که از 27 آذر شکل گرفته است تا پایان آن سه روز دیگر باقی مانده است از بعدظهر روز دوشنبه 7 دیماه این آرامش با ورود یک موج ناپایدار شکسته میشود بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74359,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1237
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798235528.0,
+      "hash": "395028ef4f62f0d0aa1d3a2d",
+      "norm_text": "امروز 26 دسامبر، روز جهانی باربی هاست",
+      "channel": "rapkiingnews",
+      "msg_id": 105699,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3254
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798235596.0,
+      "hash": "9f0ff9a27ee80e4f72b049c2",
+      "norm_text": "اینکه ناخودآگاه میگی هرماینی یا هرمیون؟ مشخص میکنه از کجا وارد دنیای هری پاتر شدی فر",
+      "channel": "uttweet",
+      "msg_id": 133740,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3255
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540988",
-    "sut_tw/157182",
-    "mazene/125170",
-    "footfun2020/202205",
-    "footfun2020/202206",
-    "footfun2020/202207",
-    "sut_tw/157183",
-    "officialpersiatwiter/540989",
-    "vahidonline/79551",
-    "officialpersiatwiter/540990",
-    "startup360/10603",
-    "koz_lism/31774",
-    "vahidonline/79552",
-    "uttweet/133568",
-    "vahidonline/79553",
-    "officialpersiatwiter/540991",
-    "mohem_mat/148247",
-    "vahidonline/79556",
-    "mohem_mat/148248",
-    "vahidonline/79557",
-    "dirty_kids/409929",
     "dirty_kids/409930",
     "officialpersiatwiter/540992",
     "uttweet/133569",
@@ -8110,6 +8080,27 @@
     "dailyofethnicjokes/8574",
     "bbtoday/99928",
     "rapkiingnews/105697",
-    "uttweet/133736"
+    "uttweet/133736",
+    "dailyofethnicjokes/8575",
+    "dailyofethnicjokes/8576",
+    "dailyofethnicjokes/8577",
+    "dailyofethnicjokes/8578",
+    "bbtoday/99929",
+    "aqvalanam/35494",
+    "dirty_kids/410176",
+    "uttweet/133737",
+    "dailyofethnicjokes/8579",
+    "dailyofethnicjokes/8580",
+    "dailyofethnicjokes/8581",
+    "uttweet/133738",
+    "hooshvand/838",
+    "hooshvand/839",
+    "koz_lism/31811",
+    "uttweet/133739",
+    "chehreye_shahrestan/44491",
+    "vahidonline/79579",
+    "persiannbloomberg/74359",
+    "rapkiingnews/105699",
+    "uttweet/133740"
   ]
 }
