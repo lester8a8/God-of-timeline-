@@ -8,7 +8,7 @@
     "geopoliticintel": 13606,
     "bbtoday": 99921,
     "vahidonline": 79573,
-    "mamlekate": 105732,
+    "mamlekate": 105733,
     "twitter_neviss": 62538,
     "insiderpaper": 46689,
     "disclosetv": 22467,
@@ -57,33 +57,9 @@
     "watchyoutubefa": 8372,
     "uttweet": 133673,
     "officialpersiatwiter": 541304,
-    "footfun2020": 202257
+    "footfun2020": 202258
   },
   "recent_posts": [
-    {
-      "ts": 1798090488.0,
-      "hash": "a646839a780ec39990aff076",
-      "norm_text": "وضعیت سرالکس فرگوسن rgh",
-      "channel": "footfun2020",
-      "msg_id": 202231,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2435
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798090633.0,
-      "hash": "7372101773f5ece2d220d5a1",
-      "norm_text": "وال استریت ژورنال به نقل از مقامات آمریکایی دولت ترامپ در مورد امکان دستیابی به پیروزی از طریق اقدام نظامی علیه کوبا تردیدهای عمیقی دارد ترامپ گزینه های جدیدی از جمله عملیات نظامی را برای ایجاد تغییرات سیاسی و اقتصادی در کوبا درخواست کرده است گزینه های تحت بررسی شامل کشتن یا دستگیری مقامات ارشد دولت کوبا می شود",
-      "channel": "mohem_mat",
-      "msg_id": 148287,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1007
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798090945.0,
       "hash": "3099a578219c4acdad05577a",
@@ -6105,11 +6081,33 @@
         1121
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798169569.0,
+      "hash": "504084992b1637807497ef54",
+      "norm_text": "یک دادگاه هلندی به غول فناوری آمریکایی، متا، دستور داد تا فروش عینک های هوشمند خود را در هلند فورا متوقف کند این حکم به این دلیل صادر شد که دستگاه های مذکور با فراهم کردن امکان فیلمبرداری پنهانی و گسترده، تهدیدی غیرقابل قبول برای حریم خصوصی به شمار می روند reuters",
+      "channel": "mamlekate",
+      "msg_id": 105733,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1122
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798170061.0,
+      "hash": "735e4ad3d7145cafc63b869b",
+      "norm_text": "کلینت ایستوود به خودت و تلاش هات احترام بذار؛ احترام به خود، منجر به خودانضباطی میشه قدرت واقعی اینه که این دو رو داشته باشی صبح جمعه تون بخیر باشه sm11",
+      "channel": "footfun2020",
+      "msg_id": 202258,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2803
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/409844",
-    "vahidonline/79537",
     "officialpersiatwiter/540808",
     "vahidonline/79538",
     "vahidonline/79539",
@@ -8107,6 +8105,8 @@
     "persiannbloomberg/74278",
     "persiannbloomberg/74283",
     "persiannbloomberg/74284",
-    "persiannbloomberg/74285"
+    "persiannbloomberg/74285",
+    "mamlekate/105733",
+    "footfun2020/202258"
   ]
 }
