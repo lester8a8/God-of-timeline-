@@ -6,7 +6,7 @@
     "iliaen": 4760,
     "ir_breakingnews": 40613,
     "geopoliticintel": 13606,
-    "bbtoday": 99929,
+    "bbtoday": 99930,
     "vahidonline": 79579,
     "mamlekate": 105737,
     "twitter_neviss": 62548,
@@ -44,10 +44,10 @@
     "dirty_kids": 410189,
     "jebhe_parsi": 44195,
     "futballbadtv": 275798,
-    "rapkiingnews": 105699,
+    "rapkiingnews": 105700,
     "koz_lism": 31812,
     "comentive": 45161,
-    "dailyofethnicjokes": 8581,
+    "dailyofethnicjokes": 8582,
     "chehreye_shahrestan": 44491,
     "shaantaazhgar": 12269,
     "gamenei": 459,
@@ -60,30 +60,6 @@
     "footfun2020": 202310
   },
   "recent_posts": [
-    {
-      "ts": 1798184462.0,
-      "hash": "11da951eb4daae4e9cea7487",
-      "norm_text": "وقتی از یه عکس پروفایل توی 17 جای مختلف استفاده میکنی آرین",
-      "channel": "comentive",
-      "msg_id": 45143,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2864
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798184462.0,
-      "hash": "9f261e567a0a51b41120bdfc",
-      "norm_text": "یک عدد میلف الترا پرومکس",
-      "channel": "dirty_kids",
-      "msg_id": 410100,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2865
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798184462.0,
       "hash": "82d269a40c06e3966711d97b",
@@ -6101,12 +6077,33 @@
         3262
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798237954.0,
+      "hash": "4d13fbaac6eeb86873fda97d",
+      "norm_text": "هرکی بیداره خوشگله",
+      "channel": "rapkiingnews",
+      "msg_id": 105700,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3263
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798238332.0,
+      "hash": "aaaf5c96afef7150f9033674",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8582,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3264
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "mohem_mat/148254",
-    "officialpersiatwiter/540994",
-    "uttweet/133570",
     "uttweet/133571",
     "officialpersiatwiter/540995",
     "codecloude/2724",
@@ -8103,6 +8100,9 @@
     "dirty_kids/410188",
     "dirty_kids/410189",
     "hooshvand/840",
-    "koz_lism/31812"
+    "koz_lism/31812",
+    "rapkiingnews/105700",
+    "dailyofethnicjokes/8582",
+    "bbtoday/99930"
   ]
 }
