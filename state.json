@@ -4,17 +4,17 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40611,
+    "ir_breakingnews": 40613,
     "geopoliticintel": 13606,
-    "bbtoday": 99927,
+    "bbtoday": 99928,
     "vahidonline": 79578,
     "mamlekate": 105737,
     "twitter_neviss": 62548,
     "insiderpaper": 46690,
     "disclosetv": 22468,
     "mohem_mat": 148359,
-    "persiannbloomberg": 74355,
-    "mazene": 125205,
+    "persiannbloomberg": 74358,
+    "mazene": 125206,
     "negaaraan_ac": 13140,
     "aqvalanam": 35493,
     "factnameh": 6676,
@@ -41,13 +41,13 @@
     "wbnet": 108206,
     "nooshdaroo_web": 1825,
     "sut_tw": 157406,
-    "dirty_kids": 410172,
+    "dirty_kids": 410174,
     "jebhe_parsi": 44195,
     "futballbadtv": 275798,
-    "rapkiingnews": 105693,
+    "rapkiingnews": 105697,
     "koz_lism": 31810,
     "comentive": 45161,
-    "dailyofethnicjokes": 8546,
+    "dailyofethnicjokes": 8574,
     "chehreye_shahrestan": 44490,
     "shaantaazhgar": 12269,
     "gamenei": 459,
@@ -55,359 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133732,
-    "officialpersiatwiter": 541499,
-    "footfun2020": 202309
+    "uttweet": 133736,
+    "officialpersiatwiter": 541502,
+    "footfun2020": 202310
   },
   "recent_posts": [
-    {
-      "ts": 1798179194.0,
-      "hash": "f99a347e54bafd2d804b5806",
-      "norm_text": "شبکه 12 اسراییل مدعی شد آیزنکوت اعلام کرده اسراییل در حال آماده سازی یک کارزار نظامی برای پشتیبانی از محاصره دریایی آمریکا علیه ایران است",
-      "channel": "mohem_mat",
-      "msg_id": 148324,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1130
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798179592.0,
-      "hash": "66925441249fcc5b9925db89",
-      "norm_text": "نخست وزیر عراق برخی طرف ها به فکر ترور من افتاده اند این موضوع نشان دهنده میزان تاثیرگذاری ام بر مخالفان است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74295,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1131
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798179609.0,
-      "hash": "829548b3b6882a2fb1033266",
-      "norm_text": "ماشین صدا داد، صدا رو رکورد کردم و دادم به astra 6 3 و گفت تسمه تایمه با استدلال که توی تصویر متن اش هست تماس گرفتم با امداد خودرو و اومد و تایید کرد که تسمه تایم باید عوض بشه dariush vesal",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541313,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2818
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798179746.0,
-      "hash": "2271cf5324bb05113c8db3fe",
-      "norm_text": "کلیپ مناسب صبح روز جمعه rgh",
-      "channel": "footfun2020",
-      "msg_id": 202260,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2819
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798180021.0,
-      "hash": "c4f557d707e55020355185d7",
-      "norm_text": "تروما فقط اونجایی که تلویزیون رو روشن میکردی سریال کمدی محبوبت رو ببینی بعد میدیدی دارن شاید برای شماهم اتفاق بیفتد نشون میدن hadi farahani",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541314,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2820
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180190.0,
-      "hash": "bf8e5a19d44c799b9256ced8",
-      "norm_text": "نخست وزیر عراق نیروهای امنیتی ما در سراسر نقشه عراق مستقر خواهند شد و هیچ گوشه ای از این کشور را بدون حضور آنها نخواهیم گذاشت بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74297,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1132
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180262.0,
-      "hash": "cb97504b9a87a7542794a8f0",
-      "norm_text": "اکسیوس ویتکاف از طریق یک میانجی پاکستانی، مذاکرات محرمانه ای را با طالبان انجام داده مذاکرات باعث شد طالبان مرگ حبیبی، شهروند افغان تبار آمریکایی را اعلام کند؛ موضوعی که نخستین تایید قطعی درباره سرنوشت او پس از بیش از چهار سال ناپدیدشدن به شمار می رود میانجی این مذاکرات عمر فاروق بوده که ویتکاف در جریان مذاکرات آمریکا و ایران در اسلام آباد با او دیدار کرده بود انتخاب",
-      "channel": "mohem_mat",
-      "msg_id": 148325,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1133
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180381.0,
-      "hash": "0e626333b42a95f248bbc573",
-      "norm_text": "سرباز که بودم بخش اداری بودم و هرروز از کل کشور برای امور اداری میومدن پیش ما یه روز بنده خدایی از استان گلستان اومده بود برای کار سربازی پسرش مدارک رو چک کردن عکس 4 3 فقط یدونه آورده بود و گفتن برو فردا عکس بگیر بیار آقا یه لحظه خشکش زد، گفت آقا من دو روز تو راه بودم و دیشبم تو پارک خوابیدم توروخدا اینکارو انجام بدید من توان رفت و برگشت ندارم سروصدا بلند شد و رفتیم آوردیم تو اتاق خودمون مرد بسیار محترمی بود و رسما مستاصل شده بود قصه رو که تعریف کرد بهش گفتم عکسی که آوردی رو بده اسکن کردم و با فتوشاپ رد مهر رو پاک کردم و یه ست 6تایی پرینت رنگی روی کاغذ عکس گرفتم و مرتب بریدم و تحویلش دادم گفتم",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541315,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2821
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180433.0,
-      "hash": "83e2da89c725c3c60a09d14d",
-      "norm_text": "نفت برنت با افزایش به بالای 90 دلار به استقبال سال 2027 رفت بازارهای جهانی از 3 دی تا 14 دی تعطیل خواهند بود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74299,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1134
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798180494.0,
-      "hash": "8de86f530c7ff84f42b30b37",
-      "norm_text": "بزرگسالی یعنی ایگنور ببینی سیکتیر بزنی farbod",
-      "channel": "uttweet",
-      "msg_id": 133675,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2822
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180591.0,
-      "hash": "8fc02c648ada994d4e332c7d",
-      "norm_text": "علی الزیدی، نخست وزیر عراق، در دیدار با جمعی از مسیحیان این کشور به مناسبت کریسمس در بغداد گفت برخی به فکر ترور او افتاده اند و این موضوع عزمش را راسخ تر می کند او تاکید کرد نخستین نبرد دولتش با فساد است و واکنش ها به اقداماتش او را تضعیف نخواهد کرد",
-      "channel": "mohem_mat",
-      "msg_id": 148326,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1135
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180641.0,
-      "hash": "a87c0eb2d727b8b3bb9f45e8",
-      "norm_text": "سپاه در صورت ازسرگیری حملات هوایی علیه ایران، تولید نفت و گاز در منطقه به کلی متوقف خواهد شد و در سراسر خاورمیانه برای دو تا سه سال فلج می شود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74300,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1136
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180801.0,
-      "hash": "fb3897a1f6b790cf3499e9d3",
-      "norm_text": "ابر ماه دیشب در کنار مجمسمه معروف مسیح",
-      "channel": "mohem_mat",
-      "msg_id": 148327,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1137
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798180810.0,
-      "hash": "57a2c0808493b0e8f265b44b",
-      "norm_text": "اصطلاحات انواع رابطه ها که لازمه بدونین 1 وان نایت رابطه احساسی یا جنسی که فقط یه شبه، بدون هیچ تعهدی 2 بنفیت رابطه دوستی همراه با رابطه جنسی 3 اپن ریلیشن شیپ یا رابطه باز دو نفر باهم توی رابطه هستن ولی اجازه میدن به همدیگه هرکسی با هرکسی خواست باشه 4 سیچوییشن شیپ رابطه بلاتکلیف که بالاتر از دوستی ولی کمتر از پارتنری 5 ریباند ریلیشن شیپ رابطه جایگزین برای فراموشی اکست 6 رابطه سالم، عادی و با تعهد 7 لانگ دیستنس رابطه ای که دوتا پارتنر هرکدوم تو یه شهر یا کشور متفاوت هستن",
-      "channel": "dirty_kids",
-      "msg_id": 410097,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2824
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798180810.0,
-      "hash": "ae9238894b7f141f16792f70",
-      "norm_text": "اینجا که می بینین بهشت نیست، یه کافه رندوم تو شهر چیانگ مای تایلنده",
-      "channel": "dirty_kids",
-      "msg_id": 410098,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2825
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798180811.0,
-      "hash": "04321b86276762c34c26b7a0",
-      "norm_text": "دونالد ترامپ رژیم ایران دارد نابود می شود ضربه خیلی سختی خورده اند بزرگ ترین شرکت های نفتی جهان همین حالا وارد ونزویلا می شوند و ما پول زیادی درمی آوریم، و اگر این پول را به حساب ایران هم بگذارید، جنگ با ایران برایمان خرجی نداشته، هیچ خرجی کنترل نفت ایران هم دست ماست تنگه هرمز دست ماست در ایران همه چیز دست ماست بهتر است درست رفتار کنند اگر درست رفتار نکنند، زیاد دوام نمی آورند چه حرف بدی زدم، آن هم در کریسمس ولی اگر درست رفتار نکنند، خیلی دوام نخواهند آورد، مطمین باشید",
-      "channel": "dirty_kids",
-      "msg_id": 410099,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2826
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798180861.0,
-      "hash": "aedff1b5c79ba6e3eb3693d1",
-      "norm_text": "برایتون بیشترین گل زده تو پرمیرلیگ این فصل با 32 گل مشترک با سیتی کمترین گل خورده تو پرمیرلیگ این فصل با 11 گل بیشترین کلین شیت تو پرمیرلیگ این فصل با 10 بازی sm11",
-      "channel": "footfun2020",
-      "msg_id": 202261,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2827
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798180881.0,
-      "hash": "251c22f5a2352db1c6a0b116",
-      "norm_text": "اعتبار شعار مرگ بر آمریکای بچه شیعه رو تو شعار مرگ بر سازشگرش که جلو قالیباف میده میشه فهمید فقط پنج متر با طرف فاصله داره، اما هیچ اقدامی نمی کنه که حذفش کنه فوقش محافظش میگیره دنده هات رو میشکنه، ولی بش نشون میدی امنیت نداره اما نه تنها اینکارو نمی کنه که ولوم شعار هم از یه حدی بالاتر نمیبره انگار ذکر تسبیحات اربعه ست",
-      "channel": "aqvalanam",
-      "msg_id": 35474,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        557
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798180956.0,
-      "hash": "cd5ac39be440461b506196a5",
-      "norm_text": "محل کارم دقیقا برای پوزیشن من آگهی داده، با حقوق بیشتر mahdi",
-      "channel": "uttweet",
-      "msg_id": 133676,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2828
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798181055.0,
-      "hash": "ddabd5296b5f32c25c6e70bc",
-      "norm_text": "روزها کمتر بازیگر مردی به اندازه همفری بوگارت معروف به بوگی جاذبه مردانه داشت اصلا سمبل مردانگی در فیلمهاش بود معمولا در فیلمها زنها گولش را می خورن ولی اون از کیدشون می جهید از فیلمهاش داشتن و نداشتن و گنجهای سیرامادره و خواب گران را توصیه می کنم ولی جالبه فقط یکبار برنده اسکار شد برای ملکه آفریقایی 1959 وی در چنین روزی در 1899 به دنیا آمد",
-      "channel": "mohem_mat",
-      "msg_id": 148328,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1138
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798181131.0,
-      "hash": "dfdbc5446e398de08ea83f1a",
-      "norm_text": "تصور کن امروز یکی مثل امام موسی صدر رو داشتیم، با همون وجنات و همون مواضع و همون جذبه زن فمنیست روزی دوبار براش ساک میزد چه شانسی آوردیم",
-      "channel": "aqvalanam",
-      "msg_id": 35475,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        558
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798181221.0,
-      "hash": "fb2f02ab12d28f2f7efcbcc7",
-      "norm_text": "خواهرم تو گوشیش شوهرش رو my wife سیو کرده وجود متعالی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541317,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2829
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798181404.0,
-      "hash": "916507b05a321567349ba9a6",
-      "norm_text": "ترفند برای آنلاین شاپ ها سعید",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541318,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2830
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798181410.0,
-      "hash": "e57f12465f809c3514185415",
-      "norm_text": "برقمون رفت بابام مودمو زد به پاور بانک و وای فای داریم الان درود به باباها maallaariii",
-      "channel": "sut_tw",
-      "msg_id": 157309,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2831
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798181581.0,
-      "hash": "b5c29e68f0b51eb7f912e962",
-      "norm_text": "بچه ها من یه سوال دارم مثلا میگن فلانی ازیناست که پول جمع کنه، یعنی دقیقا چطوری؟ مثلا کرم پودر و کانسیلرش تموم میشه نمیخره به جاش مثلا 400 سوت طلا میگیره حتی؟ یا بوت اش دیگه قدیمی شده میره به جاش یه آویز میگیره؟ یا به جای اسنپ با خر میره اینور اونور که تونسته هر ماه طلا بخره؟ ladybird",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541319,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2832
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798181678.0,
-      "hash": "daef7d640304633083c9ff1e",
-      "norm_text": "به مناسبت بزرگداشت رودکی، شاعر بزرگ فارسی، بشنوید از قصه ی سرودن شعر معروف بوی جوی مولیان نگاران",
-      "channel": "negaaraan_ac",
-      "msg_id": 13132,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        559
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798181708.0,
-      "hash": "0340428848e4a4896db78102",
-      "norm_text": "کاش می شد به جای ارشد ادم هر 4 سال یه لیسانس جدید بگیره لیسانس یعنی عشق لیسانس یعنی زندگی لعنت به ارشد و مشتقاتش pretty scene girl",
-      "channel": "sut_tw",
-      "msg_id": 157310,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2833
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798181762.0,
-      "hash": "071ab2e717c7c15009ffca50",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8526,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2834
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798182014.0,
-      "hash": "a264a75eb1b24484cb4eac54",
-      "norm_text": "از اینایی که باهاشون چشم تو چشم میشی بهت لبخند میزنن خیلی خوشم میاد طنین",
-      "channel": "sut_tw",
-      "msg_id": 157311,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2835
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798182053.0,
       "hash": "b17f7377d3f5bad9b7daa2c8",
@@ -6108,47 +5760,357 @@
         3217
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798232221.0,
+      "hash": "6a392379b617573271ecb710",
+      "norm_text": "چند سال پیش با یه تیم صربستانی کار می کردم، یه بار کانسپت شب یلدا رو براشون توضیح دادم یکیشون انقدر خوشش اومد که از اون سال هر سال داره یلدا رو جشن می گیره خیلی جدی می شینن دور هم انار و شراب می خورن و شعر می خونن می گفت از نظر دختر 4 ساله ش بهترین عید، شب یلداست نه کریسمس امشب به مناسبت کریسمس زنگ زده بود دوباره گفت هیچی یلدا نمیشه reza",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541500,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3218
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232407.0,
+      "hash": "04aaf25fdb572b7e0848e583",
+      "norm_text": "منابع العربیه یک هییت سیاسی و امنیتی عراقی فردا به تهران سفر می کند، این سفر به دستور دولت عراق انجام می شود این هییت عراقی پیامی را به ایران درباره حملات به بنادر عراق منتقل خواهد کرد",
+      "channel": "mazene",
+      "msg_id": 125206,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1233
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798232635.0,
+      "hash": "70480ccbf7d987477d89856c",
+      "norm_text": "اونی که پورنو با جوک قومیتی مقایسه کرد یا ترک بود یا کرجی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8555,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3219
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232644.0,
+      "hash": "2936c3f55cd53596fc95f213",
+      "norm_text": "برادر واقعا فکر کرد پخت",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8556,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3220
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232652.0,
+      "hash": "453f8a321f0c1c1ecaa51e0a",
+      "norm_text": "پهلوون جوک قومیتی هم کار آنچنان درستی نیست حالا که بحث اخلاق شد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8557,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3221
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232697.0,
+      "hash": "a3c770a395f303b0211c5de3",
+      "norm_text": "متاسفانه لرم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8558,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3222
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232730.0,
+      "hash": "684c4f59327ba2792804d28e",
+      "norm_text": "جوک ها خودشون رو مینویسن",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8559,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3223
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232761.0,
+      "hash": "aaaf896946f49713c8bf07f5",
+      "norm_text": "هممون قبل 18 سالگی میرفتیم پورن هاب و میزدیم از 12 سالگی صحبت کص میکنن پسرا چرا انقدر ادا در میاری اخه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8560,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3224
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232770.0,
+      "hash": "0a9d1b3e864faa0612a4f4e2",
+      "norm_text": "اینکه یک کاری فراگیر باشه دلیل بر درست بودنش نیست",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8561,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3225
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232793.0,
+      "hash": "5ce595bf80f5bf74852a44b9",
+      "norm_text": "آتش بس 48 ساعته کریسمس بین روسیه و اوکراین پایان یافت",
+      "channel": "ir_breakingnews",
+      "msg_id": 40613,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1234
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798232798.0,
+      "hash": "375a7029a8ff9bcf131a6c83",
+      "norm_text": "مثلا الان بخاطر اینکه تعداد زیادی از آدما سیگار میکشن آیا سیگار کشیدن کار درستیه و باید یکجوری رفتار کنیم که انگار ایرادی نداره؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8562,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3226
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232811.0,
+      "hash": "842836d18076a7bd7fa36e94",
+      "norm_text": "عجب لرایی هستید خداوکیلی باید ابتدایی ترین چیزها رو توضیح داد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8563,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3227
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232841.0,
+      "hash": "7395fa4bb099c5fd57361e0f",
+      "norm_text": "پس به این نتیجه میرسیم که چه ربطی داره اگه به اخلاق باشه کار بد بده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8564,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3228
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232848.0,
+      "hash": "da7ccc1724924fb75581c3b7",
+      "norm_text": "جوک قومیتی بد نیست، تمام",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8565,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3229
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232886.0,
+      "hash": "d3ab71162f3416323df847b9",
+      "norm_text": "اینکه توی ایران طرف بیاد به قومیت خودش بنازه واقعا چیز کصشریه؛ نه تو ایران، همه جا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8566,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3230
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232896.0,
+      "hash": "3f5d7e1e7c909fccacb6bbf2",
+      "norm_text": "جنگ داخلی اتیوپی بخاطر همین تفاوت های قومیتی شروع شد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8567,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3231
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232921.0,
+      "hash": "e645ca57a3eb3c7a4482ecc5",
+      "norm_text": "چرا گپ نمیزنی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8568,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3232
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232967.0,
+      "hash": "ccd2fe5decfaf794d92dfe12",
+      "norm_text": "کی این کنسرتها رو می ره؟ کی ماشین های صد میلیاردی سوار می شه؟ کی استیک 50 میلیونی می خوره؟ کی همایش پیلاتس فرشته می ره؟ و صدها سوال دیگه جواب همه شون همون 5 درصد صاحب مملکت و تخم وترکه هاشون ماله کش های کلاب هاوسیشون هم ماموریت دارن این ها رو به جای عامه ی مردم جا بزنن _arash ghafari_",
+      "channel": "uttweet",
+      "msg_id": 133734,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3233
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798232979.0,
+      "hash": "3faa00fd3ae78ca657eba12e",
+      "norm_text": "من ول میکنم، ساجست اینستا ول نمیکنه",
+      "channel": "rapkiingnews",
+      "msg_id": 105696,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3234
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233005.0,
+      "hash": "d5e96e95e6e8ab5f31c97c39",
+      "norm_text": "عجب کصخلیم من میام این حرفا رو توی جایی که عکس پروفایلش ترول فیسه میزنم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8570,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3235
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233167.0,
+      "hash": "7a4603dde21be0fcef1d6222",
+      "norm_text": "وقتش نیست پروفایل اینجا عوض شه؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8571,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3236
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233174.0,
+      "hash": "9d71f0cc1f12f62ffbf8fdbe",
+      "norm_text": "هیچ پروفایلی از این بهتر نیست حقیقتا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8572,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3237
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233192.0,
+      "hash": "00ed22a30e553c44b6659b33",
+      "norm_text": "از اون گذشته خیلی وقته بوده، یکجورایی ایکانیک شده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8573,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3238
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233206.0,
+      "hash": "b12eaff60c36bd583980cd47",
+      "norm_text": "شرکت کپلر از پایان رسمی صادرات نفت ایران خبر داد، تمام ذخایر نفتی برای فروش ایران در دریاها و اقیانوس ها به اتمام رسیده است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74357,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1235
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233315.0,
+      "hash": "e791d33e5250a450f17dc991",
+      "norm_text": "در آستانه سال نوی میلادی، تمام جهان در فکر تفریح و مسافرت و استفاده از تعطیلات، ما درگیر قیمت پیاز و گوجه و شروع دوباره جنگ لعنت به جمهوری کثیف اسلامی",
+      "channel": "dirty_kids",
+      "msg_id": 410173,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3239
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798233316.0,
+      "hash": "70d5a14005591aeb520118da",
+      "norm_text": "خانومی انقد دلبره که احساس کردم موزیکش در حد و شان و شخصیتش نیست تغییرش دادم",
+      "channel": "dirty_kids",
+      "msg_id": 410174,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3240
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798233366.0,
+      "hash": "76e93b0061b6fef128822572",
+      "norm_text": "نظر جمعیتون درمورد خواب چیه؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8574,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3241
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798233505.0,
+      "hash": "41e23621a2f5ea69dccb8f7b",
+      "norm_text": "دخترا بعد از 6 ساعت گریه کردن",
+      "channel": "rapkiingnews",
+      "msg_id": 105697,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3242
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798233589.0,
+      "hash": "7acc0bdc8f1804505f739bf6",
+      "norm_text": "من به 4 زبان زنده دنیا مسلطم فارسی در حد c2 انگلیسی در حد b2 اسپانیایی در حد a2 کxشر native speaker چیرو",
+      "channel": "uttweet",
+      "msg_id": 133736,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3243
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/105551",
-    "aqvalanam/35432",
-    "sut_tw/157175",
-    "officialpersiatwiter/540979",
-    "koz_lism/31773",
-    "uttweet/133565",
-    "insiderpaper/46666",
-    "officialpersiatwiter/540980",
-    "mohem_mat/148237",
-    "persiannbloomberg/74201",
-    "persiannbloomberg/74202",
-    "uttweet/133566",
-    "mohem_mat/148238",
-    "mohem_mat/148239",
-    "officialpersiatwiter/540981",
-    "sut_tw/157178",
-    "officialpersiatwiter/540983",
-    "mohem_mat/148240",
-    "officialpersiatwiter/540984",
-    "footfun2020/202204",
-    "mazene/125169",
-    "officialpersiatwiter/540985",
-    "uttweet/133567",
-    "rapkiingnews/105552",
-    "mohem_mat/148241",
-    "persiannbloomberg/74203",
-    "mohem_mat/148242",
-    "sut_tw/157179",
-    "officialpersiatwiter/540986",
-    "dirty_kids/409927",
-    "dirty_kids/409928",
-    "sut_tw/157180",
-    "jebhe_parsi/44156",
-    "officialpersiatwiter/540987",
-    "mohem_mat/148243",
-    "sut_tw/157181",
-    "mohem_mat/148244",
-    "mohem_mat/148245",
     "officialpersiatwiter/540988",
     "sut_tw/157182",
     "mazene/125170",
@@ -8110,6 +8072,44 @@
     "dailyofethnicjokes/8543",
     "dailyofethnicjokes/8544",
     "dailyofethnicjokes/8545",
-    "dailyofethnicjokes/8546"
+    "dailyofethnicjokes/8546",
+    "officialpersiatwiter/541500",
+    "officialpersiatwiter/541501",
+    "officialpersiatwiter/541502",
+    "mazene/125206",
+    "ir_breakingnews/40612",
+    "dailyofethnicjokes/8555",
+    "dailyofethnicjokes/8556",
+    "dailyofethnicjokes/8557",
+    "dailyofethnicjokes/8558",
+    "footfun2020/202310",
+    "dailyofethnicjokes/8559",
+    "dailyofethnicjokes/8560",
+    "dailyofethnicjokes/8561",
+    "ir_breakingnews/40613",
+    "dailyofethnicjokes/8562",
+    "dailyofethnicjokes/8563",
+    "dailyofethnicjokes/8564",
+    "dailyofethnicjokes/8565",
+    "dailyofethnicjokes/8566",
+    "dailyofethnicjokes/8567",
+    "dailyofethnicjokes/8568",
+    "dailyofethnicjokes/8569",
+    "uttweet/133734",
+    "rapkiingnews/105696",
+    "dailyofethnicjokes/8570",
+    "uttweet/133735",
+    "persiannbloomberg/74356",
+    "dailyofethnicjokes/8571",
+    "dailyofethnicjokes/8572",
+    "dailyofethnicjokes/8573",
+    "persiannbloomberg/74357",
+    "dirty_kids/410173",
+    "dirty_kids/410174",
+    "persiannbloomberg/74358",
+    "dailyofethnicjokes/8574",
+    "bbtoday/99928",
+    "rapkiingnews/105697",
+    "uttweet/133736"
   ]
 }
