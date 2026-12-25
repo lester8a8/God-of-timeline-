@@ -12,15 +12,15 @@
     "twitter_neviss": 62538,
     "insiderpaper": 46689,
     "disclosetv": 22467,
-    "mohem_mat": 148329,
-    "persiannbloomberg": 74308,
-    "mazene": 125193,
-    "negaaraan_ac": 13132,
+    "mohem_mat": 148331,
+    "persiannbloomberg": 74315,
+    "mazene": 125195,
+    "negaaraan_ac": 13133,
     "aqvalanam": 35480,
     "factnameh": 6673,
-    "hooshvand": 835,
+    "hooshvand": 837,
     "masoudsharings": 1295,
-    "codecloude": 2732,
+    "codecloude": 2734,
     "caulfild": 12753,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -40,12 +40,12 @@
     "startup360": 10611,
     "wbnet": 108189,
     "nooshdaroo_web": 1821,
-    "sut_tw": 157325,
-    "dirty_kids": 410102,
+    "sut_tw": 157335,
+    "dirty_kids": 410105,
     "jebhe_parsi": 44186,
     "futballbadtv": 275798,
     "rapkiingnews": 105641,
-    "koz_lism": 31799,
+    "koz_lism": 31800,
     "comentive": 45143,
     "dailyofethnicjokes": 8526,
     "chehreye_shahrestan": 44477,
@@ -56,322 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133684,
-    "officialpersiatwiter": 541336,
-    "footfun2020": 202263
+    "officialpersiatwiter": 541344,
+    "footfun2020": 202273
   },
   "recent_posts": [
-    {
-      "ts": 1798104741.0,
-      "hash": "5ac0b0418e562c8535c220e7",
-      "norm_text": "18 سال پیش که این کلیپ اومده بود با بلوتوث برای همدیگر می فرستادیم و فکر می کردیم که این شیخ جوک میگه و خندیدیم حالا با گوشت و پوست و استخوان درکش کردیم",
-      "channel": "dirty_kids",
-      "msg_id": 410004,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2508
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798104911.0,
-      "hash": "cbabfb15e4834a107b39359a",
-      "norm_text": "آمدگان و نیامدگان؟ niki bee",
-      "channel": "sut_tw",
-      "msg_id": 157232,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2509
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798105026.0,
-      "hash": "3c2d73b273a1071c7ccafbe9",
-      "norm_text": "هوش مصنوعی همون معلمیه که همیشه می خواستم و می تونم بدون ترس، احمقانه ترین سوالات درسی و کاری و روزمره ام رو توی مسیر یادگیری ازش بپرسم و هیچوقت قضاوتم نمی کنه matin senpai",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541158,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2510
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798105081.0,
-      "hash": "e9c8f364e452d9cee29f1eec",
-      "norm_text": "باز خوبه شماها پلن b هاتون خوب پیش میره من از a تا z رو ریدم ، دارم وارد الفبای فارسی میشم lena",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541159,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2511
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798105105.0,
-      "hash": "76e3815505a747048aa7d81f",
-      "norm_text": "چارلز دیکنز در نقد تندی که بر این نقاشی نوشته، شخصیت هاش رو خیلی بامزه توصیف کرده christ in the house of his parents 1849 50 by john everett millais",
-      "channel": "caulfild",
-      "msg_id": 12745,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        497
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798105261.0,
-      "hash": "5489bf5c867ae2cbe9f87a41",
-      "norm_text": "بارسا این فصل شانس زیادی داره تا رکورد گلزنی تو یک فصل لالیگا که با 121 گل در اختیار ریال مادریده رو از آن خودش کنه sm11",
-      "channel": "footfun2020",
-      "msg_id": 202237,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2512
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798105446.0,
-      "hash": "6b248f273b27416f13f31f31",
-      "norm_text": "لیست مرورگرهای ابری و مجازی 1 hyperbeam 2 invited 3 cloudbrowser 4 sendwin 5 browser lol 6 mybrowser 7 browserling لیست وب پراکسی ها 1 ip info 2 croxyproxy 3 4everproxy 4 hide me proxy 5 proxysite 6 proxyium 7 kproxy 8 blockaway برای ثبت نام در سرویس های هوش مصنوعی که روی ip حساسیت دارن، می تونید این وب پراکسی ها رو امتحان کنید برای اینکه جیمیل اصلی یا اکانت های شخصیتون به خطر نیفته، پیشنهاد می کنم از atomic mail برای ساخت ایمیل جداگانه استفاده کنید توجه این وب پراکسی ها و مرورگرهای مجازی صرفا برای ثبت نام پیشنهاد می شن و لزوما برای استفاده مداوم از سرویس های هوش مصنوعی جوابگو نیستن vpnclub",
-      "channel": "wbnet",
-      "msg_id": 108181,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        498
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798105477.0,
-      "hash": "5f37546139b7dcf21e526e90",
-      "norm_text": "ویوی خونه ابدیه ولی نهایت تا چندتا خیابون اونورتر رو میتونی ببینی sajjad",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541160,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2513
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798105508.0,
-      "hash": "31c2d368a66a27291d8c7851",
-      "norm_text": "یکی به ساینا راجع به اینکه بچش نمی خنده دایرکت داده بود که شاید چون دارین باهاش فارسی حرف میزنین فک کرده ایران بدنیا اومده ناراحته rt pcr",
-      "channel": "sut_tw",
-      "msg_id": 157241,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2514
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798105712.0,
-      "hash": "4164592270e2a8905255798e",
-      "norm_text": "بانک مرکزی عراق از لغو محدودیت های معاملات ارزی توسط 3 بانک، به استثنای دلار، خبر داد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40583,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1026
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798105813.0,
-      "hash": "8dbb1e85f03522dd42f9da02",
-      "norm_text": "بابا گوست کردن مال مراحل اولیه آشناییه این که شوهرتون بعد 10 سال غیب شده داستان جناییه مش عپاس علفی",
-      "channel": "sut_tw",
-      "msg_id": 157242,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2515
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798105861.0,
-      "hash": "0aa09cd79d07e9eee8c8401f",
-      "norm_text": "اعلام عدد حداقل حقوق بازنشستگان در سال بعد حداقل حکم حقوق ماهانه بازنشستگان و وظیفه بگیران در لایحه بودجه 1406 معادل 29 2 میلیون تومان تعیین شده است این رقم برای سال 1405 معادل 16 8 میلیون تومان تعیین شده بود میزان رشد حداقل حکم حقوقی بازنشستگان در بودجه 1406 معادل 73 درصد تعیین شده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541161,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2516
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798105981.0,
-      "hash": "546ea0fdddd81f2013c5e32c",
-      "norm_text": "عزیزم ببخشید دستم خورد پیامت سین شد قرار بود تا دو ماه گوستت کنم karen",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541162,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2517
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798106053.0,
-      "hash": "dcf6cda10726e78f2b3dbc6e",
-      "norm_text": "عه دخترا درآمد دلاری داشته باشن ما مردها ریالی؟",
-      "channel": "aqvalanam",
-      "msg_id": 35447,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        499
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106112.0,
-      "hash": "878e7fcf71cd5fbe3bb0a1fd",
-      "norm_text": "تو گیلان بری رستوران یعنی من سیر می خوام بی نا",
-      "channel": "sut_tw",
-      "msg_id": 157243,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2518
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106221.0,
-      "hash": "8db0ec4ecba494a1701f1aa5",
-      "norm_text": "عجیب ترین مخفیگاه ها برای پنهان کردن طلا شکم مرغ تو فریزر به عقل جن هم نمیرسه him",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541163,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2519
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106270.0,
-      "hash": "fa11d9361e81117dcae7869e",
-      "norm_text": "مجری چرا با وجود آگاهی از این که جنگ علیه ایران به منافع مردم آرژانتین آسیب می زند، از این جنگ حمایت کردید؟ خاویر میلی ملاحظات اخلاقی بالاتر از ملاحظات اقتصادی قرار دارند اسراییل حق کامل دفاع از خود را داشت و همچنان این حق را دارد maryam rahmati",
-      "channel": "mohem_mat",
-      "msg_id": 148291,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1027
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106386.0,
-      "hash": "f9a6bc54208157e41b9920bb",
-      "norm_text": "امارات متحده عربی، حمله ایران به یک تانکر حامل گاز طبیعی متعلق به شرکت قطری انتقال گاز را محکوم کرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74231,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1028
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798106425.0,
-      "hash": "6fb437a8e0ef95975e42a049",
-      "norm_text": "هیچ چیزی در این دنیا حقیرتر از زن زن ستیز نیست بوی بهشت",
-      "channel": "sut_tw",
-      "msg_id": 157244,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2520
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106445.0,
-      "hash": "d0a2a91d1d7bce054b08f1eb",
-      "norm_text": "ممنونم از طوطی قشنگم که اگه نبود، خیلی وقت پیش دیوونه شده بودم arto",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541164,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2521
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106529.0,
-      "hash": "b82f519c66cb13567b6cdb61",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44458,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2522
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106529.0,
-      "hash": "33210e71ab110157260dd896",
-      "norm_text": "دانس",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44459,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2523
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798106529.0,
-      "hash": "fafc4c410a266e00dab7cc39",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44460,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2524
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106529.0,
-      "hash": "ecb2ce555884882936e06c4e",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44462,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2525
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106529.0,
-      "hash": "8106989d346aa5349752c6f8",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44463,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2526
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798106710.0,
-      "hash": "aff628e79253b33c62d433a0",
-      "norm_text": "واقعا تحقیر پارتنر چرا برای دخترا لذت بخشه؟ بعد لذت اون تحقیر کافی نیست باید توی سطح فضای مجازی هم تحقیر بشه mohsen",
-      "channel": "sut_tw",
-      "msg_id": 157245,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2527
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798106761.0,
       "hash": "014fbea76198b2c4dd7a4e00",
@@ -6111,46 +5799,321 @@
         2880
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798187403.0,
+      "hash": "ce955021c7ff19f5a18105d8",
+      "norm_text": "وای نت در گزارشی نوشت سازمان امنیت داخلی اسراییل در حال بررسی احتمال دست داشتن دولتی خارجی در انتشار فراخوان مجازی هوادارن نتانیاهو برای تجمع مقابل خانه احمد طیبی، نماینده عرب پارلمان اسراییل با هدف افزایش درگیری در این کشور است",
+      "channel": "mohem_mat",
+      "msg_id": 148330,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1146
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798187433.0,
+      "hash": "398756a861cd549cf76533ac",
+      "norm_text": "هیچ چیزی به اندازه ی تماشای ویدیویی که یکی با گوشی ش بهت نشون می ده، طولانی نیست ćylo",
+      "channel": "sut_tw",
+      "msg_id": 157326,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2881
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798187581.0,
+      "hash": "2c825c71f4a8046025ccd70f",
+      "norm_text": "برای رابطه هاتون زبان مخصوص خودتون رو بسازید واژه ها، شوخی ها و لحن هایی که فقط بین شما و طرف مقابل معنا دارن این خرده زبان های مشترک به مرور حس تعلق و صمیمیت رو بیشتر می کنن و بعضی کلمات رو فقط برای یک نفر نگه دارید بذارید بخشی از میراث عاطفی همون رابطه باقی بمونن elahe haghighat ψ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541337,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2882
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798187649.0,
+      "hash": "352cedb4ff475fcbb43afafe",
+      "norm_text": "یک کتابخانه رایگان و متن باز برای ساخت رابط های کاربری متفاوت و حرفه ای نیو یک کتابخانه ui برای react با سبک طراحی neumorphism هست که تمام کامپوننت هاش از یک منبع نور مشترک پیروی می کنن یعنی با تغییر موقعیت منبع نور، جهت تمام سایه ها و نورپردازی اجزای رابط کاربری به صورت هماهنگ تغییر می کنه مهم ترین امکانات 51 کامپوننت آماده react تغییر رنگ کل رابط کاربری با یک design token سیستم نورپردازی و سایه های یکپارچه طراحی برجسته و فرورفته با حس عمق کامپوننت های آماده شامل دکمه، فرم، تقویم، جدول، اسلایدر و کارت محیط playground برای تست و شخصی سازی طراحی کاملا رایگان و متن باز اگه با codex، claude code،",
+      "channel": "codecloude",
+      "msg_id": 2733,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        564
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188010.0,
+      "hash": "0a10e8fc9416f96342d970fd",
+      "norm_text": "هرچقدر از آشنایی با کسی پشیمون شدید یاد حرف احمد توفیق بیفتید که میگه اگر ریسک نمیکردم و نزدیک نمیشدم، تا آخر عمر با خودم فکر میکردم که شاید چیز زیبایی رو از دست داده باشم زهره",
+      "channel": "sut_tw",
+      "msg_id": 157328,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2883
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188122.0,
+      "hash": "48ea898527c0760676ca8358",
+      "norm_text": "تپلی",
+      "channel": "dirty_kids",
+      "msg_id": 410103,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2884
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798188122.0,
+      "hash": "1aceada8ba2c25bb516e4981",
+      "norm_text": "یه نفر ماه سفارش داده",
+      "channel": "dirty_kids",
+      "msg_id": 410104,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2885
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798188123.0,
+      "hash": "dc0b8326b351ec993a971e6b",
+      "norm_text": "یکم دیر تر چشمشو باز کرده بود رسما مادرشو می سپوخت",
+      "channel": "dirty_kids",
+      "msg_id": 410105,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2886
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798188310.0,
+      "hash": "668fccd381cfb7b291bfc211",
+      "norm_text": "تنها خوبی که کم حافظه بودن داره اینکه فیلمو سریالای مورد علاقه ی چند سال پیشت، میتونن به فیلمو سریالای جدید مورد علاقت شن persian context",
+      "channel": "sut_tw",
+      "msg_id": 157329,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2887
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188421.0,
+      "hash": "eec9a39c98935ea5677b456e",
+      "norm_text": "بنظرم با کلاسه که تو و پارتنرت به علت مشغله کمتر بتونید همدیگه رو ببینید اولا اینکه بیشتر قدر هم رو می دونید، بعد اینکه چه لذتی بالاتر از اینکه ببینی پارتنرت داره پیشرفت می کنه؟ دیت و زیاد همدیگه رو دیدن خیلی خوبه ولی چیزی که به یه رابطه آینده می ده پیشرفت دوتاییه یکی از یاران حلقه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541339,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2888
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188611.0,
+      "hash": "f002451d338d33caca28fe2c",
+      "norm_text": "من درحال انجام تمامی حمالی های ممکن تو پروژه های گروهی، فقط برای اینکه مطمین بشم کسی که قراره ارایه بده، من نیستم it s el",
+      "channel": "sut_tw",
+      "msg_id": 157330,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2889
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798188772.0,
+      "hash": "2570a697f2ce41706650728e",
+      "norm_text": "ساخت ریلز انیمیشنی کاملا رایگان با google antigravity در 4 مرحله بدون نیاز به اشتراک پولی و نرم افزارهای سنگین ادیت، می تونی با 4 ابزار رایگان و google antigravity یک استودیوی خودکار ساخت ریلز بسازی مرحله 1 ساخت ساختار پوشه ها یک پوشه به اسم reels studio بساز و داخلش این 3 پوشه رو ایجاد کن و بعد بکش داخل antigravity raw videos style reference export مرحله 2 نصب 4 ابزار رایگان می تونی این دستورات رو مستقیم توی ترمینال بزنی یا فقط به agent داخل antigravity بگی install all four free tools تا خودش همه رو نصب کنه 1 hyperframes انیمیشن و تبدیل کد به ویدیو npx skills add heygen com hyperframes 2 ffmp",
+      "channel": "codecloude",
+      "msg_id": 2734,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        565
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188781.0,
+      "hash": "1b850cbf30c586c3a917dd54",
+      "norm_text": "بلوغ فکری یعنی یک اشتباه، تمام حقیقت یک انسان نیست می توان از کسی دلگیر بود، اما به حرمت تمام روزهایی که کنارمان ایستاده، انصاف را قربانی رنجش نکرد آدم ها را باید با مجموع رفتارهایشان سنجید، نه با تلخی یک لحظه milad",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541340,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2890
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188796.0,
+      "hash": "e7b3c37fe971d8f21c99a9cd",
+      "norm_text": "توسعه مدل حلقه ای 1 8 تریلیون پارامتری برای grok 4 8 توسط ایکس ای آی تیم توسعه اعلام کرده است که مدل 1 8 تریلیون پارامتری حلقه ای looped را برای grok 4 8 برگزیده، چرا که عملکرد آن بسیار فراتر از مدل بدون حلقه 1 7 تریلیونی بوده است این مدل هم اکنون در مرحله یادگیری تقویتی rl قرار دارد و انتظار می رود نسخه بتای آن مدت کوتاهی پس از کریسمس منتشر شود همچنین آموزش مدل 3 6 تریلیون پارامتری حلقه ای با داده های آموزشی منحصر به فرد آغاز شده و حدود 20 روز دیگر به پایان می رسد هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 836,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        566
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188827.0,
+      "hash": "8482286e94981ba1da7f3704",
+      "norm_text": "انتشار گزارش عملکرد تشخیصی و پزشکی gemini 4 توسط google deepmind واحد google deepmind گزارش عملکرد پزشکی مدل gemini 4 را منتشر کرد که نشان می دهد این مدل در 10 بنچمارک از 12 بنچمارک تخصصی پزشکی در صدر قرار گرفته است این مدل در یک مورد واقعی موفق به شناسایی یک واریانت ژنتیکی در نوزادی شد که تشخیص بیماری او پیش از این ناممکن مانده بود همچنین در ارزیابی دقت تجویز، این سیستم توانست 23 مورد از 30 خطای دارویی عمدی در پرونده ها را شناسایی کند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 837,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        567
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188827.0,
+      "hash": "40cec1b01a4e3e24ee929f4c",
+      "norm_text": "حقیقت بی هنگام نقدی بر آخرین موضع گیری سیدمحمد خاتمی سیدمحمد توکلیان در یادداشتی ارسالی به انصاف نیوز نوشت دو چیز طیره عقل است دم فروبستن به وقت گفتن و گفتن به وقت خاموشی سعدی در سیاست، سخن را تنها با صدق نیت نمی سنجند؛ سخن، فرزند زمان است و اگر از زمان خویش بیرون افتد، حقیقت نیز گاه به ضد خویش بدل می شود چه بسیار سخنان درست که چون بی هنگام گفته شدند، نه راهی گشودند و نه گرهی، بلکه بر گره ها افزودند و بر فاصله ها مسیله آقای خاتمی، در این میان، مسیله نیت نیست؛ مسیله نسبت سخن با زمان است او از فرسودگی جامعه می گوید و از جمهوریت کمرنگ شده، از استبداد بیم می دهد و از اصلاح سازوکارهای ولایت فقیه سخ",
+      "channel": "mohem_mat",
+      "msg_id": 148331,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1147
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798188910.0,
+      "hash": "e41eccf3163fc3e6cc2be82c",
+      "norm_text": "توی ایران کتاب هر کتابی با یک کدی شمار ه گذاری شده من توی زمان جنگ و قطعی نت سرگرمیم این بود که اسم کتاب ها رو سرچ میکردم و دنبال این میگشتم که کدوم کتاب کد 1 رو داره، اما موفق نشدم حقیقتا، و کشتن مرغ مینا با کد 41 کوچک ترین کدی بود که پیدا کردم دخو",
+      "channel": "sut_tw",
+      "msg_id": 157331,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2891
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798189102.0,
+      "hash": "aa0a8ea732f0f21c01ec15e3",
+      "norm_text": "ترامپ ما کنترل ونزویلا را به دست گرفته ایم ونزویلا قبلا از کوبا حمایت می کرد، اما دیگر از آن ها حمایت نمی کند صادقانه بگویم، ما از ونزویلا میلیاردها و میلیاردها دلار درآمد داشته ایم بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74311,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1148
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798189103.0,
+      "hash": "87c45e5613b3125eb4ca67da",
+      "norm_text": "ترامپ، رییس جمهور آمریکا اعلام کرد اسنادی را برای اعمال تعرفه 100 درصدی بر واردات زغال سنگ آنتراسیت امضا کرده است او مدعی شد این اقدام ضمن تقویت معادن زغال سنگ آمریکا، امنیت ملی این کشور را نیز افزایش خواهد داد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74315,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1149
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798189219.0,
+      "hash": "3af449e326e01e88d90d4efe",
+      "norm_text": "hey falak how long kalak hasty",
+      "channel": "sut_tw",
+      "msg_id": 157332,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2892
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798189621.0,
+      "hash": "6a3fa6ab0d3b42c93ed6b5b3",
+      "norm_text": "انقد که این فضای مجازی تاثیر زرد و منفی تو روابط دختر پسرا داره، کتاب مردان مریخی، زنان ونوسی نداشت همش خشم و نفرت جنسیتی و حس ناکافی بودن، اسکرین شات، اسکرین شات که تهش بگن من خوبم طرفم عنه، بیاید حقو بدید بهم وجدانم راحت شه، پرتوان برم سراغ کیس بعدی کتابشاه سوم",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541342,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2893
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798189656.0,
+      "hash": "79202140ed42b0f58eebe61c",
+      "norm_text": "استانداری تهران کلیه فعالیت های آموزشی مدارس، با توجه به قرار داشتن در فصل امتحانات، به صورت حضوری برگزار می شود برگزاری برنامه های صبحگاهی و انجام فعالیت های ورزشی در فضای باز، در تمامی مقاطع تحصیلی ممنوع است",
+      "channel": "mazene",
+      "msg_id": 125195,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1150
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798189818.0,
+      "hash": "0fc14d850c0d042ef866f482",
+      "norm_text": "پدر تشریفات ایران یه روز بیاد تو مدارس کاردانش، دیگه از زنگ دوم فحش ناموس میده لاگرتا",
+      "channel": "sut_tw",
+      "msg_id": 157334,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2894
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798189861.0,
+      "hash": "3af07639dbc5c4374866678e",
+      "norm_text": "مدارس گیلان از شنبه حضوری است مدیرکل آموزش و پرورش گیلان مدارس استان از فردا شنبه همزمان با سراسر کشور برای آموزش حضوری دانش آموزان دایر است تسنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541343,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2895
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798189981.0,
+      "hash": "a06a12856e8c022e4f8e4758",
+      "norm_text": "آخه مادر من تو فوق لیسانس روان شناسی داری برات عجیب نیست پسر ت هیچ دوستی نداره ؟ درس نمیتونه بخونه و چراغ اتاقش همیشه خاموشه توی جمع ها اکثرا تنهاست و چهره ش ناراحته بی حوصله س شبا خواب نمیره از چیزی لذت نمیبره عادیه بنظرت؟ oneofone",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541344,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2896
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798190123.0,
+      "hash": "85bc7cbfcc1b698e3e26fb89",
+      "norm_text": "starry sky",
+      "channel": "sut_tw",
+      "msg_id": 157335,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2897
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540840",
-    "uttweet/133519",
-    "uttweet/133520",
-    "sut_tw/157110",
-    "sut_tw/157111",
-    "sut_tw/157112",
-    "sut_tw/157113",
-    "rapkiingnews/105519",
-    "uttweet/133521",
-    "officialpersiatwiter/540841",
-    "jebhe_parsi/44149",
-    "nooshdaroo_web/1810",
-    "mamlekate/105696",
-    "caulfild/12733",
-    "mohem_mat/148181",
-    "officialpersiatwiter/540842",
-    "mohem_mat/148182",
-    "mamlekate/105697",
-    "officialpersiatwiter/540843",
-    "persiannbloomberg/74169",
-    "aqvalanam/35406",
-    "koz_lism/31766",
-    "footfun2020/202168",
-    "officialpersiatwiter/540846",
-    "negaaraan_ac/13108",
-    "officialpersiatwiter/540847",
-    "officialpersiatwiter/540848",
-    "dirty_kids/409858",
-    "dirty_kids/409859",
-    "officialpersiatwiter/540849",
-    "mohem_mat/148183",
-    "ir_breakingnews/40563",
-    "officialpersiatwiter/540850",
-    "mamlekate/105698",
-    "rapkiingnews/105523",
-    "officialpersiatwiter/540851",
-    "mohem_mat/148184",
     "officialpersiatwiter/540852",
     "uttweet/133523",
     "mamlekate/105699",
@@ -8113,6 +8076,43 @@
     "officialpersiatwiter/541335",
     "mohem_mat/148329",
     "sut_tw/157325",
-    "officialpersiatwiter/541336"
+    "officialpersiatwiter/541336",
+    "mohem_mat/148330",
+    "sut_tw/157326",
+    "officialpersiatwiter/541337",
+    "codecloude/2733",
+    "negaaraan_ac/13133",
+    "sut_tw/157328",
+    "officialpersiatwiter/541338",
+    "koz_lism/31800",
+    "footfun2020/202273",
+    "dirty_kids/410103",
+    "dirty_kids/410104",
+    "dirty_kids/410105",
+    "sut_tw/157329",
+    "officialpersiatwiter/541339",
+    "sut_tw/157330",
+    "persiannbloomberg/74309",
+    "codecloude/2734",
+    "officialpersiatwiter/541340",
+    "hooshvand/836",
+    "persiannbloomberg/74310",
+    "hooshvand/837",
+    "mohem_mat/148331",
+    "sut_tw/157331",
+    "persiannbloomberg/74311",
+    "persiannbloomberg/74312",
+    "persiannbloomberg/74313",
+    "persiannbloomberg/74314",
+    "persiannbloomberg/74315",
+    "sut_tw/157332",
+    "officialpersiatwiter/541341",
+    "sut_tw/157333",
+    "officialpersiatwiter/541342",
+    "mazene/125195",
+    "sut_tw/157334",
+    "officialpersiatwiter/541343",
+    "officialpersiatwiter/541344",
+    "sut_tw/157335"
   ]
 }
