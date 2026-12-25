@@ -4,16 +4,16 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4760,
-    "ir_breakingnews": 40595,
+    "ir_breakingnews": 40596,
     "geopoliticintel": 13606,
     "bbtoday": 99924,
     "vahidonline": 79573,
-    "mamlekate": 105735,
+    "mamlekate": 105736,
     "twitter_neviss": 62538,
     "insiderpaper": 46690,
     "disclosetv": 22467,
     "mohem_mat": 148340,
-    "persiannbloomberg": 74325,
+    "persiannbloomberg": 74326,
     "mazene": 125198,
     "negaaraan_ac": 13134,
     "aqvalanam": 35485,
@@ -40,8 +40,8 @@
     "startup360": 10612,
     "wbnet": 108196,
     "nooshdaroo_web": 1822,
-    "sut_tw": 157355,
-    "dirty_kids": 410112,
+    "sut_tw": 157358,
+    "dirty_kids": 410117,
     "jebhe_parsi": 44189,
     "futballbadtv": 275798,
     "rapkiingnews": 105652,
@@ -49,209 +49,17 @@
     "comentive": 45151,
     "dailyofethnicjokes": 8527,
     "chehreye_shahrestan": 44482,
-    "shaantaazhgar": 12265,
+    "shaantaazhgar": 12266,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133692,
-    "officialpersiatwiter": 541376,
-    "footfun2020": 202279
+    "uttweet": 133694,
+    "officialpersiatwiter": 541385,
+    "footfun2020": 202280
   },
   "recent_posts": [
-    {
-      "ts": 1798116920.0,
-      "hash": "43ce756dc26d12e5beb2bc2e",
-      "norm_text": "ترامپ ونس مرد خوبی است؛ او واقعا آدم بسیار خوبی است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74240,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1042
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798117043.0,
-      "hash": "0049f0de1c8b4af1194813e6",
-      "norm_text": "معاشرت با آدمای خیلی خوش خنده هم سخته نمیفهمی تو بامزه ای یا اون کسخله sardar",
-      "channel": "uttweet",
-      "msg_id": 133635,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2614
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798117248.0,
-      "hash": "b1a054ebc1f4d30f981b0825",
-      "norm_text": "50 گیگ فقط 50 هزارتومان هرگیگ فقط 1000 تومان پرسرعت و کیفیت با پایداری عالی برای دریافت تست رایگان کلیک کن ایدی پشتیبانی",
-      "channel": "jebhe_parsi",
-      "msg_id": 44168,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2615
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798117261.0,
-      "hash": "9ad7826264d2e33886353e57",
-      "norm_text": "وضعیت آرتورو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541213,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2616
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798117532.0,
-      "hash": "8176b8eb989ba89a62b0e2a4",
-      "norm_text": "فردا سریال هری پاتر منتشر میشهه",
-      "channel": "rapkiingnews",
-      "msg_id": 105613,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2617
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798117651.0,
-      "hash": "852d216f325e3dc89d9dc32d",
-      "norm_text": "چرا هیچکس علیه این تعمیرکارهای وسایل برقی نفرت پراکنی نمیکنه، 2هزار تومن فیوز عوض میکنن 2میلیون تومن حساب میکنن davood šuker",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541214,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2618
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798117834.0,
-      "hash": "67e7d120e49c172bd7d07dd7",
-      "norm_text": "پویش کشف خودروی ایرانی آقای کارشناس راه اندازی شد کمتر بکشیم کمتر بخوریم حسین دلاور",
-      "channel": "uttweet",
-      "msg_id": 133636,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2619
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798118223.0,
-      "hash": "219b70788ced1796081fb64d",
-      "norm_text": "دیت اول با دختره کافه بودیم که بعد چند دقیقه گفت بامزه بود ولی دیگه وردار عینکت رو گفتم با عینکم چیکار داری؟ گفت مگه از این عینک دماغ دارا نزدی؟ بی شرف دماغ خودمه فرنزی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541215,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2620
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798118330.0,
-      "hash": "53e43c0b4402c42a0fc9f365",
-      "norm_text": "قالیباف با این تجربه که ولایت فقیه پیش روی ما گذاشته است در شرایطی که در میانه یک جنگ وجودی هستیم، کسی که در جهت تضعیف جایگاه ولایت فقیه اقدام می کند فقط لطمه به ولی فقیه نمی زند بلکه به همه ابعاد نظامی و دیپلماسی و اقتصادی و اجتماعی، لطمه می زند کسی که مسیولیت خودش در بالاترین سطح اجرایی نظام را مدیون نقش مستقیم ولی فقیه است، چگونه سخنانی می گوید که باعث تضعیف جایگاه ولایت فقیه می شود، آن هم در این شرایط جنگی آن نماینده ای هم که با سخنان توهین آمیز، ولی فقیه شجاع و در صحنه ما را خطاب قرار می دهد، باعث تضعیف این جایگاه می شود این را هم بگویم این جایگاه منصب نیابت ولی عصر است شما یک بار دیگر به",
-      "channel": "mohem_mat",
-      "msg_id": 148293,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1043
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798118641.0,
-      "hash": "21fdae296a65be434700b3e5",
-      "norm_text": "نمایش پهپادی کریسمس در شانگهای چین",
-      "channel": "rapkiingnews",
-      "msg_id": 105614,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2621
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798118716.0,
-      "hash": "517a5b2ea862732434e3915b",
-      "norm_text": "جدایی مومو از میول",
-      "channel": "dirty_kids",
-      "msg_id": 410029,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2622
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798118763.0,
-      "hash": "dd36a3c928a31d1e9c940a42",
-      "norm_text": "نتیجه 5 دهه سیاست محدودیت فرهنگی به روایت تصویر فکر میکردید کامران نجف زاده قمیشی بخونه؟ آرین اکبری",
-      "channel": "uttweet",
-      "msg_id": 133637,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2623
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798119138.0,
-      "hash": "2f0eb05c0498a881cab4c2c4",
-      "norm_text": "از خوابای من برو بیرون از خاطرات من برو بیرون از ذهن من برو بیرون از دایره ی لغات من برو بیرون از ذخیره ی شناختی من برو بیرون از زندگی من برو بیرون مرتکب معتنابه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541217,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2624
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798119276.0,
-      "hash": "9ac2f245e6a69e823428cafb",
-      "norm_text": "حقیقتا چیزی که برتری آمریکا رو رقم زده تکنولوژی و دسترسی گسترده به gpu است برای همین موضوع مدیرعامل انویدیا براش حیاتی بود حرفهای مهناز میلانی، مهندس و مدیر ایرانی تبار حوزه فناوری در سیلیکون ولی آمریکا رو در مورد رقابت امریکا با چین بشنوید داوود حشمتی",
-      "channel": "mohem_mat",
-      "msg_id": 148294,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1044
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798119338.0,
-      "hash": "96011be5c1a22c019198ec33",
-      "norm_text": "بهمن هدایتی bahman hedayati در حاشیه تجمعات شبانه انقلابی",
-      "channel": "mohem_mat",
-      "msg_id": 148295,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1045
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798119420.0,
-      "hash": "515af28442d552ef2dcb2a42",
-      "norm_text": "فاطمه معتمدآریا در نخستین حضور عمومی خود پس از بازگشت به ایران، امروز در مراسم خاکسپاری پری امیرحمزه حضور یافت",
-      "channel": "mohem_mat",
-      "msg_id": 148296,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1046
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798119625.0,
       "hash": "45336384ef666ec29cc2819c",
@@ -6087,32 +5895,201 @@
         1168
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798199881.0,
+      "hash": "2d99e4a8c6a848a5045bf112",
+      "norm_text": "ترامپ عراق با نیابتی های ایران مقابله می کند دونالد ترامپ مدعی شد عراق دارد با شبه نظامیان شیعه تحت حمایت ایران مقابله می کند تغییر رژیم در ایران کار دشواری است؛ حتی نمی توان دقیقا تعریف کرد که منظور از آن چیست معتقدم آیزنکوت در قبال ایران موضعی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541377,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2959
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798199978.0,
+      "hash": "8ef996cf5efe69a278c5c9e6",
+      "norm_text": "بعضی میلیونرها گوشی ای دارن که مهمترین قابلیتش دوربین یا پردازنده نیست بلکه یه دکمه اس بهش میگن ورتو، گوشی ای با چرم تمساح، طلا و الماس که قیمت بعضی مدل های خاصش به صدها هزار دلار رسیده ولی فکر میکنی این همه پول بخاطر طلا و الماسه؟ نه بخاطر یه دکمه از جنس یاقوت و یه نفر که 24 ساعت روز جوابتو میده بلیط پرواز میخوای؟ هتل یا یه میز تو رستورانی که تا ماه بعد پره، تو فقط درخواست میدی و بقیش با اونه و چون آدم ثروتمند پول رو دوباره درمیاره ولی زمان رو نه ورتو فقط گوشی نمی فروشه این حس رو میفروشه که هروقت بخوای یکی هست که کارتو راه بندازه",
+      "channel": "dirty_kids",
+      "msg_id": 410114,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2960
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798200035.0,
+      "hash": "165fa2bbd626f7c8e4956d1d",
+      "norm_text": "یادی کنیم از تبریک کریسمس به سبک احمدی نژاد جیزز لاو اوری وان اند وانتد آس تو لاو آل mina",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541378,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2961
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798200362.0,
+      "hash": "54ab83a02497c1acf28ec25e",
+      "norm_text": "پر میزنه",
+      "channel": "shaantaazhgar",
+      "msg_id": 12266,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2962
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798200421.0,
+      "hash": "322b82024ee30c1e3be0d676",
+      "norm_text": "هیچ کدوم از کارهایی که برات کردم بخاطر این نبود که من رو دوست داشته باشی، اون کارها رو کردم چون خودم دوستت داشتم آقای خط",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541380,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2963
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798200781.0,
+      "hash": "91d4ba150471bdcb34334abe",
+      "norm_text": "امروز یک آشنایی بهم زنگ زد و گفت خیلی نفخ کردم میشه شماره خواهرت رو بدی ازش بپرسم چه دارویی بخورم؟ گفتم خواهرم شیفته ولی فلان دارو رو مصرف کنید و اینکارارو کنید بعد دوباره اس ام اس داده عزیزم فراموش کردی شماره خواهرت رو بفرستی جدی مردم باور نمیکنن درس من به نفخ رسیده آبدوغ خیار",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541381,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2964
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798201205.0,
+      "hash": "5d924a5ac45acaed840ee4e5",
+      "norm_text": "چاقوی سرآشپز اولتراسونیک، برای برش آسان تر موادغذایی، با فرکانس 40 هزار بار در ثانیه می لرزه این ارتعاشات سریع باعث میشن برش دادن مواد غذایی با نیروی کمتری انجام بشه booommrang",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541382,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2965
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798201348.0,
+      "hash": "620d9996e0d38c66b3153e72",
+      "norm_text": "روایت مجتبی خامنه ای از تلاوت قرآن امام علی در 3 روزگی و پیش از نزول آن، انتقاد برانگیخت علیرضا قادری رهقی در نامه ای خطاب به مجتبی خامنه ای، رهبر جمهوری اسلامی، روایت او از تلاوت قرآن در سه روزگی امام اول شیعیان را نزدیک به غلو دانست و درباره اینکه آیا این پیام با اطلاع و تایید خود خامنه ای منتشر شده است، ابراز تردید کرد خروجی لوکال هوش مصنوعی چینی",
+      "channel": "mamlekate",
+      "msg_id": 105736,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1169
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798201357.0,
+      "hash": "193919930e1e4b5d249e0167",
+      "norm_text": "کی بود میگفت پسرا نمیتونن خرسو شکست بدن",
+      "channel": "dirty_kids",
+      "msg_id": 410115,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2966
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798201621.0,
+      "hash": "72d3792425bc368f4d3ad508",
+      "norm_text": "اسم من و دوست پسرم انقدر شبی همه که همه فکر میکنن خواهر برادریم مامانم اسمامونو ست انتخاب کرده parinaz",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541383,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2967
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798201831.0,
+      "hash": "390d6f7a57f771c352e666d1",
+      "norm_text": "برای خودم و تو بمیرم که ندارمت من آن ترنجم",
+      "channel": "sut_tw",
+      "msg_id": 157356,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2968
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798202033.0,
+      "hash": "a8261e0156b836f8be0bc749",
+      "norm_text": "وزارت بازرگانی چین اعلام کرد در صورت تصویب لایحه کنترل صادرات ایالات متحده و تبدیل آن به قانون، چین به ناچار اقدامات متقابل قاطعی را اتخاذ خواهد کرد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40596,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1170
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798202111.0,
+      "hash": "e0344213ef57fc5c8cba2f64",
+      "norm_text": "این پسره که روش کراش زدم اینجا واقعا خیلی خوبه کاش بهم محل می دادی آقا پسر آنکراش کردم دخترا خیلی براش منشن می ذارن و بازار خیلی رقابتیه درسته ارزش جنگیدن داری آقا پسر ولی من دیگه اون شوالیه سابق نیستم shabzadeh",
+      "channel": "sut_tw",
+      "msg_id": 157357,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2969
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798202115.0,
+      "hash": "ffac9238203cd4abba4d70c3",
+      "norm_text": "به نظرم حتما در دی ماه اتفاقات سیاسی و شوک آوری می افته اگر خبری نشد حتما در بهمن و اسفند امسال اتفاقاتی در پیش هست که تاریخ را جهت میدن اگر بازم خبری نشد یکسال آینده بسیار حساسه و اتفاقات و تغییرات زیادی می افته اگر یک سال آینده خبری نشد صد سال آینده حواس جمع باشه که قطعیه _بشیر_",
+      "channel": "uttweet",
+      "msg_id": 133694,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2970
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798202408.0,
+      "hash": "e64300252d835036da2d7eba",
+      "norm_text": "زندگی همینه دیگه، یه چیزایی درست می شن، یه چیزایی نه؛ یه آدمایی می مونن، یه آدمایی می رن آخرشم باید با هرچی سهمت شده، زندگی کنی فرانکشتاین",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541385,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2971
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798202418.0,
+      "hash": "3192f8654e8f12677729ef2b",
+      "norm_text": "زشت شیک رو میشه دوست داشت ولی خوشگل کدی رو هرگز amir oshagh",
+      "channel": "sut_tw",
+      "msg_id": 157358,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        2972
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/105532",
-    "dirty_kids/409879",
-    "dirty_kids/409881",
-    "dirty_kids/409882",
-    "dirty_kids/409883",
-    "rapkiingnews/105533",
-    "insiderpaper/46654",
-    "koz_lism/31768",
-    "dailyofethnicjokes/8404",
-    "dailyofethnicjokes/8405",
-    "dailyofethnicjokes/8406",
-    "dailyofethnicjokes/8407",
-    "dailyofethnicjokes/8408",
-    "dailyofethnicjokes/8409",
-    "dirty_kids/409884",
-    "rapkiingnews/105534",
-    "dirty_kids/409885",
-    "dirty_kids/409886",
-    "dirty_kids/409887",
-    "dirty_kids/409888",
-    "dirty_kids/409889",
-    "dirty_kids/409890",
-    "rapkiingnews/105535",
     "dailyofethnicjokes/8413",
     "bbtoday/99900",
     "dailyofethnicjokes/8414",
@@ -8089,6 +8066,29 @@
     "persiannbloomberg/74322",
     "persiannbloomberg/74323",
     "persiannbloomberg/74324",
-    "persiannbloomberg/74325"
+    "persiannbloomberg/74325",
+    "dirty_kids/410113",
+    "officialpersiatwiter/541377",
+    "dirty_kids/410114",
+    "officialpersiatwiter/541378",
+    "officialpersiatwiter/541379",
+    "shaantaazhgar/12266",
+    "officialpersiatwiter/541380",
+    "officialpersiatwiter/541381",
+    "footfun2020/202280",
+    "officialpersiatwiter/541382",
+    "persiannbloomberg/74326",
+    "mamlekate/105736",
+    "dirty_kids/410115",
+    "dirty_kids/410116",
+    "dirty_kids/410117",
+    "officialpersiatwiter/541383",
+    "officialpersiatwiter/541384",
+    "sut_tw/157356",
+    "ir_breakingnews/40596",
+    "sut_tw/157357",
+    "uttweet/133694",
+    "officialpersiatwiter/541385",
+    "sut_tw/157358"
   ]
 }
