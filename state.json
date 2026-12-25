@@ -18,7 +18,7 @@
     "negaaraan_ac": 13140,
     "aqvalanam": 35494,
     "factnameh": 6676,
-    "hooshvand": 839,
+    "hooshvand": 840,
     "masoudsharings": 1296,
     "codecloude": 2734,
     "caulfild": 12756,
@@ -41,11 +41,11 @@
     "wbnet": 108206,
     "nooshdaroo_web": 1825,
     "sut_tw": 157406,
-    "dirty_kids": 410176,
+    "dirty_kids": 410189,
     "jebhe_parsi": 44195,
     "futballbadtv": 275798,
     "rapkiingnews": 105699,
-    "koz_lism": 31811,
+    "koz_lism": 31812,
     "comentive": 45161,
     "dailyofethnicjokes": 8581,
     "chehreye_shahrestan": 44491,
@@ -60,66 +60,6 @@
     "footfun2020": 202310
   },
   "recent_posts": [
-    {
-      "ts": 1798183827.0,
-      "hash": "79ad35836a74abb65f87a7da",
-      "norm_text": "عاشق اینجوری نشستن گربه هام یعنی چی که خو تو شبیه یه قرص نون گنده کردی مادر؟ sabsab",
-      "channel": "sut_tw",
-      "msg_id": 157316,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2860
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798183845.0,
-      "hash": "163ba1df78cf3c1454b41d90",
-      "norm_text": "بهترین قسمت جنبش پاسخ به سوالات، اسکرین شات هاشه",
-      "channel": "aqvalanam",
-      "msg_id": 35480,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        562
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798183994.0,
-      "hash": "5f47cf6ab4b22eb925649b62",
-      "norm_text": "مری کریسمسو",
-      "channel": "jebhe_parsi",
-      "msg_id": 44186,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2861
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798184110.0,
-      "hash": "91094240dd7be15318ded2b4",
-      "norm_text": "اون یه نفر وقتی 19 75 شده و میگه خراب کردم راکل ریچل سابق",
-      "channel": "sut_tw",
-      "msg_id": 157317,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2862
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798184401.0,
-      "hash": "c08e12b567aed50b7933dff7",
-      "norm_text": "لطفا لاک زدن برای نوزاد رو گوگولایز نکنید پر از مواد شیمیایی حساسیت زاست تازه اگه خطر سرطان زایی نداشته باشه eli",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541328,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2863
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798184462.0,
       "hash": "11da951eb4daae4e9cea7487",
@@ -3739,16 +3679,18 @@
       "has_media": true
     },
     {
-      "ts": 1798218414.0,
-      "hash": "4afe8d5d4eb4b433e6964045",
-      "norm_text": "اون صدای ضبط شده ی فرماندار بم، چند ساعت بعد از زلزله که خطاب به فرماندار کرمان می گه الله اکبر الله اکبر آقای کریمی، بم ویران شد در جغرافیای کشور چیزی به نام بم وجود نداره صدای من رو از یک تل خاک می شنوید هنوز که هنوزه، بعد 23 سال، تمام قلبم رو می لرزونه فردا 5 دی ماه، سالگرد زلزله ی بم هست هیچوقت اون جمعه صبح رو یادم نمیره مشتعلعشقعلی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541447,
+      "ts": 1798235964.0,
+      "hash": "de10a4c726fc11f37208578d",
+      "norm_text": "امروز 5 دی ماه، سالروز زلزله بم هست صدای ضبط شده ی فرماندار بم، چند ساعت بعد از زلزله که خطاب به فرماندار کرمان میگه الله اکبر الله اکبر آقای کریمی، بم ویران شد در جغرافیای کشور چیزی به نام بم وجود نداره صدای من رو از یک تل خاک می شنوید هنوز که هنوزه، بعد 23 سال، تمام قلب آدم رو می لرزونه طبق گزارشات، بیش از 30 هزار نفر کشته و 40 هزار نفر مجروح شدن و خیلیا عزیزانشون رو از دست دادن",
+      "channel": "dirty_kids",
+      "msg_id": 410180,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        3096
+        3257,
+        3258,
+        3259
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798218560.0,
@@ -6099,21 +6041,69 @@
         3255
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798235948.0,
+      "hash": "ae335d53a2eb0c9a89519aaf",
+      "norm_text": "اگر باسن و شوهر، از بلاگر جماعت گرفته بشه دیگه چیزی برای ارایه ندارن",
+      "channel": "dirty_kids",
+      "msg_id": 410179,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3256
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798236002.0,
+      "hash": "e68496e7a842f21d6702f63a",
+      "norm_text": "بمناسبت سالروز عملیات کربلای چهار و فیلد مارشال شدن محسن رضایی",
+      "channel": "dirty_kids",
+      "msg_id": 410185,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3260
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798236042.0,
+      "hash": "911ad06f429fab2b76463a18",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 410187,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3261
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798237025.0,
+      "hash": "200f3b33e9d6d408f16128da",
+      "norm_text": "هشدار مدیرعامل سابق intel درباره لزوم سوءظن و هوشیاری در رقابت هوش مصنوعی با چین مدیرعامل سابق شرکت intel در برنامه future proof رسانه semafor به رقابت در حوزه فناوری های پیشرفته پرداخت او در این گفت وگو تاکید کرد که در رقابت هوش مصنوعی در برابر چین باید همواره رویکرد stay paranoid بسیار هوشیار و محتاط را حفظ کرد هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 840,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        619
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798237884.0,
+      "hash": "388cae926847454a8d49e816",
+      "norm_text": "سرهنگ این سری یه بابایی رو گیر آورده که بچش جزو نیروی انتظامیه؛ و یه کاری باهاش میکنه که طرف از هستی ساقط میشه",
+      "channel": "koz_lism",
+      "msg_id": 31812,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3262
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/409930",
-    "officialpersiatwiter/540992",
-    "uttweet/133569",
-    "nooshdaroo_web/1815",
-    "rapkiingnews/105554",
-    "officialpersiatwiter/540993",
-    "ir_breakingnews/40578",
-    "rapkiingnews/105555",
-    "rapkiingnews/105556",
-    "mohem_mat/148249",
-    "ir_breakingnews/40579",
-    "mohem_mat/148250",
     "mohem_mat/148254",
     "officialpersiatwiter/540994",
     "uttweet/133570",
@@ -8101,6 +8091,18 @@
     "vahidonline/79579",
     "persiannbloomberg/74359",
     "rapkiingnews/105699",
-    "uttweet/133740"
+    "uttweet/133740",
+    "dirty_kids/410177",
+    "dirty_kids/410178",
+    "dirty_kids/410179",
+    "dirty_kids/410180",
+    "dirty_kids/410184",
+    "dirty_kids/410185",
+    "dirty_kids/410186",
+    "dirty_kids/410187",
+    "dirty_kids/410188",
+    "dirty_kids/410189",
+    "hooshvand/840",
+    "koz_lism/31812"
   ]
 }
