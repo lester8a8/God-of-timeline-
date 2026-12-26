@@ -48,7 +48,7 @@
     "koz_lism": 31812,
     "comentive": 45161,
     "dailyofethnicjokes": 8582,
-    "chehreye_shahrestan": 44491,
+    "chehreye_shahrestan": 44492,
     "shaantaazhgar": 12269,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,18 +60,6 @@
     "footfun2020": 202310
   },
   "recent_posts": [
-    {
-      "ts": 1798184462.0,
-      "hash": "82d269a40c06e3966711d97b",
-      "norm_text": "رسانه های وابسته به جمهوری اسلامی در عراق گزارش می دهند که به دستور دولت عراق، تمامی تصاویر علی خامنه ای و قاسم سلیمانی از سطح شهرهای این کشور در حال جمع آوری است",
-      "channel": "dirty_kids",
-      "msg_id": 410101,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        2866
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798184463.0,
       "hash": "ef1283bcf16d38a16506a3dd",
@@ -6101,10 +6089,22 @@
         3264
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798246159.0,
+      "hash": "37bb7613be4487d080818870",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44492,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3265,
+        3266
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/540995",
     "codecloude/2724",
     "persiannbloomberg/74204",
     "footfun2020/202208",
@@ -8103,6 +8103,7 @@
     "rapkiingnews/105700",
     "dailyofethnicjokes/8582",
     "bbtoday/99930",
-    "bbtoday/99931"
+    "bbtoday/99931",
+    "chehreye_shahrestan/44492"
   ]
 }
