@@ -13,14 +13,14 @@
     "insiderpaper": 46694,
     "disclosetv": 22469,
     "mohem_mat": 148404,
-    "persiannbloomberg": 74453,
-    "mazene": 125226,
+    "persiannbloomberg": 74457,
+    "mazene": 125227,
     "negaaraan_ac": 13151,
     "aqvalanam": 35508,
     "factnameh": 6678,
     "hooshvand": 843,
     "masoudsharings": 1296,
-    "codecloude": 2737,
+    "codecloude": 2739,
     "caulfild": 12758,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -41,13 +41,13 @@
     "wbnet": 108217,
     "nooshdaroo_web": 1830,
     "sut_tw": 157511,
-    "dirty_kids": 410290,
+    "dirty_kids": 410292,
     "jebhe_parsi": 44208,
     "futballbadtv": 275798,
-    "rapkiingnews": 105749,
+    "rapkiingnews": 105753,
     "koz_lism": 31824,
-    "comentive": 45187,
-    "dailyofethnicjokes": 8592,
+    "comentive": 45190,
+    "dailyofethnicjokes": 8594,
     "chehreye_shahrestan": 44506,
     "shaantaazhgar": 12278,
     "gamenei": 459,
@@ -55,95 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133800,
+    "uttweet": 133801,
     "officialpersiatwiter": 541696,
-    "footfun2020": 202376
+    "footfun2020": 202377
   },
   "recent_posts": [
-    {
-      "ts": 1798269710.0,
-      "hash": "1fb567e4bd2d72acb8f35a38",
-      "norm_text": "این بنده خدا فرانک هم سومین کریسمسشو جشن گرفت ولی منچستریونایتد هنوز بعد از 811 روز نتونسته 5 تا بازی پشت هم برنده بشه تا طرف بره موهاشو کوتاه کنه ریک",
-      "channel": "footfun2020",
-      "msg_id": 202321,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3326
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798269910.0,
-      "hash": "8d45a8033b5d553c60bada6e",
-      "norm_text": "وقتی داری یکی رو بابت چیزی آروم می کنی که خودت هم باهاش دست وپنجه نرم می کنی raof",
-      "channel": "sut_tw",
-      "msg_id": 157428,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3327
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798269983.0,
-      "hash": "38fe8003e7a819b8509e9b86",
-      "norm_text": "صبحتون بخیر خوشگلای تو خونه",
-      "channel": "rapkiingnews",
-      "msg_id": 105701,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3328
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798270027.0,
-      "hash": "a4205f94c1f2757c4bfe50c4",
-      "norm_text": "متاسفانه دخترای 10 10 همیشه درگیر پسرای 4 10 میشن special zns",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541524,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3329
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798270227.0,
-      "hash": "164fd7911da8f6ec4530795b",
-      "norm_text": "احمق درس بخون؛ داری بگا میری زغال",
-      "channel": "sut_tw",
-      "msg_id": 157429,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3330
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798270357.0,
-      "hash": "7a339faa612e0d8ade8664fa",
-      "norm_text": "کله ام سیاه است با یک مدرک b2 رفته ام آلمان می بینم چه جالب آیفون تصویری ندارند، پس اینکه می گفتند مدرن هستند کجاست؟ وزارت خارجه داعش از طریق چند مرد گی که پادکست دارند از من می خواهد همین را بیایم جلوی دوربین بگویم",
-      "channel": "aqvalanam",
-      "msg_id": 35502,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        631
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798270509.0,
-      "hash": "8925f20dc372cb1275d7038d",
-      "norm_text": "erfan",
-      "channel": "sut_tw",
-      "msg_id": 157430,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3331
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798270637.0,
       "hash": "f63479cd3ad121bd3fccf337",
@@ -6098,23 +6014,93 @@
         3701
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798320092.0,
+      "hash": "96673b5f73a9f3f02410f38d",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45189,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3702
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798320559.0,
+      "hash": "649ae683ae97000a8a068865",
+      "norm_text": "چهره ی کاراکترت بین شات های ویدیو عوض می شه؟ بزرگ ترین درد ویدیوهای چندشاتی ai همینه هر شات یه آدم جدید تو این آرتیکل کامل توضیح دادم چطور با character profile و identity anchor و negative prompt هویت کاراکتر رو قفل کنی، آخر هر شات frame check بزنی، و یه skill رایگان muse هم معرفی کردم که کل این کار رو خودکار می کنه لینک مقاله در ایکس کد کلاد x com instagram youtube کدکلاد ابزارها و آموزش های کاربردی هوش مصنوعی",
+      "channel": "codecloude",
+      "msg_id": 2739,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        686
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798320661.0,
+      "hash": "ef05a10b1d19e83aa7ad1d55",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45190,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3703
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798320662.0,
+      "hash": "2db52c8ec72ad6e44032d018",
+      "norm_text": "تزیینات کریسمس در تراس خانه ای قدیمی در خیابان سنایی تهران عکس از امیر حسین براتلو",
+      "channel": "dirty_kids",
+      "msg_id": 410291,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3704
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798320663.0,
+      "hash": "d9d0fd3991c1801e9366bc92",
+      "norm_text": "انقد راحت بنظر میاد دلم میخاد درستتش کنم",
+      "channel": "dirty_kids",
+      "msg_id": 410292,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3705
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798320679.0,
+      "hash": "db8d189e6bdd18fef556fcd0",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8594,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3706
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798320939.0,
+      "hash": "e20cc0c0d9c7256bfe58d832",
+      "norm_text": "شبکه 12 اسراییل، به نقل از منیر الربیع، روزنامه نگار لبنانی بلال داغر ابوعیسی ، مسیول حزب الله در منطقه جبل لبنان، یکی از مسیولان مسدود کردن جاده منتهی به فرودگاه بیروت و تعطیلی مرکز دفن زباله کوستا براوا است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74457,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1368
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "comentive/45132",
-    "sut_tw/157276",
-    "officialpersiatwiter/541245",
-    "aqvalanam/35458",
-    "sut_tw/157277",
-    "officialpersiatwiter/541246",
-    "dirty_kids/410041",
-    "dirty_kids/410042",
-    "dirty_kids/410043",
-    "dirty_kids/410045",
-    "uttweet/133651",
-    "aqvalanam/35459",
-    "sut_tw/157278",
-    "officialpersiatwiter/541247",
     "persiannbloomberg/74243",
     "persiannbloomberg/74244",
     "uttweet/133652",
@@ -8100,6 +8086,20 @@
     "dirty_kids/410289",
     "dirty_kids/410290",
     "footfun2020/202376",
-    "persiannbloomberg/74453"
+    "persiannbloomberg/74453",
+    "mazene/125227",
+    "persiannbloomberg/74454",
+    "footfun2020/202377",
+    "persiannbloomberg/74455",
+    "persiannbloomberg/74456",
+    "uttweet/133801",
+    "comentive/45189",
+    "codecloude/2739",
+    "comentive/45190",
+    "dirty_kids/410291",
+    "dirty_kids/410292",
+    "dailyofethnicjokes/8594",
+    "rapkiingnews/105753",
+    "persiannbloomberg/74457"
   ]
 }
