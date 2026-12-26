@@ -47,7 +47,7 @@
     "rapkiingnews": 105757,
     "koz_lism": 31825,
     "comentive": 45190,
-    "dailyofethnicjokes": 8594,
+    "dailyofethnicjokes": 8612,
     "chehreye_shahrestan": 44507,
     "shaantaazhgar": 12278,
     "gamenei": 459,
@@ -60,162 +60,6 @@
     "footfun2020": 202377
   },
   "recent_posts": [
-    {
-      "ts": 1798272427.0,
-      "hash": "5e4d5a6305c87b9100c312b8",
-      "norm_text": "چت کردن با مامان باباها واقعا عذاب وجدان بهت میده، میبینی کلی مطالب مختلف میفرستن و تو با دو تا ایموجی کارو جمع میکنی، بعد وقتی یه عکس یا خبر عادی واسشون میفرستی کلی ازت تشکر میکنن و ماچ و بوست میکنن مارتین تایلر",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541530,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3351
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798272555.0,
-      "hash": "04903b1c52f1e1946815bc71",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8584,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3352
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798272690.0,
-      "hash": "a7b03cd79054e8ee71495cea",
-      "norm_text": "رومانو الکساندر آرنولد جایی نمیره و در ریال مادرید می مونه به وجود داشتن پیشنهاد از تیم های بزرگ، این بازیکن همچنان به ریال مادرید متعهده و مطمینه که سهم بزرگی در این تیم خواهد داشت ریک",
-      "channel": "footfun2020",
-      "msg_id": 202324,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3353
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798272775.0,
-      "hash": "a3c1d1bea76d7474522cf48e",
-      "norm_text": "همه مدرسن",
-      "channel": "rapkiingnews",
-      "msg_id": 105703,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3354
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798272952.0,
-      "hash": "77be3231b809ae4d7fa16212",
-      "norm_text": "طرح بیمه کارگران پلتفرمی به مجلس ارایه شد به گزارش تسنیم، میثم ظهوریان، نایب رییس کمیسیون اقتصادی مجلس، از ارایه طرح بیمه کارگران پلتفرمی به هیات رییسه مجلس با امضای 51 نماینده خبر داد براساس این طرح، سکوهای ارایه دهنده خدمات فضای مجازی در صورت داشتن شرایط مشخص، کارفرما محسوب خواهند شد تعیین دستمزد، نظارت و تشویق و تنبیه الگوریتمی، الزام به رعایت دستورالعمل های رفتاری یا پوشش، محدودیت همکاری با سایر سکوها و محدود کردن ساعات کاری و پذیرش سفارش، پنج شاخص این طرح هستند اعمال دست کم دو شاخص، سکوها را مشمول قانون کار و تامین اجتماعی می کند سکوهای مشمول باید نیروهای فاقد بیمه اجباری از محل فعالیت دی",
-      "channel": "startup360",
-      "msg_id": 10619,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        633
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798273045.0,
-      "hash": "6fdaa61eccc5586d8c6e6286",
-      "norm_text": "آپدیت جدید usque منتشر شد؛ نسخه 0 4 1 کلاینت متن باز cloudflare warp در این نسخه قابلیت های جدیدی دریافت کرده امکان انتخاب کشور خروجی warp انتخاب سرور proton vpn بر اساس شهر انتخاب کشور در vpn gate و پیدا کردن خودکار سرور فعال تعویض خودکار سرور vpn gate در صورت قطعی اضافه شدن مسیریابی به ازای هر برنامه در ویندوز بهبود اتصال هنگام جابه جایی بین وای فای و اینترنت موبایل بهبود عملکرد، کاهش تاخیر و رفع مشکلات اتصال دانلود و مشاهده تغییرات نسخه جدید اندروید لینوکس ویندوز مک vpnclub",
-      "channel": "wbnet",
-      "msg_id": 108207,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        634
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798273179.0,
-      "hash": "2eb0256be50e47035a76ddc1",
-      "norm_text": "غافل گیری تازه؟ به نظرم ایالات متحده از به قدرت رسیدن یک نیروی اصطلاحا عمل گرا در ایران نومید شده است با نیروی اصطلاحا ایدیولوژیک هم نه سر سازش و نه امکان همکاری دارد این دو گزاره، بدین معناست که سردمداران آمریکا و متحدان شان در منطقه و جهان، نه شانسی برای توافق می بینند و نه حاضرند اوضاع را به همین نحو به حال خود رها کنند با این حساب، می خواهند چه کنند؟ من واقعا نمی دانم حدسم اما این است که در پشت پرده در حال طراحی برنامه محرمانه ای هستند که قرار است از هر جهت غافلگیرکننده باشد",
-      "channel": "mohem_mat",
-      "msg_id": 148365,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1252
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798273210.0,
-      "hash": "738799fa7ba36616d841a6c9",
-      "norm_text": "δμir",
-      "channel": "sut_tw",
-      "msg_id": 157437,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3355
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798273211.0,
-      "hash": "432230908a90fc8a5c7c6e92",
-      "norm_text": "سوالم اینه که واقعا چرا sara",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541532,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3356
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798273216.0,
-      "hash": "eeb3c45a9e1acba8617f6601",
-      "norm_text": "این سریال رو ببینید مینی سریال چهار قسمتی بریتانیایی خوراک یک روز یا شب خوش ریتم با بازی های عالی استنلی مینویسد",
-      "channel": "uttweet",
-      "msg_id": 133747,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3357
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798273564.0,
-      "hash": "017826c1d01e8e7afba53991",
-      "norm_text": "new linkedin founder reid hoffman warns of cybersecurity apocalypse in 2027",
-      "channel": "insiderpaper",
-      "msg_id": 46691,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1253
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798273620.0,
-      "hash": "5bd76208ef3f9a6b334a7a7d",
-      "norm_text": "چک های رمزدار جای خود را به چک های تضمین شده دادند با اجرای مرحله دوم طرح بانک مرکزی از اول دی ماه 1405، پذیرش و واگذاری چک های رمزدار در سامانه چکاوک متوقف شد دارندگان این چک ها برای دریافت وجه باید به شعبه مقصد مراجعه کنند و فرم های مربوط را تکمیل کنند بانک مرکزی با هدف افزایش شفافیت و قابلیت رهگیری مبادلات بانکی، چک تضمین شده را جایگزین چک رمزدار کرده است صدور این چک از طریق سامانه صیاد انجام می شود و دریافت کنندگان می توانند با استفاده از شناسه 16 رقمی صیادی، اطلاعات و اصالت آن را استعلام کنند حذف چک رمزدار بخشی از برنامه بانک مرکزی برای توسعه ابزارهای پرداخت الکترونیکی است براساس نقشه راه",
-      "channel": "startup360",
-      "msg_id": 10620,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        635
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798273627.0,
-      "hash": "602cef84ec58646417e13d25",
-      "norm_text": "گاهی خشممون رو سر نزدیک ترین آدم های زندگیمون خالی می کنیم؛ نه چون دوستشون نداریم، بلکه چون کنارشون احساس امنیت بیشتری می کنیم وقتی نمی تونیم از دنیای بی رحمی که بهمون سخت گرفته عصبانی باشیم، گاهی ناخودآگاه خشممون رو سر آدم هایی خالی می کنیم که می دونیم تنهامون نمی ذارن ریحانه مقدم فلاح",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541533,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3358
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798273987.0,
       "hash": "0c5b8db858973449c57f9a13",
@@ -6097,27 +5941,165 @@
         1382
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798327016.0,
+      "hash": "3c6c14c488215a8884909412",
+      "norm_text": "اینهمه جوک من گفتم یه جوک هم شما بگید",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8595,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3717
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327098.0,
+      "hash": "5b5020fbbc04cb1d07e69ead",
+      "norm_text": "یه روز یه تورکه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8596,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3718
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327098.0,
+      "hash": "14536d348e53fa1aef2fd16e",
+      "norm_text": "یه روز یه ترکه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8597,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3719
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327117.0,
+      "hash": "2ebfb199681c80508dc85561",
+      "norm_text": "تفکر کندوییه؟",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8600,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3720
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327150.0,
+      "hash": "ad902d8f64a673000650cd44",
+      "norm_text": "برای پاسداشت پارسی hive mind رو ترجمه کردم فردوسی آسوده بخواب",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8601,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3721
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327195.0,
+      "hash": "59d6a2430b11ad1c86d21c8d",
+      "norm_text": "مشهد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8602,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3722
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327195.0,
+      "hash": "b704cde2f667bd8382a04c6f",
+      "norm_text": "یه روز یه مشهدیه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8605,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3723
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327331.0,
+      "hash": "5e14dcbde2a46b26b4b62dce",
+      "norm_text": "از نظرتون فعالیت کدوم روز چنل خیلی خوب بوده؟ یعنی مثلا بگید 6 اکتبر همه جوک هاش عالی بود یا همچین چیزی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8606,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3724
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327578.0,
+      "hash": "fcb1da14cd1a45232bc36bbb",
+      "norm_text": "مورد علاقه خودم 13 نوامبره",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8607,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3725
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327751.0,
+      "hash": "481356ab5723bf671a5513f9",
+      "norm_text": "بهترین روز های فعالیت چنل",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8609,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3726
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798327841.0,
+      "hash": "525219bc4e6ac82822b416b3",
+      "norm_text": "لرا این به این گندگی رو میبینن بعد تصمیم میگیرن پیوی پیام بدن",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8610,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3727
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798327942.0,
+      "hash": "f8e209ceef922d8116b2cee2",
+      "norm_text": "بخسفیم بابا حال فعالیت نیست",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8611,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3728
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798327953.0,
+      "hash": "b745025730eefbf92e9119cd",
+      "norm_text": "کیرم تو مشهد همه چیز تقصیر مشهده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8612,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3729
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/541252",
-    "ir_breakingnews/40586",
-    "sut_tw/157282",
-    "dirty_kids/410049",
-    "dirty_kids/410051",
-    "uttweet/133654",
-    "sut_tw/157283",
-    "dirty_kids/410054",
-    "rapkiingnews/105625",
-    "dirty_kids/410058",
-    "officialpersiatwiter/541253",
-    "mamlekate/105723",
-    "sut_tw/157284",
-    "ir_breakingnews/40587",
-    "mazene/125183",
-    "officialpersiatwiter/541254",
-    "ir_breakingnews/40588",
-    "sut_tw/157285",
     "footfun2020/202250",
     "uttweet/133655",
     "officialpersiatwiter/541255",
@@ -8099,6 +8081,24 @@
     "vahidonline/79585",
     "koz_lism/31825",
     "mamlekate/105752",
-    "mamlekate/105753"
+    "mamlekate/105753",
+    "dailyofethnicjokes/8595",
+    "dailyofethnicjokes/8596",
+    "dailyofethnicjokes/8597",
+    "dailyofethnicjokes/8598",
+    "dailyofethnicjokes/8599",
+    "dailyofethnicjokes/8600",
+    "dailyofethnicjokes/8601",
+    "dailyofethnicjokes/8602",
+    "dailyofethnicjokes/8603",
+    "dailyofethnicjokes/8604",
+    "dailyofethnicjokes/8605",
+    "dailyofethnicjokes/8606",
+    "dailyofethnicjokes/8607",
+    "dailyofethnicjokes/8608",
+    "dailyofethnicjokes/8609",
+    "dailyofethnicjokes/8610",
+    "dailyofethnicjokes/8611",
+    "dailyofethnicjokes/8612"
   ]
 }
