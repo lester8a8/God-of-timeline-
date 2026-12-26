@@ -13,9 +13,9 @@
     "insiderpaper": 46693,
     "disclosetv": 22469,
     "mohem_mat": 148396,
-    "persiannbloomberg": 74406,
-    "mazene": 125220,
-    "negaaraan_ac": 13149,
+    "persiannbloomberg": 74407,
+    "mazene": 125221,
+    "negaaraan_ac": 13150,
     "aqvalanam": 35508,
     "factnameh": 6678,
     "hooshvand": 843,
@@ -41,145 +41,25 @@
     "wbnet": 108216,
     "nooshdaroo_web": 1830,
     "sut_tw": 157499,
-    "dirty_kids": 410268,
+    "dirty_kids": 410269,
     "jebhe_parsi": 44204,
     "futballbadtv": 275798,
-    "rapkiingnews": 105726,
+    "rapkiingnews": 105730,
     "koz_lism": 31820,
     "comentive": 45179,
-    "dailyofethnicjokes": 8590,
+    "dailyofethnicjokes": 8592,
     "chehreye_shahrestan": 44506,
-    "shaantaazhgar": 12274,
+    "shaantaazhgar": 12276,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133784,
-    "officialpersiatwiter": 541643,
-    "footfun2020": 202364
+    "officialpersiatwiter": 541647,
+    "footfun2020": 202365
   },
   "recent_posts": [
-    {
-      "ts": 1798231810.0,
-      "hash": "ba9270a486c693cb395bec48",
-      "norm_text": "رونالدو",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8536,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3207
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231815.0,
-      "hash": "ef41dc47b8c9228b3669e0b5",
-      "norm_text": "استفاده ی درست از هوش مصنوعی قلبم گرفت",
-      "channel": "dirty_kids",
-      "msg_id": 410171,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3208
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798231850.0,
-      "hash": "d0f92830a56d19720278a0ab",
-      "norm_text": "سه نفر دیگه هم تا الان گفتن رونالدو",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8538,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3209
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231861.0,
-      "hash": "a26a721af49f4f2695d1d480",
-      "norm_text": "آره بیبی من چند تا سفر خارجی رفتم مثل بلبل صحبت میکنم بلبل آمی مربا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541499,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3210
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798231873.0,
-      "hash": "0cc372150a72cebbcc9989a5",
-      "norm_text": "angry video game nerd avgn",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8539,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3211
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231873.0,
-      "hash": "564fdc121a69b17f988136ec",
-      "norm_text": "veritasium",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8540,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3212
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231882.0,
-      "hash": "ad627f19b01b0a0806c365cd",
-      "norm_text": "تا اینجا دو نفر توپ میدونن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8541,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3213
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231917.0,
-      "hash": "03a38f64d28c9a4bf3f79373",
-      "norm_text": "صد گازیلیون نفر هم گفتن نیما تکیدو که نمیدونم کیه ولی مطمینم محتواش slop خالصه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8542,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3214
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231933.0,
-      "hash": "418e85d1eb236377357a24ab",
-      "norm_text": "و isorrowproductions",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8543,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3215
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231999.0,
-      "hash": "a390c578bce44c80fd029188",
-      "norm_text": "من خودم مورد علاقه هامو بخوام بگم emplemon scott the woz",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8545,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3216
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798232006.0,
       "hash": "9f497e5245efeae85b5596f6",
@@ -6095,24 +5975,129 @@
         3597
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798307553.0,
+      "hash": "c0a9bc2afc7c4cbb469b0d7f",
+      "norm_text": "نهاد عراقی تحت مدیریت آمریکا بازداشت اعضای کتایب حزب الله تا دستگیری همه رهبران ادامه دارد سرویس مبارزه با تروریسم عراق که توسط آمریکا تاسیس و مدیریت می شود اعلام کرد با هر کسی که امنیت و ثبات این کشور را تهدید کند با مشت آهنین برخورد خواهد کرد خبرگزاری فرانسه به نقل از یک منبع امنیتی عراقی نوشت کارزار بازداشت اعضای کتایب حزب الله تا زمان بازداشت تمامی رهبران این گروه ادامه خواهد یافت بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74407,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1325
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798307581.0,
+      "hash": "81e927830c7d5690a2998f2e",
+      "norm_text": "اسنپ واقعا عجیب شده، یه اسنپ گرفتم ماشین اومد دیدم یه خانم عقب نشسته، به راننده گفتم اقا ایشون پیاده نمیشه؟ گفت نه خانم لج کرده یک ساعته نشسته شما سوار شو، هیچی دیگه سوار شدم سه تایی رفتیم خونمون پیاده شدم اونا رفتن سراغ مسافر بعدی جکال",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541644,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3598
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798308038.0,
+      "hash": "a516ed864fbdc6d4b662684d",
+      "norm_text": "گویند شخصی به منزل دوستی رفت صاحب خانه کاسه ای شیر نزد او نهاد و گفت میل فرمایید که ماست، پنیر، روغن و کره از شیر است میهمان بخورد و دم نزد و رفت و صاحب خانه را به خانه ی خود دعوت کرد روز موعد یک شاخه مو نزد وی نهاد و گفت میل فرمایید که دوشاب، حلوا، شیره، کشمش و غیره از همین عمل می آید نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13150,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        683
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798308287.0,
+      "hash": "8d38c0ecaf8494c5e36c1cd4",
+      "norm_text": "v λ n t λ پلی لیست من،شایدم دیگه مال تو",
+      "channel": "rapkiingnews",
+      "msg_id": 105727,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3599
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798308361.0,
+      "hash": "6496e2fe3c7016e2ddafa7a1",
+      "norm_text": "به ترکه میگن بچه کجایی؟ میگه تهران میگن کجای تهران؟ میکه کیلومتر 740 جاده اردبیل",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8592,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3600
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798308368.0,
+      "hash": "d3f9128f5c1cb215f261943d",
+      "norm_text": "دیوید اورنشتاین بایرن مونیخ علاقمند به جذب مارکوس رشفورده از اونجایی که یونایتد تو منطقه سقوطه نمیخواد اجازه بده که این بازیکن جدا بشه و جدایی قطعی این بازیکن منوط به پیدا کردن یه جایگزین شده ریک",
+      "channel": "footfun2020",
+      "msg_id": 202365,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3601
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798308460.0,
+      "hash": "a7d2cbd777da137aaf9365dd",
+      "norm_text": "وقتی گوجه 500 تومن میشه، رقص و جشن کریسمسی آزاد میشه خودجوشه حکومت پشتشه",
+      "channel": "dirty_kids",
+      "msg_id": 410269,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3602
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798308620.0,
+      "hash": "947c934f09b8408910e7de37",
+      "norm_text": "قالیباف باید از وضعیت نه جنگ نه صلح خارج شیم",
+      "channel": "shaantaazhgar",
+      "msg_id": 12275,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3603
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798308841.0,
+      "hash": "55fcf6ebdb2760df42620954",
+      "norm_text": "تو رو خدا قبل از اینکه کار از کار بگذره، کاندوم استفاده کنید دختره با استرس اومده بود داروخونه، می گفت ببخشید، قرص آمبولانسی می خوام زوفا عسلی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541647,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3604
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798308961.0,
+      "hash": "6c12b690d726a9652ace6460",
+      "norm_text": "یا من نگهدارتم یا خدانگهدارت",
+      "channel": "rapkiingnews",
+      "msg_id": 105730,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3605
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "comentive/45124",
-    "sut_tw/157261",
-    "officialpersiatwiter/541189",
-    "sut_tw/157262",
-    "mazene/125182",
-    "footfun2020/202244",
-    "officialpersiatwiter/541190",
-    "comentive/45125",
-    "jebhe_parsi/44167",
-    "uttweet/133630",
-    "insiderpaper/46680",
-    "comentive/45127",
-    "comentive/45128",
-    "ir_breakingnews/40584",
-    "aqvalanam/35450",
     "officialpersiatwiter/541191",
     "aqvalanam/35451",
     "aqvalanam/35452",
@@ -8097,6 +8082,21 @@
     "chehreye_shahrestan/44506",
     "footfun2020/202364",
     "rapkiingnews/105726",
-    "persiannbloomberg/74406"
+    "persiannbloomberg/74406",
+    "persiannbloomberg/74407",
+    "officialpersiatwiter/541644",
+    "mazene/125221",
+    "negaaraan_ac/13150",
+    "officialpersiatwiter/541645",
+    "rapkiingnews/105727",
+    "dailyofethnicjokes/8592",
+    "footfun2020/202365",
+    "officialpersiatwiter/541646",
+    "dirty_kids/410269",
+    "shaantaazhgar/12275",
+    "shaantaazhgar/12276",
+    "officialpersiatwiter/541647",
+    "rapkiingnews/105728",
+    "rapkiingnews/105730"
   ]
 }
