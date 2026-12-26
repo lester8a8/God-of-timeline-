@@ -12,8 +12,8 @@
     "twitter_neviss": 62570,
     "insiderpaper": 46693,
     "disclosetv": 22469,
-    "mohem_mat": 148395,
-    "persiannbloomberg": 74405,
+    "mohem_mat": 148396,
+    "persiannbloomberg": 74406,
     "mazene": 125220,
     "negaaraan_ac": 13149,
     "aqvalanam": 35508,
@@ -37,286 +37,29 @@
     "narimangharib": 1943,
     "mohammadaleph": 3650,
     "socialmediaanalysis": 1224,
-    "startup360": 10630,
+    "startup360": 10631,
     "wbnet": 108216,
     "nooshdaroo_web": 1830,
-    "sut_tw": 157493,
-    "dirty_kids": 410254,
-    "jebhe_parsi": 44203,
+    "sut_tw": 157499,
+    "dirty_kids": 410268,
+    "jebhe_parsi": 44204,
     "futballbadtv": 275798,
-    "rapkiingnews": 105724,
+    "rapkiingnews": 105726,
     "koz_lism": 31820,
     "comentive": 45179,
     "dailyofethnicjokes": 8590,
-    "chehreye_shahrestan": 44504,
-    "shaantaazhgar": 12271,
+    "chehreye_shahrestan": 44506,
+    "shaantaazhgar": 12274,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133778,
-    "officialpersiatwiter": 541639,
-    "footfun2020": 202362
+    "uttweet": 133784,
+    "officialpersiatwiter": 541643,
+    "footfun2020": 202364
   },
   "recent_posts": [
-    {
-      "ts": 1798228950.0,
-      "hash": "b017d55835c31826dd8fcbf4",
-      "norm_text": "کیوت ترین کلیپ که دیدم",
-      "channel": "dirty_kids",
-      "msg_id": 410165,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3183
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798229041.0,
-      "hash": "46ca50acde337c01c6ad7a52",
-      "norm_text": "همچو مریم، جان از آن آسیب جیب حامله شد از مسیح دلفریب آن مسیحی نه که بر خشک و ترست آن مسیحی کز مساحت برترست پس ز جان جان چو حامل گشت جان از چنین جانی شود حامل جهان پس جهان زاید جهانی دیگری این حشر را وا نماید محشری مولانا",
-      "channel": "mohem_mat",
-      "msg_id": 148359,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1230
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798229121.0,
-      "hash": "74aef855e4db333a743cf7ac",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45157,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3184
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798229159.0,
-      "hash": "6276b11c54515a0c18c9c4a4",
-      "norm_text": "مووان کردن به معنی فراموش کردن نیست مووان یعنی وقتی ماجرا رو تعریف میکنی دیگه تحت تاثیر قرار نمی گیری؛فقط تعریف میکنی و بی تفاوتی",
-      "channel": "rapkiingnews",
-      "msg_id": 105692,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3185
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798230036.0,
-      "hash": "c5f62b1d7db4602a5c909d79",
-      "norm_text": "یکی از دوستام اعتقاد داشت فوت کردن چای و غذا، بسیار کار زشت و ناپسندیه مام خانوادگی رفتیم خونشون طوفان بپا کردیم موقع چای خوردن و به خاندانشون فحاشی کردیم ناخواسته farnaz khatoon",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541487,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3186
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798230332.0,
-      "hash": "1fa506fa32c4b6626596658a",
-      "norm_text": "این دنیا تا ابد یه کریسمس کنار اکیپ فرندز بهم بدهکاره imamir",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541488,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3187,
-        3188,
-        3189,
-        3190,
-        3191,
-        3192
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798230379.0,
-      "hash": "451ab8e3537ffcca05fb6683",
-      "norm_text": "صحنه ای باورنکردنی در اسراییل احمد طیبی، از نمایندگانی که بقای دولت آیزنکوت به حمایت اون ها وابسته ست، در شهر طیبه روی دوش جمعیت حمل می شه و پرچم فلسطین رو به اهتزاز درمیاره",
-      "channel": "twitter_neviss",
-      "msg_id": 62548,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1231
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798230601.0,
-      "hash": "16066df743e92f84e0a2fa71",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45161,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3193
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798230640.0,
-      "hash": "9e2cf16107b29937403321dd",
-      "norm_text": "تستسرون یک مرد میتونه همینقد زیر خط فقر باشه",
-      "channel": "dirty_kids",
-      "msg_id": 410168,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3194
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798230641.0,
-      "hash": "d27169809c40a277c1008a7a",
-      "norm_text": "تو آمریکا یه نفر بازیگر نقش مردعنکبوتی رو گیر انداخته میگه هر وقت چیزی دلت خواست خواهرهای من هستن میتونی باهاشون سکس کنی و باردارشون کنی، خانوادگی عاشق مرد عنکبوتی هستیم",
-      "channel": "dirty_kids",
-      "msg_id": 410169,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3195
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798230932.0,
-      "hash": "93d291f3274a057eaf0e92cd",
-      "norm_text": "با خواهرم داشتیم از خیابون رد میشدیم یهو یه پرایدی پیچید جلو سمندی دعوا شد سمندیه به پرایدیه گفت جمع کن برو بابا شبیه معلم فیزیکایی و خواهرم جییییغ زد گفت واقعا اون معلم فیزیکمونه جدی پخش زمین شدیم از خنده هنوز باور نمیکنم نشاط",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541495,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3196
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231091.0,
-      "hash": "d2c03876bcf14644613027fd",
-      "norm_text": "داداش جوک قومیتی فرق داره با هدف گرفتن یک شهر اصلا کار درستی نیست",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8531,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3198
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798231139.0,
-      "hash": "747831a57c7118c4f8ce5fd1",
-      "norm_text": "راستی 36 هزار نفر شدیم به امید 1 میلیون شدن که بتوانیم همگی باهم حمله کنیم مشهد",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8532,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3199
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231161.0,
-      "hash": "f9a3f44574a1b5ea8fd0f405",
-      "norm_text": "مشهد ahh reply",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8533,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3200
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231184.0,
-      "hash": "b65ae53e12def17cc3bb55b9",
-      "norm_text": "طرف فکر کنم زود میخوابه ندیده شبا من چیکار میکنم اینجا",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8534,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3201
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231233.0,
-      "hash": "15169e45915855595977c102",
-      "norm_text": "واسه اولین باره میبینم ولادت حضرت علی و کریسمس رو یجا میگیرن شراره",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541496,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3202
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798231434.0,
-      "hash": "f01838690824baf6a8263ce7",
-      "norm_text": "قیمت گازوییل در امریکا برای اولین بار از ماه جولای به زیر 5 دلار در هر گالن رسید و نگرانی ها در مورد تورم را کاهش داد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40611,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1232
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798231501.0,
-      "hash": "3f14ef52ce35a562b8e44d0c",
-      "norm_text": "نساجی به تیم ملی امید بازیکن نمی دهد باشگاه نساجی ضمن عذرخواهی از کادر فنی تیم ملی امید، اعلام کرد به دلیل حساسیت مسابقات لیگ و لزوم حفظ آمادگی بازیکنان، حضور چهار بازیکن دعوت شده افشین صادقی، علیرضا آراسته، ابوالفضل کوهی، محمد حسین زاده فرد در اردوی آماده سازی تیم ملی امید امکان پذیر نیست opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541497,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3203
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798231561.0,
-      "hash": "bdd218345a5c5e7975980682",
-      "norm_text": "ولی زمان مناسب برای تحویل سال همین نوروزه واقعا بهار میاد، زمین زنده و خوشگل میشه چیه کریسمس وسط یخ بندون و تاریکی فدایی رابرت دنیرو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541498,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3204
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798231753.0,
-      "hash": "8e366cb4850d96eaadd5d6a8",
-      "norm_text": "عمرا دیگه گل از این عجیب تر ببینید گل اول تیم زنان ملوان مقابل ایستا rgh",
-      "channel": "footfun2020",
-      "msg_id": 202309,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3205
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798231765.0,
-      "hash": "93135dcefd65f91a7b5ee9fb",
-      "norm_text": "یوتیوبرای مورد علاقتون رو بگید اگه یوتیوبری که میبینید فارسی زبانه نگید",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8535,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3206
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798231810.0,
       "hash": "ba9270a486c693cb395bec48",
@@ -4503,16 +4246,16 @@
       "has_media": false
     },
     {
-      "ts": 1798292911.0,
-      "hash": "2fb04852e723f40739687b73",
-      "norm_text": "هیچ وقت به فکر انتقام از کسانی که آزارم دادند نیفتادم؛ زندگی از من خلاق تر است سیمون دوبووار _yūgen reza_",
-      "channel": "uttweet",
-      "msg_id": 133767,
+      "ts": 1798307161.0,
+      "hash": "ec7a055b001bb2df2da93fa8",
+      "norm_text": "هیچ وقت به فکر انتقام از کسانی که آزارم دادند نیفتادم؛ زندگی از من خلاق تر است سیمون دوبووار",
+      "channel": "dirty_kids",
+      "msg_id": 410267,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        3482
+        3594
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798292946.0,
@@ -6100,43 +5843,261 @@
         3577
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798305761.0,
+      "hash": "8d7200b5ba03d1f4f82c66b1",
+      "norm_text": "روز تولد و مرگ بیضایی یکیه چند تا هنرمند دیگه هم اینطوری بودن شکسپیر، اوزو و کریس مارکر hessam amiri",
+      "channel": "mohem_mat",
+      "msg_id": 148396,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1324
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798305844.0,
+      "hash": "1574ad62d48a37f847699d7d",
+      "norm_text": "amir",
+      "channel": "sut_tw",
+      "msg_id": 157494,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3578
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798305918.0,
+      "hash": "8bcab3633642d766899c4788",
+      "norm_text": "پرواز هواپیماهای ارتش عراق در آسمان پایتخت",
+      "channel": "dirty_kids",
+      "msg_id": 410257,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3579
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798305926.0,
+      "hash": "914ffd879744c97c552444a4",
+      "norm_text": "شاهکار اینه حرفم نباشه مهکام خامون",
+      "channel": "sut_tw",
+      "msg_id": 157495,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3580
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798305963.0,
+      "hash": "cd5db5e659490433fe34358d",
+      "norm_text": "داگلاس بعد 8 سال از پیش عمو جلال رفت cheshmasali",
+      "channel": "sut_tw",
+      "msg_id": 157496,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3581
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798305995.0,
+      "hash": "8f712605fad5cdd8e7e9b5b7",
+      "norm_text": "الان مردم عراق توی خیابون دارن یکصدا فریاد میزنند صدام حسین روحت شاد",
+      "channel": "shaantaazhgar",
+      "msg_id": 12273,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3582
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798306021.0,
+      "hash": "012793b520b788ae162f79ea",
+      "norm_text": "آدم توی خیابون با باسن برهنه بچرخه شرف داره به اینکه روی پست اینستاش ai content بخوره tantan",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541640,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3583
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798306023.0,
+      "hash": "5e2c7ee76a57f614efeeef12",
+      "norm_text": "رمان کتاب درسی نیست، زیر جملاتش خط نکش دخو",
+      "channel": "sut_tw",
+      "msg_id": 157497,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3584
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798306083.0,
+      "hash": "17e8787992e4dd5e09dcc29b",
+      "norm_text": "من واقعا آدم خوبی ام، اصلا نمی فهمم این همه اتفاق بد توی زندگی من چه غلطی می کنن sadjat",
+      "channel": "sut_tw",
+      "msg_id": 157498,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3585
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798306381.0,
+      "hash": "5a12b4a5d5fb3e16a9a3714e",
+      "norm_text": "بزرگسالی یعنی پمپ بنزین مورد علاقه داری dare",
+      "channel": "uttweet",
+      "msg_id": 133779,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3586
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798306383.0,
+      "hash": "d6b2c29bc5cfeb1931027632",
+      "norm_text": "مدیرعامل گوددی در مصاحبه شغلی به چه نکاتی توجه می کند؟ آمان بوتانی، مدیرعامل گوددی، سه نشانه هشداردهنده را در مصاحبه های استخدامی معرفی کرده است نخستین مورد، ناتوانی متقاضی در بیان تجربه یک شکست بزرگ است؛ موضوعی که از نگاه او می تواند نشانه صداقت نداشتن یا ریسک پذیر نبودن فرد باشد دومین نشانه، ناتوانی در توضیح آموخته ها و چگونگی سازگاری با تغییرات است بوتانی معتقد است با توجه به تغییرات مداوم صنعت فناوری، شرکت ها به افرادی نیاز دارند که از تجربه های تازه استقبال کنند، از اشتباهات خود درس بگیرند و بتوانند با شرایط جدید سازگار شوند سومین نشانه، تمرکز بر شرح وظایف به جای توضیح نتایج واقعی کار است",
+      "channel": "startup360",
+      "msg_id": 10631,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        682
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798306441.0,
+      "hash": "82f0d97c4d52aeeddfd85e5b",
+      "norm_text": "انقدر ازت بدم میاد که اگه هشت سالم بود و برچسب باربی بودی، می چسبوندمت _𓂉_",
+      "channel": "uttweet",
+      "msg_id": 133781,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3587
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798306536.0,
+      "hash": "f42891d8fc57afea029e2866",
+      "norm_text": "خیلی جاها، خیلیارو که می بینم به این جمله ی یونگ میرسم؛ شما سرنوشت خود را در مسیری ملاقات می کنید که از آن اجتناب می ورزید _samia_",
+      "channel": "uttweet",
+      "msg_id": 133782,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3588
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798306581.0,
+      "hash": "b04bafff3b4f3ad11255f738",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44505,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3589
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798306590.0,
+      "hash": "0e35c44fa28db907fbd81845",
+      "norm_text": "_شین؛_",
+      "channel": "uttweet",
+      "msg_id": 133783,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3590
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798306621.0,
+      "hash": "463fc2fb71641e3fa3f58a5b",
+      "norm_text": "شرایط استفاده از کارآموزی 1 دانشجو یا فارغ التحصیل دانشگاه ترجیحا رشته های مرتبط با کامپیوتر یا برق 2 سن کمتر از 30 سال 3 ساکن استان تهران و عدم اشتغال علاقه مندانی که حایز شرایط هستند جهت انجام مصاحبه منابع انسانی، لطفا نام و نام خانوادگی و شماره تماس خود را به id زیر ارسال نموده تا کارشناسان ایفل در اولین فرصت با آنها تماس بگیرند آدرس تهران خیابان کریمخان زند، نبش میرزای شیرازی، جنب نشر چشمه، پلاک 111، واحد دوم شرقی instagram com amirmokhtarinet تلفن 02188908380",
+      "channel": "uttweet",
+      "msg_id": 133784,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3591
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798306824.0,
+      "hash": "2d31065852c730f6dcfbb119",
+      "norm_text": "باز امروز مادری گفت پسرم قبل از مریضی، خیلی بچه ی خوبی بود بچه ی خوب همیشه می ترسانتم؛ بچه ی خوب در فرهنگ ایرانی، بچه ی بیمار است اخته شده، بی اعتراض، بی اراده، بی مرز، بی صدا، افسارزده و رام اراده ی قدرت؛ درختی که هیزم شد دکتر روح الله صدیق",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541642,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3592
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798307120.0,
+      "hash": "84307d5daa2b0a1fba618a98",
+      "norm_text": "بهترین گزینه برای ایفای نقش وریانت وایت پروفسور اسنیپ در سریال هری پاتر alireza",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541643,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3593
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798307179.0,
+      "hash": "93c1dcd6037088230e456020",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44506,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3595
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798307222.0,
+      "hash": "9444bd272f63fa4776f5147d",
+      "norm_text": "مایوریسیو پوچتینو درباره کریسمسش خسته کننده، خیلی خسته کننده نه چیزی نوشیدم، نه ناهار خوردم؛ بخشی از خانواده ام آرژانتین و اسپانیان بهترین روز نبود، اما خوشحالم که اینجام؛ آخرش هم برای همین لحظه ها کار می کنیم چالش خیلی بزرگه و باید فداکاری کنم، شاید هم نتونم با کسایی که دوست دارم بگذرونم nas",
+      "channel": "footfun2020",
+      "msg_id": 202364,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3596
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798307241.0,
+      "hash": "38ce7945cbdd93233e17f227",
+      "norm_text": "درس امشب تو نمیتونی با محبت بیش از حد آدمی که دلش پیش تو نیست رو کنار خودت نگه داری",
+      "channel": "rapkiingnews",
+      "msg_id": 105726,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3597
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/541179",
-    "sut_tw/157254",
-    "sut_tw/157255",
-    "officialpersiatwiter/541180",
-    "dirty_kids/410015",
-    "dirty_kids/410016",
-    "officialpersiatwiter/541183",
-    "rapkiingnews/105609",
-    "dirty_kids/410017",
-    "dirty_kids/410018",
-    "sut_tw/157256",
-    "officialpersiatwiter/541184",
-    "insiderpaper/46678",
-    "sut_tw/157257",
-    "officialpersiatwiter/541185",
-    "aqvalanam/35449",
-    "negaaraan_ac/13125",
-    "insiderpaper/46679",
-    "uttweet/133624",
-    "startup360/10610",
-    "rapkiingnews/105610",
-    "sut_tw/157258",
-    "officialpersiatwiter/541186",
-    "persiannbloomberg/74232",
-    "sut_tw/157259",
-    "uttweet/133625",
-    "officialpersiatwiter/541187",
-    "footfun2020/202239",
-    "officialpersiatwiter/541188",
-    "sut_tw/157260",
-    "koz_lism/31788",
-    "uttweet/133628",
-    "uttweet/133629",
-    "comentive/45123",
     "comentive/45124",
     "sut_tw/157261",
     "officialpersiatwiter/541189",
@@ -8102,6 +8063,40 @@
     "wbnet/108215",
     "wbnet/108216",
     "officialpersiatwiter/541639",
-    "rapkiingnews/105724"
+    "rapkiingnews/105724",
+    "mohem_mat/148396",
+    "sut_tw/157494",
+    "dirty_kids/410255",
+    "dirty_kids/410256",
+    "dirty_kids/410257",
+    "dirty_kids/410258",
+    "sut_tw/157495",
+    "sut_tw/157496",
+    "shaantaazhgar/12273",
+    "officialpersiatwiter/541640",
+    "sut_tw/157497",
+    "sut_tw/157498",
+    "sut_tw/157499",
+    "officialpersiatwiter/541641",
+    "footfun2020/202363",
+    "uttweet/133779",
+    "startup360/10631",
+    "uttweet/133780",
+    "uttweet/133781",
+    "jebhe_parsi/44204",
+    "uttweet/133782",
+    "chehreye_shahrestan/44505",
+    "uttweet/133783",
+    "uttweet/133784",
+    "officialpersiatwiter/541642",
+    "dirty_kids/410263",
+    "shaantaazhgar/12274",
+    "officialpersiatwiter/541643",
+    "dirty_kids/410267",
+    "dirty_kids/410268",
+    "chehreye_shahrestan/44506",
+    "footfun2020/202364",
+    "rapkiingnews/105726",
+    "persiannbloomberg/74406"
   ]
 }
