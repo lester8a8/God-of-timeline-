@@ -6,7 +6,7 @@
     "iliaen": 4760,
     "ir_breakingnews": 40613,
     "geopoliticintel": 13606,
-    "bbtoday": 99930,
+    "bbtoday": 99931,
     "vahidonline": 79579,
     "mamlekate": 105737,
     "twitter_neviss": 62548,
@@ -6104,7 +6104,6 @@
     }
   ],
   "sent_post_keys": [
-    "uttweet/133571",
     "officialpersiatwiter/540995",
     "codecloude/2724",
     "persiannbloomberg/74204",
@@ -8103,6 +8102,7 @@
     "koz_lism/31812",
     "rapkiingnews/105700",
     "dailyofethnicjokes/8582",
-    "bbtoday/99930"
+    "bbtoday/99930",
+    "bbtoday/99931"
   ]
 }
