@@ -8,7 +8,7 @@
     "geopoliticintel": 13606,
     "bbtoday": 99938,
     "vahidonline": 79585,
-    "mamlekate": 105752,
+    "mamlekate": 105753,
     "twitter_neviss": 62572,
     "insiderpaper": 46695,
     "disclosetv": 22469,
@@ -60,18 +60,6 @@
     "footfun2020": 202377
   },
   "recent_posts": [
-    {
-      "ts": 1798272313.0,
-      "hash": "36ef1d7a3c3f2ec0d117194c",
-      "norm_text": "یجوری درس نمیخونم انگار پایان ترم من قرار از استادا امتحان بگیرم آتی هستم",
-      "channel": "uttweet",
-      "msg_id": 133746,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3350
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798272427.0,
       "hash": "5e4d5a6305c87b9100c312b8",
@@ -6097,10 +6085,21 @@
         3716
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798324747.0,
+      "hash": "9d351e1dcadd910038ef019b",
+      "norm_text": "ویدیویی از نحوه چس فیل شدن بلال ابوعیسی",
+      "channel": "mamlekate",
+      "msg_id": 105753,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1382
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "mamlekate/105722",
     "officialpersiatwiter/541252",
     "ir_breakingnews/40586",
     "sut_tw/157282",
@@ -8099,6 +8098,7 @@
     "chehreye_shahrestan/44507",
     "vahidonline/79585",
     "koz_lism/31825",
-    "mamlekate/105752"
+    "mamlekate/105752",
+    "mamlekate/105753"
   ]
 }
