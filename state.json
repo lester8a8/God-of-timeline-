@@ -7,14 +7,14 @@
     "ir_breakingnews": 40622,
     "geopoliticintel": 13607,
     "bbtoday": 99946,
-    "vahidonline": 79599,
+    "vahidonline": 79600,
     "mamlekate": 105760,
     "twitter_neviss": 62582,
     "insiderpaper": 46700,
     "disclosetv": 22470,
     "mohem_mat": 148477,
-    "persiannbloomberg": 74502,
-    "mazene": 125249,
+    "persiannbloomberg": 74507,
+    "mazene": 125250,
     "negaaraan_ac": 13160,
     "aqvalanam": 35523,
     "factnameh": 6680,
@@ -41,15 +41,15 @@
     "wbnet": 108230,
     "nooshdaroo_web": 1836,
     "sut_tw": 157599,
-    "dirty_kids": 410386,
+    "dirty_kids": 410388,
     "jebhe_parsi": 44218,
     "futballbadtv": 275798,
-    "rapkiingnews": 105808,
+    "rapkiingnews": 105810,
     "koz_lism": 31839,
-    "comentive": 45206,
-    "dailyofethnicjokes": 8630,
+    "comentive": 45207,
+    "dailyofethnicjokes": 8654,
     "chehreye_shahrestan": 44517,
-    "shaantaazhgar": 12285,
+    "shaantaazhgar": 12286,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
@@ -57,249 +57,9 @@
     "watchyoutubefa": 8372,
     "uttweet": 133869,
     "officialpersiatwiter": 541892,
-    "footfun2020": 202421
+    "footfun2020": 202422
   },
   "recent_posts": [
-    {
-      "ts": 1798327098.0,
-      "hash": "5b5020fbbc04cb1d07e69ead",
-      "norm_text": "یه روز یه تورکه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8596,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3718
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327098.0,
-      "hash": "14536d348e53fa1aef2fd16e",
-      "norm_text": "یه روز یه ترکه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8597,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3719
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327117.0,
-      "hash": "2ebfb199681c80508dc85561",
-      "norm_text": "تفکر کندوییه؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8600,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3720
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327150.0,
-      "hash": "ad902d8f64a673000650cd44",
-      "norm_text": "برای پاسداشت پارسی hive mind رو ترجمه کردم فردوسی آسوده بخواب",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8601,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3721
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327195.0,
-      "hash": "59d6a2430b11ad1c86d21c8d",
-      "norm_text": "مشهد",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8602,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3722
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327195.0,
-      "hash": "b704cde2f667bd8382a04c6f",
-      "norm_text": "یه روز یه مشهدیه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8605,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3723
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327331.0,
-      "hash": "5e14dcbde2a46b26b4b62dce",
-      "norm_text": "از نظرتون فعالیت کدوم روز چنل خیلی خوب بوده؟ یعنی مثلا بگید 6 اکتبر همه جوک هاش عالی بود یا همچین چیزی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8606,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3724
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327578.0,
-      "hash": "fcb1da14cd1a45232bc36bbb",
-      "norm_text": "مورد علاقه خودم 13 نوامبره",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8607,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3725
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327751.0,
-      "hash": "481356ab5723bf671a5513f9",
-      "norm_text": "بهترین روز های فعالیت چنل",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8609,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3726
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798327841.0,
-      "hash": "525219bc4e6ac82822b416b3",
-      "norm_text": "لرا این به این گندگی رو میبینن بعد تصمیم میگیرن پیوی پیام بدن",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8610,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3727
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798327942.0,
-      "hash": "f8e209ceef922d8116b2cee2",
-      "norm_text": "بخسفیم بابا حال فعالیت نیست",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8611,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3728
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798327953.0,
-      "hash": "b745025730eefbf92e9119cd",
-      "norm_text": "کیرم تو مشهد همه چیز تقصیر مشهده",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8612,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3729
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798328558.0,
-      "hash": "62228c93b8cc692bd9aca775",
-      "norm_text": "متفرقه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8613,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3730
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798330668.0,
-      "hash": "5914187f564327eefc99e7fc",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44508,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3731
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798342503.0,
-      "hash": "add797731a848f5f3e0f54e5",
-      "norm_text": "ساقی سرمست دیدم صبح جام می به دست خوش بود یاری چنین، در صبحگاهی یافتن شاه نعمت الله ولی",
-      "channel": "mohem_mat",
-      "msg_id": 148405,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1383
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798343448.0,
-      "hash": "f53f447c532f666cb3b5da38",
-      "norm_text": "چند روز است تا تایملاین توییتر را باز می کنم این ویدیوی خانم ربه کا فرگوسن از در و دیوار بیرون می ریزد خسته شدم از بس لایک کردم اما امیدوارم یک ماه دیگر هم ادامه پیدا کند صبحتان دل انگیز",
-      "channel": "mohammadaleph",
-      "msg_id": 3651,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        687
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798345324.0,
-      "hash": "22ad80a310f5b9f5728af222",
-      "norm_text": "فوری ترور ابوعیسی نفر دوم حزب الله لبنان تایید شد بیانیه حزب الله به نام خداوند بخشنده مهربان از میان مومنان مردانی هستند که به عهد خود با خدا وفا کردند، برخی از آنان جان خود را فدا کردند و برخی دیگر در انتظارند، و آنها در عهد خود تغییری نمی دهند خداوند متعال، والا و بزرگ، فرمود حزب الله با افتخار و سربلندی، خبر شهادت رهبر بزرگ جهادی، شهید محمدعلی شرف حاج ابو عیسی را به خانواده مقاومت و مردم لبنان تسلیت می گوید ایشان در راه دفاع از لبنان و مردمش، در پی یک حمله ناگهانی رژیم صهیونیستی به منطقه دوحه الحص در کوهستان لبنان، به شهادت رسیدند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74470,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1384
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798345570.0,
-      "hash": "9595c2265f60bdeaf5beadfe",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44509,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3732
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798345866.0,
-      "hash": "fd8b16e69a4ba73f800530b1",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44510,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3733
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798345868.0,
-      "hash": "e6932739f425d476775a01b3",
-      "norm_text": "یکشنبه 7 دی 1405 سرتیتر اخبار استارتاپی روز طرح بیمه کارگران پلتفرمی به مجلس ارایه شد استارتاپ360 چک های رمزدار جای خود را به چک های تضمین شده دادند استارتاپ360 تنظیم گری بازار رمزارزها به چهار نهاد واگذار شد استارتاپ360 بازگشت تا پنج درصد مبلغ خرید با طرح های جدید ویپاد استارتاپ360 مدیرعامل گوددی در مصاحبه شغلی به چه نکاتی توجه می کند؟ استارتاپ360 انتشار مقاله در ایکس دیگر به خرید اشتراک نیاز ندارد استارتاپ360 آرشیو اخبار استارتاپی اینستاگرام360 استارتاپ360 را همه جا دنبال کنید",
-      "channel": "startup360",
-      "msg_id": 10632,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        688
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798346041.0,
       "hash": "7e6d04dd1bfcc1226f693037",
@@ -6098,41 +5858,250 @@
         4099
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798406527.0,
+      "hash": "021561e6fd9e861556342933",
+      "norm_text": "آقا واقعا این نژاد پرستی های قدیمی دیگه داره شور و شوقشو از دست میده باید جدید بسازیم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8633,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4100
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798406555.0,
+      "hash": "1c41b71a36b8d5c7a233311d",
+      "norm_text": "مثلا بجای ترک خر بگیم مشهدی خر",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8634,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4101
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798406560.0,
+      "hash": "eda912815464401bc7aa6f06",
+      "norm_text": "منبع آگاه به تسنیم آمریکایی ها از شروط ایران برای مذاکرات به خوبی مطلع هستند و رسانه ای کردن محتوای نامه ای که متعلق به سه هفته پیش است، نشان می دهد که طرف آمریکایی اهداف دیگری را دنبال می کند این اقدام نشان می دهد که تیم ترامپ همچنان آمادگی لازم برای ورود به مذاکرات جدی را ندارد و در پی اعمال فشار و جنگ شناختی علیه ایران یا زمینه سازی برای توجیه اقدامات نظامی احتمالی است",
+      "channel": "mazene",
+      "msg_id": 125250,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1501
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798406562.0,
+      "hash": "cc1e8e87beaa937a250e16c6",
+      "norm_text": "بجای اصفهانی خسیس بگیم مشهدی خسیس",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8635,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4102
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798406674.0,
+      "hash": "b71a45b6c5c64419b8754ee1",
+      "norm_text": "مهم تسنیم به نقل از یک منبع آگاه ایرانی آمریکایی ها محتوای پیامی را که سه هفته پیش به ایران ارسال شده بود، فاش کرده اند و اقدام امروز آن ها نشان می دهد که اهداف دیگری را دنبال می کنند ترامپ در پی اعمال فشار و جنگ روانی علیه ایران است یا می خواهد شرایط را برای توجیه اقدامات نظامی احتمالی فراهم کند ایران برای مقابله با تمامی سناریوهای احتمالی دیگر آماده است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74505,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1502
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798406785.0,
+      "hash": "52801b82d91fdcf2801ee776",
+      "norm_text": "فوری ترامپ به ایران هشدار داد شما در مسیری پرخطر قدم می گذارید بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74506,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1503
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798406874.0,
+      "hash": "62260cb5fda1f24bff07d9e5",
+      "norm_text": "لره ساعتش خراب میشه، بازش میکنه میبینه توش یه مورچه مرده میگه پ بگو کار نمیکرد، رانندش مرده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8638,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4103
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798406980.0,
+      "hash": "58358453d0522991290772ba",
+      "norm_text": "حاضرم پول بدم یک شب با این آقاهه عرق بخورم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8641,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4104
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798407106.0,
+      "hash": "ff4aed20a035abf2641a9928",
+      "norm_text": "جنده خانوم خوب یادت باشه که اهریمن زیر پوست زندگی میکنه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8643,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4105
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798407125.0,
+      "hash": "02fdb1c4fe3dd7dc45ad6fd9",
+      "norm_text": "ترامپ ایران در مسیری بسیار خطرناک حرکت می کند آن ها باید محتاط باشند؛ در اقدامات خود زیاده روی می کنند در هفته های اخیر شاهد افزایش فعالیت نظامی ایران در خلیج فارس بوده ایم بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74507,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1504
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798407240.0,
+      "hash": "7771524e0e32a10864f25e16",
+      "norm_text": "جنده خانوم گوش ت با من باشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8645,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4106
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798407277.0,
+      "hash": "de71ec7d31f4a0aa215f0963",
+      "norm_text": "دونالد ترامپ، رییس جمهوری ایالات متحده، روز یکشنبه در گفت وگو با شبکه فاکس نیوز درباره اظهارات مقام های ایران مبنی بر ازسرگیری قوی تر فعالیت های هسته ای هشدار داد و گفت آن ها پا در منطقه ای بسیار خطرناک می گذارند به گزارش فاکس نیوز، تری یینگست، خبرنگار ارشد این شبکه از تل آویو به نقل از ترامپ اعلام کرد رییس جمهوری گفت آن ها دارند پا در منطقه ای بسیار خطرناک می گذارند، بهتر است مراقب باشند و دارند بیش از توانشان بازی می کنند او همچنین با اشاره به اینکه ترامپ از افزایش تحرکات نظامی ایران در خلیج فارس در هفته های اخیر و حمله به نیروهای آمریکایی در کویت سخن گفته است، افزود که اگرچه مذاکرات غیرمستق",
+      "channel": "vahidonline",
+      "msg_id": 79600,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1505
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798407279.0,
+      "hash": "37d616a246001e2e56d5e9b3",
+      "norm_text": "نوشتم گوش ت که لرا با گوشت اشتباه نگیرن",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8646,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4107
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798407463.0,
+      "hash": "5a40f8b01b005676f977f325",
+      "norm_text": "بانو کایلی امسال تو کریسمس",
+      "channel": "rapkiingnews",
+      "msg_id": 105810,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4108,
+        4109
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798407489.0,
+      "hash": "2a01ecdf041185db17989e67",
+      "norm_text": "به نام خدا باشه جنده خانوم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8648,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4110
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798407506.0,
+      "hash": "632c6ace35ded76d4c3f7bdd",
+      "norm_text": "مطمین باشید آه مادرهایی که ولدمورت بچه هاشون رو کشت دامن اسلایترین هارو توی جام جهانی کوییدیچ میگیره",
+      "channel": "shaantaazhgar",
+      "msg_id": 12286,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4111
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798407602.0,
+      "hash": "34480843d4cf8ad1a635477d",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45207,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4112
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798407613.0,
+      "hash": "b149d5f353993bc16f30576f",
+      "norm_text": "شمال هم خودشو برای الیگارش ها تطبیق داده",
+      "channel": "dirty_kids",
+      "msg_id": 410388,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4113
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798407744.0,
+      "hash": "1f7d707f2a054a461458a434",
+      "norm_text": "بدم میاد ازت جنده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8650,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4114
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798407780.0,
+      "hash": "defdce0fd18f434eb77eb70b",
+      "norm_text": "ناراحت نشو جنده شوخی کردم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8651,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4115
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/541434",
-    "rapkiingnews/105669",
-    "koz_lism/31806",
-    "uttweet/133704",
-    "officialpersiatwiter/541435",
-    "rapkiingnews/105670",
-    "uttweet/133705",
-    "vahidonline/79574",
-    "officialpersiatwiter/541436",
-    "mohem_mat/148349",
-    "uttweet/133706",
-    "vahidonline/79575",
-    "vahidonline/79576",
-    "officialpersiatwiter/541437",
-    "jebhe_parsi/44192",
-    "uttweet/133707",
-    "mohem_mat/148350",
-    "mohem_mat/148351",
-    "footfun2020/202288",
-    "nooshdaroo_web/1824",
-    "dirty_kids/410143",
-    "dirty_kids/410144",
-    "uttweet/133708",
-    "officialpersiatwiter/541438",
-    "uttweet/133709",
-    "officialpersiatwiter/541439",
-    "mohem_mat/148352",
-    "mohem_mat/148353",
-    "sut_tw/157381",
-    "chehreye_shahrestan/44484",
-    "chehreye_shahrestan/44485",
-    "chehreye_shahrestan/44486",
     "chehreye_shahrestan/44487",
     "officialpersiatwiter/541440",
     "footfun2020/202289",
@@ -8100,6 +8069,38 @@
     "rapkiingnews/105808",
     "dirty_kids/410385",
     "dirty_kids/410386",
-    "dailyofethnicjokes/8630"
+    "dailyofethnicjokes/8630",
+    "footfun2020/202422",
+    "dailyofethnicjokes/8633",
+    "dailyofethnicjokes/8634",
+    "mazene/125250",
+    "dailyofethnicjokes/8635",
+    "dailyofethnicjokes/8636",
+    "dailyofethnicjokes/8637",
+    "persiannbloomberg/74505",
+    "persiannbloomberg/74506",
+    "dailyofethnicjokes/8638",
+    "dailyofethnicjokes/8639",
+    "rapkiingnews/105809",
+    "dailyofethnicjokes/8641",
+    "dailyofethnicjokes/8642",
+    "dailyofethnicjokes/8643",
+    "persiannbloomberg/74507",
+    "dailyofethnicjokes/8644",
+    "dailyofethnicjokes/8645",
+    "vahidonline/79600",
+    "dailyofethnicjokes/8646",
+    "rapkiingnews/105810",
+    "dailyofethnicjokes/8647",
+    "dailyofethnicjokes/8648",
+    "shaantaazhgar/12286",
+    "comentive/45207",
+    "dirty_kids/410387",
+    "dirty_kids/410388",
+    "dailyofethnicjokes/8649",
+    "dailyofethnicjokes/8650",
+    "dailyofethnicjokes/8651",
+    "dailyofethnicjokes/8652",
+    "dailyofethnicjokes/8654"
   ]
 }
