@@ -7,16 +7,16 @@
     "ir_breakingnews": 40622,
     "geopoliticintel": 13607,
     "bbtoday": 99946,
-    "vahidonline": 79598,
+    "vahidonline": 79599,
     "mamlekate": 105760,
     "twitter_neviss": 62582,
     "insiderpaper": 46699,
     "disclosetv": 22469,
-    "mohem_mat": 148475,
+    "mohem_mat": 148477,
     "persiannbloomberg": 74502,
-    "mazene": 125246,
-    "negaaraan_ac": 13159,
-    "aqvalanam": 35522,
+    "mazene": 125247,
+    "negaaraan_ac": 13160,
+    "aqvalanam": 35523,
     "factnameh": 6680,
     "hooshvand": 845,
     "masoudsharings": 1299,
@@ -41,13 +41,13 @@
     "wbnet": 108230,
     "nooshdaroo_web": 1836,
     "sut_tw": 157599,
-    "dirty_kids": 410377,
+    "dirty_kids": 410382,
     "jebhe_parsi": 44218,
     "futballbadtv": 275798,
-    "rapkiingnews": 105806,
+    "rapkiingnews": 105807,
     "koz_lism": 31839,
     "comentive": 45205,
-    "dailyofethnicjokes": 8618,
+    "dailyofethnicjokes": 8625,
     "chehreye_shahrestan": 44517,
     "shaantaazhgar": 12284,
     "gamenei": 459,
@@ -56,178 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133869,
-    "officialpersiatwiter": 541873,
+    "officialpersiatwiter": 541880,
     "footfun2020": 202419
   },
   "recent_posts": [
-    {
-      "ts": 1798318908.0,
-      "hash": "404b790a2ec752484ed44cfe",
-      "norm_text": "یک نفر به چاقوی زنجان بی احترامی کرده، حالا چاقوسازهای زنجان دارن همه چیز رو می برند",
-      "channel": "dirty_kids",
-      "msg_id": 410289,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3699
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798318908.0,
-      "hash": "5af4a4f776cf106ee1364b94",
-      "norm_text": "هری پاتر نسخه رهبران جهان چرا رهبر جمهوری عسلامی نیست؟ آخی رهبر ندارن",
-      "channel": "dirty_kids",
-      "msg_id": 410290,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3700
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798319015.0,
-      "hash": "b2aa22c097dd8fae69fd946d",
-      "norm_text": "نتیجه زنده نیوکاسل 1__2 سیتی مورفی هالند دوکو نتیجه این پست آپدیت میشه مورتی",
-      "channel": "footfun2020",
-      "msg_id": 202376,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3701
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798320092.0,
-      "hash": "96673b5f73a9f3f02410f38d",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45189,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3702
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798320559.0,
-      "hash": "649ae683ae97000a8a068865",
-      "norm_text": "چهره ی کاراکترت بین شات های ویدیو عوض می شه؟ بزرگ ترین درد ویدیوهای چندشاتی ai همینه هر شات یه آدم جدید تو این آرتیکل کامل توضیح دادم چطور با character profile و identity anchor و negative prompt هویت کاراکتر رو قفل کنی، آخر هر شات frame check بزنی، و یه skill رایگان muse هم معرفی کردم که کل این کار رو خودکار می کنه لینک مقاله در ایکس کد کلاد x com instagram youtube کدکلاد ابزارها و آموزش های کاربردی هوش مصنوعی",
-      "channel": "codecloude",
-      "msg_id": 2739,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        686
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798320661.0,
-      "hash": "ef05a10b1d19e83aa7ad1d55",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45190,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3703
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798320662.0,
-      "hash": "2db52c8ec72ad6e44032d018",
-      "norm_text": "تزیینات کریسمس در تراس خانه ای قدیمی در خیابان سنایی تهران عکس از امیر حسین براتلو",
-      "channel": "dirty_kids",
-      "msg_id": 410291,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3704
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798320663.0,
-      "hash": "d9d0fd3991c1801e9366bc92",
-      "norm_text": "انقد راحت بنظر میاد دلم میخاد درستتش کنم",
-      "channel": "dirty_kids",
-      "msg_id": 410292,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3705
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798320679.0,
-      "hash": "db8d189e6bdd18fef556fcd0",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8594,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3706
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798320939.0,
-      "hash": "e20cc0c0d9c7256bfe58d832",
-      "norm_text": "شبکه 12 اسراییل، به نقل از منیر الربیع، روزنامه نگار لبنانی بلال داغر ابوعیسی ، مسیول حزب الله در منطقه جبل لبنان، یکی از مسیولان مسدود کردن جاده منتهی به فرودگاه بیروت و تعطیلی مرکز دفن زباله کوستا براوا است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74457,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1368
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798321045.0,
-      "hash": "25ecb142b93d12bfbe75974c",
-      "norm_text": "سلام از سوزا قشم هرشب به سمت دریا و تنگه موشک پرتاب میکنن اطراف شهر توی کوه و بیابون و حتی توی سنگرهای قدیمی زمان جنگ ایران و عراق سپاهیا و نیروهای افغانی و غیرایرانی مستقر شدن هر روز هم ساعت 12 تا 2 بعد از ظهر انتن ایرانسل رو قطع میکنن و برق از ساعت 4 عصر تا 6 قطع میکنن و همزمان ما نه انتن داریم نه برق",
-      "channel": "mamlekate",
-      "msg_id": 105751,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1369
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798321050.0,
-      "hash": "48644f7230d2b3869bc0f929",
-      "norm_text": "تیراندازی گسترده در اطراف ساختمان دولتی در پایتخت لبنان، بیروت بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74458,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1370
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798321187.0,
-      "hash": "9dfeea9b35c800b2d5126b50",
-      "norm_text": "علی الزیدی نخست وزیر عراق در حال خیابان گردی شبانه پس از تهدیدهای کتایب حزب الله بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74459,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1371
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798321478.0,
-      "hash": "d63b45120a35f8d29a65f83c",
-      "norm_text": "تلاویو یا سن سیرو بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74461,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1372
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798321478.0,
       "hash": "e3a55a732cead9fd7fd673c6",
@@ -6091,28 +5923,177 @@
         4066
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798402321.0,
+      "hash": "9f504038c5515e4e1130a6e8",
+      "norm_text": "شما تازه فهمیدین پنسیلوانیا عجیبه، من همون موقع که دوایت شروت اون جا زندگی می کرد و مزرعه داشت و رییسشم مایکل اسکات بود فهمیدم saturn the glitch",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541874,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4067
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798402363.0,
+      "hash": "8873c5eb73c596c0637239f7",
+      "norm_text": "رویترز به نقل از یک مسیول ایرانی ایران پیامی از آمریکا دریافت کرده مبنی بر اینکه برای انجام مذاکرات مستقیم، اما ما به آن پاسخ نداده ایم",
+      "channel": "mazene",
+      "msg_id": 125247,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1494
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798402409.0,
+      "hash": "bf43bb9870ec354a79ee22d1",
+      "norm_text": "دنیایی که جی دی ونس و اسکات بسنت به محسن رضایی شماره مستقیم واتس اپ می دن ارزش نداره تو بخاطر ریسک ریجکت شدن به کراشت شماره ندی mohammad m az",
+      "channel": "mohem_mat",
+      "msg_id": 148476,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1495
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798402742.0,
+      "hash": "c313958c9c7801cf00dcf12d",
+      "norm_text": "شهرداری اصفهان برای نجات درختان آستین بالا زده؛ اما دستگاه متولی تامین آب هنوز در خواب است مدیرعامل سازمان سیما، منظر و فضای سبز شهرداری اصفهان با اشاره به بحران کم آبی، کاهش نوبت های آبیاری از 54 به 30 نوبت را تهدیدی جدی برای سلامت و استحکام درختان شهر دانست به گفته جوادیان، شهرداری برای جبران کمبود آب، توسعه تصفیه خانه آب فاضلاب و انتقال آب تصفیه شده به فضای سبز را در دستور کار قرار داده و در این زمینه از بسیاری از کلان شهرها پیشروتر است وی تاکید کرد آب فاضلاب تصفیه شده با کیفیت مناسب در اختیار فضای سبز قرار می گیرد، اما حجم آن پاسخگوی تمام نیاز درختان نیست جوادیان با اشاره به خشک ماندن زاین",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541875,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4068
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798402835.0,
+      "hash": "bb6d217a961a66ce7461de0d",
+      "norm_text": "حداقل چند ثانیه دلم گرم شد که لااقل میوه فروش محل به فکره علی رضایی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541876,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4069
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798403102.0,
+      "hash": "62073afa7340f0103a3f8ad0",
+      "norm_text": "پیتزا باش، سرد و گرم همه عاشقت باشن، نه سوپ، فقط ادمای مریض بیان سمتت",
+      "channel": "rapkiingnews",
+      "msg_id": 105807,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4070
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798403221.0,
+      "hash": "ee5a3eb4507e0d858fa178a9",
+      "norm_text": "اونی که میگه خوندن رمان یا داستان فایده ای نداره، هیچ ارزشی برای تربیت احساسات آدمی قایل نیست نیلوفر",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541877,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4071
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798403235.0,
+      "hash": "866b9c5d45fcab43fc6b3a70",
+      "norm_text": "صفایی بود دیشب با خیالت خلوت ما را ولی من باز پنهانی، تو را هم آرزو کردم شهریار",
+      "channel": "mohem_mat",
+      "msg_id": 148477,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1496
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798403341.0,
+      "hash": "cbb31691f5d62b0a50e93979",
+      "norm_text": "اکسیوس کاخ سفید هشدار داده که لایحه قانونی تراشه ، حمله چین به تایوان را اجتناب ناپذیر می کند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541878,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4072
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798403441.0,
+      "hash": "bc56bb77ee05c65f08bdcc16",
+      "norm_text": "نظر 3 نفر از سیاستمداران راجب حیوانات آبراهام لینکلن شانزدهمین رییس جمهور آمریکا من به حقوق حیوانات معتقدم همانطور که به حقوق انسان ها معتقدم ماهاتما گاندی رهبر جنبش استقلال هند بزرگ منشی انسان ها از رفتار با حیوانات مشخص میشود روح الله خمینی بنیان گذار جمهوری اسلامی پس از جماع با حیوانات کردن فورا حیوان را کشته و جسدش را بسوزانید",
+      "channel": "dirty_kids",
+      "msg_id": 410381,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4073
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798403511.0,
+      "hash": "bc1813299604a0727e7e9d21",
+      "norm_text": "متفرقه یه روز هاروارد و آکسفورد میشنن بای بساط عرق خوری آکسفورد ساقی میشه هاروارد بهش میگه کمبریج",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8625,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4074
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798403714.0,
+      "hash": "42bd5e875d95503b1206a2c3",
+      "norm_text": "کوبا هم مثل ایران یه جوریه که آدم حیفش میاد مهمات خرجش بشه",
+      "channel": "aqvalanam",
+      "msg_id": 35523,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        739
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798403733.0,
+      "hash": "8440ce2359bd322a4d218dd8",
+      "norm_text": "برنی ساندرز سم آلتمن، مدیرعامل openai، اسلحه، طلا، آنتی بیوتیک و ماسک گاز انبار کرده است حالا او 1 4 میلیون دلار انرژی خورشیدی، ژنراتورهای پشتیبان، مخازن آب به خانه اش اضافه می کند چرا آلتمن و دیگر میلیاردرها برای روز مبادا آماده می شوند؟ آنها چه می دانند که ما نمی دانیم؟ opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541879,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4075
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798404102.0,
+      "hash": "c0f032889e6d57a35d848314",
+      "norm_text": "خبرگزاری فارس، وابسته به سپاه پاسداران انقلاب اسلامی، روز یکشنبه 6 دی در واکنش به گزارش آکسیوس درباره ارسال نامه محرمانه جی دی ونس، معاون رییس جمهور آمریکا، و اسکات بسنت، وزیر خزانه داری این کشور به جمهوری اسلامی، نوشت آمریکا در پایان نامه خود یک شماره واتس اپ برای برقراری ارتباط مستقیم در اختیار تهران قرار داده، اما مقام های جمهوری اسلامی به این پیام توجهی نکرده اند",
+      "channel": "vahidonline",
+      "msg_id": 79599,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1497
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74336",
-    "dirty_kids/410127",
-    "dirty_kids/410128",
-    "persiannbloomberg/74337",
-    "dirty_kids/410129",
-    "sut_tw/157378",
-    "officialpersiatwiter/541425",
-    "dailyofethnicjokes/8528",
-    "persiannbloomberg/74338",
-    "mazene/125200",
-    "rapkiingnews/105664",
-    "persiannbloomberg/74339",
-    "sut_tw/157379",
-    "uttweet/133702",
-    "officialpersiatwiter/541428",
-    "dirty_kids/410130",
-    "officialpersiatwiter/541429",
-    "rapkiingnews/105666",
-    "sut_tw/157380",
     "uttweet/133703",
     "mazene/125201",
     "officialpersiatwiter/541430",
@@ -8093,6 +8074,25 @@
     "officialpersiatwiter/541873",
     "dirty_kids/410377",
     "mohem_mat/148475",
-    "rapkiingnews/105806"
+    "rapkiingnews/105806",
+    "officialpersiatwiter/541874",
+    "mazene/125247",
+    "mohem_mat/148476",
+    "officialpersiatwiter/541875",
+    "negaaraan_ac/13160",
+    "dirty_kids/410378",
+    "dirty_kids/410379",
+    "officialpersiatwiter/541876",
+    "rapkiingnews/105807",
+    "officialpersiatwiter/541877",
+    "mohem_mat/148477",
+    "officialpersiatwiter/541878",
+    "dirty_kids/410381",
+    "dirty_kids/410382",
+    "dailyofethnicjokes/8625",
+    "aqvalanam/35523",
+    "officialpersiatwiter/541879",
+    "officialpersiatwiter/541880",
+    "vahidonline/79599"
   ]
 }
