@@ -47,7 +47,7 @@
     "rapkiingnews": 105757,
     "koz_lism": 31825,
     "comentive": 45190,
-    "dailyofethnicjokes": 8612,
+    "dailyofethnicjokes": 8613,
     "chehreye_shahrestan": 44507,
     "shaantaazhgar": 12278,
     "gamenei": 459,
@@ -60,18 +60,6 @@
     "footfun2020": 202377
   },
   "recent_posts": [
-    {
-      "ts": 1798273987.0,
-      "hash": "0c5b8db858973449c57f9a13",
-      "norm_text": "یکی از ترس هایی که همیشه تو زندگیم داشتم اینه که ناخواسته کسی رو ناراحت کنم، چون ناخواسته اصلا حال نمیده، باید با برنامه ریزی و عمدی باشه که قشنگ پاره شدنشو ببینم کیف کنم روانشناس روانی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541534,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3359
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798274108.0,
       "hash": "69fb5b652875efd7f997ca81",
@@ -6097,10 +6085,21 @@
         3729
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798328558.0,
+      "hash": "62228c93b8cc692bd9aca775",
+      "norm_text": "متفرقه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8613,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3730
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "footfun2020/202250",
     "uttweet/133655",
     "officialpersiatwiter/541255",
     "aqvalanam/35462",
@@ -8099,6 +8098,7 @@
     "dailyofethnicjokes/8609",
     "dailyofethnicjokes/8610",
     "dailyofethnicjokes/8611",
-    "dailyofethnicjokes/8612"
+    "dailyofethnicjokes/8612",
+    "dailyofethnicjokes/8613"
   ]
 }
