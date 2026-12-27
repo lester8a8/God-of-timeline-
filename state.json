@@ -48,7 +48,7 @@
     "koz_lism": 31825,
     "comentive": 45190,
     "dailyofethnicjokes": 8613,
-    "chehreye_shahrestan": 44507,
+    "chehreye_shahrestan": 44508,
     "shaantaazhgar": 12278,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,18 +60,6 @@
     "footfun2020": 202377
   },
   "recent_posts": [
-    {
-      "ts": 1798274108.0,
-      "hash": "69fb5b652875efd7f997ca81",
-      "norm_text": "قسمت جالبش میدونی کجاست؟ وقتی یه کتابو دوبار میخونی و تازه بار دوم به وسطاش که میرسی شک میکنی که اینهمه حدس دقیق اتفاقات از هوش زیادته یا واقعا قبلا خوندیش؟ dana",
-      "channel": "sut_tw",
-      "msg_id": 157440,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3360
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798274381.0,
       "hash": "614a927d38df41d569d02de0",
@@ -6097,10 +6085,21 @@
         3730
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798330668.0,
+      "hash": "5914187f564327eefc99e7fc",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44508,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3731
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "uttweet/133655",
     "officialpersiatwiter/541255",
     "aqvalanam/35462",
     "sut_tw/157286",
@@ -8099,6 +8098,7 @@
     "dailyofethnicjokes/8610",
     "dailyofethnicjokes/8611",
     "dailyofethnicjokes/8612",
-    "dailyofethnicjokes/8613"
+    "dailyofethnicjokes/8613",
+    "chehreye_shahrestan/44508"
   ]
 }
