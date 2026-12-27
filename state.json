@@ -7,16 +7,16 @@
     "ir_breakingnews": 40620,
     "geopoliticintel": 13606,
     "bbtoday": 99946,
-    "vahidonline": 79585,
+    "vahidonline": 79586,
     "mamlekate": 105758,
     "twitter_neviss": 62576,
-    "insiderpaper": 46697,
+    "insiderpaper": 46698,
     "disclosetv": 22469,
-    "mohem_mat": 148434,
-    "persiannbloomberg": 74489,
+    "mohem_mat": 148435,
+    "persiannbloomberg": 74490,
     "mazene": 125230,
     "negaaraan_ac": 13157,
-    "aqvalanam": 35511,
+    "aqvalanam": 35513,
     "factnameh": 6678,
     "hooshvand": 845,
     "masoudsharings": 1299,
@@ -38,209 +38,28 @@
     "mohammadaleph": 3651,
     "socialmediaanalysis": 1224,
     "startup360": 10634,
-    "wbnet": 108221,
+    "wbnet": 108224,
     "nooshdaroo_web": 1833,
     "sut_tw": 157568,
-    "dirty_kids": 410346,
+    "dirty_kids": 410348,
     "jebhe_parsi": 44215,
     "futballbadtv": 275798,
-    "rapkiingnews": 105777,
+    "rapkiingnews": 105778,
     "koz_lism": 31833,
     "comentive": 45198,
     "dailyofethnicjokes": 8617,
-    "chehreye_shahrestan": 44512,
+    "chehreye_shahrestan": 44513,
     "shaantaazhgar": 12280,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133834,
-    "officialpersiatwiter": 541782,
+    "uttweet": 133839,
+    "officialpersiatwiter": 541787,
     "footfun2020": 202397
   },
   "recent_posts": [
-    {
-      "ts": 1798299232.0,
-      "hash": "ece2211702fa536863d00d48",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44502,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3532
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798299249.0,
-      "hash": "a643ee2e650b0b1a4031ab9d",
-      "norm_text": "این مادرجنده 2 سال پیش با وجود هشدار فعالان محیط زیست و اعتراضات مردم رفت تخت جمشید کنسرت برگزار کرد امسال هم میخواد همزمان با سالروز قیام مردم تو ژیو پارک قشم کنسرت بذاره و از الان لودرها افتادن بجون این اثر ملی و دارن زیرسازی می کنن تف تو شرفت قربانی",
-      "channel": "dirty_kids",
-      "msg_id": 410245,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3533
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798299249.0,
-      "hash": "70a909926b292d690048491b",
-      "norm_text": "بعضی ها هنوز می پرسند تحولات عراق به ما چه ربطی دارد باید خیلی ساده لوح باشید که نبینید پازل چطور دارد چیده می شود جمهوری اسلامی برای مهار دولت علی الزیدی و حفظ شبه نظامیانش، دست به زدن نفتکش های عراقی زده و صادرات نفت عراق را مختل کرده؛ نتیجه اش؟ حتی مقتدی صدر هم علنا موضع تند گرفته و گفته این حملات غیرقابل توجیه است و نفت عراق مال مردم عراق است از آن طرف، امروز خود الزیدی علنا گفته عده ای دنبال ترور من هستند؛ همزمان شکار نیروهای سپاه در خاک عراق ادامه دارد و مرزها هم ناارام شده است رژیم با دست خودش دارد آخرین عمق امنیتی اش را تبدیل به جبهه دشمن می کند یادتان باشد؛ اگر این تنش به فاز جنگ زمین",
-      "channel": "dirty_kids",
-      "msg_id": 410246,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3534
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798299349.0,
-      "hash": "d314d20ec2d360a19976d7ea",
-      "norm_text": "اجتماع مردمی مبعوثین شهرستان گلبهار با نوای دلنشین مداح اهل بیت مشهدی کربلایی عرفان امیریان",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44504,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3535
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798299530.0,
-      "hash": "4bc7ef998ef18c62c1eeac72",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8588,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3536
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798299622.0,
-      "hash": "3c24b7373366b2802623902b",
-      "norm_text": "فوت مرکاتو لیست منچستریونایتد برای خرید های زمستانی دفاع وسط کوانسا کالوین باسی ناتان کالینز برانت ویت سیماکان نیکو اشلوتربرک دفاع چپ لوییس هال ماکسی آرایوخو آنتونی رابینسون مهاجم نوک ماتتا",
-      "channel": "footfun2020",
-      "msg_id": 202351,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3537
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798299661.0,
-      "hash": "688dc5be34656c149dc341fa",
-      "norm_text": "رفته بودم یک شیرینی فروشی قدیمی فروشنده ش هم پیر بود کلی شیرینی های رنگی داشت داشتم با وسواس انتخاب میکردم اون صورتی گلبهیه، اون نارنجی پر رنگه، حالا کمرنگه یدفعه سرش رو آورد بالا گفت باباجان اینا همه آب شکره، با رنگ پودری پودر کم و زیاد ریختم رنگش توفیر کرده همه ش یکیه s_h_i_n",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541618,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3538
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798299922.0,
-      "hash": "a2200ecd8ff2ec17f8c435a8",
-      "norm_text": "تنهاتر از ما هم هست رفیق mostafa",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541619,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3539
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798300024.0,
-      "hash": "0a7fe288c7f195352488e956",
-      "norm_text": "تو بگو، قاشق مرده یا چنگال؟",
-      "channel": "comentive",
-      "msg_id": 45175,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3540
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798300034.0,
-      "hash": "19f008410d02c11e9e16a8eb",
-      "norm_text": "یک آتش سوزی بزرگ در نزدیکی پالایشگاه بیجی در استان صلاح الدین، شمال عراق، رخ داد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74400,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1311
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798300380.0,
-      "hash": "4ad595d6ff69b2ab1694b0fa",
-      "norm_text": "تمام کارهایی که تو زندگی می کنم عملا پلن بی اند پلن ای من بازی کردن به عنوان هافبک وسط آ ث میلان بود، که خب بنابه دلایلی نشد mohsen emamverdi",
-      "channel": "footfun2020",
-      "msg_id": 202352,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3541
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798300381.0,
-      "hash": "33e5f5795471b123f191c993",
-      "norm_text": "امروز سرکار خیلی خوابم میومد و برای اینکه سگ نشم و کسی رو به درک نفرستم مجبور شدم دوباره این مایع ممات، آب جهنم، عصاره شیطان، اسانس مردار و چکیده رذالت یعنی قهوه رو بخورم آب قرص از این خوش خوراک تره به قرآن شوالیه فردی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541620,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3542
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798300670.0,
-      "hash": "6a23d6b2053c79523c60a2b8",
-      "norm_text": "خبرنگار وابسته به کتایب حزب الله در بغداد نخست وزیر عراق در حال انجام یک شبه کودتا در بغداد می باشد، ارتش و نیروی های امنیتی در سراسر بغداد مستقر شدند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74402,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1312
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798300705.0,
-      "hash": "e533a83225daf48bc97633e9",
-      "norm_text": "هکری که خودش باگ گزارش کرد، خودش آن را برطرف کرد و یک در پشتی هم در لینوکس کار گذاشت یکی از مزایای نرم افزارهای متن باز این است که هرکسی می تواند کدهای آن ها را بررسی کند، ایرادات شان را به توسعه دهندگان گزارش دهد و حتی خودش برای برطرف کردن شان دست به کار شود حالا مشخص شده که یک هکر از هر سه فرصت به خوبی استفاده کرده و در این میان، یک در پشتی هم برای خودش ساخته است حدود یک سال پیش، شخصی به اسم henri p مشکلی در یکی از ابزارهای لینوکس به نام anacron را گزارش کرد؛ نرم افزاری که وظیفه ی اجرای کارهای زمان بندی شده را برعهده دارد او مدتی بعد شخصا زحمت نوشتن کد برای رفع مشکل را به عهده گرفت و در کنار",
-      "channel": "nooshdaroo_web",
-      "msg_id": 1829,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        668,
-        669
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798300861.0,
-      "hash": "5756a23e4c176d9d09723730",
-      "norm_text": "هیچ وقت خودت رو دست کم نگیر، شما با یه اشتراک 20 دلاری کلاد میتونی پیغمبر هندیا بشی ehsan",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541621,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3543
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798300947.0,
       "hash": "ef55c5a7a0892c60b501d815",
@@ -6094,32 +5913,189 @@
         3910
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798378920.0,
+      "hash": "bfc78c4428f5de38873cee2f",
+      "norm_text": "استاد یه جمله ش به اون یکی جمله ش در کونی میزنه",
+      "channel": "aqvalanam",
+      "msg_id": 35512,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        710
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798379102.0,
+      "hash": "bddb3fb227ce9d303550a927",
+      "norm_text": "سهم درآمد نفت در لایحه بودجه سال آینده صفر شد همش مالیات همش مالیات _سامیه طهورنیان_",
+      "channel": "uttweet",
+      "msg_id": 133835,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3911
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798379112.0,
+      "hash": "f510cea6d1f81d82e122429f",
+      "norm_text": "چی میشد اگر فامیلا به شکل حیوانات بودن mehdi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541783,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3912
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798379227.0,
+      "hash": "883b8a8fe25b94c4c9587d0f",
+      "norm_text": "قابلیت share vpn خیلی کاربردیه با فعال کردنش، یه وای فای جدید ایجاد می شه و هر دستگاهی به این وای فای وصل بشه، بدون نیاز به نصب یا فعال کردن جداگانه vpn، از اینترنت پروکسی شده استفاده می کنه برای اتصال کنسول بازی، تلویزیون هوشمند و دستگاه هایی که امکان نصب vpn ندارن، خیلی عالیه",
+      "channel": "wbnet",
+      "msg_id": 108223,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        711
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798379228.0,
+      "hash": "4b1723011091916a2aa04caf",
+      "norm_text": "روشش اینطوریه که اینجا داری carbon رو تنظیم می کنی تا اینترنت فیلترشکن گوشیت رو با هات اسپات به دستگاه های دیگه بدی مراحل 1 به یه وای فای وصل شو، حتی بدون اینترنت فقط برای تنظیم اولیه لازمه 2 توی تنظیمات، wireless debugging رو روشن کن وقتی پرسید، always allow on this network رو تیک بزن و allow کن 3 همون جا روی pair device with pairing code بزن یه کد شش رقمی نشون می ده؛ پنجره ش رو نبند، چون کد باطل می شه 4 نوار اعلان ها رو پایین بکش، توی اعلان carbon روی enter code بزن و کد رو وارد کن چند ثانیه بعد می گه done بعدش می تونی wireless debugging رو خاموش کنی بعد از این تنظیم یک باره، هر وقت خواستی ا",
+      "channel": "wbnet",
+      "msg_id": 108224,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        712
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798379405.0,
+      "hash": "a4b6161b3cc6cec1104a660d",
+      "norm_text": "ای کاش در طول ترم لای جزوه رو باز میکردم که الان جزوه لای من رو باز نکنه اسپایدرمن",
+      "channel": "uttweet",
+      "msg_id": 133836,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3913
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798379587.0,
+      "hash": "5eccca540aeaafed8ae7e808",
+      "norm_text": "مدیرم کیف مدارکشو دسته چکشو گم کرده بود بهش گفتم بخت شاه پریون گره میزنم پیدا میشه پیدا شد امروز به بچه ها گفت ازش بترسید این یه کارایی بلده بخت میبنده لونا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541784,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3914
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798379701.0,
+      "hash": "cef7741749f2ae4195ce7516",
+      "norm_text": "بودجه صداوسیما برای سال بعد 65 درصد اضافه شد و از 46 همت به 76 همت رسید sahn",
+      "channel": "uttweet",
+      "msg_id": 133837,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3915
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798379802.0,
+      "hash": "3b4286fafb3d71da59b44117",
+      "norm_text": "بچه شیعه ی مادرکونی، بترس از روزی که بیبی زهرات رو کف میادین تهران اینجوری لخت کنن",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44513,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3916
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798379912.0,
+      "hash": "b16489ef753935c656c65d3f",
+      "norm_text": "وزیر جنگ سابق اسراییل جنگ علیه ایران و ترور رهبرش اشتباه محض بود موشه یعلون، عضو حزب لیکود و وزیر جنگ سابق اسراییل، جنگ علیه ایران و ترور رهبر این کشور را اشتباه محض خواند و گفت پروژه تغییر حکومت در ایران نمایش مضحک و توهمی بود که به ترامپ داده شد هم میهن را در فضای مجازی دنبال کنید سایت بله تلگرام روبیکا اینستاگرام",
+      "channel": "mohem_mat",
+      "msg_id": 148435,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1434
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798380171.0,
+      "hash": "27b4dc3af70045f728a1f610",
+      "norm_text": "just in nobel laureate geoffrey hinton known as the godfather of ai warns of a very bleak future if ai risks are not controlled citing cyberattacks ai designed biological viruses mass unemployment and the possibility of ai taking over from humans follow",
+      "channel": "insiderpaper",
+      "msg_id": 46698,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1435
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798380427.0,
+      "hash": "6d12a9053d7b07a57a4b68c9",
+      "norm_text": "علت اینکه پسرها ازدواج نمیکنن، بیشتر به این دلیله که دخترها پرتوقع شدن، و زندگی حقیقی با شوآف های مجازی در اینستاگرام اشتباه گرفتن دختر خانم بزرگوار،پسر برای تو کارت بانکی و رسیدن به آرزوهات نیس، ازدواج یعنی تعهد و در کنار هم رسیدن به آرزوها mahdi rad",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541786,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3917
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798380661.0,
+      "hash": "023be31c70b3e158fe5b0d75",
+      "norm_text": "کاش خانواده ایرانی دست از سر بچه هاش برداره ما نه معرف آبروی شماییم نه وظیفه داریم انتظاراتتون رو بر آورده کنیم نه قراره چیزی باشیم که شما بودید خودمون هم خیلی خوب میفهمیم چی برامون بده و چی برامون خوبه لطفا صرفا خانواده باشید و فقط نقش حمایت تون رو اجرا کنید شهروند ساده",
+      "channel": "uttweet",
+      "msg_id": 133839,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3918
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798380847.0,
+      "hash": "8b132ec34807a799b6838bd9",
+      "norm_text": "پسره تو خیابون جلومو گرفت میگه از رنگ موهات خوشم میاد میشه شمارتو بدی گفتم شکلاتی 6 دودی 9 گیسو کمند",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541787,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        3919
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798380930.0,
+      "hash": "2144c205e40a45899d0b87a6",
+      "norm_text": "پیمان گنجی و امیرحسن اکبری منفرد ، دو زندانی که احکام اعدامشان در دیوان عالی کشور تایید شده است، در دو روز پیاپی از زندان های تهران بزرگ و اوین به زندان قزل حصار کرج منتقل شدند دلیل انتقال این دو زندانی هنوز مشخص نیست",
+      "channel": "vahidonline",
+      "msg_id": 79586,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1436
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "sut_tw/157315",
-    "officialpersiatwiter/541326",
-    "rapkiingnews/105641",
-    "uttweet/133682",
-    "sut_tw/157316",
-    "aqvalanam/35480",
-    "officialpersiatwiter/541327",
-    "jebhe_parsi/44186",
-    "sut_tw/157317",
-    "officialpersiatwiter/541328",
-    "comentive/45143",
-    "dirty_kids/410100",
-    "dirty_kids/410101",
-    "dirty_kids/410102",
-    "officialpersiatwiter/541329",
-    "persiannbloomberg/74301",
-    "persiannbloomberg/74302",
-    "sut_tw/157320",
-    "officialpersiatwiter/541330",
-    "persiannbloomberg/74303",
-    "officialpersiatwiter/541331",
-    "chehreye_shahrestan/44476",
-    "chehreye_shahrestan/44477",
     "sut_tw/157321",
     "mazene/125193",
     "sut_tw/157322",
@@ -8096,6 +8072,29 @@
     "uttweet/133834",
     "startup360/10634",
     "koz_lism/31833",
-    "officialpersiatwiter/541782"
+    "officialpersiatwiter/541782",
+    "aqvalanam/35512",
+    "uttweet/133835",
+    "officialpersiatwiter/541783",
+    "wbnet/108222",
+    "wbnet/108223",
+    "wbnet/108224",
+    "uttweet/133836",
+    "aqvalanam/35513",
+    "officialpersiatwiter/541784",
+    "persiannbloomberg/74490",
+    "uttweet/133837",
+    "dirty_kids/410347",
+    "chehreye_shahrestan/44513",
+    "dirty_kids/410348",
+    "mohem_mat/148435",
+    "rapkiingnews/105778",
+    "officialpersiatwiter/541785",
+    "uttweet/133838",
+    "insiderpaper/46698",
+    "officialpersiatwiter/541786",
+    "uttweet/133839",
+    "officialpersiatwiter/541787",
+    "vahidonline/79586"
   ]
 }
