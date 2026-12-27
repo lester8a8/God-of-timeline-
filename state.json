@@ -10,11 +10,11 @@
     "vahidonline": 79599,
     "mamlekate": 105760,
     "twitter_neviss": 62582,
-    "insiderpaper": 46699,
-    "disclosetv": 22469,
+    "insiderpaper": 46700,
+    "disclosetv": 22470,
     "mohem_mat": 148477,
     "persiannbloomberg": 74502,
-    "mazene": 125247,
+    "mazene": 125249,
     "negaaraan_ac": 13160,
     "aqvalanam": 35523,
     "factnameh": 6680,
@@ -41,265 +41,25 @@
     "wbnet": 108230,
     "nooshdaroo_web": 1836,
     "sut_tw": 157599,
-    "dirty_kids": 410382,
+    "dirty_kids": 410386,
     "jebhe_parsi": 44218,
     "futballbadtv": 275798,
-    "rapkiingnews": 105807,
+    "rapkiingnews": 105808,
     "koz_lism": 31839,
-    "comentive": 45205,
-    "dailyofethnicjokes": 8625,
+    "comentive": 45206,
+    "dailyofethnicjokes": 8630,
     "chehreye_shahrestan": 44517,
-    "shaantaazhgar": 12284,
+    "shaantaazhgar": 12285,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133869,
-    "officialpersiatwiter": 541880,
-    "footfun2020": 202419
+    "officialpersiatwiter": 541892,
+    "footfun2020": 202421
   },
   "recent_posts": [
-    {
-      "ts": 1798321478.0,
-      "hash": "e3a55a732cead9fd7fd673c6",
-      "norm_text": "منابع عربی ساختمان مسکونی مورد حمله در جبل لبنان، هدف 8 موشک اسراییلی قرار گرفته است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74463,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1373
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798321602.0,
-      "hash": "a9ccc8fe5b07c57b5463bec5",
-      "norm_text": "هاآرتص گزارش می دهد که اسراییل در حال آماده سازی برای یک حمله تلافی جویانه احتمالی از سوی ایران است، که این اقدام در پاسخ به حمله امروز به بیروت صورت می گیرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74464,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1374
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798321681.0,
-      "hash": "389e6bd8ed19bee0cd63894f",
-      "norm_text": "ارسلان قاسمی از دوست دخترش که اکس شایان یو بود خواستگاری کرده",
-      "channel": "rapkiingnews",
-      "msg_id": 105756,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3707
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798321708.0,
-      "hash": "684f7e4c17a0de2c4d1bf4c4",
-      "norm_text": "موتور آیزنکوت برای ترور روشن شده طی 72 ساعت اخیر، اسراییل و آیزنکوت تمام افراد زیر رو ترور کردن رییس ستاد فرماندهی حزب الله مسیول دفتر کرانه باختری حماس در غزه بیش از 10 تا از نیروهای کتایب حزب الله در عراق 3 تن از نیروهای سپاه در عراق",
-      "channel": "dirty_kids",
-      "msg_id": 410293,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3708
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798321724.0,
-      "hash": "fb78bc27a6e2f692f26354c4",
-      "norm_text": "اکسیوس ارتش اسراییل در حالت آماده باش قرار دارد و به دقت تحولات در لبنان، ایران و یمن را زیر نظر دارد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74465,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1375
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798321735.0,
-      "hash": "eca55f29a8e532f74c71b929",
-      "norm_text": "بلال ابو عیسی از فرماندهان ارشد حزب الله لبنان به مقام کتلتیت نایل شد",
-      "channel": "dirty_kids",
-      "msg_id": 410294,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3709
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322028.0,
-      "hash": "09a7738c25eb366c46759e9a",
-      "norm_text": "us military repositions key aircraft near cuba afp analysis read",
-      "channel": "insiderpaper",
-      "msg_id": 46695,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1376
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322055.0,
-      "hash": "3f279ca990422ed65511fc60",
-      "norm_text": "در پی واکنش احتمالی ایران به ترور ابوعیسی هم اکنون گشت زنی پهپادهای شناسایی آمریکایی در آسمان بندر لنگه برای رصد لانچر های موشکی سپاه بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74466,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1377
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322189.0,
-      "hash": "9653efa58db8f4f476f5d31d",
-      "norm_text": "هشت بمب gbu 39، توسط جنگنده های اسراییلی در حمله هوایی به ضحیت الحس برای ترور نفر دم حزب الله استفاده شد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74467,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1378
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798322275.0,
-      "hash": "4f13cfd85a1228ed9c23d4f8",
-      "norm_text": "اکانت جمهوری اسلامی ایران به زبان عبری ایران قطعا پاسخ خواهد داد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74468,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1379
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322366.0,
-      "hash": "c590ff7267b53a67aec0d157",
-      "norm_text": "نایا هم اکنون پرواز جنگنده ها در آسمان بغداد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74469,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1380
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798322401.0,
-      "hash": "45e1f9bc0132c932b022ed98",
-      "norm_text": "استثنایی ترین قیمت vpn 25 گیگ، 50 تومن نامحدود، 120 تومن سرعت بالا دانلود و آپلود اتصال پایدار و آی پی ثابت یوتیوب بدون تبلیغات سرور اضطراری خرید و اتصال فوری",
-      "channel": "rapkiingnews",
-      "msg_id": 105757,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3710
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322487.0,
-      "hash": "a548193ae0dea48b988aa276",
-      "norm_text": "پنگوین ها از زمانی که باهمدیگه دوست میشن تا آخر عمرشون با دوستشون می مونن و همیشه باهمن",
-      "channel": "dirty_kids",
-      "msg_id": 410295,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3711
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322535.0,
-      "hash": "f8f0f6d195231bdca9427792",
-      "norm_text": "وقتی یه نفر بارها نا امیدت کرده، دیگه حتی رفتارهای خوبشم مثل قبل خوشحالت نمیکنه دلیلش اینه وقتی بارها نا امید میشی، برای اینکه دوباره آسیب نبینی، بدن حالت دفاعی میگیره برای همینه که نمیتونی به رفتارهای خوب طرف اعتماد کنی و لذت ببری مغزت دیگه رفتار خوب طرفو قبول نمیکنه، مدام با خودش میگه بعدش قراره چی بشه؟ و حالت دفاعی بدنت، اجازه نمیده خوشحالی واقعی برات شکل بگیره از طرفی خستگی عاطفی هم رخ میده، وقتی مدام امیدوار و نا امید میشی، از لحاظ عاطفی خسته میشی و دیگه توانی برای ذوق کردن باقی نمی مونه این بی تفاوتی؛ لجبازی یا سنگدلی نیستش، فقط مغزت برای محافظت از خودش عقب می کشه در نهایت فقط یه رفتار خ",
-      "channel": "dirty_kids",
-      "msg_id": 410296,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3712
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798322605.0,
-      "hash": "456e033e3e15189692e52847",
-      "norm_text": "دختر ایرانی در حال فرهنگسازی در خانواده ایرانی فیونا مک وود",
-      "channel": "uttweet",
-      "msg_id": 133802,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3713
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322685.0,
-      "hash": "38c65a5a24efa3aefb264e11",
-      "norm_text": "کریسمس مبارک",
-      "channel": "dirty_kids",
-      "msg_id": 410299,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3714
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322692.0,
-      "hash": "b16f65b91ecc778e7c03f440",
-      "norm_text": "",
-      "channel": "dirty_kids",
-      "msg_id": 410300,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3715
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798322703.0,
-      "hash": "e55dbe18a0f1fcac5e0680f3",
-      "norm_text": "میدونستی میتونی با عضویت توی تیپ رادار از پیشنهاد های تیپستر های دیگه استفاده کنی اونم رایگان رایگان شرکت کن و شانس برنده شدن در مسابقه 15 میلیون تومانی تیپ رادار رو داشته باش",
-      "channel": "dirty_kids",
-      "msg_id": 410302,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3716
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798324747.0,
-      "hash": "9d351e1dcadd910038ef019b",
-      "norm_text": "ویدیویی از نحوه چس فیل شدن بلال ابوعیسی",
-      "channel": "mamlekate",
-      "msg_id": 105753,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1382
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798327016.0,
-      "hash": "3c6c14c488215a8884909412",
-      "norm_text": "اینهمه جوک من گفتم یه جوک هم شما بگید",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8595,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3717
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798327098.0,
       "hash": "5b5020fbbc04cb1d07e69ead",
@@ -6091,32 +5851,256 @@
         1497
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798404227.0,
+      "hash": "11dc128f7a14b0dc41eaa68d",
+      "norm_text": "now trump we have a chance to free cuba he went on to say cuba has drones and missiles and that they re building more drones and missiles all across the country",
+      "channel": "disclosetv",
+      "msg_id": 22470,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1498
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798404320.0,
+      "hash": "f3d96d3364b43a929608ee63",
+      "norm_text": "یادی کنیم از این شاهکار",
+      "channel": "dirty_kids",
+      "msg_id": 410384,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4076
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798404339.0,
+      "hash": "5f0ed8ce796f60aa1bf7a849",
+      "norm_text": "یه جمله ای امروز دیدم جالب بود اگر یک شیر دیدی ازش فرار نکن چون باهات کاری نداره، اما اگر مرغ دیدی حتما ازش فرار کن چون زنده زنده میخورتت این نصیحتی بود از یک کرم نشست و برخواست دایم با ادم های پایین تر از خودت باعث میشه که نگاهت به حوادث بزرگ اشتباه بشه و زنده زنده خورده شی کاتسوموتو",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541881,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4077
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798404348.0,
+      "hash": "32a3760e8eaa64ae6e1b75f2",
+      "norm_text": "ترامپ درباره ایران در حال حاضر، ایرانی ها قابل اعتماد نیستند",
+      "channel": "mazene",
+      "msg_id": 125248,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1499
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798404502.0,
+      "hash": "2c374d94ebed539d9c9cf1d4",
+      "norm_text": "این گریفیندور کجاست دقیقا؟ یه گریفین نزدیکتر نبود که هری پاتر اونجا بیفته؟؟ خخخخ",
+      "channel": "shaantaazhgar",
+      "msg_id": 12285,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4078
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798404661.0,
+      "hash": "1795f593ccdaecb14970abc9",
+      "norm_text": "دوست دارم قبل از مرگم حداقل یک هفته رو تو یک خونه مراکشی زندگی کنم واقعا زیباست هلیآ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541882,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4079,
+        4080,
+        4081,
+        4082,
+        4083,
+        4084,
+        4085,
+        4086
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798404818.0,
+      "hash": "753bff32ec0299393f604fa0",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45206,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4087
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798404877.0,
+      "hash": "40a6c55561338653e315ae81",
+      "norm_text": "توپچی ها از پس تیم قعرنشین هم بر نیامدند دو امتیاز حساس دیگر از چنگ آرتتا پرید مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202421,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4088
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798404901.0,
+      "hash": "c75c81c3fda7471a550283b1",
+      "norm_text": "خبرگزاری فارس پیگیری های مشخص کرد آمریکا 3 هفته پیش از طریق 3 واسطه به ایران نامه ای درباره مذاکرات ارسال کرده در پایان پیام مذکور شماره واتساپی داده شده تا ایران با طرف آمریکایی تماس برقرار کند و بی واسطه مذاکره نماید، اما از طرف ایران توجهی به این نامه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541890,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4089
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798405021.0,
+      "hash": "8c41097688d71c383db1ae9c",
+      "norm_text": "راهکارم برای دیر خوابیدن تو شبی که صبحش باید زود بیدار شم اینه که کلا نخوابم 오",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541891,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4090
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798405262.0,
+      "hash": "98f6928ebac0234d1e4eb784",
+      "norm_text": "پشت یه تجربه ساده برای ایجنت ها، کلی پیچیدگی فنی خوابیده هندل کردن پیچیدگی های فنی ش کار آسونی نیست، ولی ما در تارس با توسعه یک زیرساخت اختصاصی و روش متفاوتی برای تامین و مدیریت ظرفیت مدل ها ممکنش کردیم تا دسترسی ت تا 90٪ ارزان تر از تعرفه رسمی api باشه نتیجه ش برای تو ساده ست با یه کلید api، هم ایجنت های claude مثل claude code رو داری و هم ایجنت های openai chatgpt مثل codex؛ بدون vpn و بدون محدودیت 5 ساعته و هفتگی تو تسک رو به ایجنت بده حساب وکتاب توکن ها و زیرساخت با تارس همین الان ثبت نام کن و اولین تسکت رو استارت بزن",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541892,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4091
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798405499.0,
+      "hash": "8745a026ea7439ff530de650",
+      "norm_text": "دلتون برای من تنگ میشه یا نه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8626,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4092
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798405565.0,
+      "hash": "b90e50d1ab3a669b36b82b9d",
+      "norm_text": "حداقل 40 تا مشهدی تو چنل هست",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8627,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4093
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798405569.0,
+      "hash": "637e3d091b50507462c6557d",
+      "norm_text": "شد 87 تا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8628,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4094
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798405629.0,
+      "hash": "c7a93dd1806dae2f257b73be",
+      "norm_text": "اه کیرم تو مشهد اصلا بکیرم که دلتون تنگ نمیشه ایشالا همه شله هاتون بریزه زمین",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8629,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4095
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798405714.0,
+      "hash": "71f9db1b94a1730bc4ebe89e",
+      "norm_text": "breaking president trump says we have a chance to free cuba fox",
+      "channel": "insiderpaper",
+      "msg_id": 46700,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1500
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798405741.0,
+      "hash": "230bbc03ef5d759cafa2528b",
+      "norm_text": "برید بشینید این فیلمو امشب ببینید داستانش درباره یک راننده اتوبوس مدرسه و معلمی است که خود را در دل کابوسی واقعی، در جریان آتش سوزی ویرانگر کمپ فایر در کالیفرنیا در سال 2018، می بینند در میان آتش و ویرانی، آن ها تمام تلاششان را می کنند تا 22 کودک را نجات بدهند",
+      "channel": "rapkiingnews",
+      "msg_id": 105808,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4096
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798405820.0,
+      "hash": "c97f57ef8884c4f4bd4642ba",
+      "norm_text": "وضعیت مردم ایران",
+      "channel": "dirty_kids",
+      "msg_id": 410385,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4097
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798405821.0,
+      "hash": "8f2f0904343fb8ea59213c87",
+      "norm_text": "منم همینطور",
+      "channel": "dirty_kids",
+      "msg_id": 410386,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4098
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798405993.0,
+      "hash": "aa498ae9712a63519f7db247",
+      "norm_text": "شبا که ما میخوابیم جوک قومیتی بیداره بمب رو مشهد میندازه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8630,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4099
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "uttweet/133703",
-    "mazene/125201",
-    "officialpersiatwiter/541430",
-    "ir_breakingnews/40602",
-    "footfun2020/202287",
-    "officialpersiatwiter/541431",
-    "rapkiingnews/105667",
-    "jebhe_parsi/44191",
-    "wbnet/108201",
-    "aqvalanam/35488",
-    "officialpersiatwiter/541432",
-    "dirty_kids/410134",
-    "rapkiingnews/105668",
-    "aqvalanam/35489",
-    "dirty_kids/410136",
-    "dirty_kids/410137",
-    "persiannbloomberg/74340",
-    "dirty_kids/410138",
-    "dirty_kids/410142",
-    "mohem_mat/148348",
-    "officialpersiatwiter/541433",
-    "aqvalanam/35490",
-    "wbnet/108202",
     "officialpersiatwiter/541434",
     "rapkiingnews/105669",
     "koz_lism/31806",
@@ -8093,6 +8077,29 @@
     "aqvalanam/35523",
     "officialpersiatwiter/541879",
     "officialpersiatwiter/541880",
-    "vahidonline/79599"
+    "vahidonline/79599",
+    "disclosetv/22470",
+    "footfun2020/202420",
+    "dirty_kids/410383",
+    "dirty_kids/410384",
+    "officialpersiatwiter/541881",
+    "mazene/125248",
+    "mazene/125249",
+    "shaantaazhgar/12285",
+    "officialpersiatwiter/541882",
+    "comentive/45206",
+    "footfun2020/202421",
+    "officialpersiatwiter/541890",
+    "officialpersiatwiter/541891",
+    "officialpersiatwiter/541892",
+    "dailyofethnicjokes/8626",
+    "dailyofethnicjokes/8627",
+    "dailyofethnicjokes/8628",
+    "dailyofethnicjokes/8629",
+    "insiderpaper/46700",
+    "rapkiingnews/105808",
+    "dirty_kids/410385",
+    "dirty_kids/410386",
+    "dailyofethnicjokes/8630"
   ]
 }
