@@ -16,9 +16,9 @@
     "persiannbloomberg": 74508,
     "mazene": 125250,
     "negaaraan_ac": 13160,
-    "aqvalanam": 35527,
+    "aqvalanam": 35529,
     "factnameh": 6680,
-    "hooshvand": 847,
+    "hooshvand": 848,
     "masoudsharings": 1299,
     "codecloude": 2741,
     "caulfild": 12760,
@@ -60,18 +60,6 @@
     "footfun2020": 202422
   },
   "recent_posts": [
-    {
-      "ts": 1798350487.0,
-      "hash": "e43846a0ee22fce9b27646d2",
-      "norm_text": "اصلا چنین آگهی های استخدامی باید جریمه داشته باشه فرشاداسماعیلی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541702,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3743
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798350597.0,
       "hash": "f895e6e2db23264711ca94ea",
@@ -6108,12 +6096,21 @@
         745
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798412693.0,
+      "hash": "413d4dc9d3d3120ee572730f",
+      "norm_text": "اگه در این مورد هم آسمان بسته بود و زمین بسته بود و اینا از قبل گفته باشیم",
+      "channel": "aqvalanam",
+      "msg_id": 35528,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        746
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410147",
-    "officialpersiatwiter/541445",
-    "sut_tw/157385",
     "uttweet/133710",
     "rapkiingnews/105675",
     "rapkiingnews/105676",
@@ -8110,6 +8107,9 @@
     "aqvalanam/35526",
     "mamlekate/105762",
     "hooshvand/847",
-    "aqvalanam/35527"
+    "aqvalanam/35527",
+    "hooshvand/848",
+    "aqvalanam/35528",
+    "aqvalanam/35529"
   ]
 }
