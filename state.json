@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40655,
+    "ir_breakingnews": 40660,
     "geopoliticintel": 13609,
     "bbtoday": 99949,
     "vahidonline": 79602,
     "mamlekate": 105775,
     "twitter_neviss": 62614,
-    "insiderpaper": 46720,
+    "insiderpaper": 46731,
     "disclosetv": 22495,
-    "mohem_mat": 148526,
-    "persiannbloomberg": 74559,
-    "mazene": 125264,
+    "mohem_mat": 148529,
+    "persiannbloomberg": 74560,
+    "mazene": 125265,
     "negaaraan_ac": 13168,
-    "aqvalanam": 35536,
+    "aqvalanam": 35537,
     "factnameh": 6680,
     "hooshvand": 852,
     "masoudsharings": 1300,
@@ -37,16 +37,16 @@
     "narimangharib": 1943,
     "mohammadaleph": 3654,
     "socialmediaanalysis": 1224,
-    "startup360": 10645,
+    "startup360": 10646,
     "wbnet": 108233,
     "nooshdaroo_web": 1842,
     "sut_tw": 157672,
-    "dirty_kids": 410457,
-    "jebhe_parsi": 44232,
+    "dirty_kids": 410461,
+    "jebhe_parsi": 44233,
     "futballbadtv": 275798,
-    "rapkiingnews": 105832,
-    "koz_lism": 31848,
-    "comentive": 45214,
+    "rapkiingnews": 105834,
+    "koz_lism": 31849,
+    "comentive": 45220,
     "dailyofethnicjokes": 8667,
     "chehreye_shahrestan": 44525,
     "shaantaazhgar": 12301,
@@ -56,286 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 133914,
-    "officialpersiatwiter": 542015,
-    "footfun2020": 202441
+    "officialpersiatwiter": 542026,
+    "footfun2020": 202444
   },
   "recent_posts": [
-    {
-      "ts": 1798398161.0,
-      "hash": "ee07bd833a997d4197e490dc",
-      "norm_text": "سازنده کلاد کد چگونه از دستیار هوش مصنوعی خود استفاده می کند؟ بوریس چرنی، سازنده کلاد کد claude code ، دستیار برنامه نویسی هوش مصنوعی آنتروپیک، شش توصیه برای استفاده بهتر از این ابزار مطرح کرد او 95 درصد کارهای خود را در بخش پروژه های اپلیکیشن دسکتاپ کلاد انجام می دهد چرنی توصیه می کند کاربران وظایف بزرگ تری به هوش مصنوعی بسپارند و مانند یک همکار با آن رفتار کنند به جای تعیین جزییات اجرای کار، بهتر است هدف نهایی را مشخص کنند و اطلاعات کافی درباره محصول، طراحی، امنیت و نیازهای پروژه در اختیار هوش مصنوعی قرار دهند سازنده کلاد کد همچنین بر فراهم کردن امکان آزمایش نتایج و تعیین اهداف قابل اندازه گ",
-      "channel": "startup360",
-      "msg_id": 10642,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        734
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798398301.0,
-      "hash": "ea117b3f49dc5ac530fde117",
-      "norm_text": "زندایا توسط مجله ی sbo زیباترین دختر سال انتخاب شد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541848,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4032
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798398343.0,
-      "hash": "5c162efa0a4b4142350480fb",
-      "norm_text": "فری استایل جدید کاکا سید",
-      "channel": "rapkiingnews",
-      "msg_id": 105799,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4033
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798398411.0,
-      "hash": "ad5471a5fc6536a1a07c0bdd",
-      "norm_text": "یه حرف هایی میزنن انگار عمر با نیروهای دلتا فورس شبانه ریخته تو ایران و ملت فرصت نکردن بفهمن واقعا کی ان، انگار نه انگار سه نسل طول کشید تا فرآیند تسخیر ایران کامل بشه",
-      "channel": "aqvalanam",
-      "msg_id": 35519,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        735
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798398422.0,
-      "hash": "c01384acc0499b9d6f9b798f",
-      "norm_text": "ادمایی که تا یه چیزی میخرن هی غیر مستقیم بش اشاره میکنن چقد ادمای داغونین از اونا داغکن تر تر اونایین که فک میکنن جز خودشون دیگه کسی پول نداره دوست عزیز همه مث تو گاو نیستن که به رخ بکشن همه چیشونو یه ذره جنبه داشته باش nacl",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541849,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4034
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798398483.0,
-      "hash": "169569661a60c215f42df67a",
-      "norm_text": "سیسرا، فرمانده ی سپاه کنعانیان، پس از شکست در جنگ به خیمه ی زنی به نام یاعیل پناه برد سیسرا پای پیاده فرار کرد و به چادر یاعیل، زن حابر قینی پناه برد، زیرا بین یابین، پادشاه حاصور و خاندان حابر قینی، رابطه دوستی برقرار بود یاعیل به استقبال سیسرا بیرون آمد و به او گفت بیا آقا، داخل شو، نترس در اینجا در کنار ما خطری برایت نیست پس سیسرا با او به داخل چادر رفت یاعیل او را با لحافی پوشاند سیسرا به یاعیل گفت کمی آب بده که تشنه هستم یاعیل یک مشک شیر را باز کرد و به او یک لیوان شیر داد و دوباره او را با لحاف پوشاند سیسرا به یاعیل گفت برو جلوی دروازه چادر بایست اگر کسی آمد و پرسید که آیا کسی در چادر اس",
-      "channel": "caulfild",
-      "msg_id": 12760,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        736
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798398620.0,
-      "hash": "9ca54f8d9afa2a2bac98b744",
-      "norm_text": "بچه ها بعضی مردم بخاطر ocd کل هفته رو قرص میخورن تا دسشویی بزرگ نرن بعد یه روز در هفته خونه می مونن تا شکمشون رو خالی کنن و آداب وسواسی رو به جا بیارن الکی با مرتب چیدن وسایل یا تمیز بودن به خودتون برچسب ocd نزنید اهمیت دهنده",
-      "channel": "sut_tw",
-      "msg_id": 157597,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4035
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798398832.0,
-      "hash": "b0c3371a9c2507c3aeab4325",
-      "norm_text": "بی بی سی به نقل از یک مقام فلسطینی ترکیه در پی نگرانی از احتمال سوءقصد به جان خلیل الحیه، رییس جنبش حماس، تدابیر امنیتی شدیدی برای حفاظت از او اتخاذ کرده مقامات ترکیه خلیل الحیه را به یک مکان بسیار حفاظت شده در استانبول منتقل کرده و استفاده از ابزارهای ارتباطی الکترونیکی را برای او ممنوع کرده اند ترکیه به الحیه اطلاع داده پیام های محرمانه ای را شناسایی کرده که از وجود طرحی اسراییلی برای ترور رهبران حماس در داخل خاک ترکیه حکایت دارد",
-      "channel": "mohem_mat",
-      "msg_id": 148469,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1486
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798398907.0,
-      "hash": "05634c49ddd72ad251672da7",
-      "norm_text": "ادعای شبکه المیادین نزدیک به ایران ایران اطلاعاتی را در اختیار طرف عراقی قرار داده که حمله به نفتکش های عراقی از سوی یک کشور عربی همسایه عراق و با هدایت آمریکا انجام شده است",
-      "channel": "mohem_mat",
-      "msg_id": 148470,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1487
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798398924.0,
-      "hash": "fec3a2ca49378a9c2f49a20d",
-      "norm_text": "اینو وسط دعوا استفاده کنی خون به پا میشه آمی مربا",
-      "channel": "sut_tw",
-      "msg_id": 157598,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4036
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798398933.0,
-      "hash": "fd04e0d812ccb7cc6c39c963",
-      "norm_text": "هر ثانیه 2 میلیون، هر ساعت نزدیک به 9 میلیارد تومان؛ صداوسیما در سال 1406 برای هر ایرانی چقدر آب می خورد؟ امروز جزییات بیشتری از لایحه بودجه 1406 منتشر شد که نشان می دهد بودجه هزینه ای صداوسیما به 76 هزار میلیارد تومان رسیده است این یعنی صداوسیما در سال آینده به طور میانگین روزانه 208 میلیارد تومان، هر ساعت 8 میلیارد و 676 میلیون تومان، هر دقیقه 144 میلیون و 600 هزار تومان و هر ثانیه 2 میلیون و 410 هزار تومان هزینه خواهد داشت اگر این بودجه را بین جمعیت 87 میلیونی ایران تقسیم کنیم، سهم سالانه هر ایرانی 874 هزار تومان، یک خانواده چهار نفره 3 میلیون و 494 هزار تومان و یک خانواده پنج نفره 4 میلیون",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541851,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4037
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798399021.0,
-      "hash": "b6ba91f6cc423655e0f97584",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44515,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4038
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798399032.0,
-      "hash": "85cc89f6373dc1018b524ee2",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44516,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4039
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798399032.0,
-      "hash": "c86d4db76b96c12b2251c6f8",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44517,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4040
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798399232.0,
-      "hash": "2633562c648d62f01c1598b0",
-      "norm_text": "مصطفی تاج زاده ممنوع الملاقات شد؛ همسر این زندانی سیاسی می گوید با وجود پیگیری های مکرر، خانواده چند هفته است از ملاقات با او محروم شده اند",
-      "channel": "mohem_mat",
-      "msg_id": 148472,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1488
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798399322.0,
-      "hash": "ca8c5f246cd735ed2853c2b1",
-      "norm_text": "یکی از عجیب ترین چیزهایی که در جماعت مذهبی دیدم انتقاد به مراجع برای صدور یا عدم صدور یک فتواست چرا آیت الله سیستانی سکوت کرده چرا ساخت بمب اتم حرامه چرا فلان چرا بیسار مجتهد میدونی یعنی چی قربونت؟ نسیم هستم",
-      "channel": "mohem_mat",
-      "msg_id": 148473,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1489
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798399621.0,
-      "hash": "cd52b82ba03b17a7c247fd6e",
-      "norm_text": "اینهمه سال گول خوردیم طلا و دلار و ارز دیجیتال خریدیم گنج واقعی گوشه چشممون بود،یکم گرد و به رنگ قرمز،گوجه بود گوجه haste",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541853,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4041
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798399672.0,
-      "hash": "25eea79c5862a9e49da98fb7",
-      "norm_text": "یانگ نوید واقعا وقتایی که تو خونس خیلی خوب میخونه",
-      "channel": "rapkiingnews",
-      "msg_id": 105800,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4042
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798399777.0,
-      "hash": "d3a45946f85aef12a114e83a",
-      "norm_text": "تداوم آلودگی هوا در ایران به تعطیلی و غیرحضوری شدن مدارس در چند استان منجر شد در پی تداوم آلودگی هوا در شهرهای ایران، کارگروه های اضطرار آلودگی هوا از تعطیلی مراکز آموزشی یا غیرحضوری شدن مدارس در مناطقی از دست کم چهار استان در روز دوشنبه هفتم دی خبر دادند در استان تهران، با وجود تمدید محدودیت های ناشی از آلودگی هوا، مدارس همچنان حضوری خواهند بود",
-      "channel": "mamlekate",
-      "msg_id": 105760,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1490
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798399830.0,
-      "hash": "88743bf13d0504e4cedcdbe8",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45200,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4043
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798399879.0,
-      "hash": "46966e31b2524a0d011df859",
-      "norm_text": "تو بازی فوتسال بین تیم های پاریزهر کردستان و صنایع اردکان تو سنندج برای اولین بار دخترا و پسرا بصورت مختلط تو جایگاه تماشاچیا نشستن opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541854,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4044
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798399905.0,
-      "hash": "6b1246c3ca0dff4fe76b9db3",
-      "norm_text": "دو برابر پول نفت برای صداوسیما 8shabtv",
-      "channel": "uttweet",
-      "msg_id": 133864,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4045
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798399913.0,
-      "hash": "a31b261d4048010c2eb0d2ed",
-      "norm_text": "اونس پشت خط 3655",
-      "channel": "mazene",
-      "msg_id": 125245,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1491
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798399990.0,
       "hash": "92b982a59c61a6ae4d28e631",
@@ -5886,16 +5610,16 @@
       "has_media": true
     },
     {
-      "ts": 1798467836.0,
-      "hash": "901e02a0795148d3af94058b",
-      "norm_text": "ترامپ احتمال حملات بیشتر به کوبا را بررسی خواهیم کرد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40650,
-      "target": "-1005935478040",
+      "ts": 1798471861.0,
+      "hash": "607052f42bec6c42d898dfc7",
+      "norm_text": "ترامپ ممکن است حملات بیشتری به کوبا انجام شود رییس جمهور آمریکا در مصاحبه با ان بی سی گفت که پس از حمله امروز ممکن است اقدامات نظامی بیشتری علیه کوبا انجام شود ترامپ در پاسخ به سوالی درباره این که آیا کوبا ممکن است از سلاح های خود برای حمله به آمریکا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542025,
+      "target": "-1005939504325",
       "sent_msg_ids": [
-        1670
+        4381
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1798467870.0,
@@ -5934,14 +5658,14 @@
       "has_media": false
     },
     {
-      "ts": 1798468136.0,
-      "hash": "845cac0de1b99fbf59dd9556",
-      "norm_text": "developing us strikes cuba follow",
+      "ts": 1798469852.0,
+      "hash": "f2e4559551686340b8cb4665",
+      "norm_text": "breaking president trump on cuba strikes it was a flawless performance i want to thank our great military once again they are unparalleled there s nobody close follow for more news",
       "channel": "insiderpaper",
-      "msg_id": 46717,
+      "msg_id": 46721,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        1671
+        1678
       ],
       "has_media": true
     },
@@ -6112,55 +5836,285 @@
         1677
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798469972.0,
+      "hash": "e8a8b2528ac923daab380553",
+      "norm_text": "ترامپ فکر نمی کنم حملات بیشتری لازم باشد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40656,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1679
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798470046.0,
+      "hash": "a6dfda2dc6cd84df3f72ea72",
+      "norm_text": "خواستید ازدواج کنید با مرد کچل ازدواج کنید",
+      "channel": "dirty_kids",
+      "msg_id": 410458,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4374
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798470094.0,
+      "hash": "020481c74e0ff0a959341ae9",
+      "norm_text": "مقاله چرا حکمرانی در ایران از جهان واقعی فاصله گرفته است؟ ریشه های فلسفی بن بست سیاست گذاری در جمهوری اسلامی چطور نظام سلسله مراتبی افلاطونی و منطق قیاسی ارسطویی، بدل به چالشی برای حکمرانی ایران شده است؟ the times of israel چارلی مانگر، سرمایه گذار و متفکر آمریکایی، معتقد بود برای کسی که تنها ابزارش چکش است، همه مسایل به شکل میخ ظاهر می شوند تصمیم گیری موثر مستلزم برخورداری از مجموعه ای متنوع از الگوهای ذهنی است که از علوم، تاریخ، روان شناسی و اقتصاد سرچشمه می گیرند بدون چنین تنوعی، افراد و نهادها برای حل مسایل متفاوت به ابزارهایی یکسان متوسل می شوند و چه بسا بحران هایی را که درصدد حل آن ها هس",
+      "channel": "persiannbloomberg",
+      "msg_id": 74560,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1680
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798470123.0,
+      "hash": "1d32cfe5180e550babf2c359",
+      "norm_text": "ترامپ ما با ایران نمی جنگیم",
+      "channel": "ir_breakingnews",
+      "msg_id": 40657,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1681
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798470278.0,
+      "hash": "fe489f06ac3321aa7b6b9137",
+      "norm_text": "روبیو، وزیر امور خارجه آمریکا روند تغییر در کوبا به زمان و صبر نیاز دارد، اما این روند باید آغاز شود",
+      "channel": "ir_breakingnews",
+      "msg_id": 40658,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1682
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798470405.0,
+      "hash": "cad6629c2706896c00c76b6a",
+      "norm_text": "ترامپ درباره آنچه در مورد ایران اتفاق خواهد افتاد ما فقط منتظر و نظاره گر هستیم",
+      "channel": "ir_breakingnews",
+      "msg_id": 40659,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1683
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798470419.0,
+      "hash": "b306fd59dd3f1c74dc204009",
+      "norm_text": "just in un chief says us strikes on cuba a violation of international law",
+      "channel": "insiderpaper",
+      "msg_id": 46722,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1684
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798470421.0,
+      "hash": "7f2af66547515459fa2a272a",
+      "norm_text": "به عنوان آدمی که تو زندگیش زیاد سختی کشیده یه چیزی که بهش رسیدم اینه که هیچ فضیلتی در سختی کشیدن و ریاضت کشیدن نیست اگه کار و تصمیمی زندگی تون رو راحت تر میکنه حتما انجام بدید زندگی به هیچی وصل نیست ممکنه فردا نباشیم درمانگر ادایی با کلاااس بااااکلاس",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542018,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4375
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798470568.0,
+      "hash": "78508083006f6e17913beaa6",
+      "norm_text": "breaking trump says cuba was being used as base by foreign powers read follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46723,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1685
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798470781.0,
+      "hash": "35c906b0e84c60963dc8225f",
+      "norm_text": "با دوستم که هلنده حرف می زدم می گفت آره اینجام زندگی آسون نیست، استرس های خودشو داره من خودم ماتحتم پاره شده گفتم آره درست میگی گفت نه من واقعا ماتحتم از استرس پاره شده گفتم فهمیدم، اوکی گفت نه واقعی، استرس باعث شد یبوست بگیرم بعد بواسیر گرفتم ماتحتم پاره شد ورخاوینسکی پدر",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542020,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4376
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798470902.0,
+      "hash": "597097db69960f3586dfa673",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45218,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4377
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798470994.0,
+      "hash": "93ba1fc7b318103713f30093",
+      "norm_text": "دن کین از ارتش کوبا می خواهم که بیش از این تنش ها را تشدید نکند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40660,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1686
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471067.0,
+      "hash": "b3e21e8bfa0b1076ab7245af",
+      "norm_text": "just in president trump all options are always on the table to protect and defend the american people and we re willing to talk to them cuba for a short period of time but then we re going to act follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46725,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1687
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471183.0,
+      "hash": "0b7a7bbed0399b57f79f2dec",
+      "norm_text": "ویپاد از دستیار هوشمند خود به نام پادا رونمایی کرد ویپاد، بانکداری دیجیتالی بانک پاسارگاد، هفتم دی ماه 1405 از دستیار هوشمند پادا رونمایی کرد کاربران می توانند به جای جست وجو در منوهای اپلیکیشن، درخواست های خود را به زبان روزمره مطرح کنند و پس از مشاهده جزییات و تایید صریح، عملیات بانکی انجام دهند لیلا پاکروان نژاد، مدیر توسعه محصول ویپاد، اعلام کرد پادا در عرضه محدود در اختیار حدود 10 هزار کاربر قرار گرفته و هر کاربر به طور میانگین 10 پرسش مطرح کرده است انتقال وجه، تحلیل هزینه کرد و جست وجو و تکرار تراکنش های گذشته از کاربردهای پرتکرار آن هستند محمد نژادصداقت، مدیرعامل داتین، پادا را آغاز حرک",
+      "channel": "startup360",
+      "msg_id": 10646,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        778
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471423.0,
+      "hash": "6e3f520d98f23583a4bfe53e",
+      "norm_text": "breaking us jets still airborne to protect interests in cuba top general read follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46727,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1688
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471539.0,
+      "hash": "8334f26f8c8e71058f464648",
+      "norm_text": "maryam rahmati ترامپ ایران در مرحله پایانی خود قرار دارد منتظریم ببینیم چه می شود اگر عاقل باشند، اقدامی خواهند کرد و اگر عاقل نباشند، خیلی سریع به آن پایان خواهیم داد",
+      "channel": "mohem_mat",
+      "msg_id": 148527,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1689
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471621.0,
+      "hash": "08e8e4ab33f3a8623f8fd326",
+      "norm_text": "حق با شما بود آقای بیضایی اشکالی در کار دنیاست که گریه رفعش نمی کند masoud kosari",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542024,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4378
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798471631.0,
+      "hash": "f53976a1ac6da333ab0a9b0e",
+      "norm_text": "پلاکاردبازی از چرا نیویورک را نمی زنید؟ رسید به چرا آنتن ندارم؟",
+      "channel": "aqvalanam",
+      "msg_id": 35537,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        779
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471754.0,
+      "hash": "8700fb9c1e8977ea4b7a7c8d",
+      "norm_text": "فکر می کنید صداوسیما بجای تجاوز آمریکا به کوبا می گوید عملیات ویژه آمریکا در کوبا آمریکا با همان استدلالی به کوبا حمله کرده که روسیه به اوکراین حمله کرد عراقچی فورا حمله آمریکا را غیرقانونی و ناموجه دانست راست هم می گوید ولی چرا زمانی که روسیه به اوکراین حمله کرد ، چنین نگفتید m nemati مرتضی نعمتی زرگران",
+      "channel": "mohem_mat",
+      "msg_id": 148529,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1690
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798471821.0,
+      "hash": "7b22199c5fcb80e1daf54840",
+      "norm_text": "just in trump says us may go all the way on cuba follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46729,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1691
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471852.0,
+      "hash": "584bfab4bd958cb408420662",
+      "norm_text": "یکسال پیش بازاریا و مردم تو همین تاریخ به خاطر دلار 145 هزار تومنی دست به اعتراض زدن؛ از اون موقع تا الان دلار 2 برابر شده لعنت به جمهوری شیطانی",
+      "channel": "dirty_kids",
+      "msg_id": 410460,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4379
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798471853.0,
+      "hash": "50e814470036241aa2c5a870",
+      "norm_text": "وضعیت نه جنگ نه صلحی که جمهوری اسلامی توش گیرکرده فن بدل هم ندارم",
+      "channel": "dirty_kids",
+      "msg_id": 410461,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4380
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798472216.0,
+      "hash": "490d829f904f3d3b8c947975",
+      "norm_text": "breaking trump says rubio holding talks with cuba s top leaders today and tomorrow read follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46731,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1692
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "comentive/45164",
-    "officialpersiatwiter/541556",
-    "shaantaazhgar/12270",
-    "shaantaazhgar/12271",
-    "mohem_mat/148373",
-    "footfun2020/202335",
-    "negaaraan_ac/13145",
-    "comentive/45165",
-    "comentive/45166",
-    "sut_tw/157456",
-    "mohem_mat/148374",
-    "officialpersiatwiter/541557",
-    "uttweet/133757",
-    "comentive/45167",
-    "uttweet/133758",
-    "sut_tw/157457",
-    "officialpersiatwiter/541558",
-    "comentive/45168",
-    "mohem_mat/148375",
-    "mohem_mat/148376",
-    "officialpersiatwiter/541559",
-    "sut_tw/157458",
-    "mamlekate/105740",
-    "dirty_kids/410216",
-    "rapkiingnews/105709",
-    "sut_tw/157459",
-    "mamlekate/105741",
-    "officialpersiatwiter/541560",
-    "uttweet/133759",
-    "mamlekate/105742",
-    "jebhe_parsi/44200",
-    "dirty_kids/410217",
-    "officialpersiatwiter/541561",
-    "dirty_kids/410218",
-    "dirty_kids/410219",
-    "dirty_kids/410221",
-    "mazene/125211",
-    "officialpersiatwiter/541562",
-    "officialpersiatwiter/541563",
-    "uttweet/133760",
-    "persiannbloomberg/74375",
-    "nooshdaroo_web/1827",
-    "officialpersiatwiter/541564",
-    "footfun2020/202336",
-    "uttweet/133761",
-    "jebhe_parsi/44201",
     "officialpersiatwiter/541565",
     "dirty_kids/410224",
     "dirty_kids/410226",
@@ -8114,6 +8068,52 @@
     "ir_breakingnews/40655",
     "persiannbloomberg/74558",
     "persiannbloomberg/74559",
-    "insiderpaper/46720"
+    "insiderpaper/46720",
+    "officialpersiatwiter/542016",
+    "insiderpaper/46721",
+    "ir_breakingnews/40656",
+    "dirty_kids/410458",
+    "dirty_kids/410459",
+    "mazene/125265",
+    "persiannbloomberg/74560",
+    "footfun2020/202442",
+    "ir_breakingnews/40657",
+    "ir_breakingnews/40658",
+    "ir_breakingnews/40659",
+    "insiderpaper/46722",
+    "officialpersiatwiter/542018",
+    "officialpersiatwiter/542019",
+    "insiderpaper/46723",
+    "officialpersiatwiter/542020",
+    "comentive/45218",
+    "insiderpaper/46724",
+    "ir_breakingnews/40660",
+    "insiderpaper/46725",
+    "officialpersiatwiter/542021",
+    "koz_lism/31849",
+    "startup360/10646",
+    "officialpersiatwiter/542022",
+    "insiderpaper/46726",
+    "rapkiingnews/105833",
+    "insiderpaper/46727",
+    "mohem_mat/148527",
+    "officialpersiatwiter/542024",
+    "aqvalanam/35537",
+    "mohem_mat/148528",
+    "insiderpaper/46728",
+    "mohem_mat/148529",
+    "insiderpaper/46729",
+    "dirty_kids/410460",
+    "dirty_kids/410461",
+    "officialpersiatwiter/542025",
+    "jebhe_parsi/44233",
+    "comentive/45219",
+    "officialpersiatwiter/542026",
+    "rapkiingnews/105834",
+    "comentive/45220",
+    "insiderpaper/46730",
+    "footfun2020/202443",
+    "insiderpaper/46731",
+    "footfun2020/202444"
   ]
 }
