@@ -5,16 +5,16 @@
     "channel1": 57,
     "iliaen": 4760,
     "ir_breakingnews": 40646,
-    "geopoliticintel": 13608,
+    "geopoliticintel": 13609,
     "bbtoday": 99948,
     "vahidonline": 79600,
-    "mamlekate": 105764,
-    "twitter_neviss": 62596,
-    "insiderpaper": 46702,
-    "disclosetv": 22484,
-    "mohem_mat": 148507,
-    "persiannbloomberg": 74538,
-    "mazene": 125259,
+    "mamlekate": 105768,
+    "twitter_neviss": 62602,
+    "insiderpaper": 46708,
+    "disclosetv": 22485,
+    "mohem_mat": 148511,
+    "persiannbloomberg": 74543,
+    "mazene": 125262,
     "negaaraan_ac": 13163,
     "aqvalanam": 35531,
     "factnameh": 6680,
@@ -40,375 +40,26 @@
     "startup360": 10644,
     "wbnet": 108233,
     "nooshdaroo_web": 1839,
-    "sut_tw": 157628,
-    "dirty_kids": 410416,
-    "jebhe_parsi": 44224,
+    "sut_tw": 157638,
+    "dirty_kids": 410418,
+    "jebhe_parsi": 44225,
     "futballbadtv": 275798,
-    "rapkiingnews": 105817,
+    "rapkiingnews": 105818,
     "koz_lism": 31843,
     "comentive": 45207,
     "dailyofethnicjokes": 8665,
     "chehreye_shahrestan": 44519,
-    "shaantaazhgar": 12287,
+    "shaantaazhgar": 12289,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133887,
-    "officialpersiatwiter": 541950,
-    "footfun2020": 202430
+    "uttweet": 133890,
+    "officialpersiatwiter": 541960,
+    "footfun2020": 202432
   },
   "recent_posts": [
-    {
-      "ts": 1798372747.0,
-      "hash": "6efa6a6800dcf1ab463f7986",
-      "norm_text": "راست میگن زنها مثل سیمرغن یهو از آتیش بلند میشن مثل طاووس سریال سرخ و سیاه که بلند شد از آتیش برای امیر زاده به پا کرد بازی های پردیس پورعابدینی و پارسا پیروزفر و علی شادمان و این بازیگر جدید ندا جبراییلی رو چقدر دوست داشتم ممنون آیداجون بخاطر سریال قشنگت goli",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541764,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3873
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798373118.0,
-      "hash": "470dcc5c7747a18665572650",
-      "norm_text": "عاشق بحث های شدیدا جدی و منطقی در مورد موضوعات فوق العاده بی اهمیت و کصشرم _سپ_",
-      "channel": "uttweet",
-      "msg_id": 133828,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3874
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798373409.0,
-      "hash": "de6b9654405bbfa6d8c86d09",
-      "norm_text": "آغاز بارش ها از فردا شب در تهران اداره کل هواشناسی استان تهران نسبت به آغاز بارش برف و باران از اواخر وقت فردا 7 دی در استان و در پی آن لغزندگی معابر و جاده ها هشدار داد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541767,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3875
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798373576.0,
-      "hash": "8808f0117a5dede94dd2bd2d",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44512,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3876
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798373587.0,
-      "hash": "7c095a00de5ae3e2ca7691db",
-      "norm_text": "هنرجوی آنلاینم متولد 87 عه دیروز داشت راجع به مدیرشون صحبت میکرد، گفتم احتمالا مدیرتون جوون هم هست درسته؟ گفت نه 37 سالشه saba",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541768,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3877
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798373719.0,
-      "hash": "5807239cebb33d70d46479d6",
-      "norm_text": "میگن هر یه نخ سیگار 10 دقیقه از عمر آدم کم میکنه نشستم حساب کردم دیدم من پارسال مردم",
-      "channel": "rapkiingnews",
-      "msg_id": 105775,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3878
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798374029.0,
-      "hash": "4d8b67e6bdd9f726146cbd42",
-      "norm_text": "رهبرا، انتقام خون شما و سربازان کشور را از تک تک مسیولان بی کفایت و نفوذی و نخبه نما که دلار 300 تومانی و گوجه فرنگی 400 تومانی را رقم زدند، خواهیم گرفت؛ تا درس عبرتی برای سایر نفوذی ها و مدیران ناکارآمد کشور باشد این وظیفه جوانان کشور است babak zanjani توییت و ویدیو عجیب و متفاوت بابک زنجانی",
-      "channel": "mohem_mat",
-      "msg_id": 148430,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1429
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798374427.0,
-      "hash": "47d9636cc53d27a2a796187b",
-      "norm_text": "جایی نوشته بود ترسناکترین داستان کوتاه تاریخ فرض کن، بعد از مرگت، خدا بپرسد خب، بهشت چطور بود؟ ای وای habib rezaee",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541770,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3880
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798374492.0,
-      "hash": "8fae437f043d1597186dd3b4",
-      "norm_text": "از خونشورهایی که وایب آدم حسابی میدن، دوبار متنفرم پ ن فکر کردم فیک پاک کردم ولی تو قسمت ری پست ها هستش",
-      "channel": "dirty_kids",
-      "msg_id": 410343,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3881,
-        3882
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798374495.0,
-      "hash": "a5fc2dfd2e2a95f94e2035f2",
-      "norm_text": "تا حالا شده ازت درباره یک فیلم بپرسن و جوابی جز خوب بود نداشته باشی؟ در کارگاه تحلیل فیلم، قراره یاد بگیریم که جواب این پرسش رو به طور حرفه ای بیان کنیم و پامون رو از تماشاگر منفعل بودن فراتر بذاریم در این دوره یاد می گیریم که فیلمنامه، شخصیت پردازی، فرم",
-      "channel": "negaaraan_ac",
-      "msg_id": 13156,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        708
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798374501.0,
-      "hash": "b54cc678a4cb0c984283b4fc",
-      "norm_text": "میگن چرا بورس رشد میکنه؟ جواب کوتاه و مشخصه چون دولت در دو راهی تورم و قحطی و کمبود کالاها، تورم رو انتخاب کرده قیمت گذاری دستوری مثل سابق نیست، سوخت با مازوت تامین میشه چرخه میچرخه ولی گرون میچرخه، خیلی گرون pouria bakhtiari",
-      "channel": "uttweet",
-      "msg_id": 133829,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3883
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798374627.0,
-      "hash": "297d0636f1beeb9a3664307b",
-      "norm_text": "من هر چی آب میخورم تبدیل به جیش میشه، دقیقا هیدراته شدن کی اتفاق میفته؟ _ کوکونات پشن",
-      "channel": "sut_tw",
-      "msg_id": 157556,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3884
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798374787.0,
-      "hash": "9e49857ecd9bcdf3b867ad12",
-      "norm_text": "با همکاری مادر یکی از نوزادا اسم انتخابی پدر بچه رو وتو کردیم اسمی که میخواست بذاره چی بود؟ لازم گفتم خداوکیلی لازم هم اسمه؟چرا لازم اصلا؟ گفت اخه یه داداش داره اسمش هازمه mr goosh",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541771,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3885
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798375024.0,
-      "hash": "87988fc0df523028380818b4",
-      "norm_text": "آی دکتر تک و تنها مکاتبه کرده با گرینیچ و کاری کرده الان ساعت ده و بیست دقیقه است پسر دکتر حسابی هستند _ ماسکا_",
-      "channel": "uttweet",
-      "msg_id": 133830,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3886
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798375215.0,
-      "hash": "ebc989960e7cd54df1ed07a2",
-      "norm_text": "با یه اقایی داشتم آشنا میشدم میگفت روانشناسه شب بهش ویس دادم گفت نمیتونم گوش بدم گفتم چرا؟ گفت قبل خواب ورودی های ذهنم رو کنترل میکنم کاش مردای متاهل اروم بگیرن نهان",
-      "channel": "sut_tw",
-      "msg_id": 157558,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3887
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798375366.0,
-      "hash": "74261ed3396f00e5d9017393",
-      "norm_text": "اگه یه روز روی ریل مترو افتادین و قطار با سرعت داره به سمتتون میاد، باید چیکار کنین تا جونتون رو نجات بدین؟ این پست رو یه گوشه برای خودتون ذخیره کنین، حادثه خبر نمی کنه، شاید یه روز همین اطلاعات جون خودتون یا یه نفر دیگه رو نجات بده rada",
-      "channel": "uttweet",
-      "msg_id": 133831,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3888
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798375520.0,
-      "hash": "db4ad9ac53ce15498dee16cb",
-      "norm_text": "کره بادوم زمینی یک میلیون؟ یعنی من کلا روزی 1 5 کره بادوم زمینی حقوق میگیرم؟ صباوی",
-      "channel": "sut_tw",
-      "msg_id": 157559,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3889
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798375627.0,
-      "hash": "824323f9a09d56ba51f92479",
-      "norm_text": "کلاس های غیرحضوری یه دردسره، حضوری شدن مدارس هم یه دردسر دیگه وحید",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541773,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3890
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798375813.0,
-      "hash": "095cceebdacd4551efe1c586",
-      "norm_text": "من انقدر بدبخت شدم که به منشی دندون پزشکه گفتم اسنپ پی هم دارین؟ و گس وااات گفت بله داریم parinaz",
-      "channel": "sut_tw",
-      "msg_id": 157560,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3891
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798375925.0,
-      "hash": "d2cc32462b63907e64476762",
-      "norm_text": "گوچی فلیم عید آلبوم جدید میده",
-      "channel": "rapkiingnews",
-      "msg_id": 105776,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3892
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798376047.0,
-      "hash": "7f13447f7b03d98d084a2f87",
-      "norm_text": "امروزتو مدرسه دخترم با حقیقت تلخی مواجه شدم، مشاور مدرسه که یک خانم دکتر روانشناس هستن فرمودن دختر شما نه افسرده است و نه مشکل یادگیری داره فقط دخترتون تبدیل شده به یک پرنسس منتظرم برسه خونه چنان کاری باهاش بکنم که که از یه پرنسس تبدیل بشه به حنا دختری در مزرعه saboor",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541774,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3893
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798376110.0,
-      "hash": "9f1a6e7382655a262843430c",
-      "norm_text": "تقریبا 4 سال پیش از یه دختره خوشم می اومد رفیقم هی می گفت برو بهش بگو، فوقش می خواد بهت بگه نه خایه داشته باش و از این حرفا خلاصه رفتیم به دختره گفتیم، دختره هم در جواب این گیف رو فرستاد lord",
-      "channel": "sut_tw",
-      "msg_id": 157561,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3894
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798376149.0,
-      "hash": "ee3597ef1d8fd60f41a48655",
-      "norm_text": "اینها باورشان شده که مردم مشتی رعیت گدا و گشنه اند و اینها خرجشان را می دهند _ساری پیشیک_",
-      "channel": "uttweet",
-      "msg_id": 133832,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3895
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798376467.0,
-      "hash": "d4cff61a45f5a500a1e9f2b0",
-      "norm_text": "وقتی به یه مرد گنده با زن و دوتا بچه میگی به من پیام نده چوبین",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541776,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3896
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798376827.0,
-      "hash": "862f0ae0473dd50dd1c2a936",
-      "norm_text": "یه قاضی تو شیراز هست موقع استماع شهادت شهود علاوه بر سوگند به خدا میگه جون عزیزانت رو هم قسم بخور برگ غمگین",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541777,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3897
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798377019.0,
-      "hash": "c62ba2dac5355b2a89657759",
-      "norm_text": "دوستم که 25 بار کتابای هری پاترو خونده و 18 میلیون بار فیلماشو دیده خیلی جدی بهم گفت اگر سریالو زودتر دیدم اسپویل نکنم بالاخره هرکی یجور کسخله امیدوارم حالش خوب شه николай",
-      "channel": "sut_tw",
-      "msg_id": 157564,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3898
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798377233.0,
-      "hash": "a572ebc757d33364a138e8e8",
-      "norm_text": "ترکه داشته میرفته بالای تیر برق، بهش میگن نرو بالا سیم ها لخته میگه نترسید مثل خواهر مادر خودم بهش نگا میکنم",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8617,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3899
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798377247.0,
-      "hash": "ac2154faef0582ef7aa42040",
-      "norm_text": "از فرزندتون نپرسید وقتی بزرگ شدی میخوای چیکاره بشی؟ اون میگرده در ذهنش و یک کاری که وجود داره را انتخاب میکنه و کارمند اون حوزه میشه ازش بپرسید وقتی بزرگ شدی میخوای چه مسیله ای را حل کنی؟ چیکار کنی که مردم راحت تر زندگی کنند؟ طبیعیه که نگاهش به شغل آینده اش تغییر میکنه و جواب های جالب تری میگیرید فرشید",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541778,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3900
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798377313.0,
-      "hash": "d0d9dab56c4fa83dca7d3d52",
-      "norm_text": "ناشناس واقعا کسشره اون کسخلا میدونن دارن به کی پیام میدن توعه کسخل نمیدونی داری جواب کیو میدی ملیحه",
-      "channel": "sut_tw",
-      "msg_id": 157565,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3901
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798377374.0,
       "hash": "042364a598b7225b51538b2e",
@@ -6126,61 +5777,357 @@
         4229
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798448111.0,
+      "hash": "aec78eb724604703d7c274e4",
+      "norm_text": "سمت ما میگن شگون نداره چیزی رو می بری سر خاک برگردونی خونه سالگرد پسرعمم واسه این که خوراکی های سر قبر برنگرده خونه تو قبرستون به کسکشی انداخته بودن ما رو از طرفیم مردم اعتقاد داشتن سر خاک جوون چیزی بخورن عمرشون کم میشه گیر یه مشت کسخل افتاده بودم زیپ شلوارمم تمام مدت باز بود کمرنگ",
+      "channel": "sut_tw",
+      "msg_id": 157629,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4230
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798448461.0,
+      "hash": "b40e6c50c82a9c2678b9d75a",
+      "norm_text": "علی اکبر کلبادی همین الان ازت میخواد که اکبر جوجه اتو تا تهش بخوری ممددانیال",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541952,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4231
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798448599.0,
+      "hash": "74c3ba9394ccaeb2db1f0794",
+      "norm_text": "32 بمب دقیق بر فراز کوبا پرتاب شدند هواپیماها از روی جزیره عبور کردند و هیچ مقاومت قابل توجهی از سوی سران کوبا مشاهده نشد سلاح های خطرناکی وجود داشت که می توانستند جهان را به خطر بیندازند تمام بمب ها به هدف خود اصابت کردند مارکو روبیو،در حال حاضر با مقامات کوبایی در تماس است دونالد ترامپ به فاکس نیوز",
+      "channel": "twitter_neviss",
+      "msg_id": 62598,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1607
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798448538.0,
+      "hash": "2934e197b82252c7e7992a19",
+      "norm_text": "موندو فلیک به لاپورتا اعلام کرده که به هیچ عنوان نمیخواد که آلخاندرو بالده تو این زمستون از بارسلونا جدا شه و لاپورتا هم موافقت خودشو اعلام کرده فیلیک اخیرا از تمرینات و نگرش بالده در تمرینات راضی بوده و میخواد که همچنان بخشی از تیمش باشه ریک",
+      "channel": "footfun2020",
+      "msg_id": 202431,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4232
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798448613.0,
+      "hash": "ee13c1cf8f90d244239ac0ba",
+      "norm_text": "گزارش ایلنا، نیویورک تایمز نوشت مقام های آمریکایی طی ماه های گذشته با اعمال فشار بر چهره های ارشد رهبری کوبا تلاش کرده اند آن ها را به خروج از کشور و انتقال به ترکیه متقاعد کنند؛ اقدامی که نشان دهنده تمایل واشنگتن به تغییر حکومت کوبا بدون ورود به رویارویی نظامی مستقیم است با این حال، رهبران کوبا این فشارها را نپذیرفته اند و تهدیدهای نظامی آمریکا را جدی ندانسته اند آن ها معتقدند درگیری واشنگتن با ایران و هزینه های نظامی و سیاسی آن، اراده دولت ترامپ برای آغاز جنگی تازه را محدود کرده است دولت ترامپ طی یک سال گذشته با تشدید تحریم های اقتصادی و اعمال محدودیت هایی در حد محاصره نفتی، کارزار گسترده ای",
+      "channel": "mohem_mat",
+      "msg_id": 148509,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1608
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798448700.0,
+      "hash": "11808b6b38be6799c4304035",
+      "norm_text": "ترامپ می گوید کوبا آماده مذاکره است و حملات جدید علیه این کشور انتظار نمی رود 1405 10 07 1234",
+      "channel": "geopoliticintel",
+      "msg_id": 13609,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1609
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798448752.0,
+      "hash": "f31c504cb4d180f6a17c5373",
+      "norm_text": "هم میهنانم، امروز یک سال از آغاز انقلاب شیر و خورشید می گذرد، و می خواهم با شما درباره مسیری که تاکنون پیموده ایم، شرایط کنونی، و برنامه های مشخص روزهای پیش رو در داخل و خارج از ایران، سخن بگویم یک سال پیش، بازاریان و مردم جان به لب رسیده، با اعتراضات و تظاهرات شجاعانه خود، فصل تازه ای از مبارزات ملت ایران را رقم زدند جمهوری اسلامی و حامیان و متحدانش در داخل و خارج، ابتدا کوشیدند صدا و وجود شما را انکار کنند و سپس با تقلیل اعتراضات به مشکلات معیشتی، ماهیت ملی و آزادی خواهانه خیزش شما را تحریف کنند پاسخ جمهوری اسلامی، از همان آغاز، ضرب وشتم، بازداشت و کشتار بود در همان روزهای نخست و پیش از 18 و",
+      "channel": "twitter_neviss",
+      "msg_id": 62599,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1610
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798448819.0,
+      "hash": "3447ccb167faed32b2cd0292",
+      "norm_text": "just in trump tells fox news that 32 precision guided bombs were dropped on cuba from u s fighter jets and that the cuban military made no attempts to shoot at u s aircraft adding that every bomb hit its target",
+      "channel": "disclosetv",
+      "msg_id": 22485,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1611
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798448821.0,
+      "hash": "da8d80cf27b1193acfb75c66",
+      "norm_text": "چقدر از دیدن این سریاله دارم لذت می برم نه ببین این سریال در مقابل اون یکی سریال که هیچی نیست، اصلا مگه تو کتابش رو خوندی؟ اگه نخوندی که هیچی نمی فهمی اصلا، به نظرم برو اول فلان فیلمش رو ببین تا بفهمی، اصلا در کل سریال مزخرفیه من فقط داشتم لذت می بردم صدر رام",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541953,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4233
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798448944.0,
+      "hash": "6d1b329b75474e4e68efb98a",
+      "norm_text": "breaking president trump told politico that the cuban regime is ready to talk following a u s attack on a military installation at the port of havana follow",
+      "channel": "insiderpaper",
+      "msg_id": 46704,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1612
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798449009.0,
+      "hash": "e60d17094cb12153e6bd8971",
+      "norm_text": "سلام خوبی میای منو مجبور کنی درس بخونم pickle",
+      "channel": "sut_tw",
+      "msg_id": 157632,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4234
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798449121.0,
+      "hash": "08ab5c3b80c374cdf0eae047",
+      "norm_text": "با درد بیدار شدم هنوز لود نشده داداشم زنگ زد که با مامان دعوام شده، اونو راست و ریس کردم، اخطار قطع آب اومد، سامانه پرداختش کار نمیکنه طلا میخوام بفروشم اومده پایین گفتم یه دوش بگیرم تا ببینم چه خاکی باید به سرم بریزم، در محاسبات اشتباه کردم تو حموم برق رفت تیر خلاص بود falshist",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541954,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4235
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798449266.0,
+      "hash": "79c61a3f54183f251a2ec5e3",
+      "norm_text": "کارلوس فرناندز د کوسیو، معاون وزیر امور خارجه کوبا میهن یا مرگ؛ ما پیروز خواهیم شد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74543,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1613
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798449330.0,
+      "hash": "08b15c2970a494723cac22c8",
+      "norm_text": "فکر کن یه عمر طرفو رفیق خودت بدونی، تهش ببینی تو گوشیش با اسم و فامیل و دانشگاه سیوت کرده باشه شناختم just a gallagher",
+      "channel": "sut_tw",
+      "msg_id": 157633,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4236
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798449340.0,
+      "hash": "237800a8ea26e7ee25e0b2d5",
+      "norm_text": "سلام دوستان سومین شماره مجله پایاب منتشر شد دو پرونده مهم همراه با دیدگاه های گوناگون در این شماره مورد بررسی کارشناسی قرار گرفته است 1 سیاست همسایگی 2 دکترین هسته ای و نوشتارهای ارزنده دیگر این مجله را می توانید در نشانی زیر ببینید javad zarif شماره جدید نشریه جواد ظریف",
+      "channel": "mohem_mat",
+      "msg_id": 148510,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1614
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798449499.0,
+      "hash": "412416aa5bb5401b0edd4740",
+      "norm_text": "ترامپ از حمله به کوبا خبر داد دونالد ترامپ، رییس جمهوری ایالات متحده، بامداد دوشنبه با انتشار پیامی در شبکه اجتماعی تروث سوشال ، اعلام کرد که ایالات متحده برای نابودی برنامه پهپادها و موشک های تهاجمی کوبا، حمله ای دقیق به این کشور انجام داده است ترامپ نوشت ما تاسیسات نظامی و کشتی سازی نیروی دریایی را در بندر هاوانا منهدم کردیم حکومت کوبا در آنجا انواع پهپادهای تهاجمی، از جمله پهپادهای آبی خاکی و هوایی را می ساخت، مونتاژ می کرد و می آزمود این پهپادها می توانستند مستقیما ایالات متحده را تهدید کنند او در ادامه افزود حمله ما به کوبا کاملا موفقیت آمیز بود و تمامی تسلیحات تهاجمی این کشور که تعدادشان",
+      "channel": "mamlekate",
+      "msg_id": 105768,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1615
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798449612.0,
+      "hash": "bd0aaa2de6e8ee8170204bbe",
+      "norm_text": "یاد اون میمه افتادم که میگفت من امسال هالوین مهمونی نمیرم، پرسیده بود جاییم دعوت بودی؟ با گریه گفته بود خیر g",
+      "channel": "sut_tw",
+      "msg_id": 157634,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4237
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798449910.0,
+      "hash": "d4a420fa0ee23cc3954f2307",
+      "norm_text": "قشنگ از قیافش مشخصه نون پنجه خودشو خورده آویزون آدما نبوده 𝐃𝐀𝐋𝐓𝐎𝐍",
+      "channel": "sut_tw",
+      "msg_id": 157635,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4238
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798449976.0,
+      "hash": "319031a90e6208b43b62b870",
+      "norm_text": "در غیرقانونی و تجاوزکارانه بودن حمله آمریکا به کوبا ذره ای تردید وجود ندارد اما نباید فراموش کرد که همین آمریکا، بر سر همین کوبا، جهان را تا لبه پرتگاه جنگ اتمی با شوروی پیش برد و اگر روس ها در لحظه آخر عقب نشینی نکرده بودند، معلوم نبود چه بر سر تمدن بشری پیش می آمد امیرعلی ابوالفتح amir a abolfath",
+      "channel": "mohem_mat",
+      "msg_id": 148511,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1616
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798450225.0,
+      "hash": "d4bdd91812e2f19033ad207e",
+      "norm_text": "یک تشک برقی داریم که از زیر گرمت میکنه یک پتوی برقی هم کادو گرفتم که از بالا گرم میکندت احساس نان در تستر را دارم وقتی هردو رو روشن میکنم ams",
+      "channel": "sut_tw",
+      "msg_id": 157636,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4239
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798450230.0,
+      "hash": "6b093eff01aaeaacc8c02a00",
+      "norm_text": "حتی کوبا کمونیستی که شبیه به 80 سال پیش ونزویلا ست، آژیر هشدار حمله داره ولی جمهوری اسلامی نداره آقای ترانپ آخوندباز",
+      "channel": "twitter_neviss",
+      "msg_id": 62602,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1617
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798450329.0,
+      "hash": "c5359ea126e3c9f30cce87f7",
+      "norm_text": "همین کلیپ های ترکیه ای رو سر هم کنن ببرن روی پرده سینما بیشتر از فیلم اصلی بیننده و طرفدار داره صادق سابق",
+      "channel": "uttweet",
+      "msg_id": 133888,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4240
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798450493.0,
+      "hash": "a579922d9bbfffa5ba2b28bb",
+      "norm_text": "وقتی میری یه کافه ادایی و درخواست تخم مرغ میکنی",
+      "channel": "dirty_kids",
+      "msg_id": 410417,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4241
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798450493.0,
+      "hash": "9876f319e3641190f2724b21",
+      "norm_text": "تو اینستا یه دختر لاغر داشت مرد ستیزی میکرد، یه نفر زیرش کامنت گذاشت بشنو از نی چون حکایت میکند",
+      "channel": "dirty_kids",
+      "msg_id": 410418,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4242
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798450525.0,
+      "hash": "da6e50df4364b7d7e6fe2eb5",
+      "norm_text": "سعدیا امروز در تهران هر نفسی که فرو می رود ممد عذاب است کتاب دار اسبق",
+      "channel": "uttweet",
+      "msg_id": 133889,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4243
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798450808.0,
+      "hash": "24c2df18dfb8a62ec91a24bf",
+      "norm_text": "جهنم خالیست تمام شیاطین در suggest اینستا من هستند a",
+      "channel": "sut_tw",
+      "msg_id": 157638,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4244
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798450861.0,
+      "hash": "f239145c98c85bd841a2da35",
+      "norm_text": "آبجی من شرتک پوشیده بود شوهرش اومد بابام گفت عه پاشو شلوار بپوش جلو پسر مردم زشته ponyo",
+      "channel": "officialpersiatwiter",
+      "msg_id": 541960,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4245
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798450913.0,
+      "hash": "77b9cc3cfbf28ee414fdfa51",
+      "norm_text": "breaking us strikes cuba here s what we know so far us launches military strikes on cuba explosions reported in havana trump says a military facility and naval shipyard were destroyed us says cuba s drone and missile programs were targeted trump declares the operation successful trump threatens a much larger attack if cuba retaliates cuba s deputy foreign minister responds homeland or death we shall overcome us reportedly tells cuba no further strikes are planned unless it retaliates russian embassy urges its citizens to stock up on food and water this is a developing story follow for updates",
+      "channel": "insiderpaper",
+      "msg_id": 46708,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1618
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798451065.0,
+      "hash": "825a5ca616eb5daf0646ae5d",
+      "norm_text": "بیچاره کوبایی ها که با واشنگتن یه ساعتن ایرانی ها حداقل دو سه تا تغییر موضع ترامپ رو خواب بودن _vahid_",
+      "channel": "uttweet",
+      "msg_id": 133890,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4246
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dailyofethnicjokes/8532",
-    "dailyofethnicjokes/8533",
-    "dailyofethnicjokes/8534",
-    "officialpersiatwiter/541496",
-    "ir_breakingnews/40611",
-    "officialpersiatwiter/541497",
-    "officialpersiatwiter/541498",
-    "footfun2020/202309",
-    "dailyofethnicjokes/8535",
-    "dailyofethnicjokes/8536",
-    "dailyofethnicjokes/8537",
-    "dirty_kids/410171",
-    "dirty_kids/410172",
-    "dailyofethnicjokes/8538",
-    "officialpersiatwiter/541499",
-    "dailyofethnicjokes/8539",
-    "dailyofethnicjokes/8540",
-    "dailyofethnicjokes/8541",
-    "dailyofethnicjokes/8542",
-    "dailyofethnicjokes/8543",
-    "dailyofethnicjokes/8544",
-    "dailyofethnicjokes/8545",
-    "dailyofethnicjokes/8546",
-    "officialpersiatwiter/541500",
-    "officialpersiatwiter/541501",
-    "officialpersiatwiter/541502",
-    "mazene/125206",
-    "ir_breakingnews/40612",
-    "dailyofethnicjokes/8555",
-    "dailyofethnicjokes/8556",
-    "dailyofethnicjokes/8557",
-    "dailyofethnicjokes/8558",
-    "footfun2020/202310",
-    "dailyofethnicjokes/8559",
-    "dailyofethnicjokes/8560",
-    "dailyofethnicjokes/8561",
-    "ir_breakingnews/40613",
-    "dailyofethnicjokes/8562",
-    "dailyofethnicjokes/8563",
-    "dailyofethnicjokes/8564",
-    "dailyofethnicjokes/8565",
-    "dailyofethnicjokes/8566",
-    "dailyofethnicjokes/8567",
-    "dailyofethnicjokes/8568",
-    "dailyofethnicjokes/8569",
-    "uttweet/133734",
-    "rapkiingnews/105696",
-    "dailyofethnicjokes/8570",
-    "uttweet/133735",
-    "persiannbloomberg/74356",
-    "dailyofethnicjokes/8571",
-    "dailyofethnicjokes/8572",
     "dailyofethnicjokes/8573",
     "persiannbloomberg/74357",
     "dirty_kids/410173",
@@ -8128,6 +8075,58 @@
     "officialpersiatwiter/541944",
     "sut_tw/157628",
     "insiderpaper/46702",
-    "officialpersiatwiter/541950"
+    "officialpersiatwiter/541950",
+    "mazene/125260",
+    "insiderpaper/46703",
+    "sut_tw/157629",
+    "officialpersiatwiter/541951",
+    "rapkiingnews/105818",
+    "officialpersiatwiter/541952",
+    "persiannbloomberg/74539",
+    "persiannbloomberg/74540",
+    "persiannbloomberg/74541",
+    "persiannbloomberg/74542",
+    "mohem_mat/148508",
+    "footfun2020/202431",
+    "twitter_neviss/62597",
+    "twitter_neviss/62598",
+    "mohem_mat/148509",
+    "geopoliticintel/13609",
+    "mazene/125261",
+    "twitter_neviss/62599",
+    "disclosetv/22485",
+    "officialpersiatwiter/541953",
+    "insiderpaper/46704",
+    "sut_tw/157632",
+    "officialpersiatwiter/541954",
+    "persiannbloomberg/74543",
+    "sut_tw/157633",
+    "mohem_mat/148510",
+    "twitter_neviss/62600",
+    "insiderpaper/46705",
+    "mamlekate/105768",
+    "sut_tw/157634",
+    "officialpersiatwiter/541955",
+    "sut_tw/157635",
+    "mazene/125262",
+    "mohem_mat/148511",
+    "officialpersiatwiter/541957",
+    "shaantaazhgar/12288",
+    "sut_tw/157636",
+    "shaantaazhgar/12289",
+    "twitter_neviss/62602",
+    "uttweet/133888",
+    "officialpersiatwiter/541959",
+    "jebhe_parsi/44225",
+    "insiderpaper/46706",
+    "dirty_kids/410417",
+    "dirty_kids/410418",
+    "sut_tw/157637",
+    "footfun2020/202432",
+    "uttweet/133889",
+    "sut_tw/157638",
+    "officialpersiatwiter/541960",
+    "insiderpaper/46708",
+    "uttweet/133890"
   ]
 }
