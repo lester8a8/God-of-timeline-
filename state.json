@@ -6,19 +6,19 @@
     "iliaen": 4761,
     "ir_breakingnews": 40680,
     "geopoliticintel": 13609,
-    "bbtoday": 99956,
+    "bbtoday": 99957,
     "vahidonline": 79610,
-    "mamlekate": 105785,
+    "mamlekate": 105786,
     "twitter_neviss": 62622,
-    "insiderpaper": 46742,
-    "disclosetv": 22510,
+    "insiderpaper": 46743,
+    "disclosetv": 22512,
     "mohem_mat": 148547,
     "persiannbloomberg": 74572,
     "mazene": 125275,
     "negaaraan_ac": 13171,
-    "aqvalanam": 35556,
+    "aqvalanam": 35558,
     "factnameh": 6681,
-    "hooshvand": 857,
+    "hooshvand": 858,
     "masoudsharings": 1300,
     "codecloude": 2746,
     "caulfild": 12760,
@@ -60,90 +60,6 @@
     "footfun2020": 202476
   },
   "recent_posts": [
-    {
-      "ts": 1798451351.0,
-      "hash": "1a8a279f2ee24bd65a90a771",
-      "norm_text": "سر کلاس تاریخ ادبیات با لنا، به اواخر قرن چهار و اوایل قرن پنجم رسیدیم داشتم از ناصر خسرو و سبک شعریش حرف می زدم مثال زدم از قصیده ی معروفش درخت تو گر بار دانش بگیرد به زیر آوری چرخ نیلوفری را این بیت مو به تنم سیخ می کنه بس که عجیب و بزرگ و کامله",
-      "channel": "negaaraan_ac",
-      "msg_id": 13164,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        759
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798451394.0,
-      "hash": "df1aa98465f082b88aaa9879",
-      "norm_text": "الان یکسری سریع از لای زباله های خیابون های کوبا میان بیرون و به مردم جون به لب رسیده ای که 67 ساله زیر پای این حکومت کمونیستی له شدن، میگن وطن فروش",
-      "channel": "twitter_neviss",
-      "msg_id": 62604,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1623
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798451426.0,
-      "hash": "7733bf3594b19cbe9828a6d2",
-      "norm_text": "سه پرستار قربانی حادثه سقوط خودرو از پل در کرج رییس اورژانس پیش بیمارستانی استان البرز، از مرگ دو نفر از کادر پرستاری و مصدومیت یک پرستار در پی سقوط یک دستگاه خودروی پژو از پل در محدوده زیرگذر بلوار استاندارد کرج خبر داد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541962,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4248
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798451435.0,
-      "hash": "3975e5457cbfa44afe0c9e39",
-      "norm_text": "مردم کوبا در خیابان های این کشور به حمایت از ایالات متحده شعار می دهند ما با ایالات متحده هستیم",
-      "channel": "twitter_neviss",
-      "msg_id": 62605,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1624
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798451521.0,
-      "hash": "2672dc37d0c9054317822ae6",
-      "norm_text": "میوه فروش محل از سران مملکت بیشتر به فکر قدرت خرید مردمه rada",
-      "channel": "uttweet",
-      "msg_id": 133891,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4249
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798451531.0,
-      "hash": "9b3611ed5189d13b8408e4af",
-      "norm_text": "وضعیت فعلی، چه از نظر سیاسی، چه از نظر اقتصادی و چه از نظر اجتماعی، آن قدر دردناک است که توانی برای بازگو کردن هرروزه ی آن نیست گاهی سکوت، از شرم ناتوانی است من حتی از یادآوری وضعیت مردم کشورم به خودشان، از صحبت هرروزه از فقر و اعدام ها، از نوشتن درباره ی تمام فجایعی که روزمره شده اند خجالت می کشم از اینکه هر روز تکرار کنم ما در حال سقوطیم خجالت می کشم من از این سقوط خجالت می کشم از جان هایی که در رسانه ها عدد می شوند و تیترهایی که فروخته می شوند خجالت می کشم من هرگز در این سال ها، علی رغم دیدن بسیاری چیزها که شما ندیدید و دانستن چیزهایی که هرگز ندانستید، پوستم کلفت نشد من حتی با تجسم یک ثانیه",
-      "channel": "iliaen",
-      "msg_id": 4761,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1625
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798451673.0,
-      "hash": "23820bc1517bfbc76f11b99f",
-      "norm_text": "داریوش آشوری شاهزاده در عمل نشون داد که آدم روشن اندیشیه، ذهن بازی داره و مسایل جهان و ایران رو می شناسه من ازش امپرسیون خوبی گرفتم خیلی آدم فروتنیه رضا پهلوی و آنچه که او می گفت و آنچه که او می خواست به نظرم معقول ترین فرمول بود دروغ نمیگه، راستگویی ش برای من خیلی مهم بود",
-      "channel": "twitter_neviss",
-      "msg_id": 62607,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1626
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798451708.0,
       "hash": "ba38d85daf88dcdd5e27ed67",
@@ -6079,17 +5995,93 @@
         1788
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798497827.0,
+      "hash": "31ad83f6359b36a42e5e69a3",
+      "norm_text": "کاربرد هوش مصنوعی و تراشه های nvidia در کشاورزی دقیق بر اساس گزارش نیویورک تایمز از مزارع واشینگتن، دوربینی مجهز به جی پی اس و تراشه nvidia روی تراکتورها، با اسکن درختان و ثبت کد یکتا برای هر میوه، نقشه حرارتی دقیقی از باردهی باغ تولید می کند داده های حاصل به یک ایجنت هوش مصنوعی منتقل می شوند تا با تحلیل رنگ و اندازه میوه ها، اولویت بندی برداشت را تعیین کند و به پرسش هایی درباره وضعیت محصول، مصرف نیتروژن و شرایط جوی پاسخ دهد به گفته کشاورزان، دقت این سامانه حدود 95 درصد است، هرچند در حال حاضر تنها نزدیک به 14 درصد مزارع از ابزارهای هوش مصنوعی استفاده می کنند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 858,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        808
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798497905.0,
+      "hash": "9642da2a3379e12e20359a05",
+      "norm_text": "بریده ها و براده ها pinned a file",
+      "channel": "bbtoday",
+      "msg_id": 99957,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1789
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798498241.0,
+      "hash": "02bb245e4199b07629232ffd",
+      "norm_text": "هیچ پویینتی تو امتحان کردن نیست، ولی باید بکنی",
+      "channel": "aqvalanam",
+      "msg_id": 35557,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        809
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798498477.0,
+      "hash": "8cc62f835c5e10866762e1e6",
+      "norm_text": "just in nih director announces a crackdown on scientific fraud after ai uncovers an avalanche of evidence of potential misconduct and faulty data in published research",
+      "channel": "disclosetv",
+      "msg_id": 22511,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1790
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798498658.0,
+      "hash": "f664c997c11f4f711f595dd2",
+      "norm_text": "گریه م کمه چیکار کنم بچه ها؟ دستتو یه جور بگیر انگار جوشکاریه",
+      "channel": "aqvalanam",
+      "msg_id": 35558,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        810
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798498802.0,
+      "hash": "93a767f5d5dce332ea90e42d",
+      "norm_text": "تو شبکه خبر خیلی جدی دارن میگن اگه کوبا تنگه فلوریدا رو ببنده مثل ما پیروز میشه نمیدونم بخندم یا گریه کنم از دست این پدسگا",
+      "channel": "mamlekate",
+      "msg_id": 105786,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1791
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798499991.0,
+      "hash": "6854634b2139544c9fac23d8",
+      "norm_text": "new stocks of crude oil in the u s strategic petroleum reserve fall to lowest level on record",
+      "channel": "disclosetv",
+      "msg_id": 22512,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1792
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "sut_tw/157506",
-    "koz_lism/31823",
-    "officialpersiatwiter/541661",
-    "dirty_kids/410277",
-    "dirty_kids/410278",
-    "dirty_kids/410279",
-    "sut_tw/157507",
-    "persiannbloomberg/74420",
     "officialpersiatwiter/541662",
     "persiannbloomberg/74421",
     "persiannbloomberg/74422",
@@ -8081,6 +8073,14 @@
     "hooshvand/857",
     "aqvalanam/35556",
     "insiderpaper/46742",
-    "vahidonline/79610"
+    "vahidonline/79610",
+    "hooshvand/858",
+    "bbtoday/99957",
+    "aqvalanam/35557",
+    "disclosetv/22511",
+    "aqvalanam/35558",
+    "mamlekate/105786",
+    "insiderpaper/46743",
+    "disclosetv/22512"
   ]
 }
