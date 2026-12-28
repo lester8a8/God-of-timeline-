@@ -7,10 +7,10 @@
     "ir_breakingnews": 40680,
     "geopoliticintel": 13609,
     "bbtoday": 99957,
-    "vahidonline": 79610,
+    "vahidonline": 79611,
     "mamlekate": 105786,
     "twitter_neviss": 62622,
-    "insiderpaper": 46743,
+    "insiderpaper": 46744,
     "disclosetv": 22512,
     "mohem_mat": 148547,
     "persiannbloomberg": 74572,
@@ -60,30 +60,6 @@
     "footfun2020": 202476
   },
   "recent_posts": [
-    {
-      "ts": 1798451708.0,
-      "hash": "ba38d85daf88dcdd5e27ed67",
-      "norm_text": "شام فست فود خوردی، ساعت 3 صبح zahra",
-      "channel": "sut_tw",
-      "msg_id": 157641,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4250
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798451801.0,
-      "hash": "120702aa6598087283227ad7",
-      "norm_text": "صحنه هایی از بامداد هاوانا sasanaghaei",
-      "channel": "twitter_neviss",
-      "msg_id": 62608,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1627
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798451875.0,
       "hash": "abd6afa50bf77951e0ba3a3b",
@@ -6079,11 +6055,33 @@
         1792
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798501159.0,
+      "hash": "fe1a4ff9d46da4c1b0720973",
+      "norm_text": "پست سنتکام، ترجمه ماشین نیروهای فرماندهی مرکزی آمریکا سنتکام روز 28 دسامبر یک شناور بدون سرنشین ایرانی را که گمان می رفت در تلاش برای مین گذاری در تنگه هرمز باشد، منهدم کردند پس از آنکه سپاه پاسداران انقلاب اسلامی این شناور بدون سرنشین را از بخش مرکزی سواحل ایران به آب انداخت، یک هواپیمای نظامی آمریکا با استفاده از مهمات دقیق زن آن را هدف قرار داد centcom",
+      "channel": "vahidonline",
+      "msg_id": 79611,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1793
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798502053.0,
+      "hash": "a9cb669b02a3eea6d9991302",
+      "norm_text": "breaking us military says it destroyed an iranian sea drone suspected of attempting to lay mines in the strait of hormuz follow",
+      "channel": "insiderpaper",
+      "msg_id": 46744,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1794
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/541662",
-    "persiannbloomberg/74421",
     "persiannbloomberg/74422",
     "sut_tw/157508",
     "persiannbloomberg/74423",
@@ -8081,6 +8079,8 @@
     "aqvalanam/35558",
     "mamlekate/105786",
     "insiderpaper/46743",
-    "disclosetv/22512"
+    "disclosetv/22512",
+    "vahidonline/79611",
+    "insiderpaper/46744"
   ]
 }
