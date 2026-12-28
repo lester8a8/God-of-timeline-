@@ -4,14 +4,14 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40675,
+    "ir_breakingnews": 40679,
     "geopoliticintel": 13609,
-    "bbtoday": 99954,
+    "bbtoday": 99955,
     "vahidonline": 79609,
     "mamlekate": 105781,
     "twitter_neviss": 62620,
     "insiderpaper": 46739,
-    "disclosetv": 22507,
+    "disclosetv": 22508,
     "mohem_mat": 148547,
     "persiannbloomberg": 74571,
     "mazene": 125275,
@@ -20,7 +20,7 @@
     "factnameh": 6681,
     "hooshvand": 855,
     "masoudsharings": 1300,
-    "codecloude": 2744,
+    "codecloude": 2745,
     "caulfild": 12760,
     "geekalerts": 4144,
     "kalamebazi": 1586,
@@ -41,313 +41,25 @@
     "wbnet": 108234,
     "nooshdaroo_web": 1844,
     "sut_tw": 157697,
-    "dirty_kids": 410492,
+    "dirty_kids": 410497,
     "jebhe_parsi": 44236,
     "futballbadtv": 275798,
-    "rapkiingnews": 105860,
+    "rapkiingnews": 105861,
     "koz_lism": 31853,
-    "comentive": 45227,
+    "comentive": 45228,
     "dailyofethnicjokes": 8669,
-    "chehreye_shahrestan": 44532,
-    "shaantaazhgar": 12303,
+    "chehreye_shahrestan": 44533,
+    "shaantaazhgar": 12305,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133936,
-    "officialpersiatwiter": 542077,
-    "footfun2020": 202472
+    "uttweet": 133938,
+    "officialpersiatwiter": 542087,
+    "footfun2020": 202473
   },
   "recent_posts": [
-    {
-      "ts": 1798444448.0,
-      "hash": "fc2eb58f65f3fd6ea45bd330",
-      "norm_text": "روزها دنزل واشنگتن همیشه کیفیت متوسط خودش را حفظ کرده و بیشتر مواقع در نقشها قالب استاندارد و ثابتی داره با این حال دوبار برنده اسکار شد یکی در 1989 برای فیلم افتخار به عنوان نقش مکمل و یکی هم در 2001 برای روز تمرین به عنوان نقش اول وی دومین سیاهپوستی بود که برنده اسکار نقش اول مرد شد فیلمی که ازش توصیه کنم فیلادلفیا به نظرم میاد و تاحدودی همین روز تمرین وی امروز 72 ساله شد",
-      "channel": "mohem_mat",
-      "msg_id": 148502,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1590
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798444513.0,
-      "hash": "4036337470bb45cd003b128a",
-      "norm_text": "جواب همه ی سوال ها رو ai داره ولی اون میاد از تو می پرسه، چون می خواد باهات حرف بزنه ehsoon",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541936,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4206
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798444695.0,
-      "hash": "1451abfd2bb6fa81636807b8",
-      "norm_text": "اینو نولان نبینه فقط مگوایر",
-      "channel": "uttweet",
-      "msg_id": 133885,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4207
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798444816.0,
-      "hash": "06c51e7ad63ca43185514f8e",
-      "norm_text": "قیمت طلا به 3593 دلار در هر اونس کاهش یافت اگر درگیری ایالات متحده و کوبا ادامه یابد، این فروش می تواند عمیق تر شود",
-      "channel": "ir_breakingnews",
-      "msg_id": 40640,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1591
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798445092.0,
-      "hash": "5c21e89c5ef2953af2ae0ad6",
-      "norm_text": "نیویورک تایمز رهبران کوبا به دلیل درگیری مستمر آمریکا در جنگ ایران، تهدیدهای واشنگتن به استفاده از نیروی نظامی را جدی و معتبر نمی دانستند همچنین، سازمان های اطلاعاتی آمریکا کشف کرده اند که رهبران کوبا معتقد بودند ایالات متحده به دلیل پیروزی حزب دموکرات در انتخابات میان دوره ای سال 2026، نه اراده لازم و نه حمایت سیاسی کافی برای حمله به کوبا را در اختیار ندارد انتخاب",
-      "channel": "mohem_mat",
-      "msg_id": 148504,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1592
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798445168.0,
-      "hash": "6edfdf6948ca2876eb8cd120",
-      "norm_text": "حیرت آوره ، آخه برنامه عکس یادگاری ؟",
-      "channel": "wbnet",
-      "msg_id": 108232,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        753
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798445221.0,
-      "hash": "1fdbc41c3da74b78d1cb9de8",
-      "norm_text": "ایرانی وقتی مریض میاره بیمارستان فلاسک چایی میاره ولی داروها و پرونده ی بستری قبلی و نه غرچی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541938,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4208
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798445439.0,
-      "hash": "92b915add246ed454abfb5fb",
-      "norm_text": "جنگ شد؟",
-      "channel": "koz_lism",
-      "msg_id": 31841,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4209
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798445521.0,
-      "hash": "ce84785afdf05fea07104059",
-      "norm_text": "به حس تون اعتماد کنید اگه با آدمی روبه رو می شید که نمی تونید بفهمید چطور آدمیه، احتمالا آدم دوروییه آدمای پاک و صاف رو به راحتی می شه شناخت یاشاری",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541939,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4210
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798445937.0,
-      "hash": "87ae53f3cdd9278f3154104e",
-      "norm_text": "اداره هوانوردی فدرال faa با استناد به فعالیت های نظامی جاری ، ورود خطوط هوایی ایالات متحده و اکثر هواپیماهای ثبت شده در ایالات متحده را از تمام حریم هوایی تحت کنترل کوبا تا ساعت 2 بعد از ظهر به وقت شرق آمریکا ممنوع کرده است این دستور اضطراری ساعت 1 59 بامداد به وقت شرق آمریکا، یک دقیقه قبل از شروع حملات، صادر شد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40643,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1594
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798445979.0,
-      "hash": "a7b6447ebad94a47377c784a",
-      "norm_text": "راه حل بغله همو بغل کنیم درست میشه",
-      "channel": "aqvalanam",
-      "msg_id": 35530,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        754
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798445984.0,
-      "hash": "03e8b60391e46c667b9f94b0",
-      "norm_text": "relay اشتراک گذاری اینترنت و vpn گوشی با کامپیوتر ویندوزی، بدون روت با relay می تونی اینترنت گوشی اندرویدی، حتی اتصال vpn اون رو مستقیما با کامپیوتر ویندوزی به اشتراک بذاری نکته جالب اینه که برخلاف هات اسپات معمولی، لازم نیست vpn رو روی کامپیوتر جداگانه نصب کنی؛ ترافیک برنامه های ویندوز از طریق یک تونل رمزنگاری شده wireguard از گوشی عبور می کنه قابلیت های مهم اشتراک گذاری اینترنت موبایل، وای فای و vpn گوشی با ویندوز بدون نیاز به روت، سرور یا ساخت حساب کاربری پشتیبانی از ترافیک tcp و udp؛ یعنی بازی ها، تماس ها و تمام برنامه های ویندوز اتصال از طریق wi fi، هات اسپات یا کابل usb تونل رمزنگاری شده",
-      "channel": "wbnet",
-      "msg_id": 108233,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        755
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798446100.0,
-      "hash": "3c9f2041dc2ea231516d1d5d",
-      "norm_text": "قدرت اول دنیا یعنی یه روز رندوم تصمیم میگیری حمله کنی به یه کشور دیگه و میدونی هیچ کشوری حتی نمیتونه تخمات هم بخوره",
-      "channel": "koz_lism",
-      "msg_id": 31842,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4211
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798446115.0,
-      "hash": "c5dab81d37849933a0677497",
-      "norm_text": "رییس جمهوری کوبا به شبکه اسکای نیوز گفته من و همسرم سوگند خورده ایم تسلیم نشویم؛ ترجیح می دهیم بمیریم تا دستگیر شویم",
-      "channel": "mohem_mat",
-      "msg_id": 148505,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1595
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798446154.0,
-      "hash": "585d6c0d92ccfd5fbbb3feda",
-      "norm_text": "خراتیانو بفرستیم کنار ضد اطلاعات کوبا تو فلوریدا جنگ راه بندازن mehdi shahbazi",
-      "channel": "uttweet",
-      "msg_id": 133886,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4212
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798446227.0,
-      "hash": "7fb6be29c2fa45eb77c205a0",
-      "norm_text": "ترامپ برای جنگ کوبا نیز برنامه مشخصی ندارد ورا برگنگروین، خبرنگار ارشد روزنامه وال استریت ژورنال از طرف دیگر، خواسته سرراستی هم وجود ندارد که بشود از آن ها گرفت این طور نیست که مثل قضیه مادورو باشد و با کنار زدن یک نفر در راس قدرت، واقعا چیزی عوض شود همان طور که اشاره کردیم، پشت ماجرا یک ساختار ریشه دار وجود دارد پس اقدام نظامی اصلا برای چه؟ وقتی با منابعم صحبت می کنم، حتی آن هایی که شاید چندان در جریان جزییات اوضاع کوبا نیستند، می بینم واقعا دلشان می خواهد کاری شبیه ونزویلا انجام دهند ولی سوال بعدی همیشه این است که دقیقا چه کاری؟ خواسته مشخصی که روی میز گذاشته اند چیست؟ و آیا اصلا به همان تغی",
-      "channel": "mohem_mat",
-      "msg_id": 148506,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1596
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798446227.0,
-      "hash": "706dd506799e9170a23d5589",
-      "norm_text": "سیریوس بلکی که انتظار داشتیم مرتکب معتنابه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541940,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4213
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798446421.0,
-      "hash": "5f2ee4348c697fb6e8aa3a99",
-      "norm_text": "پرسید؛ با چایی چی میچسبه؟ گفتم؛ آدمی ک حرفاتو میفهمه دکتر روانی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541942,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4214
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798446507.0,
-      "hash": "f378fb875eebcb654462cc49",
-      "norm_text": "استفن میلر، رییس دفتر کاخ سفید پهپادهای تهاجمی بدون سرنشین که در فاصله 90 مایلی سواحل ما مستقر هستند، تهدیدی آشکار و فوری علیه ایالات متحده به شمار می روند رییس جمهور ترامپ هرگز اجازه نخواهد داد این تسلیحات مرگبار جنگ خودمختار از سوی یک حکومت متخاصم، تنها چند دقیقه دورتر از خاک آمریکا و در نیمکره خودمان مستقر شوند رهبران کوبا دچار اشتباهی محاسباتی و بسیار جدی شده اند انتخاب",
-      "channel": "mohem_mat",
-      "msg_id": 148507,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1597
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798446743.0,
-      "hash": "cd92af987e129b81cc1de3aa",
-      "norm_text": "مارکا مورینیو دیگه هیچ شکی تو انتخابش نداره برای اون مهره فیکس اصلیش یان دیامونده س و وینی جونیور جایگاهش رو در ترکیب اصلی ریال مادرید از دست داده ریک",
-      "channel": "footfun2020",
-      "msg_id": 202430,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4215
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798446841.0,
-      "hash": "d672863f6c4db8e185d528e4",
-      "norm_text": "تا ساعاتی دیگر کنفرانس مطبوعاتی ترامپ درباره حمله به کوبا",
-      "channel": "ir_breakingnews",
-      "msg_id": 40644,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1598
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798446910.0,
-      "hash": "ee93c57309e2fd223c5291bf",
-      "norm_text": "داشتن دوست پسر مث داشتن هواپزه وقتی خونه بقیه می بینی می گی منم می خوام وقتی می گیری می بینی فقط چندتا کار محدود برات می کنه و نگهداریش سخته و هر وقت دلت غذای بیرون می خواد می گی بهش خیانت نکنم و دیگه از اون به بعد فقط یه مدل سیب زمینی می تونی بخوری بابامربا",
-      "channel": "sut_tw",
-      "msg_id": 157625,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4216
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798446921.0,
-      "hash": "8591c89e21b07b3966f0bb02",
-      "norm_text": "تو فرانسه هم اختلاف زیادی بین یه جلسه ابرو که 20 یورو میشه، با یه ویزیت متخصص که 30 یوروعه، نیست اگه سالنش شیک باشه تقریبا برابره ویزیت شما میفته 2 یورو ولی تو فرانسه می تونست 30 یورو باشه، بعد تقصیر این اختلاف رو به جای دولت، میندازید گردن آرایشگر و طنزهای ایران بعبارتی شما بیشتر ازین ناراحتید که چرا ساختار هرمی که پزشک در اون ارباب باشه و بقیه دهقان، از بین رفته، تا از اینکه ارزش پول ملی از بین رفته شما ترجیح میدید فقیر باشید ولی بقیه فقیرتر باشند، تا اینکه قدرت خریدتون بیشتر باشه و برای بقیه هم بیشتر باشه طنز دارک ایران شمایید",
-      "channel": "aqvalanam",
-      "msg_id": 35531,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        756
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798446955.0,
-      "hash": "f278ab238da5ef59fc422210",
-      "norm_text": "now an alert for pilots flying in the zma airspace to be aware of potentially hazardous activity in that airspace and to check applicable restrictions before entering in that airspace is currently in effect until 7 59 a m est",
-      "channel": "disclosetv",
-      "msg_id": 22483,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1599
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798447021.0,
       "hash": "65dacf95684c121be8da0d90",
@@ -6082,38 +5794,298 @@
         4525
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798488985.0,
+      "hash": "0fbc6c537002bdaf1846f0d6",
+      "norm_text": "یه بابایی بود هر روز عصر می رفت به میدون اصلی شهر و کلاهشو محکم تکون می داد یه روز ازش پرسیدن چرا این کارو می کنی؟ گفت با این کار زرافه ها رو فراری میدم پرسیدند ما که این جا زرافه ای ندیدیم تا حالا جواب داد خب معنیش اینه که کارمو درست انجام دادم _احسان ابراهیمی_",
+      "channel": "uttweet",
+      "msg_id": 133937,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4526
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489000.0,
+      "hash": "1bd72b0e3e7ad696e67bea80",
+      "norm_text": "میگل دیاز کانل، رییس جمهور کوبا، به همراه همسرش، لیس کویستا، در اعتراض به حملات آمریکا به این کشور در هاوانا راهپیمایی کردند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40676,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1769
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489075.0,
+      "hash": "64fb2c8601972e8ceba24adc",
+      "norm_text": "ترامپ",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44533,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4527
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798489176.0,
+      "hash": "b802cfb8311377c7b99cafe3",
+      "norm_text": "پس از حمله آمریکا به کوبا، مردم برزیل ریختن زیر پست های ترامپ توی اینستاگرام و میگن جان مادرت برزیل رو هم بزن نجاتمون بده sep",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542079,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4528
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489232.0,
+      "hash": "532742b5f8c03a80400d679e",
+      "norm_text": "استاد راهنمام بیشتر از اینکه راهنما باشه، شاهد ماجراست yilan",
+      "channel": "uttweet",
+      "msg_id": 133938,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4529
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798489338.0,
+      "hash": "ecef3951f63a8a8c3e9f1a7e",
+      "norm_text": "شورای امنیت سازمان ملل متحد سه شنبه درباره کوبا تشکیل جلسه می دهد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40677,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1770
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489561.0,
+      "hash": "1e98aa8f3a4a751360a9482a",
+      "norm_text": "خبرنگار فارس نیوز تنگه فلوریدا، شگفتانه کوبا برای آمریکا opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542081,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4530
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489604.0,
+      "hash": "c74de27dde56f680b82eed1a",
+      "norm_text": "علاوه بر دستور تعطیلی کل منطقه اطلاعات پرواز هاوانا، چندین notam برای ارتفاعات مختلف در اطراف جزیره نیز فعال هستند و تا ساعت 23 59 در تاریخ 6 ژانویه 2027 فعال هستند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40678,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1771
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489681.0,
+      "hash": "93f385406e9d5a365ebe653a",
+      "norm_text": "گوشیش همیشه دستشه همیشه هم انلاینه اون سی تا پیامی که پشت سر هم براش فرستادیم همه رو دید فقط چون تو آدم مورد علاقه اش نیستی هر ده ساعت جوابت رو میده کافیه کسی که خوشش میاد ازش پیام بده تا از زیر سنگ بسته اینترنتی پیدا کنه که فقط بتونه با اون ادمی که تو نیستی حرف بزنه lida",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542082,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4531
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798489807.0,
+      "hash": "120c9ef4fec6613fd8c1425d",
+      "norm_text": "شومر دونالد ترامپ حملات نظامی ای را علیه یک کشور همسایه آغاز کرد، اما با گذشت چندین ساعت، دولت او هنوز نمی تواند توضیح دهد که چرا و با چه هدفی دست به این کار زده است در یک گفتگوی تلفنی یک ساعته، هیچ یک از مقامات دولت ترامپ نتوانستند حتی به کوچک ترین نشانه ای از یک تهدید مستقیم یا قریب الوقوع علیه ایالات متحده یا منافع ما اشاره کنند آن ها حتی نتوانستند توضیح دهند که چرا پیش از اقدام، با کنگره مشورت نشده است تماس تلفنی دیرهنگام امروز با شماری از رهبران کنگره، به خوبی نشان داد که این دولت تا چه اندازه در مورد مسایل عرصه بین المللی، فاقد تفکر و سنجیدگی لازم است این ها پرسش هایی هستند که باید پیش ا",
+      "channel": "ir_breakingnews",
+      "msg_id": 40679,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1772
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489811.0,
+      "hash": "0dec26f1def639194e35bc3f",
+      "norm_text": "باشگاه فوتسال اسپانیایی c d nueva elda رسما اعلام کرد که لیونل مسی قراره مالک جدید این باشگاه بشه nas",
+      "channel": "footfun2020",
+      "msg_id": 202473,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4532
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489825.0,
+      "hash": "b27c3e56dc217f8dafd1e8ac",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45228,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4533
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489905.0,
+      "hash": "71e68b948f313a4402d6b77d",
+      "norm_text": "این پنج تا پسر که می بینین از بچگیشون باهم دوست صمیمی بودن و وقتی بزرگ میشن هر پنج نفرشون تصمیم می گیرن عمل تغییر جنسیت انجام بدن و دختر بشن",
+      "channel": "dirty_kids",
+      "msg_id": 410494,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4534
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489906.0,
+      "hash": "ac9eb0d056d75d5ac8e52b16",
+      "norm_text": "پس مشخص شد اعتکاف همون sleep over برای بچه های خانواده های مذهبی سنتیه",
+      "channel": "dirty_kids",
+      "msg_id": 410495,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4535
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798489981.0,
+      "hash": "7322cb4b6a93142cf12e2e14",
+      "norm_text": "با خودت میگی ای کاش بچه بودی بعد یهو یادت میاد بچگی جالبی هم نداشتی moonoa",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542083,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4536
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798490036.0,
+      "hash": "b7e9e2eab1aeedbfdd2e271c",
+      "norm_text": "متاسفانه یانگ نوید دوباره رفت تو ماشین",
+      "channel": "rapkiingnews",
+      "msg_id": 105861,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4537
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798490281.0,
+      "hash": "50fb9df03e786556856da564",
+      "norm_text": "کریستیانو رونالدو برنده جایزه بهترین بازیکن تاریخ فوتبال از نگاه گلوب ساکر شد این جایزه از 992 کریستال گران بها تشکیل شده که به افتخار 992 گلی است که او در دوران حرفه ای خود به ثمر رسانده است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542084,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4538
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798490306.0,
+      "hash": "0b166f621e71c6abadd9b1a6",
+      "norm_text": "ترامپ، هفته ی آخر دوره ی ریاست جمهوریش",
+      "channel": "shaantaazhgar",
+      "msg_id": 12305,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4539
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798490405.0,
+      "hash": "1088dc50f81cb4eac9c2fa3a",
+      "norm_text": "یک روز نرمال دیگه در گروه پسرونه 2 لیست شیرینی های انباشت شده ی سه ماه ممدجواد",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542085,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4540
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798490707.0,
+      "hash": "046cf9173f24106ff3938b8b",
+      "norm_text": "خواهرم با شوهرش دعوا کرده اومده خونمون، منتها چون چمدونش خیلی سنگین بوده شوهرشم اومده که کمکش کنه تایپم ی همچین چیزیه واقعا a",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542086,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4541
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798490765.0,
+      "hash": "f7012d74c7280a2b147a127f",
+      "norm_text": "به یاد همه ی جاویدنامان سرو قامت ایران عزیز از او بگو به دنیا",
+      "channel": "dirty_kids",
+      "msg_id": 410496,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4542
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798490766.0,
+      "hash": "7ebc06d76ab70539bf00c10a",
+      "norm_text": "چپ ها در میدان جمهوری فرانسه پرچم آمریکا رو آتش زدند اون آهنگی که اجرا می شه یه ترانه انقلابی شیلیاییه که محبوب چپ هاست به گوشتون آشناست",
+      "channel": "dirty_kids",
+      "msg_id": 410497,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4543
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798490770.0,
+      "hash": "02e0c26f8094625172dfc340",
+      "norm_text": "just in bill gates quietly started a new nonprofit which can more actively participate in politics and seeded it with more than 10 billion last year bloomberg",
+      "channel": "disclosetv",
+      "msg_id": 22508,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1773
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491001.0,
+      "hash": "f243b8c80e7689d6ecf880b8",
+      "norm_text": "انقدر خاطرخواه های ملکه زیبایی هند زیاد شدن که دیگه دارن بخاطرش دعوا میکنن و خون و خون ریزی راه انداختن mina",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542087,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4544,
+        4545
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "footfun2020/202363",
-    "uttweet/133779",
-    "startup360/10631",
-    "uttweet/133780",
-    "uttweet/133781",
-    "jebhe_parsi/44204",
-    "uttweet/133782",
-    "chehreye_shahrestan/44505",
-    "uttweet/133783",
-    "uttweet/133784",
-    "officialpersiatwiter/541642",
-    "dirty_kids/410263",
-    "shaantaazhgar/12274",
-    "officialpersiatwiter/541643",
-    "dirty_kids/410267",
-    "dirty_kids/410268",
-    "chehreye_shahrestan/44506",
-    "footfun2020/202364",
-    "rapkiingnews/105726",
-    "persiannbloomberg/74406",
-    "persiannbloomberg/74407",
-    "officialpersiatwiter/541644",
-    "mazene/125221",
-    "negaaraan_ac/13150",
-    "officialpersiatwiter/541645",
-    "rapkiingnews/105727",
-    "dailyofethnicjokes/8592",
-    "footfun2020/202365",
-    "officialpersiatwiter/541646",
     "dirty_kids/410269",
     "shaantaazhgar/12275",
     "shaantaazhgar/12276",
@@ -8084,6 +8056,35 @@
     "dirty_kids/410491",
     "dirty_kids/410492",
     "officialpersiatwiter/542077",
-    "uttweet/133936"
+    "uttweet/133936",
+    "officialpersiatwiter/542078",
+    "uttweet/133937",
+    "ir_breakingnews/40676",
+    "chehreye_shahrestan/44533",
+    "officialpersiatwiter/542079",
+    "uttweet/133938",
+    "officialpersiatwiter/542080",
+    "ir_breakingnews/40677",
+    "officialpersiatwiter/542081",
+    "ir_breakingnews/40678",
+    "officialpersiatwiter/542082",
+    "shaantaazhgar/12304",
+    "ir_breakingnews/40679",
+    "footfun2020/202473",
+    "comentive/45228",
+    "dirty_kids/410494",
+    "dirty_kids/410495",
+    "officialpersiatwiter/542083",
+    "rapkiingnews/105861",
+    "bbtoday/99955",
+    "officialpersiatwiter/542084",
+    "shaantaazhgar/12305",
+    "officialpersiatwiter/542085",
+    "codecloude/2745",
+    "officialpersiatwiter/542086",
+    "dirty_kids/410496",
+    "dirty_kids/410497",
+    "disclosetv/22508",
+    "officialpersiatwiter/542087"
   ]
 }
