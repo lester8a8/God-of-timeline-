@@ -4,21 +4,21 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40660,
+    "ir_breakingnews": 40666,
     "geopoliticintel": 13609,
     "bbtoday": 99949,
-    "vahidonline": 79602,
+    "vahidonline": 79608,
     "mamlekate": 105775,
     "twitter_neviss": 62614,
-    "insiderpaper": 46731,
-    "disclosetv": 22495,
-    "mohem_mat": 148529,
+    "insiderpaper": 46732,
+    "disclosetv": 22505,
+    "mohem_mat": 148533,
     "persiannbloomberg": 74560,
-    "mazene": 125265,
-    "negaaraan_ac": 13168,
-    "aqvalanam": 35537,
+    "mazene": 125266,
+    "negaaraan_ac": 13169,
+    "aqvalanam": 35543,
     "factnameh": 6680,
-    "hooshvand": 852,
+    "hooshvand": 853,
     "masoudsharings": 1300,
     "codecloude": 2742,
     "caulfild": 12760,
@@ -40,659 +40,26 @@
     "startup360": 10646,
     "wbnet": 108233,
     "nooshdaroo_web": 1842,
-    "sut_tw": 157672,
-    "dirty_kids": 410461,
+    "sut_tw": 157673,
+    "dirty_kids": 410468,
     "jebhe_parsi": 44233,
     "futballbadtv": 275798,
-    "rapkiingnews": 105834,
+    "rapkiingnews": 105838,
     "koz_lism": 31849,
-    "comentive": 45220,
+    "comentive": 45221,
     "dailyofethnicjokes": 8667,
-    "chehreye_shahrestan": 44525,
+    "chehreye_shahrestan": 44529,
     "shaantaazhgar": 12301,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133914,
-    "officialpersiatwiter": 542026,
-    "footfun2020": 202444
+    "uttweet": 133916,
+    "officialpersiatwiter": 542036,
+    "footfun2020": 202449
   },
   "recent_posts": [
-    {
-      "ts": 1798399990.0,
-      "hash": "92b982a59c61a6ae4d28e631",
-      "norm_text": "سالگردشون داره میرسه ولی هنوز اسم هاشون تموم نشده به یاد تمامی جاوید نام های ایران",
-      "channel": "dirty_kids",
-      "msg_id": 410372,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4048
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400048.0,
-      "hash": "93756bc401f27b0caf55f4de",
-      "norm_text": "گیف شاهکار پیدا کردم",
-      "channel": "dirty_kids",
-      "msg_id": 410373,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4049
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400117.0,
-      "hash": "a3be1e1e78b4588b88cd90af",
-      "norm_text": "شرط اصلی داف بودن بیکار بودنه _پیناکولادا_",
-      "channel": "uttweet",
-      "msg_id": 133866,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4050
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798400136.0,
-      "hash": "8bd0f37d2bd551c18d2fee56",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45201,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4051
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400221.0,
-      "hash": "a680ee9245750eb189683b05",
-      "norm_text": "کاغذی که زن داییم میندازه پشت کمدم _علیرضا کاف_",
-      "channel": "uttweet",
-      "msg_id": 133867,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4052
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400333.0,
-      "hash": "3fa7eb3faf60d5e022672ca3",
-      "norm_text": "درس امشب هر چه اطرافیان شما ارزان تر باشند، شما هزینه های گران تری میپردازید",
-      "channel": "rapkiingnews",
-      "msg_id": 105802,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4053
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798400408.0,
-      "hash": "fbb04337900c54fdcef69df6",
-      "norm_text": "اپلیکیشن 1xbet کد هدیه 177 دلاری sport177 درگاه شارژ ریالی برای تعیین رمز ورود حداقل از 8 کاراکتر و حروف بزرگ و کوچک انگلیسی و اعداد انگلیسی استفاده کنید، مانند hamid120 برای تغییر زبان برنامه، زبان موبایل خود را تغییر دهید دانلود مستقیم نسخه اندروید و ios ورود به اپلیکیشن بدون فیلترشکن",
-      "channel": "comentive",
-      "msg_id": 45203,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4054
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798400462.0,
-      "hash": "87e5c1ded2c94f9f3e9e6514",
-      "norm_text": "منم همینطور _ملیکا_",
-      "channel": "uttweet",
-      "msg_id": 133868,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4055
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400555.0,
-      "hash": "e7c5ca98a503b2e0524427c6",
-      "norm_text": "روزها صحنه آخر فیلم perfume the story of a murderer صحنه ای بینظیر با موزیک عالی مشابه این صحنه رو در هیچ فیلمی نخواهید دید وقتی عطرساز قاتل، عطر نهایی و جادویی خود را در دستمال میریزه و بین مردم رها میکنه روغن کله پاچه عطر داستان یک قاتل ساخته تام تیکور امروز 20 ساله شد",
-      "channel": "mohem_mat",
-      "msg_id": 148474,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1492
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400686.0,
-      "hash": "6d7b60c61caf41503e936b6e",
-      "norm_text": "من نمیدونم چه برنامه ای برای کوبا دارن، ولی همینکه همه دارن میپرسن برنامه شون برای کوبا چیه نشون میده آمریکا در چیزی که هست چقدر تنهاست یه آبراه استراتژیک رو این سمت کره زمین محاصره کرده، بعد همزمان میگه خب بذا 50 تا سوخت رسان هم پارک کنم نزدیک این یکی چاقال انگار یه دستش سیگاره یه دستش ریموت تلویزیون",
-      "channel": "aqvalanam",
-      "msg_id": 35521,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        737
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798400701.0,
-      "hash": "7c43edfe515a7848385d94ec",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45204,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4056
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400702.0,
-      "hash": "d7c38d2ebb5bf4900a2dd6bf",
-      "norm_text": "سلام و احترام دوستان گرامی من دانشجوی کارشناسی ارشد روان شناسی هستم و برای تکمیل پایان نامه ام به همراهی شما دانشجویان نیاز دارم در صورت امکان چند دقیقه از وقت ارزشمندتون رو به تکمیل پرسشنامه ی من اختصاص بدید پاسخ های شما کاملا محرمانه باقی می ماند و صرفا برای اهداف علمی این پژوهش استفاده می شود لینک پرسشنامه لطفا برای دوستان دانشجوتون هم بفرستید، ممنون از اینکه سهمی در انجام این پژوهش علمی دارید از لطف و همراهی شما سپاسگزارم",
-      "channel": "uttweet",
-      "msg_id": 133869,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4057
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798400849.0,
-      "hash": "7fd921b187e54f3af118bb9d",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45205,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4058
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798400888.0,
-      "hash": "20175e6d6ac94b31ca1b6435",
-      "norm_text": "قیمت گاز تو اروپا دقیقا همون مسیری رو رفته که مشاوران خامنه ای پیش بینی میکردن",
-      "channel": "aqvalanam",
-      "msg_id": 35522,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        738
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798401181.0,
-      "hash": "243d67553085f520251674e3",
-      "norm_text": "نماد وفاداری ایران",
-      "channel": "rapkiingnews",
-      "msg_id": 105804,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4059
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798401500.0,
-      "hash": "9b8f8a95c7697c80f62e3d96",
-      "norm_text": "تراپی حیدعررررررررر، حیدعررررررررررر",
-      "channel": "dirty_kids",
-      "msg_id": 410376,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4060
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798401746.0,
-      "hash": "18ea45646da081f9a88b05a3",
-      "norm_text": "خب جدیدا به چه کاری مشغولی؟ هیچی والا، لر فضایی و مرد عنکبوتی چاق تولید می کنم نهنا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541870,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4061,
-        4062,
-        4063
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798401894.0,
-      "hash": "ce442bd64d3bf0f727e3b911",
-      "norm_text": "مایوریسیو پوچتینو در واکنش به علاقه بایرن مونیخ به مارکوس رشفورد و احتمال جداییش در ژانویه گفت ما می خوایم همه بازیکنامون رو حفظ کنیم و دوست نداریم کسی از باشگاه بره تو فوتبال همیشه اتفاقاتی میفته و اون موقع باید مسیولیت پذیر باشیم و تصمیم بگیریم، اما فکر می کنم امروز اصلا چنین بحثی مطرح نیست مارکوس بازیکن مهمی برای ماست، امیدوارم پیش ما بمونه و همون طور که ازش انتظار داریم بازی کنه اون بازیکن خاصیه و از اینکه اینجاست خوشحالم nas",
-      "channel": "footfun2020",
-      "msg_id": 202419,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4064
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798402021.0,
-      "hash": "247b85dc42a16f1c179521cd",
-      "norm_text": "معماری تنها رشته ایه که توش ممکنه سه شب نخوابی، پروژه رو تحویل بدی و استاد با دیدن کارت بگه ایده ات رو بیشتر پرورش بده عزیزم ایده دیگه ای نمونده، خودم هم پرورش پیدا نکردم بردیا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541873,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4065
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798402142.0,
-      "hash": "e19e4dd0dec3fbec362439a0",
-      "norm_text": "اکسیوس به نقل از چند منبع آگاه کاخ سفید به جمهوری خواهان کنگره اعلام کرده محدودیت صادرات تراشه به چین، پکن را به حمله به تایوان، یکی از مراکز اصلی تولید تراشه در جهان، سوق خواهد داد در پیام ارسالی از طرف ترامپ، این حمله اجتناب ناپذیر خوانده شده است",
-      "channel": "mohem_mat",
-      "msg_id": 148475,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1493
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798402213.0,
-      "hash": "a30296c00b142a807005b73b",
-      "norm_text": "پشماتون بریزه این بازی رو هوش مصنوعی opus 5 6 فقط تو 7 ساعت ساخته",
-      "channel": "rapkiingnews",
-      "msg_id": 105806,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4066
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798402321.0,
-      "hash": "9f504038c5515e4e1130a6e8",
-      "norm_text": "شما تازه فهمیدین پنسیلوانیا عجیبه، من همون موقع که دوایت شروت اون جا زندگی می کرد و مزرعه داشت و رییسشم مایکل اسکات بود فهمیدم saturn the glitch",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541874,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4067
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798402363.0,
-      "hash": "8873c5eb73c596c0637239f7",
-      "norm_text": "رویترز به نقل از یک مسیول ایرانی ایران پیامی از آمریکا دریافت کرده مبنی بر اینکه برای انجام مذاکرات مستقیم، اما ما به آن پاسخ نداده ایم",
-      "channel": "mazene",
-      "msg_id": 125247,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1494
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798402409.0,
-      "hash": "bf43bb9870ec354a79ee22d1",
-      "norm_text": "دنیایی که جی دی ونس و اسکات بسنت به محسن رضایی شماره مستقیم واتس اپ می دن ارزش نداره تو بخاطر ریسک ریجکت شدن به کراشت شماره ندی mohammad m az",
-      "channel": "mohem_mat",
-      "msg_id": 148476,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1495
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798402742.0,
-      "hash": "c313958c9c7801cf00dcf12d",
-      "norm_text": "شهرداری اصفهان برای نجات درختان آستین بالا زده؛ اما دستگاه متولی تامین آب هنوز در خواب است مدیرعامل سازمان سیما، منظر و فضای سبز شهرداری اصفهان با اشاره به بحران کم آبی، کاهش نوبت های آبیاری از 54 به 30 نوبت را تهدیدی جدی برای سلامت و استحکام درختان شهر دانست به گفته جوادیان، شهرداری برای جبران کمبود آب، توسعه تصفیه خانه آب فاضلاب و انتقال آب تصفیه شده به فضای سبز را در دستور کار قرار داده و در این زمینه از بسیاری از کلان شهرها پیشروتر است وی تاکید کرد آب فاضلاب تصفیه شده با کیفیت مناسب در اختیار فضای سبز قرار می گیرد، اما حجم آن پاسخگوی تمام نیاز درختان نیست جوادیان با اشاره به خشک ماندن زاین",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541875,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4068
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798402835.0,
-      "hash": "bb6d217a961a66ce7461de0d",
-      "norm_text": "حداقل چند ثانیه دلم گرم شد که لااقل میوه فروش محل به فکره علی رضایی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541876,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4069
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798403102.0,
-      "hash": "62073afa7340f0103a3f8ad0",
-      "norm_text": "پیتزا باش، سرد و گرم همه عاشقت باشن، نه سوپ، فقط ادمای مریض بیان سمتت",
-      "channel": "rapkiingnews",
-      "msg_id": 105807,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4070
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798403221.0,
-      "hash": "ee5a3eb4507e0d858fa178a9",
-      "norm_text": "اونی که میگه خوندن رمان یا داستان فایده ای نداره، هیچ ارزشی برای تربیت احساسات آدمی قایل نیست نیلوفر",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541877,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4071
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798403235.0,
-      "hash": "866b9c5d45fcab43fc6b3a70",
-      "norm_text": "صفایی بود دیشب با خیالت خلوت ما را ولی من باز پنهانی، تو را هم آرزو کردم شهریار",
-      "channel": "mohem_mat",
-      "msg_id": 148477,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1496
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798403341.0,
-      "hash": "cbb31691f5d62b0a50e93979",
-      "norm_text": "اکسیوس کاخ سفید هشدار داده که لایحه قانونی تراشه ، حمله چین به تایوان را اجتناب ناپذیر می کند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541878,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4072
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798403441.0,
-      "hash": "bc56bb77ee05c65f08bdcc16",
-      "norm_text": "نظر 3 نفر از سیاستمداران راجب حیوانات آبراهام لینکلن شانزدهمین رییس جمهور آمریکا من به حقوق حیوانات معتقدم همانطور که به حقوق انسان ها معتقدم ماهاتما گاندی رهبر جنبش استقلال هند بزرگ منشی انسان ها از رفتار با حیوانات مشخص میشود روح الله خمینی بنیان گذار جمهوری اسلامی پس از جماع با حیوانات کردن فورا حیوان را کشته و جسدش را بسوزانید",
-      "channel": "dirty_kids",
-      "msg_id": 410381,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4073
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798403511.0,
-      "hash": "bc1813299604a0727e7e9d21",
-      "norm_text": "متفرقه یه روز هاروارد و آکسفورد میشنن بای بساط عرق خوری آکسفورد ساقی میشه هاروارد بهش میگه کمبریج",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8625,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4074
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798403714.0,
-      "hash": "42bd5e875d95503b1206a2c3",
-      "norm_text": "کوبا هم مثل ایران یه جوریه که آدم حیفش میاد مهمات خرجش بشه",
-      "channel": "aqvalanam",
-      "msg_id": 35523,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        739
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798432441.0,
-      "hash": "50bf4febac1db92286ff92cf",
-      "norm_text": "توییت عجیب برنی سندرز، سناتور سرشناس دموکرات سم آلتمن، مدیرعامل openai، اسلحه، طلا، آنتی بیوتیک و ماسک گاز ماسک مخصوص برای حملات شیمیایی انبار کرده است حالا او 1 4 میلیون دلار لوازم برای انرژی خورشیدی، ژنراتورهای پشتیبان، مخازن آب به خانه اش اضافه می کند چرا آلتمن و دیگر میلیاردرها برای آخرالزمان روی که دنیا به پایان می رسد آماده می شوند؟ آنها چه می دانند که ما نمی دانیم؟",
-      "channel": "mohem_mat",
-      "msg_id": 148482,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1518
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798404102.0,
-      "hash": "c0f032889e6d57a35d848314",
-      "norm_text": "خبرگزاری فارس، وابسته به سپاه پاسداران انقلاب اسلامی، روز یکشنبه 6 دی در واکنش به گزارش آکسیوس درباره ارسال نامه محرمانه جی دی ونس، معاون رییس جمهور آمریکا، و اسکات بسنت، وزیر خزانه داری این کشور به جمهوری اسلامی، نوشت آمریکا در پایان نامه خود یک شماره واتس اپ برای برقراری ارتباط مستقیم در اختیار تهران قرار داده، اما مقام های جمهوری اسلامی به این پیام توجهی نکرده اند",
-      "channel": "vahidonline",
-      "msg_id": 79599,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1497
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798404227.0,
-      "hash": "11dc128f7a14b0dc41eaa68d",
-      "norm_text": "now trump we have a chance to free cuba he went on to say cuba has drones and missiles and that they re building more drones and missiles all across the country",
-      "channel": "disclosetv",
-      "msg_id": 22470,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1498
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798404320.0,
-      "hash": "f3d96d3364b43a929608ee63",
-      "norm_text": "یادی کنیم از این شاهکار",
-      "channel": "dirty_kids",
-      "msg_id": 410384,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4076
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798404339.0,
-      "hash": "5f0ed8ce796f60aa1bf7a849",
-      "norm_text": "یه جمله ای امروز دیدم جالب بود اگر یک شیر دیدی ازش فرار نکن چون باهات کاری نداره، اما اگر مرغ دیدی حتما ازش فرار کن چون زنده زنده میخورتت این نصیحتی بود از یک کرم نشست و برخواست دایم با ادم های پایین تر از خودت باعث میشه که نگاهت به حوادث بزرگ اشتباه بشه و زنده زنده خورده شی کاتسوموتو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541881,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4077
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798404348.0,
-      "hash": "32a3760e8eaa64ae6e1b75f2",
-      "norm_text": "ترامپ درباره ایران در حال حاضر، ایرانی ها قابل اعتماد نیستند",
-      "channel": "mazene",
-      "msg_id": 125248,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1499
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798404502.0,
-      "hash": "2c374d94ebed539d9c9cf1d4",
-      "norm_text": "این گریفیندور کجاست دقیقا؟ یه گریفین نزدیکتر نبود که هری پاتر اونجا بیفته؟؟ خخخخ",
-      "channel": "shaantaazhgar",
-      "msg_id": 12285,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4078
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798404661.0,
-      "hash": "1795f593ccdaecb14970abc9",
-      "norm_text": "دوست دارم قبل از مرگم حداقل یک هفته رو تو یک خونه مراکشی زندگی کنم واقعا زیباست هلیآ",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541882,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4079,
-        4080,
-        4081,
-        4082,
-        4083,
-        4084,
-        4085,
-        4086
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798404818.0,
-      "hash": "753bff32ec0299393f604fa0",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45206,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4087
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798404877.0,
-      "hash": "40a6c55561338653e315ae81",
-      "norm_text": "توپچی ها از پس تیم قعرنشین هم بر نیامدند دو امتیاز حساس دیگر از چنگ آرتتا پرید مورتی",
-      "channel": "footfun2020",
-      "msg_id": 202421,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4088
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798404901.0,
-      "hash": "c75c81c3fda7471a550283b1",
-      "norm_text": "خبرگزاری فارس پیگیری های مشخص کرد آمریکا 3 هفته پیش از طریق 3 واسطه به ایران نامه ای درباره مذاکرات ارسال کرده در پایان پیام مذکور شماره واتساپی داده شده تا ایران با طرف آمریکایی تماس برقرار کند و بی واسطه مذاکره نماید، اما از طرف ایران توجهی به این نامه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541890,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4089
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798405021.0,
-      "hash": "8c41097688d71c383db1ae9c",
-      "norm_text": "راهکارم برای دیر خوابیدن تو شبی که صبحش باید زود بیدار شم اینه که کلا نخوابم 오",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541891,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4090
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798405262.0,
-      "hash": "98f6928ebac0234d1e4eb784",
-      "norm_text": "پشت یه تجربه ساده برای ایجنت ها، کلی پیچیدگی فنی خوابیده هندل کردن پیچیدگی های فنی ش کار آسونی نیست، ولی ما در تارس با توسعه یک زیرساخت اختصاصی و روش متفاوتی برای تامین و مدیریت ظرفیت مدل ها ممکنش کردیم تا دسترسی ت تا 90٪ ارزان تر از تعرفه رسمی api باشه نتیجه ش برای تو ساده ست با یه کلید api، هم ایجنت های claude مثل claude code رو داری و هم ایجنت های openai chatgpt مثل codex؛ بدون vpn و بدون محدودیت 5 ساعته و هفتگی تو تسک رو به ایجنت بده حساب وکتاب توکن ها و زیرساخت با تارس همین الان ثبت نام کن و اولین تسکت رو استارت بزن",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541892,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4091
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798405499.0,
-      "hash": "8745a026ea7439ff530de650",
-      "norm_text": "دلتون برای من تنگ میشه یا نه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8626,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4092
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798405565.0,
-      "hash": "b90e50d1ab3a669b36b82b9d",
-      "norm_text": "حداقل 40 تا مشهدی تو چنل هست",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8627,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4093
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798405569.0,
-      "hash": "637e3d091b50507462c6557d",
-      "norm_text": "شد 87 تا",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8628,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4094
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798405629.0,
-      "hash": "c7a93dd1806dae2f257b73be",
-      "norm_text": "اه کیرم تو مشهد اصلا بکیرم که دلتون تنگ نمیشه ایشالا همه شله هاتون بریزه زمین",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8629,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4095
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798405714.0,
-      "hash": "71f9db1b94a1730bc4ebe89e",
-      "norm_text": "breaking president trump says we have a chance to free cuba fox",
-      "channel": "insiderpaper",
-      "msg_id": 46700,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1500
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798405741.0,
-      "hash": "230bbc03ef5d759cafa2528b",
-      "norm_text": "برید بشینید این فیلمو امشب ببینید داستانش درباره یک راننده اتوبوس مدرسه و معلمی است که خود را در دل کابوسی واقعی، در جریان آتش سوزی ویرانگر کمپ فایر در کالیفرنیا در سال 2018، می بینند در میان آتش و ویرانی، آن ها تمام تلاششان را می کنند تا 22 کودک را نجات بدهند",
-      "channel": "rapkiingnews",
-      "msg_id": 105808,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4096
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798405820.0,
       "hash": "c97f57ef8884c4f4bd4642ba",
@@ -6112,74 +5479,634 @@
         1692
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798472450.0,
+      "hash": "166904e039d340f909ae8c7a",
+      "norm_text": "ترامپ آمریکا ممکن است به زودی کوه کلنگ در ایران را هدف حمله قرار دهد",
+      "channel": "rapkiingnews",
+      "msg_id": 105835,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4382
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798472460.0,
+      "hash": "28dc31da1cefc24391fa1b91",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44526,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4383
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798472478.0,
+      "hash": "b91d7c201bc95249eece6ce1",
+      "norm_text": "نقشه های شوم ام جواب داد",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44527,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4384
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798472551.0,
+      "hash": "6ae1b520f50ec993be5bc2df",
+      "norm_text": "گفت وگو با amirali mohajer درباره استارتاپ hostai و تحول پلتفرم ها با هوش مصنوعی در این مصاحبه ویدیویی، amirali mohajer مدیرعامل استارتاپ hostai با اشاره به سوابق خود در deloitte، snapptrip و agoda، به تشریح خودکارسازی بازاریابی و رزرو اقامتگاه ها با هوش مصنوعی برای کاهش وابستگی به پلتفرم های airbnb و booking com می پردازد او مدل کسب وکار غول های سفر و تحول این صنعت توسط دستیارهای هوش مصنوعی را بررسی می کند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 853,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        780
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798472758.0,
+      "hash": "23e86dfaa5e124f5404cf7eb",
+      "norm_text": "توهین به معصومین علیه السلام، که البته معصوم نبودند و گرنه خرید و فروش زن رو شرعی نمی کردند، خود شمایید خود شمایی که ختنه شدید، پدرتون بردتون مسجد، براتون زنجیر خرید، که باید باهاش دست و پاهاتون رو می بستن نه اینکه باش بزنید رو شونه هاتون، و طرز دارچین پاچی روی شله زرد رو بهتون یاد داد توهین به اهل بیت وجود داشتن شماهاست یعنی همین که راه میرید تو خیابون، به حیثیت اهل بیت خدشه وارد میشه میلیون ها نفر دقیقا به خاطر شماها نفرتی از اهل بیت گرفتند که در تاریخ اسلام بی سابقه ست نفرتی که در دل نگهبانان سامراء هم وجود نداشت",
+      "channel": "aqvalanam",
+      "msg_id": 35538,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        781
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798472821.0,
+      "hash": "82d3279219daf5c105f1e173",
+      "norm_text": "خیلی از شماها که خودتون رو طبقه متوسط میدونید در واقع در طبقه منفی ده هستید و خبر ندارید",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542028,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4385
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798472851.0,
+      "hash": "5a156032f5ef9478d0bc455d",
+      "norm_text": "امروز برای پزشکیان، شوخی هایی که بلاگرا در مورد مصرف انرژی و کاپشن پوشیدن توی خونه درست کرده بودن رو گذاشتن و مسعودم عشق می کرد و می خندید",
+      "channel": "dirty_kids",
+      "msg_id": 410464,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4386
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798472976.0,
+      "hash": "02d41a712e15f69e49391840",
+      "norm_text": "به عنوان رییس جمهور، اجازه نخواهم داد مردم، شهرهای ما یا سرزمین مادری مان در معرض خطر قرار گیرند ترامپ",
+      "channel": "ir_breakingnews",
+      "msg_id": 40661,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1693
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473009.0,
+      "hash": "64b9b3e9fa9cfdea3e67d9ea",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45221,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4387
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473064.0,
+      "hash": "b2eb3a50d11c7dbaa3376cea",
+      "norm_text": "به گزارش فاکس نیوز، مقامات کوبایی به مارکو روبیو، وزیر امور خارجه، گفتند که خواهان صلح هستند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40662,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1694
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473126.0,
+      "hash": "907ed7e973a27ef8009433e2",
+      "norm_text": "حرفای فوق العاده جدید ترامپ راجب ایران رژیم ایران در دوره پایانی خود است تغییر رژیم تو کوبا عالی پیش میره مثل ایران، تو ایران هم دوباره رژیم رو عوض کردیم گوجه و پیاز از رژیم حذف شد فعلا درحال مذاکره با ایرانیم و باهاشون درگیر نیستیم این وسط ممکنه به کوه کلنگ هم حمله کنیم چون زیر نظر داریمشون ایران سال گذشته 75 هزار معترض رو کشته، اونا از میان برداشته خواهند شد",
+      "channel": "dirty_kids",
+      "msg_id": 410465,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4388
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473131.0,
+      "hash": "6a3bb081a9f0a680d160dd12",
+      "norm_text": "ایخدا لعنتت کنه خیر از جوونیت نبینی",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44528,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4389
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798473181.0,
+      "hash": "c25a34a08abdb36fdc570112",
+      "norm_text": "پسر خواهرم 16 سالشه، گوشیش خراب شده صبح با گوشی خواهرم زنگ زده به دختره انتهای مکالمه هم گفته با این خط تماس نگیر برا مامانمه دختره بعدا پیام میده میگه شهریار جونمم آجیم میگه شهریار جونت مدرسس دختره چی بگه خوبه؟ مرسی مامان خارج از کیفر خواست",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542029,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4390
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798473212.0,
+      "hash": "cfdd67f94802d6877f36ef9c",
+      "norm_text": "کاش دویست سال دیگر به دیکتاتوری و زور گفتن به مردم ادامه میدادی",
+      "channel": "aqvalanam",
+      "msg_id": 35539,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        782
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473246.0,
+      "hash": "00bfb04c64bed03a5dd23797",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44529,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4391
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473376.0,
+      "hash": "7bfd46f74302a5da71d84bef",
+      "norm_text": "به گفته دن کین، هواپیماهای تهاجمی a 10 و f 15e نیروی هوایی ایالات متحده، به همراه سایر تجهیزات ، در حال حاضر در نزدیکی کوبا در حال چرخش هستند و در صورت دستور، آماده حمله هستند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40663,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1695
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473481.0,
+      "hash": "400f5cbdad052dd590464d20",
+      "norm_text": "ترامپ ما فقط اطراف ایران منتظر مانده ایم الان با ایران نمی جنگیم ماه هاست که نجنگیده ایم فقط آن اطراف منتظر هستیم و اگر همه چیز را روی هم بگذارید، ما احتمالا در واقع حدود سه هفته جنگیدیم الان هم فقط منتظر نشسته ایم ببینیم چه می شود؛ اگر عاقل باشند",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542030,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4392
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798473524.0,
+      "hash": "31301763fe380e4793d2a95a",
+      "norm_text": "now trump calls the strikes against cuba a flawless performance",
+      "channel": "disclosetv",
+      "msg_id": 22496,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1696
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473564.0,
+      "hash": "e8b830cc8f67e5850f89b7b8",
+      "norm_text": "سناتور جمهوری خواه جان کرتیس می گوید دولت ترامپ باید توضیح دهد که چرا بدون مجوز کنگره به کوبا حمله کرده است، به طور خاص، اینکه آیا این تهدید قریب الوقوع بوده است یا خیر او همچنین خواستار اصلاح قانون اختیارات جنگی است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40664,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1697
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473567.0,
+      "hash": "eabde35940aa3679cc567f11",
+      "norm_text": "یامال برنده جایزه بهترین بازیکن فصل قبل لالیگا از نگاه گلوب سا کر شد مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202445,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4393
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473601.0,
+      "hash": "2e4b3e72e80fc57105fb29f5",
+      "norm_text": "یه نفر تو برزیل تصمیم نمیدونم شیر رو چی فرض کرده بود میره تو قفس شیرهای باغ وحش شیرها هم میخورنش مسولین باغ وحش هم گفتن طرف خودش مقصر بوده و قرار نیست شیر معدوم بشه 𝐇𝐢𝐫𝐤𝐚𝐧 𐂂",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542031,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4394
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473681.0,
+      "hash": "c897adbe8f502488c3fe2209",
+      "norm_text": "now trump says that virtually every violent and radical left wing group in the western hemisphere has relied at some point on the support from this corrupt and violent cuban regime",
+      "channel": "disclosetv",
+      "msg_id": 22497,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1698
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473713.0,
+      "hash": "461b0c9087983f93d87185af",
+      "norm_text": "now trump says the u s military objective has been accomplished but if cuba retaliates they will be met with a force like they ve never seen",
+      "channel": "disclosetv",
+      "msg_id": 22498,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1699
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473760.0,
+      "hash": "fafbdb3a4b620ce180af7345",
+      "norm_text": "now secretary rubio it is simply intolerable that in this hemisphere someone would possess weapons 90 miles from our shores that could threaten the interests of the united states and the national security of our country",
+      "channel": "disclosetv",
+      "msg_id": 22499,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1700
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473771.0,
+      "hash": "d73cc7bfcf15672ed4e8537b",
+      "norm_text": "گوید این خاقانی دریا مثابت خود منم خوانمش خاقانی اما از میان افتاده قا خاقانی از میان افتاده قا یعنی خا به معنی حوض و آبگیر خاقانی نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13169,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        783
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798473781.0,
+      "hash": "d60b17329ad05c5a51fb9768",
+      "norm_text": "فری استایل جدید سیا",
+      "channel": "rapkiingnews",
+      "msg_id": 105837,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4395
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473799.0,
+      "hash": "29ca7ed75d376761794d30ce",
+      "norm_text": "سفیر کوبا در سازمان ملل ما آماده ایم تا آخرین نفس از استقلال خود دفاع کنیم",
+      "channel": "ir_breakingnews",
+      "msg_id": 40665,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1701
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473869.0,
+      "hash": "62420f58927a15d1cdd3edd6",
+      "norm_text": "ترامپ ونس مخالف این حملات نبود",
+      "channel": "ir_breakingnews",
+      "msg_id": 40666,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1702
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473885.0,
+      "hash": "d3ba2220fa9abc9f648a13bd",
+      "norm_text": "just in trump says there was no evidence that cuba planned to attack the u s but there was stockpiles of very sophisticated weapons so we had a very strong indication that based upon that fact that something would have happened at some point",
+      "channel": "disclosetv",
+      "msg_id": 22500,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1703
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798473893.0,
+      "hash": "1e46818f255257e9673a80ad",
+      "norm_text": "now trump says that cubans in u s are dancing in the street right now and u s congressman says that future generations will think of president trump as the liberator of the western hemisphere",
+      "channel": "disclosetv",
+      "msg_id": 22501,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1704
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798473920.0,
+      "hash": "e2aeeedde84b29799a104f80",
+      "norm_text": "حذف شجریان از منتخبین نهایی نشان مشهد حذف نام محمدرضا شجریان، خسروی آواز ایران، از فهرست منتخبین نهایی جشنواره نشان مشهدالرضا ع با واکنش و گلایه همراه شده است شنیده ها حاکی از آن است که همایون شجریان در واکنش به این اتفاق، با ابراز دلخوری از تصمیم داوران تاکید کرده است که پدرش مایه افتخار مشهد، خراسان و ایران است و اساسا نباید چنین اتفاقی رخ می داد پیش از این نیز خبر حذف نام خسروی آواز ایران از فهرست نهایی دریافت کنندگان نشان مشهدالرضا ع ، با وجود برخورداری از آرای مردمی و قرار گرفتن در میان گزینه های اصلی، بازتاب هایی به دنبال داشته است نشان مشهدالرضا ع هر سال از سوی شهرداری مشهد به چهره های ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542032,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4396
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798475010.0,
+      "hash": "30a04de42e36f252e083c188",
+      "norm_text": "خبرنگار کدام کشورها این تسلیحات را در اختیار کوبا قرار دادند؟ ایران؟ روسیه؟ ترامپ نمی خواهیم در این باره چیزی بگوییم خبرنگار چرا؟ ترامپ چون به شما ربطی ندارد خبرنگار آیا معاون جی دی ونس با این حملات مخالف بود؟ ترامپ نه، اصلا به هیچ وجه",
+      "channel": "mohem_mat",
+      "msg_id": 148533,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1715
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798474042.0,
+      "hash": "7fb2beab6e3b56a317774df8",
+      "norm_text": "just in trump says secretary rubio has presented cuban leaders with a outline of our vision for how to achieve a new and free future for the cuban people adding that we re willing to talk to them for a short period of time but then we re going to act",
+      "channel": "disclosetv",
+      "msg_id": 22503,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1706
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474047.0,
+      "hash": "a6e7d56ee0cdac6b4bcae4b7",
+      "norm_text": "now trumps says u s knocked out 2 regimes in iran and that the new third regime is not very honorable i think they ve made tremendous mistakes but they re better than the people who are no longer with us",
+      "channel": "disclosetv",
+      "msg_id": 22504,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1707
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798474091.0,
+      "hash": "83216b58af35915ed3d7aee5",
+      "norm_text": "now trump we re not finished",
+      "channel": "disclosetv",
+      "msg_id": 22505,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1708
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474123.0,
+      "hash": "8e739c886cc8e7eec9f0fdaf",
+      "norm_text": "ترامپ حتی به کوبایی ها وعده تغییر رژیم هم نداد این البته دستکم در این زمینه، برخلاف شارلاتانیسمی که در جنگ ایران از خودش نشان داد، برخوردی صادقانه تر است ترامپ در جنگ ایران نشان داد که حتی به فکر مردم آمریکا و طرفداران خودش هم نیست، چه برسد به مردمان ستم دیده کشورهای دیگر kayvan hosseini",
+      "channel": "mohem_mat",
+      "msg_id": 148530,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1709
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798474227.0,
+      "hash": "e402b993c602be3dca71241b",
+      "norm_text": "چه لحظه ای خبرنگار الان آقای روبیو، توی کوبا هم یکی مثل دلسی رودریگز پیدا کردید؟ روبیو لبخند میزنه ترامپ پخی می زند زیر خنده ، ما با کلی آدم جالب در حال گفت وگو هستیم، اونها از داخل خود حکومت هستند آمینواسید",
+      "channel": "mohem_mat",
+      "msg_id": 148531,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1710
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474296.0,
+      "hash": "bc34e3d805eb171bdd8c1751",
+      "norm_text": "منابع آگاه گزارش می دهند که اخیرا یک هییت از وزارت خزانه داری آمریکا به اسلام آباد سفر کرده و از دولت پاکستان خواستار رعایت تحریم ها علیه ایران شده است",
+      "channel": "mazene",
+      "msg_id": 125266,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1711
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474381.0,
+      "hash": "5791acdd34eecfadbd1bb82c",
+      "norm_text": "یه دوست داشتم که یهو بی دلیل شروع کرد به ایگنور کردنم دیروز بهش پیام دادم گفتم امیرعلی اکسش رو دیدم، پشمات میریزه اگه بگم چه حرفایی دربارت زد 5 دقیقه بعدش سین زد و تا الان بالای 10 بار زنگ زده و کلی پیام داده ولی من جواب هیچکدومو ندادم با آدم تاکسیک، تاکسیک باشید کادوی سابق",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542034,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4397
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798474394.0,
+      "hash": "b50b220c9624b98c55fc9a65",
+      "norm_text": "آمریکا این طوریه که یه روز در میون به یه کشور متفاوت حمله می کنه، ولی تا ابد سر 11 سپتامبر خودش رو به عنوان قربانی نشون می ده سرباز هاش هم می رن کشور های دیگه بچه می کشن ولی مثلا ptsd می گیرن که بگن قربانی ما بودیم نه اونایی که کشتیم unknown",
+      "channel": "mohem_mat",
+      "msg_id": 148532,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1712
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798474467.0,
+      "hash": "677c7de0935fa9881572f6a8",
+      "norm_text": "معترض را باید تا بیمارستان دنبال کنم و همانجا تیر خلاص بزنم، ولی مشکلم با اصلاح طلب باشد برای آن دنیا",
+      "channel": "aqvalanam",
+      "msg_id": 35541,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        784
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474615.0,
+      "hash": "a287e89c7f29053e9fe3628d",
+      "norm_text": "اینکه خودشون قدرت رو تو مورد اول میگن و اسلام رو تو مورد سوم، پیشرفت خوبی تو شفافیته",
+      "channel": "aqvalanam",
+      "msg_id": 35542,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        785
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474788.0,
+      "hash": "c1a507cfbfc83cde9fa5ada0",
+      "norm_text": "ویدیوی پایین کل کنفرانس خبری دولت آمریکا درباره حمله به کوبا با زیرنویس فارسی متن این پست جملات مرتبط با ایران به تشخیص ماشین 1 دونالد ترامپ 10 08 راستش در ایران هم خیلی خوب پیش می رویم کاش رسانه ها گزارش می دادند که در ایران چطور پیش می رویم در حال حاضر از ایران به عنوان یک کشور فقط پوسته ای باقی مانده است واقعا هم می خواهند مذاکره کنند، اما هر بار که با آن ها مذاکره می کنید، زیر قولشان می زنند بنابراین وضعیت بسیار غم انگیزی برایشان است اما کنترل کامل تنگه هرمز در دست ماست الان بیشتر از قبل از شروع جنگ نفت از آنجا خارج می کنیم ایران در مرحله پایانی قرار دارد می دانید، ما فقط آنجا مانده ایم ال",
+      "channel": "vahidonline",
+      "msg_id": 79608,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1713,
+        1714
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798474805.0,
+      "hash": "84e45eee3a4758eb606a3cc9",
+      "norm_text": "رونالدو این نسل، من، مسی و بقیه ما خیلی زود بازنشسته خواهیم شد بازیکنانی مثل امباپه، لامین، گولر، ژوآیو فلیکس اونا آینده هستن بچه ها و طرفداران فوتبال اونا رو به عنوان الگو دنبال خواهند کرد مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202448,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4398
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474810.0,
+      "hash": "f979b9aef0f16ba33d29dc96",
+      "norm_text": "اینا کادو نمیخوان این بچه ها تربیت لازم دارن نه کادو های گرون و رنگ و وا رنگ من جای پدر و مادرشون بودم شش ماه اجازه استفاده از تلویزیون و تلفن و بقیه وسایل الکترونیکی رو نمیدادم، ساعت 6 هر شب باید میخوابیدن و با دستور زبان درست حرف میزدن لرد ولینگتون",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542035,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4399
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474842.0,
+      "hash": "397cd69f8953bbba5375abf0",
+      "norm_text": "یکی تون پاشه دنیا رو به خاطر دوست دخترش آتیش بزنه، مردیم از سرما",
+      "channel": "rapkiingnews",
+      "msg_id": 105838,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4400
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798474975.0,
+      "hash": "14800dc19d0808c380a9e1e0",
+      "norm_text": "ریک",
+      "channel": "footfun2020",
+      "msg_id": 202449,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4401
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798474987.0,
+      "hash": "a8a2daff9b7c47a427b8c5f9",
+      "norm_text": "حالا همینو برای اوکراین بنویس عا، نه، اربابت ولادیمیره، نه حسین بن علی هیچی پس",
+      "channel": "aqvalanam",
+      "msg_id": 35543,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        786
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798475262.0,
+      "hash": "ef34b29ea61c025ef22757ff",
+      "norm_text": "just in the quadrantid meteor shower known for its bright fireballs will light up the night sky to close out 2026 and welcome 2027 follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46732,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1716
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798475278.0,
+      "hash": "55d4f9bc9dfde2abd189c5fe",
+      "norm_text": "خواب دیدم داره برف میاد، بیدار شدم دیدم از هوای تهران داره xxر می باره اه",
+      "channel": "uttweet",
+      "msg_id": 133915,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4402
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798475402.0,
+      "hash": "2a10ea7a7dd44addede861be",
+      "norm_text": "با سلام و احترام مریم اکبری هستم، دانشجوی کارشناسی ارشد روان شناسی عمومی در راستای اجرای پژوهش دانشگاهی خود، از شما دعوت می کنم با اختصاص حدود 30 دقیقه از زمان ارزشمندتان، در تکمیل پرسشنامه این پژوهش مشارکت فرمایید مشارکت آگاهانه، دقیق و صادقانه شما نقش ارزشمندی در گردآوری داده های معتبر و پیشبرد اهداف علمی این پژوهش خواهد داشت به پاس قدردانی از همراهی و مشارکت شما، امکان بهره مندی از خدمات زیر نیز برای شرکت کنندگان فراهم شده است 1 یک جلسه رایگان مشاوره و ارزیابی روان شناختی 2 امکان دریافت مشاوره فردی یا تحصیلی در زمینه روان شناسی، با هماهنگی قبلی توضیحات و ملاحظات اخلاقی پژوهش اطلاعات و پاسخ ",
+      "channel": "uttweet",
+      "msg_id": 133916,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4403
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798475428.0,
+      "hash": "de9b667f7942dbc6357ba184",
+      "norm_text": "بابای من حتی از زغالم استفاده نمیکنه چون از نظرش کونی بازیه مستقیم میره هیزم جمع میکنه یه تبرم همیشه تو ماشینش داره 𝑆𝐴𝑅𝐴",
+      "channel": "sut_tw",
+      "msg_id": 157673,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4404
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/541565",
-    "dirty_kids/410224",
-    "dirty_kids/410226",
-    "officialpersiatwiter/541566",
-    "rapkiingnews/105710",
-    "officialpersiatwiter/541567",
-    "mohem_mat/148377",
-    "persiannbloomberg/74376",
-    "comentive/45172",
-    "persiannbloomberg/74377",
-    "officialpersiatwiter/541568",
-    "persiannbloomberg/74378",
-    "mazene/125212",
-    "persiannbloomberg/74379",
-    "persiannbloomberg/74380",
-    "officialpersiatwiter/541569",
-    "persiannbloomberg/74381",
-    "dirty_kids/410227",
-    "dirty_kids/410228",
-    "officialpersiatwiter/541570",
-    "persiannbloomberg/74382",
-    "mazene/125213",
-    "uttweet/133762",
-    "mohem_mat/148378",
-    "persiannbloomberg/74383",
-    "officialpersiatwiter/541573",
-    "dailyofethnicjokes/8587",
-    "officialpersiatwiter/541574",
-    "sut_tw/157460",
-    "officialpersiatwiter/541575",
-    "footfun2020/202337",
-    "mamlekate/105743",
-    "uttweet/133763",
-    "sut_tw/157462",
-    "officialpersiatwiter/541576",
-    "twitter_neviss/62562",
-    "twitter_neviss/62563",
-    "dirty_kids/410229",
-    "twitter_neviss/62564",
-    "sut_tw/157463",
-    "officialpersiatwiter/541577",
-    "dirty_kids/410230",
-    "rapkiingnews/105711",
-    "sut_tw/157464",
-    "uttweet/133764",
-    "twitter_neviss/62565",
-    "officialpersiatwiter/541578",
-    "footfun2020/202338",
-    "sut_tw/157465",
-    "twitter_neviss/62566",
-    "koz_lism/31817",
-    "footfun2020/202339",
-    "officialpersiatwiter/541579",
-    "persiannbloomberg/74384",
-    "sut_tw/157466",
-    "persiannbloomberg/74385",
-    "negaaraan_ac/13146",
-    "negaaraan_ac/13147",
-    "dirty_kids/410231",
-    "dirty_kids/410232",
-    "officialpersiatwiter/541580",
-    "persiannbloomberg/74386",
-    "sut_tw/157467",
-    "rapkiingnews/105712",
-    "officialpersiatwiter/541581",
     "persiannbloomberg/74387",
     "officialpersiatwiter/541582",
     "rapkiingnews/105713",
@@ -8114,6 +8041,71 @@
     "insiderpaper/46730",
     "footfun2020/202443",
     "insiderpaper/46731",
-    "footfun2020/202444"
+    "footfun2020/202444",
+    "rapkiingnews/105835",
+    "chehreye_shahrestan/44526",
+    "chehreye_shahrestan/44527",
+    "officialpersiatwiter/542027",
+    "hooshvand/853",
+    "aqvalanam/35538",
+    "officialpersiatwiter/542028",
+    "dirty_kids/410462",
+    "dirty_kids/410463",
+    "dirty_kids/410464",
+    "ir_breakingnews/40661",
+    "comentive/45221",
+    "rapkiingnews/105836",
+    "ir_breakingnews/40662",
+    "dirty_kids/410465",
+    "chehreye_shahrestan/44528",
+    "officialpersiatwiter/542029",
+    "aqvalanam/35539",
+    "chehreye_shahrestan/44529",
+    "ir_breakingnews/40663",
+    "officialpersiatwiter/542030",
+    "disclosetv/22496",
+    "ir_breakingnews/40664",
+    "footfun2020/202445",
+    "officialpersiatwiter/542031",
+    "disclosetv/22497",
+    "disclosetv/22498",
+    "footfun2020/202446",
+    "disclosetv/22499",
+    "negaaraan_ac/13169",
+    "rapkiingnews/105837",
+    "ir_breakingnews/40665",
+    "ir_breakingnews/40666",
+    "disclosetv/22500",
+    "disclosetv/22501",
+    "officialpersiatwiter/542032",
+    "disclosetv/22502",
+    "dirty_kids/410466",
+    "officialpersiatwiter/542033",
+    "disclosetv/22503",
+    "disclosetv/22504",
+    "disclosetv/22505",
+    "mohem_mat/148530",
+    "mohem_mat/148531",
+    "aqvalanam/35540",
+    "mazene/125266",
+    "officialpersiatwiter/542034",
+    "mohem_mat/148532",
+    "aqvalanam/35541",
+    "footfun2020/202447",
+    "aqvalanam/35542",
+    "vahidonline/79608",
+    "footfun2020/202448",
+    "officialpersiatwiter/542035",
+    "dirty_kids/410467",
+    "dirty_kids/410468",
+    "rapkiingnews/105838",
+    "footfun2020/202449",
+    "aqvalanam/35543",
+    "mohem_mat/148533",
+    "officialpersiatwiter/542036",
+    "insiderpaper/46732",
+    "uttweet/133915",
+    "uttweet/133916",
+    "sut_tw/157673"
   ]
 }
