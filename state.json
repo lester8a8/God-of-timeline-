@@ -8,7 +8,7 @@
     "geopoliticintel": 13607,
     "bbtoday": 99948,
     "vahidonline": 79600,
-    "mamlekate": 105762,
+    "mamlekate": 105764,
     "twitter_neviss": 62582,
     "insiderpaper": 46700,
     "disclosetv": 22472,
@@ -60,18 +60,6 @@
     "footfun2020": 202422
   },
   "recent_posts": [
-    {
-      "ts": 1798350597.0,
-      "hash": "f895e6e2db23264711ca94ea",
-      "norm_text": "انقدر این دو اپیزود سریال هری پاتر خوب بود که حقیقتا به کتفم که اسنیپ سیاه پوسته کایانا",
-      "channel": "uttweet",
-      "msg_id": 133804,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        3744
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798350608.0,
       "hash": "4b21b003661a8df96147a9aa",
@@ -6108,10 +6096,21 @@
         746
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798416577.0,
+      "hash": "2fd8de269f437ea3d3b06a07",
+      "norm_text": "باز یکیو توی پایتخت لبنان زدن باید دید نعیم قاسم بوده یا نه در هر صورت سپاه جرات حمله به اسراییل رو نداره فوقش دوتا کشتی هندی تو تنگه",
+      "channel": "mamlekate",
+      "msg_id": 105764,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1514
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "uttweet/133710",
     "rapkiingnews/105675",
     "rapkiingnews/105676",
     "footfun2020/202290",
@@ -8110,6 +8109,7 @@
     "aqvalanam/35527",
     "hooshvand/848",
     "aqvalanam/35528",
-    "aqvalanam/35529"
+    "aqvalanam/35529",
+    "mamlekate/105764"
   ]
 }
