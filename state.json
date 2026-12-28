@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40679,
+    "ir_breakingnews": 40680,
     "geopoliticintel": 13609,
-    "bbtoday": 99955,
+    "bbtoday": 99956,
     "vahidonline": 79609,
-    "mamlekate": 105781,
-    "twitter_neviss": 62620,
+    "mamlekate": 105785,
+    "twitter_neviss": 62621,
     "insiderpaper": 46739,
-    "disclosetv": 22508,
+    "disclosetv": 22509,
     "mohem_mat": 148547,
     "persiannbloomberg": 74571,
     "mazene": 125275,
     "negaaraan_ac": 13171,
-    "aqvalanam": 35549,
+    "aqvalanam": 35550,
     "factnameh": 6681,
     "hooshvand": 855,
     "masoudsharings": 1300,
@@ -41,13 +41,13 @@
     "wbnet": 108234,
     "nooshdaroo_web": 1844,
     "sut_tw": 157697,
-    "dirty_kids": 410497,
+    "dirty_kids": 410499,
     "jebhe_parsi": 44236,
     "futballbadtv": 275798,
     "rapkiingnews": 105861,
     "koz_lism": 31853,
     "comentive": 45228,
-    "dailyofethnicjokes": 8669,
+    "dailyofethnicjokes": 8673,
     "chehreye_shahrestan": 44533,
     "shaantaazhgar": 12305,
     "gamenei": 459,
@@ -55,197 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133938,
-    "officialpersiatwiter": 542087,
-    "footfun2020": 202473
+    "uttweet": 133939,
+    "officialpersiatwiter": 542092,
+    "footfun2020": 202476
   },
   "recent_posts": [
-    {
-      "ts": 1798447021.0,
-      "hash": "65dacf95684c121be8da0d90",
-      "norm_text": "هشدار به مدیران سرور؛ آسیب پذیری بحرانی apache activemq و امکان نفوذ بدون رمز عبور اگر در زیرساخت نرم افزاری کسب وکارتان از apache activemq classic برای تبادل پیام میان سرویس های مختلف استفاده می کنید، همین امروز نگاهی به نسخه و تنظیمات آن بیندازید آپاچی از یک آسیب پذیری بحرانی با شناسه ی cve 2026 149118 خبر داده که به هکر اجازه می دهد از راه دور و بدون نیاز به احراز هویت، دستورهای دلخواه اش را با سطح دسترسی این سرویس روی سرور اجرا کند البته برای سوءاستفاده از این آسیب پذیری، قابلیت websocket از نوع ws یا wss هم باید فعال و در دسترس مهاجم باشد مراقب تنظیمات قدیمی باشید اگرچه websocket در نسخه ",
-      "channel": "nooshdaroo_web",
-      "msg_id": 1839,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        757,
-        758
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798458181.0,
-      "hash": "8d0b46084265cff2619e0bdf",
-      "norm_text": "مدودف ترامپ به دنبال پیروزی سریع در کوبا است نایب رییس شورای امنیت ملی روسیه ضمن غیرقانونی توصیف کردن حمله نظامی آمریکا به هاوانا، گفت که واشنگتن بعد از شکست در ایران، به کوبا روی آورده است دیمیتری مدودف طی بیانیه ای توضیح داد عملیات ناکام و شکست خورده آمریکا در ایران باعث شد حزب جمهوری خواه کنترل کنگره را از دست بدهد و اکنون ترامپ به دنبال کسب یک پیروزی سریع و کوچک در کوبا است وی در ادامه تصریح کرد در پی حمله آمریکا، جامعه کوبا حول محور رهبری خود متحد خواهد شد؛ درست همان طور که پیشتر در ایران رخ داد",
-      "channel": "mohem_mat",
-      "msg_id": 148518,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1651
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798447081.0,
-      "hash": "17ef05e2b15d27093a422af4",
-      "norm_text": "سلامت روان آن قدر کسل کننده است که در تمام تاریخ ادبیات و سینما، هیچ کس حوصله نکرده یک رمان یا فیلم درباره ی یک آدم کاملا سالم و نرمال بسازه فلیسه ی کافکا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541943,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4217
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798447285.0,
-      "hash": "4263b0d366bebca6f74e12b1",
-      "norm_text": "قیمت بیت کوین همزمان با حمله آمریکا به کوبا سقوط کرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74537,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1601
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798447296.0,
-      "hash": "12ea33a5507f7ee1e82b58e4",
-      "norm_text": "نیویورک تایمز دولت ترامپ، رهبران ارشد کوبا را تحت فشار قرار داد تا به عنوان بخشی از تلاش ها برای برکناری دولت، برای تبعید به ترکیه موافقت کنند رهبران کوبا این پیشنهاد را رد کردند، زیرا معتقد بودند که واشنگتن احتمالا عملیات نظامی را آغاز نخواهد کرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74538,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1602
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798447322.0,
-      "hash": "99bbe71328d3f095b9ae6047",
-      "norm_text": "این بازی توسط هوش مصنوعی جدید claude opus 5 6 فقط توی 7 ساعت ساخته شده و پشمای همه ریخته",
-      "channel": "dirty_kids",
-      "msg_id": 410415,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4218
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798447323.0,
-      "hash": "9af616ba04cc2a1b9d7a907f",
-      "norm_text": "یادی کنیم از این حرفای رفسنجانی، کوسه خمینی که پس از عنقلاب 57 وضعیت اقتصادی ایران رو جز بهترین ها تو جهان اعلام کرد و همچنین گفت که 10 میلیارد ذخیره ارزی وجود داره و هرگز کمبود نخواهیم داشت بعد یه سری حرومزاده هنوز میگن محمدرضا شاه همه پولا رو با خودش برده",
-      "channel": "dirty_kids",
-      "msg_id": 410416,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4219
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798447391.0,
-      "hash": "81e080562ddf36f5f9b5f2c2",
-      "norm_text": "تری یینگست جت های آمریکایی در جریان حملات هوایی مستقیما بر فراز کوبا پرواز می کردند و نیروهای کوبایی هیچ تلاشی برای شلیک به آنها نکردند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40646,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1603
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798447509.0,
-      "hash": "57e1db64dbbdd1543c8d2211",
-      "norm_text": "راجع بهش گریه نکردم؛ لرزیدم، بدون این که سردم باشه طنین",
-      "channel": "sut_tw",
-      "msg_id": 157627,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4220
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798447566.0,
-      "hash": "789ee04d0308b28952e488d0",
-      "norm_text": "just in russian embassy warns citizens to stay away from military and government facilities in cuba and to stock up on food and water",
-      "channel": "disclosetv",
-      "msg_id": 22484,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1604
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798447667.0,
-      "hash": "7ccd551fb2548d781ec27686",
-      "norm_text": "اگه شما هم تند راه میرید و از اینکه افراد جلوتون آروم راه میرن، کله تون کیری میشه؛ این ویدیو رو حتما ببینید، چون یه فکت جالب درباره ی این موضوع وجود داره",
-      "channel": "koz_lism",
-      "msg_id": 31843,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4221
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798447704.0,
-      "hash": "394844dd57fe76c36f78b0e6",
-      "norm_text": "لول های زندگی در ایران bb",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541944,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4222,
-        4223,
-        4224,
-        4225,
-        4226,
-        4227
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798447809.0,
-      "hash": "4be0c6b7beba0057435bdc13",
-      "norm_text": "اگه تو هم وقتی از کسی ناراحتی نمیتونی باهاش eye contact داشته باشی سلام ارف",
-      "channel": "sut_tw",
-      "msg_id": 157628,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4228
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798447930.0,
-      "hash": "d26ee379272d2e743aad261a",
-      "norm_text": "breaking president trump tells fox news that us fighter jets dropped 32 precision guided bombs over the skies of cuba",
-      "channel": "insiderpaper",
-      "msg_id": 46702,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1605
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798447981.0,
-      "hash": "ddc2c307bcd9405c6fcc162a",
-      "norm_text": "شما میدونستید تخم مرغ آبپز تو ماکروفر میترکه ؟ هفته پیش همکارمون غذاش تخم مرغ آبپز بود، از ماکروفر درآورد و توی صورتش ترکید صورتش تاول زد و قرنیه چشمش آسیب دید و یک راست رفت بیمارستان نور برای پانسمان چشم و صورت sabous",
-      "channel": "officialpersiatwiter",
-      "msg_id": 541950,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4229
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798448111.0,
       "hash": "aec78eb724604703d7c274e4",
@@ -6083,26 +5897,189 @@
         4545
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798491127.0,
+      "hash": "6a6dbe8e36a34bdcb22ce5bd",
+      "norm_text": "هواپیمای هشدار زودهنگام هوابرد e 3g sentry نیروی هوایی ایالات متحده sntry03 در نزدیکی باهاما، شمال کوبا در حال پرواز است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40680,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1774
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491138.0,
+      "hash": "9cd15f21843d614ebc8f9852",
+      "norm_text": "اکیپ چرکی بعد از اینکه مقابل نیوکاسل نیمکت نشین شد حالا داره جدایی از سیتی در ژانویه رو بررسی میکنه مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202474,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4546
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491181.0,
+      "hash": "5bdab68e811e33a58f39e921",
+      "norm_text": "خانومی دقیقا از رو برفا داره راه میره millily",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542089,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4547
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491196.0,
+      "hash": "8c23f3317fc53ae6472a6235",
+      "norm_text": "خانواده سینا اشکبوسی از نوشتن درباره ش منع شدن، اما ما بیشتر درباره ش می نویسیم تولدش مبارک",
+      "channel": "dirty_kids",
+      "msg_id": 410498,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4548
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491197.0,
+      "hash": "0a5d4051eda11554f15efeb4",
+      "norm_text": "جنگ نخواهد شد و مذاکره نخواهیم کرد",
+      "channel": "dirty_kids",
+      "msg_id": 410499,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4549
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491381.0,
+      "hash": "012c7b544080a9fd2dda43d1",
+      "norm_text": "هیچ ونزویلایی وطنپرستی از مادورو حمایت نکرد هیچ ایرانی وطنپرستی از خامنه ای دفاع نکرد هیچ کوبایی وطنپرستی از کمونیست دفاع نکرد فقط یک چپ بی وطن که در هیچ کدام این کشورها زندگی نمیکنه در حال دفاع از هر 3 حکومته",
+      "channel": "twitter_neviss",
+      "msg_id": 62621,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1775
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798491421.0,
+      "hash": "8c60d428a4fb9eade8fb574a",
+      "norm_text": "گربه م وقتی برام یه مهمون میاد که چند روز میمونه، میره بدترین نقطه خونه رو انتخاب میکنه و اونجا می خوابه فقط برای اینکه بگه من جای خواب تو این خونه ندارم و دارم اذیت میشم و مهمونت جای منو گرفته ملک",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542090,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4550
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798491501.0,
+      "hash": "b1bb2005bd055c041e969d88",
+      "norm_text": "new ai godfather geoffrey hinton warns about dangers of ai calls for it to be regulated and open weight models banned if we develop superintelligence without thinking hard about what kind of intelligence we want to share the planet with we re likely to get wiped out",
+      "channel": "disclosetv",
+      "msg_id": 22509,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1776
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798491526.0,
+      "hash": "ae4ea74213803e3f67b99caa",
+      "norm_text": "چیزی که با آلزایمر هم تکون نمیخوره دین نیست دیگه، بش میگن تروما اسلام کاشت نمنه دی؟",
+      "channel": "aqvalanam",
+      "msg_id": 35550,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        800
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491601.0,
+      "hash": "8e8b1108b20682cb1c9142de",
+      "norm_text": "جک راسر ژوآیو پدرو مصدومیت جدی نداره و فقط نیاز به چند روز استراحت داره هنوز حضور این بازیکن مقابل ایپسویچ مشخص نیست مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202475,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4551
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491606.0,
+      "hash": "3ad8a84cb5125154d96bf882",
+      "norm_text": "عینک های استوک و اورجینال آلمان دارای تگ قیمت یورو روی عینک ها فقط400هزار تومان مسترکوالیتی ایتالیا نزدیک ترین کیفیت به نمونه اصلی1 400 000 تومان عینک طبی نمره دار زنانه و مردانه فقط 400هزار تومان فروش تکی با قیمت عمده ارسال از بوکان به تمام نقاط کشور",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542092,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4552
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491916.0,
+      "hash": "1d3fc05f6e330e9f2a9f0178",
+      "norm_text": "یک سرویس برای تمام نیاز های شما وقتی سرعت، پایداری و تنوع کانفیگ ها کنار هم قرار می گیرن، نتیجه یه سرویس معمولی نیست بیش از 3 000 کاربر آنلاین همزمان در تایم اوج مصرف، بدون افت کیفیت کانفیگ مناسب گیم مناسب هوش مصنوعی بدون ارور ریجن کانفیگ مناسب ترید کانفیگ پر سرعت برای دانلود و استفاده روزمره آیپی ثابت اختصاصی مناسب آیفون، اندروید، ویندوز و مک و سایر دستگاه های شما همه این نیاز ها در یک سرویس vip اتصال پایدار خرید سریع و تحویل آنی پشتیبانی تا پایان اشتراک خرید سریع و دریافت تست از ربات",
+      "channel": "footfun2020",
+      "msg_id": 202476,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4553
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491973.0,
+      "hash": "8b3d425d615a07a0393fafd7",
+      "norm_text": "از رویایی ترین نقاط طبیعی ایران است؛ مجموعه ای منحصر به فرد از جاذبه های کوه های مریخی یا تپه های مینیاتوری و تلاقی کویر و دریا البته شاهکار طبیعی بوم بد را در دل کویر، در نهبندان خراسان هم می شود دید و در نوار ساحلی هرمزگان و چند جای دیگر هم رمل های کویر به دل امواج می رسند اما وجود تمام این زیبایی ها در کنار هم تنها در است مشکل اصلی کجاست؟ ما با سرزمین مان غریبه ایم گویی اهلیت خود را از یاد برده ایم از آن بدتر، چرخه گردشگری در ایران یک سویه و تخریب گر است تا وقتی جایی ناشناخته است، محفوظ است و به محض اینکه کشف می شود، به خاطر نبود مدیریت درست، آموزش و زیرساخت، با هجوم به آن نابودش می کنیم اگ",
+      "channel": "bbtoday",
+      "msg_id": 99956,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1777
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798491991.0,
+      "hash": "b4a0138a4fe6bdbe633386ca",
+      "norm_text": "اوضاع پیچیده ای شده الان، میگل دیاز کانل، رییس دولت کوبا به همراه همسرش لیس کویستا، در هاوانا با لباس نظامی و پرچم به دست در خیابان های کوبا پیاده روی کردند _آمینواسید_",
+      "channel": "uttweet",
+      "msg_id": 133939,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4554
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798492150.0,
+      "hash": "3c7fb5a47187a1b1e7dad38b",
+      "norm_text": "جوک امشب شهرستان نهاوند، استان همدان",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8673,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4555
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410269",
-    "shaantaazhgar/12275",
-    "shaantaazhgar/12276",
-    "officialpersiatwiter/541647",
-    "rapkiingnews/105728",
-    "rapkiingnews/105730",
-    "shaantaazhgar/12277",
-    "officialpersiatwiter/541648",
-    "uttweet/133785",
-    "jebhe_parsi/44205",
-    "comentive/45180",
-    "dirty_kids/410270",
-    "dirty_kids/410271",
-    "officialpersiatwiter/541655",
-    "rapkiingnews/105731",
-    "dirty_kids/410272",
-    "dirty_kids/410273",
     "sut_tw/157500",
     "comentive/45181",
     "officialpersiatwiter/541656",
@@ -8085,6 +8062,23 @@
     "dirty_kids/410496",
     "dirty_kids/410497",
     "disclosetv/22508",
-    "officialpersiatwiter/542087"
+    "officialpersiatwiter/542087",
+    "ir_breakingnews/40680",
+    "footfun2020/202474",
+    "officialpersiatwiter/542089",
+    "dirty_kids/410498",
+    "dirty_kids/410499",
+    "twitter_neviss/62621",
+    "officialpersiatwiter/542090",
+    "disclosetv/22509",
+    "aqvalanam/35550",
+    "footfun2020/202475",
+    "officialpersiatwiter/542091",
+    "officialpersiatwiter/542092",
+    "mamlekate/105785",
+    "footfun2020/202476",
+    "bbtoday/99956",
+    "uttweet/133939",
+    "dailyofethnicjokes/8673"
   ]
 }
