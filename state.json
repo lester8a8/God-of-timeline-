@@ -9,13 +9,13 @@
     "bbtoday": 99961,
     "vahidonline": 79617,
     "mamlekate": 105791,
-    "twitter_neviss": 62643,
-    "insiderpaper": 46769,
+    "twitter_neviss": 62645,
+    "insiderpaper": 46771,
     "disclosetv": 22517,
-    "mohem_mat": 148615,
-    "persiannbloomberg": 74612,
+    "mohem_mat": 148616,
+    "persiannbloomberg": 74619,
     "mazene": 125291,
-    "negaaraan_ac": 13176,
+    "negaaraan_ac": 13177,
     "aqvalanam": 35565,
     "factnameh": 6683,
     "hooshvand": 858,
@@ -35,17 +35,17 @@
     "makshufat": 74000,
     "sugarffrree": 1406,
     "narimangharib": 1943,
-    "mohammadaleph": 3655,
+    "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
-    "startup360": 10655,
+    "startup360": 10656,
     "wbnet": 108251,
     "nooshdaroo_web": 1852,
     "sut_tw": 157787,
-    "dirty_kids": 410583,
+    "dirty_kids": 410600,
     "jebhe_parsi": 44245,
     "futballbadtv": 275798,
-    "rapkiingnews": 105894,
-    "koz_lism": 31861,
+    "rapkiingnews": 105896,
+    "koz_lism": 31862,
     "comentive": 45235,
     "dailyofethnicjokes": 8678,
     "chehreye_shahrestan": 44549,
@@ -55,336 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133989,
-    "officialpersiatwiter": 542223,
-    "footfun2020": 202510
+    "uttweet": 133992,
+    "officialpersiatwiter": 542230,
+    "footfun2020": 202513
   },
   "recent_posts": [
-    {
-      "ts": 1798489905.0,
-      "hash": "71e68b948f313a4402d6b77d",
-      "norm_text": "این پنج تا پسر که می بینین از بچگیشون باهم دوست صمیمی بودن و وقتی بزرگ میشن هر پنج نفرشون تصمیم می گیرن عمل تغییر جنسیت انجام بدن و دختر بشن",
-      "channel": "dirty_kids",
-      "msg_id": 410494,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4534
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798489906.0,
-      "hash": "ac9eb0d056d75d5ac8e52b16",
-      "norm_text": "پس مشخص شد اعتکاف همون sleep over برای بچه های خانواده های مذهبی سنتیه",
-      "channel": "dirty_kids",
-      "msg_id": 410495,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4535
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798489981.0,
-      "hash": "7322cb4b6a93142cf12e2e14",
-      "norm_text": "با خودت میگی ای کاش بچه بودی بعد یهو یادت میاد بچگی جالبی هم نداشتی moonoa",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542083,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4536
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798490036.0,
-      "hash": "b7e9e2eab1aeedbfdd2e271c",
-      "norm_text": "متاسفانه یانگ نوید دوباره رفت تو ماشین",
-      "channel": "rapkiingnews",
-      "msg_id": 105861,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4537
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798490281.0,
-      "hash": "50fb9df03e786556856da564",
-      "norm_text": "کریستیانو رونالدو برنده جایزه بهترین بازیکن تاریخ فوتبال از نگاه گلوب ساکر شد این جایزه از 992 کریستال گران بها تشکیل شده که به افتخار 992 گلی است که او در دوران حرفه ای خود به ثمر رسانده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542084,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4538
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798490306.0,
-      "hash": "0b166f621e71c6abadd9b1a6",
-      "norm_text": "ترامپ، هفته ی آخر دوره ی ریاست جمهوریش",
-      "channel": "shaantaazhgar",
-      "msg_id": 12305,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4539
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798490405.0,
-      "hash": "1088dc50f81cb4eac9c2fa3a",
-      "norm_text": "یک روز نرمال دیگه در گروه پسرونه 2 لیست شیرینی های انباشت شده ی سه ماه ممدجواد",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542085,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4540
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798490707.0,
-      "hash": "046cf9173f24106ff3938b8b",
-      "norm_text": "خواهرم با شوهرش دعوا کرده اومده خونمون، منتها چون چمدونش خیلی سنگین بوده شوهرشم اومده که کمکش کنه تایپم ی همچین چیزیه واقعا a",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542086,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4541
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798490765.0,
-      "hash": "f7012d74c7280a2b147a127f",
-      "norm_text": "به یاد همه ی جاویدنامان سرو قامت ایران عزیز از او بگو به دنیا",
-      "channel": "dirty_kids",
-      "msg_id": 410496,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4542
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798490766.0,
-      "hash": "7ebc06d76ab70539bf00c10a",
-      "norm_text": "چپ ها در میدان جمهوری فرانسه پرچم آمریکا رو آتش زدند اون آهنگی که اجرا می شه یه ترانه انقلابی شیلیاییه که محبوب چپ هاست به گوشتون آشناست",
-      "channel": "dirty_kids",
-      "msg_id": 410497,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4543
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798490770.0,
-      "hash": "02e0c26f8094625172dfc340",
-      "norm_text": "just in bill gates quietly started a new nonprofit which can more actively participate in politics and seeded it with more than 10 billion last year bloomberg",
-      "channel": "disclosetv",
-      "msg_id": 22508,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1773
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491001.0,
-      "hash": "f243b8c80e7689d6ecf880b8",
-      "norm_text": "انقدر خاطرخواه های ملکه زیبایی هند زیاد شدن که دیگه دارن بخاطرش دعوا میکنن و خون و خون ریزی راه انداختن mina",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542087,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4544,
-        4545
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491127.0,
-      "hash": "6a6dbe8e36a34bdcb22ce5bd",
-      "norm_text": "هواپیمای هشدار زودهنگام هوابرد e 3g sentry نیروی هوایی ایالات متحده sntry03 در نزدیکی باهاما، شمال کوبا در حال پرواز است",
-      "channel": "ir_breakingnews",
-      "msg_id": 40680,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1774
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491138.0,
-      "hash": "9cd15f21843d614ebc8f9852",
-      "norm_text": "اکیپ چرکی بعد از اینکه مقابل نیوکاسل نیمکت نشین شد حالا داره جدایی از سیتی در ژانویه رو بررسی میکنه مورتی",
-      "channel": "footfun2020",
-      "msg_id": 202474,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4546
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491181.0,
-      "hash": "5bdab68e811e33a58f39e921",
-      "norm_text": "خانومی دقیقا از رو برفا داره راه میره millily",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542089,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4547
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491196.0,
-      "hash": "8c23f3317fc53ae6472a6235",
-      "norm_text": "خانواده سینا اشکبوسی از نوشتن درباره ش منع شدن، اما ما بیشتر درباره ش می نویسیم تولدش مبارک",
-      "channel": "dirty_kids",
-      "msg_id": 410498,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4548
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491197.0,
-      "hash": "0a5d4051eda11554f15efeb4",
-      "norm_text": "جنگ نخواهد شد و مذاکره نخواهیم کرد",
-      "channel": "dirty_kids",
-      "msg_id": 410499,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4549
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491381.0,
-      "hash": "012c7b544080a9fd2dda43d1",
-      "norm_text": "هیچ ونزویلایی وطنپرستی از مادورو حمایت نکرد هیچ ایرانی وطنپرستی از خامنه ای دفاع نکرد هیچ کوبایی وطنپرستی از کمونیست دفاع نکرد فقط یک چپ بی وطن که در هیچ کدام این کشورها زندگی نمیکنه در حال دفاع از هر 3 حکومته",
-      "channel": "twitter_neviss",
-      "msg_id": 62621,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1775
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798491421.0,
-      "hash": "8c60d428a4fb9eade8fb574a",
-      "norm_text": "گربه م وقتی برام یه مهمون میاد که چند روز میمونه، میره بدترین نقطه خونه رو انتخاب میکنه و اونجا می خوابه فقط برای اینکه بگه من جای خواب تو این خونه ندارم و دارم اذیت میشم و مهمونت جای منو گرفته ملک",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542090,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4550
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798491501.0,
-      "hash": "b1bb2005bd055c041e969d88",
-      "norm_text": "new ai godfather geoffrey hinton warns about dangers of ai calls for it to be regulated and open weight models banned if we develop superintelligence without thinking hard about what kind of intelligence we want to share the planet with we re likely to get wiped out",
-      "channel": "disclosetv",
-      "msg_id": 22509,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1776
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798491526.0,
-      "hash": "ae4ea74213803e3f67b99caa",
-      "norm_text": "چیزی که با آلزایمر هم تکون نمیخوره دین نیست دیگه، بش میگن تروما اسلام کاشت نمنه دی؟",
-      "channel": "aqvalanam",
-      "msg_id": 35550,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        800
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491601.0,
-      "hash": "8e8b1108b20682cb1c9142de",
-      "norm_text": "جک راسر ژوآیو پدرو مصدومیت جدی نداره و فقط نیاز به چند روز استراحت داره هنوز حضور این بازیکن مقابل ایپسویچ مشخص نیست مورتی",
-      "channel": "footfun2020",
-      "msg_id": 202475,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4551
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491606.0,
-      "hash": "3ad8a84cb5125154d96bf882",
-      "norm_text": "عینک های استوک و اورجینال آلمان دارای تگ قیمت یورو روی عینک ها فقط400هزار تومان مسترکوالیتی ایتالیا نزدیک ترین کیفیت به نمونه اصلی1 400 000 تومان عینک طبی نمره دار زنانه و مردانه فقط 400هزار تومان فروش تکی با قیمت عمده ارسال از بوکان به تمام نقاط کشور",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542092,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4552
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491916.0,
-      "hash": "1d3fc05f6e330e9f2a9f0178",
-      "norm_text": "یک سرویس برای تمام نیاز های شما وقتی سرعت، پایداری و تنوع کانفیگ ها کنار هم قرار می گیرن، نتیجه یه سرویس معمولی نیست بیش از 3 000 کاربر آنلاین همزمان در تایم اوج مصرف، بدون افت کیفیت کانفیگ مناسب گیم مناسب هوش مصنوعی بدون ارور ریجن کانفیگ مناسب ترید کانفیگ پر سرعت برای دانلود و استفاده روزمره آیپی ثابت اختصاصی مناسب آیفون، اندروید، ویندوز و مک و سایر دستگاه های شما همه این نیاز ها در یک سرویس vip اتصال پایدار خرید سریع و تحویل آنی پشتیبانی تا پایان اشتراک خرید سریع و دریافت تست از ربات",
-      "channel": "footfun2020",
-      "msg_id": 202476,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4553
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491973.0,
-      "hash": "8b3d425d615a07a0393fafd7",
-      "norm_text": "از رویایی ترین نقاط طبیعی ایران است؛ مجموعه ای منحصر به فرد از جاذبه های کوه های مریخی یا تپه های مینیاتوری و تلاقی کویر و دریا البته شاهکار طبیعی بوم بد را در دل کویر، در نهبندان خراسان هم می شود دید و در نوار ساحلی هرمزگان و چند جای دیگر هم رمل های کویر به دل امواج می رسند اما وجود تمام این زیبایی ها در کنار هم تنها در است مشکل اصلی کجاست؟ ما با سرزمین مان غریبه ایم گویی اهلیت خود را از یاد برده ایم از آن بدتر، چرخه گردشگری در ایران یک سویه و تخریب گر است تا وقتی جایی ناشناخته است، محفوظ است و به محض اینکه کشف می شود، به خاطر نبود مدیریت درست، آموزش و زیرساخت، با هجوم به آن نابودش می کنیم اگ",
-      "channel": "bbtoday",
-      "msg_id": 99956,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1777
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798491991.0,
-      "hash": "b4a0138a4fe6bdbe633386ca",
-      "norm_text": "اوضاع پیچیده ای شده الان، میگل دیاز کانل، رییس دولت کوبا به همراه همسرش لیس کویستا، در هاوانا با لباس نظامی و پرچم به دست در خیابان های کوبا پیاده روی کردند _آمینواسید_",
-      "channel": "uttweet",
-      "msg_id": 133939,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4554
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798492150.0,
-      "hash": "3c7fb5a47187a1b1e7dad38b",
-      "norm_text": "جوک امشب شهرستان نهاوند، استان همدان",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8673,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4555
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798493276.0,
       "hash": "dde4eb813c36f90ad80cbb3b",
@@ -6089,47 +5764,333 @@
         1950
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798565500.0,
+      "hash": "87c6bc71d9d61e1026438fa7",
+      "norm_text": "88 گلی که رونالدو نازاریو با دریبل کردن دروازه بان به ثمر رسوند ریک",
+      "channel": "footfun2020",
+      "msg_id": 202512,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4848
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798565576.0,
+      "hash": "64b8525918d220de62823723",
+      "norm_text": "یه خرس پای یه آهو رو شکست بعد بغلش کرد و بردش خونه، خونواده ی آهو از ترس فرار کرده بودن، فقط خرس پیشش موند، براش تمشک می آورد شبا گرمش می کرد ولی داشت نجاتش نمی داد آهوی سالم فرار می کنه واسه همین هربار پاش خوب می شد دوباره می شکستش و دوباره ازش مراقبت می کرد بار اول آهو از خرس می ترسید، بار دوم می ترسید خرس ولش کنه، بار سوم یادش رفت کی پاشو شکسته بود فقط یادش بود کی بغلش کرده بود یه شب پاش خوب خوب بود خرس خواب بود خانواده اش برگشته بودن دنبالش ولی آهو برگشت و کنار خرس دراز کشید چون اون تنها کسی بود که هیچوقت ولش نکرده بود روانشناسا به این میگن تروما باندینگ شاید برای دوستت پیش اومده باشه عشقش",
+      "channel": "dirty_kids",
+      "msg_id": 410584,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4849
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798565705.0,
+      "hash": "05c660a351624cbaad13509e",
+      "norm_text": "خوابیدن بدون پتو باعث میشه همچین حسی داشته باشم",
+      "channel": "dirty_kids",
+      "msg_id": 410594,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4850
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798565742.0,
+      "hash": "56e8fc2d71dc44c0c8ed72ce",
+      "norm_text": "مادر پیام رخ بخش از جان باختگان دی ماه روز دوشنبه هفتم دی با انتشار ویدیویی گفت برای برگزاری مراسم سالروز کشته شدن فرزندش تحت فشار قرار دارد او تاکید کرد که برگزاری مراسم برای جان باختگان حق مسلم هر خانواده ای است و هیچکس حق ندارد شرط و شروطی برای آن تعیین کند این مادر دادخواه گفت به دلیل پرهیز از حاشیه ها روز و مکان مشخص برای سالگرد فرزندش تعیین نکرده است و هر کس هر طور بخواهد می تواند آن را برگزار کند پیام رخ بخش 32 ساله، 19 دی 1404 در شیراز کشته شد",
+      "channel": "twitter_neviss",
+      "msg_id": 62644,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1951
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798565868.0,
+      "hash": "36e7b69f3848d404a8dd95e3",
+      "norm_text": "با خرج جمهوری اسلامی اینها باورشان شده که مردم مشتی رعیت گدا و گشنه اند و اینها خرجشان را می دهند",
+      "channel": "twitter_neviss",
+      "msg_id": 62645,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1952
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798565906.0,
+      "hash": "4c1950ccd009c9e4032f3209",
+      "norm_text": "نماینده آمریکا در سازمان ملل کوبا با حمایت ایران سلاح های تهاجمی انباشته است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74613,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1953
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798565906.0,
+      "hash": "bef92b4fe715d4341a3ae346",
+      "norm_text": "عراق تمامی گذرگاه های مرزی با ایران باز هستند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74614,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1954
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798565906.0,
+      "hash": "89986239bcd155e8e732d70a",
+      "norm_text": "طبق گزارش ها در پی فشار های وزارت خزانه داری آمریکا،پاکستان تجارت زمینی خود با ایران را متوقف کرده است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74617,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1955
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798566001.0,
+      "hash": "8ced74062ad6411332dc36d1",
+      "norm_text": "بیا دختر جون بیا رو پام بشین تعریف کن ببینم اون دوست خرابت پیک میت چیکار کرده باز؟",
+      "channel": "rapkiingnews",
+      "msg_id": 105896,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4851
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798566029.0,
+      "hash": "3441dc5ab1a9a2608e3c23bd",
+      "norm_text": "از تماشای عکس مردم با آدم های سرشناس بیزارم چون روند حقارت آمیزی که برای گرفتن اون عکس طی شده هم توی عکس می افته erfan mojib",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542225,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4852
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798566182.0,
+      "hash": "f8b99f5054b09fec9bedd81c",
+      "norm_text": "به پسره گفته بودن اون خونه توش جن داره و ایشونم فاز گرفت و یه تنه رفت تو خونه که البته به لطف آفتابه نجات پیدا کرد",
+      "channel": "dirty_kids",
+      "msg_id": 410596,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4853
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798566182.0,
+      "hash": "4cb49fd4acd6a857326fd44f",
+      "norm_text": "فایرفاکس با قانون اتحادیه اروپا 8 میلیون کاربر جدید جذب کرد مدیرعامل موزیلا، اعلام کرد که فایرفاکس با اجرای قانون بازارهای دیجیتال اتحادیه اروپا بیش از 8 میلیون کاربر جذب کرده است این قانون از سال 2024 اپل و گوگل را ملزم به نمایش صفحه انتخاب مرورگر در گوشی های هوشمند کرده است نتایج پژوهشی مستقل نشان می دهد استفاده روزانه از فایرفاکس در اروپا نسبت به شرایط بدون اجرای این قانون، در آیفون 113 درصد و در اندروید 12 درصد بیشتر بوده است بااین حال، فایرفاکس در جریان مهاجرت کاربران از ویندوز 10 به ویندوز 11 یک میلیون کاربر از دست داده است فایرفاکس اکنون 205 میلیون کاربر فعال ماهانه دارد و سهم آن از باز",
+      "channel": "startup360",
+      "msg_id": 10656,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        854
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798566206.0,
+      "hash": "2deba78f7a3ef59f3f5f611a",
+      "norm_text": "دقیقا 59 سال پیش در این روز چگوارا کشته شد اگر او را از این تی شرت های نوجوان پسند، پوسترهای اتاق خواب و خالکوبی های روی بازو کنار بگذاریم، چگوارا هیولایی بود که هیچ محدودیت و مرزی در خشونت و خونریزی در راه انقلاب و آرمان ها برایش معنا نداشت در آن روزهای",
+      "channel": "mohammadaleph",
+      "msg_id": 3656,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        855
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798566235.0,
+      "hash": "b2f8f7e0e4c2ae61d941f5a9",
+      "norm_text": "مرد کوبایی ما در جزیره ای زندگی می کنیم که دور تا دورش را آب گرفته همه جا ماهی هست اما دولت به ما اجازه نمی دهد قایق داشته باشیم و ماهیگیری کنیم، چون می ترسند به آمریکا فرار کنیم ترجیح می دهند ما را در حال گرسنگی ببینند زندگی تحت کمونیسم این شکلی است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74619,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1956
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798566332.0,
+      "hash": "b314fca24020919beb0ca2c1",
+      "norm_text": "no context",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542226,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4854
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798566459.0,
+      "hash": "1af6196bc888163d9724c967",
+      "norm_text": "بچه ها حقیقتا با کفشای ایشون راه رفتم و فهمیدم واقعا میخاره، راحت باشید",
+      "channel": "koz_lism",
+      "msg_id": 31862,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4855
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798566639.0,
+      "hash": "563cc64c8045361bcebd95e2",
+      "norm_text": "breaking astronauts successfully replace cooling pump on iss nasa read follow for more news",
+      "channel": "insiderpaper",
+      "msg_id": 46770,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1957
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798566664.0,
+      "hash": "68d7eb08efbc31942ded73e6",
+      "norm_text": "وضعیت",
+      "channel": "dirty_kids",
+      "msg_id": 410597,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4856
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798566781.0,
+      "hash": "a02e61f8c766213e5cfd2dc0",
+      "norm_text": "به شوهرم گفتم؛ خداوکیلی 5 تومن میدم زنگ بزن بگو مامانت شام درست کنه بریم اونجا زنگ که زد 5 رو ندادم بازی برد برد 52 hz",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542227,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4857
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798566922.0,
+      "hash": "5c9aa4fc91d9bf4058345821",
+      "norm_text": "لاپورتا، رییس باشگاه بارسلونا لامین برای چمپیونزلیگ خیلی باانگیزه ست و همه مون خیلی انگیزه داریم سال 2027 می ریم که فتحش کنیم اون پسر بالغ و جدی ایه و یه بازیکن درجه یک محسوب می شه تو همین 19 سالگی داره هر جام و جایزه ممکنی رو می بره لامین داره تاریخ سازی می کنه و به این کارش هم ادامه می ده nas",
+      "channel": "footfun2020",
+      "msg_id": 202513,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4858
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798567248.0,
+      "hash": "33432334e7032730ef1d7599",
+      "norm_text": "عشق تو نهال حیرت آمد وصل تو کمال حیرت آمد حافظ نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13177,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        856
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798567261.0,
+      "hash": "d986eb42128d4a135996c4eb",
+      "norm_text": "عجیب ترین مصاحبه ای که از یه زورگیر پخش شده دیروز یه زورگیر 35 ساله که خیلی پشیمون بود رو بازداشت کردن و اونم این مصاحبه رو انجام داد خاک بر سرم بشه اگه دست به خانم ها زده باشم، فقط آقایون رو خفت میکردم مخصوصا اون آقایونی که تازه از باشگاه بدنسازی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542228,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4859
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798567334.0,
+      "hash": "9fd2b536c1186e205ccbfca4",
+      "norm_text": "بدترین حس وقتیه که سر امتحان جواب سوال میاد توی ذهنت ولی چون اشتراک پرمیوم مغزتو فعال نکردی تاره و هیچی معلوم نیست _morteza_",
+      "channel": "uttweet",
+      "msg_id": 133991,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4860
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798567351.0,
+      "hash": "eb77a041c9a867f16d87033e",
+      "norm_text": "این بازی به دلایل خاصی پر طرفدارترین بازی تو تایلند شده و تماشاش باید چند روز تو صف باشی",
+      "channel": "dirty_kids",
+      "msg_id": 410600,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4861
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798567553.0,
+      "hash": "56eee6725aba3fa768952710",
+      "norm_text": "حمایت جهانی از کوبا در برابر حمله آمریکا که بسیار محدودتر از حمله به ایران بوده رو که می بینم، بیشتر دلم به حال خودمون می سوزه اینکه همه اینها زمان حمله به ایران سکوت کردند یا همراه متجاوز شدند نشون میده نفوذ سیاسی اسراییل از آمریکا بیشتره agh bahman",
+      "channel": "mohem_mat",
+      "msg_id": 148616,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1958
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798567621.0,
+      "hash": "2eadf248f877cd151ad822a6",
+      "norm_text": "پشت چراغ قرمز یک پیرمرد با موتورش کنارم ایستاد خندید گفت زیپ کوله ت بازه پسرم دستشو دراز کرد با زحمت زیپ کوله مو بست داشتم به مهربانی بین آدمهای غریبه فکر میکردم که تو چارراه بعدی از پشت زدم بهش mayakovsky",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542230,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4862
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798567669.0,
+      "hash": "ec98b4a91fdbb5af2134cf55",
+      "norm_text": "مرسی که آخر پیامت برام شبدر می ذاری، قلب می ذاشتی وابسته ات می شدم _honey_",
+      "channel": "uttweet",
+      "msg_id": 133992,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4863
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "uttweet/133848",
-    "mohem_mat/148436",
-    "mohem_mat/148437",
-    "officialpersiatwiter/541796",
-    "mazene/125233",
-    "chehreye_shahrestan/44514",
-    "sut_tw/157577",
-    "koz_lism/31835",
-    "startup360/10637",
-    "mohem_mat/148438",
-    "footfun2020/202401",
-    "sut_tw/157579",
-    "officialpersiatwiter/541797",
-    "mohem_mat/148439",
-    "sut_tw/157580",
-    "officialpersiatwiter/541798",
-    "mohem_mat/148440",
-    "officialpersiatwiter/541799",
-    "footfun2020/202402",
-    "sut_tw/157581",
-    "officialpersiatwiter/541800",
-    "startup360/10638",
-    "koz_lism/31836",
-    "jebhe_parsi/44216",
-    "mohem_mat/148441",
-    "rapkiingnews/105782",
-    "mohem_mat/148442",
-    "mohem_mat/148444",
-    "insiderpaper/46699",
-    "footfun2020/202403",
-    "mohem_mat/148445",
-    "officialpersiatwiter/541801",
-    "officialpersiatwiter/541802",
-    "twitter_neviss/62577",
-    "persiannbloomberg/74493",
-    "officialpersiatwiter/541803",
-    "rapkiingnews/105783",
-    "footfun2020/202404",
     "dirty_kids/410353",
     "dirty_kids/410354",
     "dirty_kids/410355",
@@ -8091,6 +8052,44 @@
     "officialpersiatwiter/542223",
     "factnameh/6683",
     "insiderpaper/46769",
-    "sut_tw/157787"
+    "sut_tw/157787",
+    "officialpersiatwiter/542224",
+    "footfun2020/202512",
+    "uttweet/133990",
+    "dirty_kids/410584",
+    "dirty_kids/410585",
+    "dirty_kids/410594",
+    "dirty_kids/410595",
+    "twitter_neviss/62644",
+    "rapkiingnews/105895",
+    "twitter_neviss/62645",
+    "persiannbloomberg/74613",
+    "persiannbloomberg/74614",
+    "persiannbloomberg/74615",
+    "persiannbloomberg/74616",
+    "persiannbloomberg/74617",
+    "rapkiingnews/105896",
+    "officialpersiatwiter/542225",
+    "persiannbloomberg/74618",
+    "dirty_kids/410596",
+    "startup360/10656",
+    "mohammadaleph/3656",
+    "persiannbloomberg/74619",
+    "officialpersiatwiter/542226",
+    "koz_lism/31862",
+    "insiderpaper/46770",
+    "dirty_kids/410597",
+    "dirty_kids/410598",
+    "officialpersiatwiter/542227",
+    "footfun2020/202513",
+    "negaaraan_ac/13177",
+    "officialpersiatwiter/542228",
+    "uttweet/133991",
+    "dirty_kids/410599",
+    "dirty_kids/410600",
+    "mohem_mat/148616",
+    "officialpersiatwiter/542230",
+    "uttweet/133992",
+    "insiderpaper/46771"
   ]
 }
