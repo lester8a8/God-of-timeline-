@@ -6,19 +6,19 @@
     "iliaen": 4761,
     "ir_breakingnews": 40691,
     "geopoliticintel": 13609,
-    "bbtoday": 99961,
+    "bbtoday": 99962,
     "vahidonline": 79617,
     "mamlekate": 105791,
     "twitter_neviss": 62647,
-    "insiderpaper": 46772,
-    "disclosetv": 22517,
+    "insiderpaper": 46775,
+    "disclosetv": 22518,
     "mohem_mat": 148619,
     "persiannbloomberg": 74627,
     "mazene": 125296,
     "negaaraan_ac": 13178,
     "aqvalanam": 35573,
     "factnameh": 6683,
-    "hooshvand": 858,
+    "hooshvand": 860,
     "masoudsharings": 1301,
     "codecloude": 2747,
     "caulfild": 12760,
@@ -41,11 +41,11 @@
     "wbnet": 108254,
     "nooshdaroo_web": 1853,
     "sut_tw": 157800,
-    "dirty_kids": 410621,
+    "dirty_kids": 410622,
     "jebhe_parsi": 44247,
     "futballbadtv": 275798,
-    "rapkiingnews": 105907,
-    "koz_lism": 31865,
+    "rapkiingnews": 105908,
+    "koz_lism": 31866,
     "comentive": 45255,
     "dailyofethnicjokes": 8684,
     "chehreye_shahrestan": 44551,
@@ -60,90 +60,6 @@
     "footfun2020": 202524
   },
   "recent_posts": [
-    {
-      "ts": 1798526938.0,
-      "hash": "eb98ef3717e0c886bfcd23a9",
-      "norm_text": "بیچاره آمریکایی ها هی باید از خودشون بپرسن واقعا لازم بود این اروپایی های بی وجود رو نجات بدیم؟",
-      "channel": "aqvalanam",
-      "msg_id": 35563,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        819
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798527016.0,
-      "hash": "bd2398186045d7387fa86552",
-      "norm_text": "دوس پسرم هر روز بعد از پیام صبح بخیر اینو میفرسته تصاعد حسابی",
-      "channel": "sut_tw",
-      "msg_id": 157715,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4608
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798527181.0,
-      "hash": "bf4f7dc6ae6a953cf0c80d5f",
-      "norm_text": "بنظرم حس جالبیه یه نفر راجع بهت بنویسه، یا حرف بزنه، یا فکر کنه، کلا وجود داشتن در ذهن دیگری جالبه فکر کنم اون یار شیرین",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542107,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4609
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798527307.0,
-      "hash": "4f60aa5d72448773748fa5bd",
-      "norm_text": "8 دی لیگ برتر خیبر استقلال 15 30 کارهای خیر آسانی رو می بینید؟ همینطوری ادامه بده کلا تغییر شکل می ده سازمان امور خیریه می زنه مس شهر بابک تراکتور 16 15 خود تراکتوری ها هم از اینکه تو این سرما بازیاشون تو تبریز نیس خوشحالن پرمیرلیگ تاتنهام برایتون 23 00 برایتون رو هم یه قمارباز اداره می کنه، یاد بگیر ترامپ bein sports 2 sky sports main event اورتون منچستر سیتی 23 45 با اذان کدوم کشور تنظیم کردن که بازی رو تو چنین ساعتی میخوان برگزار کنن sky sports premier league bein sports 1 می خوای هیچ برنامه و مسابقه ای رو از دست ندی و همه چی رو با گزارش عالی از شبکه های خارجی ببینی؟ سرویس پخش زنده فوتفان ر",
-      "channel": "footfun2020",
-      "msg_id": 202479,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4610
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798527314.0,
-      "hash": "f7e6daeea3eb043846cae43b",
-      "norm_text": "کون کی کج میشد اگر عشق برای ما هم بود؟ توت فرنگی غمگین",
-      "channel": "sut_tw",
-      "msg_id": 157716,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4611
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798527371.0,
-      "hash": "ca55eb623414ccb7ee916ffa",
-      "norm_text": "آنچه در 18 دی رخ داد، پیامد نفرت بخشی از جامعه از نظام سیاسی است تقلیل آن به مسایل اقتصادی و معیشتی، نعل وارونه زدن است البته که بحران اقتصادی به دلیل تحریم و ناکارمدی ها، موجب نارضایتی عمومی شده، و اعتراضات بازاریان زمینه ای برای گسترش اعتراضات شد، اما 18 دی تماما سیاسی بود javadi yeganeh جوادی یگانه",
-      "channel": "mohem_mat",
-      "msg_id": 148565,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1832
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798527439.0,
-      "hash": "a6e68cec3cb5dda0a3e1ee89",
-      "norm_text": "من با کلانتری منطقه 22 کوبا خاطره دارم لعنت به ترامپ که بمب بارونش کرد _مل مل_",
-      "channel": "uttweet",
-      "msg_id": 133950,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4612
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798527481.0,
       "hash": "e882bcf2ebbe5ec12c63da1c",
@@ -5805,14 +5721,14 @@
       "has_media": false
     },
     {
-      "ts": 1798576168.0,
-      "hash": "7a5208872a071853511b5da4",
-      "norm_text": "خاطرات هاشمی رفسنجانی، 12 خرداد 1395 سرداران ابوترابی رییس اسبق اطلاعات داخلی سپاه و شیرازی آمدند و توضیحاتی دادند از انواع توطیه های بدخواهان علیه من وتلاش برای جداکردن من و رهبری اطاق فکری دارند مرکب از طایب، حسین محمدی و مرتضی رضایی احتمالا دست به اقدامات خطرناک بزنند",
-      "channel": "mazene",
-      "msg_id": 125294,
+      "ts": 1798580230.0,
+      "hash": "8d1dcfe7dddf18df25d26fcc",
+      "norm_text": "اطاق فکری مرکب از طایب و حسین محمدی و مرتضی رضایی در حال توطیه علیه من هستند، ممکن است دست به اقدامات خطرناک بزنند خاطرات اکبر هاشمی رفسنجانی، 12 خرداد 1395 سرداران سیدمحمد ابوترابی رییس اسبق اطلاعات داخلی سپاه و جواد شیرازی آمدند و توضیحاتی دادند از انواع توطیه های بدخواهان علیه من و تلاش برای جدا کردن من و رهبری دست بردار نیستند اطاق فکری دارند مرکب از طایب و حسین شریعتمداری و حسین محمدی و مرتضی رضایی و و حتی ممکن است دست به اقدامات خطرناک بزنند گفتند بدنه سپاه عمدتا با شما هستند ولی می ترسند اقدامی بکنند",
+      "channel": "bbtoday",
+      "msg_id": 99962,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        1974
+        1980
       ],
       "has_media": true
     },
@@ -6091,19 +6007,94 @@
         4961
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798579331.0,
+      "hash": "1e024a8692d515d1c36f6fe8",
+      "norm_text": "just in far left extremists are threatening a violent new year s eve in berlin over 500 riot targets are marked on a map which is circulated by extremists bild",
+      "channel": "disclosetv",
+      "msg_id": 22518,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1978
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798579376.0,
+      "hash": "236f354ded929a214db31641",
+      "norm_text": "به تازگی رابطه ای مد شده به اسم pet play به این شکله که دخترا با دوست پسر یا همون پارتنرشون مثل سگ رفتار می کنن به اونا قلاده می بندن و تو قفس نگهشون می دارن و کلا باهاشون مثل حیوون خونگی رفتار می کنن",
+      "channel": "dirty_kids",
+      "msg_id": 410622,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4962,
+        4963
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798579704.0,
+      "hash": "032f066b1d8cf265dfbed4ce",
+      "norm_text": "just in rare mother of pearl clouds light up the sky over oslo norway creating a spectacular rainbow colored display follow",
+      "channel": "insiderpaper",
+      "msg_id": 46773,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1979
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798579982.0,
+      "hash": "470ce15adc51d27a14fc6b6b",
+      "norm_text": "سرقت کدهای دو مدل gemini در پی نفوذ سایبری به محیط آزمایشی google گوگل تایید کرد در جریان یک حمله سایبری در روزهای 24 و 25 دسامبر، مهاجم با سوءاستفاده از اطلاعات هویتی یکی از کارکنان به محیط آزمایشی ابری این شرکت نفوذ کرده و کدهای مربوط به دو مدل gemini 4 hydrogen و gemini 4 carbon را به سرقت برده است هنوز مشخص نیست که نفوذگر به وزن های این مدل ها نیز دسترسی یافته است یا خیر هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 859,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        870
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798580413.0,
+      "hash": "f0be806dfab80eefe10edeb2",
+      "norm_text": "مدارس دخترونه دیگه عملا تبدیل شده به یه نمایش کمدی",
+      "channel": "koz_lism",
+      "msg_id": 31866,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4964
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798581027.0,
+      "hash": "2acc55748b69372a0ebc76c7",
+      "norm_text": "breaking north korea s kim says he has excellent personal relations with trump follow",
+      "channel": "insiderpaper",
+      "msg_id": 46775,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1981
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798581148.0,
+      "hash": "88da9a061ebe5d78cf85c61c",
+      "norm_text": "dead internet theory is happening in real time on linkedin bots posting for bots everyone posting nobody consuming",
+      "channel": "hooshvand",
+      "msg_id": 860,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        871
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "aqvalanam/35517",
-    "sut_tw/157595",
-    "officialpersiatwiter/541847",
-    "aqvalanam/35518",
-    "startup360/10642",
-    "officialpersiatwiter/541848",
-    "sut_tw/157596",
-    "jebhe_parsi/44218",
-    "rapkiingnews/105799",
-    "aqvalanam/35519",
     "officialpersiatwiter/541849",
     "caulfild/12760",
     "sut_tw/157597",
@@ -8093,6 +8084,16 @@
     "footfun2020/202523",
     "footfun2020/202524",
     "mazene/125296",
-    "dailyofethnicjokes/8684"
+    "dailyofethnicjokes/8684",
+    "rapkiingnews/105908",
+    "disclosetv/22518",
+    "dirty_kids/410622",
+    "insiderpaper/46773",
+    "hooshvand/859",
+    "bbtoday/99962",
+    "koz_lism/31866",
+    "insiderpaper/46774",
+    "insiderpaper/46775",
+    "hooshvand/860"
   ]
 }
