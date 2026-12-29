@@ -4,18 +4,18 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40680,
+    "ir_breakingnews": 40681,
     "geopoliticintel": 13609,
     "bbtoday": 99961,
-    "vahidonline": 79613,
+    "vahidonline": 79614,
     "mamlekate": 105791,
     "twitter_neviss": 62635,
-    "insiderpaper": 46756,
+    "insiderpaper": 46759,
     "disclosetv": 22512,
-    "mohem_mat": 148599,
-    "persiannbloomberg": 74593,
+    "mohem_mat": 148600,
+    "persiannbloomberg": 74596,
     "mazene": 125278,
-    "negaaraan_ac": 13174,
+    "negaaraan_ac": 13175,
     "aqvalanam": 35563,
     "factnameh": 6681,
     "hooshvand": 858,
@@ -40,314 +40,26 @@
     "startup360": 10649,
     "wbnet": 108240,
     "nooshdaroo_web": 1849,
-    "sut_tw": 157756,
-    "dirty_kids": 410561,
+    "sut_tw": 157768,
+    "dirty_kids": 410563,
     "jebhe_parsi": 44243,
     "futballbadtv": 275798,
-    "rapkiingnews": 105877,
-    "koz_lism": 31858,
+    "rapkiingnews": 105880,
+    "koz_lism": 31859,
     "comentive": 45235,
     "dailyofethnicjokes": 8675,
-    "chehreye_shahrestan": 44545,
+    "chehreye_shahrestan": 44546,
     "shaantaazhgar": 12305,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133973,
-    "officialpersiatwiter": 542178,
-    "footfun2020": 202498
+    "uttweet": 133978,
+    "officialpersiatwiter": 542189,
+    "footfun2020": 202502
   },
   "recent_posts": [
-    {
-      "ts": 1798478839.0,
-      "hash": "85952ffdeff67e695a60a8c6",
-      "norm_text": "زن 52 ساله ای که بعد از عمل جراحی تبدیل شد به یه خانوم 25 ساله این جوانسازی واسه یوسف نبی هم قفله",
-      "channel": "dirty_kids",
-      "msg_id": 410473,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4431
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798478849.0,
-      "hash": "f8cc0560a2a99b4f9c7b40dc",
-      "norm_text": "نگاه عاشقانه استر خانومو داشته باش ریک",
-      "channel": "footfun2020",
-      "msg_id": 202464,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4432
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798478961.0,
-      "hash": "f4ae95820f583f14d8f4a892",
-      "norm_text": "7دی05 raha",
-      "channel": "uttweet",
-      "msg_id": 133924,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4433
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480613.0,
-      "hash": "fd460e55c1d6538deb4ff054",
-      "norm_text": "اختصاصی تسنیم دیدار مشکوک حسین مرعشی با ویتکاف در ترکیه کسب اطلاع خبرنگار تسنیم حاکیست که حسین مرعشی، دبیرکل حزب کارگزاران سازندگی، اخیرا با حضور در ترکیه دیدار شخصی مخفیانه و مشکوکی با استیو ویتکاف فرستاده ویژه ترامپ برگزار کرده است نه حسین مرعشی و نه حزب کارگزاران سازندگی تا لحظه تنظیم این خبر، هیچ گونه اطلاع رسانی درباره این دیدار مخفیانه و محتوای گفت وگوهای صورت گرفته در آن نداشته اند اما آنچه بر ابهامات این دیدار می افزاید، موضوعی است که بنا بر اطلاعات رسیده به تسنیم، در جریان گفت وگوهای مرعشی و ویتکاف مطرح شده است بر اساس این اطلاعات، طرفین درباره طرحی برای تجارت یک میلیون بشکه نفت گفت و",
-      "channel": "twitter_neviss",
-      "msg_id": 62617,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1740
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798479070.0,
-      "hash": "55c3d5f99ecd99d5f65a8020",
-      "norm_text": "آینده بازار کار مشاغل حوزه علوم داده در 2027 وبینار رایگان آینده بازار کار مشاغل حوزه علوم داده در 2027 مخاطبین وبینار دانشجویان و فارغ التحصیلان جویای کار علاقه مندان به ورود به حوزه علوم داده، تحلیل داده و تغییر مسیر شغلی کارشناسان و متخصصان تحلیل داده فعالان فناوری اطلاعات، برنامه نویسی و هوش مصنوعی علاقه مندان به فرصت های شغلی بین المللی و ارتقای جایگاه شغلی و درآمد مناسب برای ارتقای شغلی، ورود به بازار کار، امور سازمانی و پژوهشی سخنران دکتر مجید ایوزیان متخصص و مدرس حوزه تحلیل داده سه شنبه 8 دی ساعت 18 00 ظرفیت ثبت نام محدود برای ثبت نام رایگان کلیک کنید برای ثبت نام رایگان کلیک کنید مشاو",
-      "channel": "uttweet",
-      "msg_id": 133925,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4434
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479143.0,
-      "hash": "f8ad3b47585871a69bce7e3d",
-      "norm_text": "مالیات بر ارزش افزوده 16 درصدی یعنی شما وقتی 5 نفری بری رستوران 1 پرس کوبیده هم برای پزشکیان سفارش میدی farzad fattahi فاکتور 6 میلیون تومانی شعبه ولیعصر رستوران هانی",
-      "channel": "twitter_neviss",
-      "msg_id": 62615,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1733
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479248.0,
-      "hash": "49836a83092c7c701735599e",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8668,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4435
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479292.0,
-      "hash": "d91e1b13877968f3945ba5f7",
-      "norm_text": "وسط پروژه نهایی یا آمادگی امتحان، بدترین اتفاق بن شدن اکانت claude یا قطع شدن vpnه؛ اون هم وقتی دیگه فرصتی برای ساختن اکانت جدید نیست توی تارس خبری از اشتراک ماهانه نیست که سر ماه بسوزه با شارژ 20 دلاری همیشه یه بکاپ آماده داری بدون تاریخ انقضا دسترسی مستقیم به اپلیکیشن claude حتی مدل fable و opus ، chatgpt، gemini و deepseek بدون vpn، بدون محدودیت 5 ساعته و با تضمین بن نشدن اگرم دیدی به کارت نیومد یا راضی نبودی، باقی مانده شارژ اتو به حساب ریالیت برمیگردونیم اطلاعات بیشتر درباره اکانت های تارس",
-      "channel": "footfun2020",
-      "msg_id": 202465,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4436
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479341.0,
-      "hash": "33cd52f70c9e62618312b227",
-      "norm_text": "این بی شرف ها حتی از محاصره و نفروختن نفت هم دستاور می سازن om_asg",
-      "channel": "mamlekate",
-      "msg_id": 105780,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1734
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479411.0,
-      "hash": "29de6993f543a49d15983ace",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44532,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4437
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479490.0,
-      "hash": "5f2c5da1c463ce025e1f6666",
-      "norm_text": "درس امشب یادت باشه توی چشمای آدم درست، تو همیشه کاملی",
-      "channel": "rapkiingnews",
-      "msg_id": 105842,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4438
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798479598.0,
-      "hash": "d77cb8a6b901f2aa1636d97c",
-      "norm_text": "بودجه صداسیما که بود و نبودش یکیه رو کردن دو برابر پارسال 76000 میلیارد تومن مالیات بر ارزش افزوده رو رسوندن به 16 درصد تو لایحه جدید بودجه، مالیات ارزش افزوده رو کردن 16 بعد قراره 40 از این افزایش درآمد رو اختصاص بدن به معیشت کارکنان نیروهای مسلح یعنی همه چی قراره گرونتر بشه تا معیشت قاتلین 18 و 19 دی به خطر نیافته",
-      "channel": "twitter_neviss",
-      "msg_id": 62616,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1735
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798479611.0,
-      "hash": "3cb70dde7f9f7e9ec5c6d956",
-      "norm_text": "آداب صحیح غذا خوردن خیلی مهمه، با دهان پر حرف نزدن، آروم غذا خوردن، موقع جویدن دهان رو بسته نگه داشتن، به اندازه غذا برداشتن، رعایت بقیه سر سفره و غر نزدن به غذا اگه زیاد غذا می خورین، قبل مهمونی یه چیزی بخورین، میزبان کسی رو گردن نگرفته اینا چیزاییه که نشونه شعور و ادب آدمه یاشاری",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542050,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4439
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798479618.0,
-      "hash": "86115e7aebb0c2a0a3e23baf",
-      "norm_text": "سر صحنه بوسه فیلم weird science 1985 ، ایلان میچل اسمیت 16 ساله بدون هماهنگی به کیلی لبرک یه بوسه فرانسوی داد اما بعد از کات، با تهدید جدی خانم بازیگر روبه رو شد اگه یه بار دیگه این کارو بکنی، حسابت رو می رسم",
-      "channel": "dirty_kids",
-      "msg_id": 410474,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4440
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479618.0,
-      "hash": "623f7c7e5b4bb51a926013dd",
-      "norm_text": "نام اثر مادری که بچه ش خوابید و تصمیم گرفت با ai یه میز بچینه برای فالووراش",
-      "channel": "dirty_kids",
-      "msg_id": 410475,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4441
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798479859.0,
-      "hash": "abd4037f4ba971af15eefee8",
-      "norm_text": "از چند هفته پیش روی شیشه های واگن های ویژه زنان متروی شیراز برچسب هایی چسبوندن که مانع دیدن داخل واگن از بیرون می شه واقعا این چه کاریه؟ قراره چه چیزی رو از چشم مردم پنهان کنید؟ مگه طالبان اونجا حکومت می کنه که حتی دیدن داخل واگن مترو هم باید ممنوع بشه؟ yaghma fashkhami",
-      "channel": "mohem_mat",
-      "msg_id": 148536,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1736
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480145.0,
-      "hash": "911c9f7f6924cacb48b3694b",
-      "norm_text": "ایران بهشت بی استعدادها پارت nام",
-      "channel": "koz_lism",
-      "msg_id": 31851,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4442
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480182.0,
-      "hash": "f24ac1b3ffce6ffea6913345",
-      "norm_text": "ᚱ rune rave underground techno culture اگه با صدای کیک های سنگین، بیس های عمیق و انرژی ریو زندگی می کنی، اینجا جای تویه ترک های منتخب و جدید تکنو hard techno hardcore industrial techno bounce groove schranz ویدیوهای ریو و لحظات فستیوال های جهان آموزش سبک ها، فرهنگ و تاریخچه موسیقی الکترونیک اینجا فقط درباره موسیقی نیست؛ درباره یک فرهنگ، یک صدا و یک حرکت مشترکه built from the underground اگه این صدا رو می فهمی، به جمعمون بپیوند",
-      "channel": "rapkiingnews",
-      "msg_id": 105843,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4443
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480220.0,
-      "hash": "995f8e128429afabde8d1a41",
-      "norm_text": "و لامین یامال بهترین بازیکن فصل 25 26 لقب گرفت مورتی",
-      "channel": "footfun2020",
-      "msg_id": 202466,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4444
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480268.0,
-      "hash": "1281f416104c984d63b15cbb",
-      "norm_text": "کریستیانو رونالدو هم برنده جایزه بهترین بازیکن تاریخ شد rgh",
-      "channel": "footfun2020",
-      "msg_id": 202467,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4445
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480271.0,
-      "hash": "b949cc20295fa104896dcc73",
-      "norm_text": "این تصویر 154 نفر از کسانی است که در اولین روز جنگ در حمله موشکی آمریکا به میناب کشته شدند و نیویورک تایمز هویت آنها را روشن کرده است اغلب کشته ها کودکند گزارش جامع و تحقیقی نیویورک تایمز که امروز منتشر شد صبح روزی که موشک ها اصابت کردند کاری از اریکا سولومون، مالاچی براون، صنم ماحوزی، کریستین تریبرت و رامسی تیلور 27 دسامبر 2026 masoumeh naseri",
-      "channel": "mohem_mat",
-      "msg_id": 148537,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1737
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480381.0,
-      "hash": "0e613e7a77ccd582f1b79666",
-      "norm_text": "متاسفانه من نمی تونم تو رابطه سیاست داشته باشم عاشق عشق و دوست داشتنم، عاشق پیگیر بودنم، پیام دادن های زیاد، عاشق اینم که اهمیت بدم، نگران بشم و احساساتم رو بروز بدم سوهل",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542052,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4446
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798480424.0,
-      "hash": "00d57701cb019e5b9153ed93",
-      "norm_text": "عارف 18 و 19 دی 1404 لکۀ ننگی بر دامن دشمنان ایران است i سایت واتس اپ i یوتیوب i کست باکس",
-      "channel": "mohem_mat",
-      "msg_id": 148538,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1738
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798480490.0,
-      "hash": "388975e3fd178c3bdbb28b3e",
-      "norm_text": "یک منبع خبری می گوید جی دی ونس، معاون رییس جمهور آمریکا، در طول حملات کوبا به دلایل امنیتی از مار یه لاگو دوری کرد و هیچ اعتراضی به آنها نکرد فاکس نیوز",
-      "channel": "ir_breakingnews",
-      "msg_id": 40671,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1739
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798480722.0,
       "hash": "8970008980cc8e6a0c50d2fa",
@@ -3870,14 +3582,15 @@
       "has_media": true
     },
     {
-      "ts": 1798529382.0,
-      "hash": "fc6439076f83e680d02ab4e5",
-      "norm_text": "صداوسیما شروع کرده اسم و تصاویر جاویدنامان دی ماه رو به اسم شهدای کودتای آمریکایی صهیونی منتشر کردن",
-      "channel": "dirty_kids",
-      "msg_id": 410519,
-      "target": "-1005939504325",
+      "ts": 1798554122.0,
+      "hash": "da5e1d0eead6a34c6e467129",
+      "norm_text": "در آستانه نخستین سالگرد اعتراضات 18 و 19 دی ماه 1404، شبکه استانی البرز با پخش تصاویر شماری از کشته شدگان این اعتراضات آن ها را با عنوان شهدای کودتای آمریکایی صهیونیستی معرفی کرد شماری از خانواده های جان باختگان که روایت رسمی جمهوری اسلامی از کشته شدن عزیزانشان را رد کرده اند، در شبکه های اجتماعی به استفاده تبلیغاتی صداوسیما از نام و تصاویر آن ها اعتراض کرده اند چند روز پیش خواهر سینا کاظمی نوشته بود هرچی به سالگرد نزدیک تر میشیم رفته رفته خود قاتل هم داره برای ما صاحب عزا میشه sh_i_i_i",
+      "channel": "vahidonline",
+      "msg_id": 79614,
+      "target": "-1005935478040",
       "sent_msg_ids": [
-        4627
+        1900,
+        1901
       ],
       "has_media": true
     },
@@ -6084,56 +5797,298 @@
         4759
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798551781.0,
+      "hash": "2079e73c63fd258f3682fde3",
+      "norm_text": "تورم ماهانه کشور در آذر ماه 6٫3 درصد تورم نقطه به نقطه 94٫9 درصد و نرخ تورم سالانه 83٫4 درصد بوده است مرکز آمار ایران بررسی تغییرات شاخص قیمت در گروه های مختلف نشان می دهد که در تورم ماهانه، گروه سبزی ها و حبوبات با 25٫3 درصد بیشترین افزایش قیمت را داشته است تابناک opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542179,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4760
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798551790.0,
+      "hash": "49f3fc65e15650022a6accb8",
+      "norm_text": "us raises travel warning for cuba citing unrest risk read follow",
+      "channel": "insiderpaper",
+      "msg_id": 46758,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1897
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798551885.0,
+      "hash": "db48586b722a37fedd60c392",
+      "norm_text": "هواپیما اومدددددد نسخه ی واقعی",
+      "channel": "dirty_kids",
+      "msg_id": 410563,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4761
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798551921.0,
+      "hash": "7e72f257d68faff8e662a7ae",
+      "norm_text": "پروپگاندا چیست؟ رییس جمهور کشوری با کاپشن در اتاقی تاریک مینشیند و بودجه 76تریلیونی برای صدا و سیما میبندد _الکی خوش_",
+      "channel": "uttweet",
+      "msg_id": 133974,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4762
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798551961.0,
+      "hash": "f850fba57141a3f7677c3570",
+      "norm_text": "خاطره ای که هر پدربزرگ ایرانی برا نوه هاش از چیزایی که دیده وقتی اون یک باری که تنها رفته بوده حمام خزینه ای تعریف کرده محندث بیصواد",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542180,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4763
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798551986.0,
+      "hash": "8e9333e1f29ca46cc64deb72",
+      "norm_text": "جهیزینه دخترم تو حمله آمریکا به هاوانا سوخت",
+      "channel": "koz_lism",
+      "msg_id": 31859,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4764
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798552381.0,
+      "hash": "2490aa2b02b06203fe1a80f9",
+      "norm_text": "بی خبر بهم 50 میلیون وام دادن منم فکر کردم پاداشه حالا میگن قسط بده گفتم من که اجازه نداده بودم وام بدین گفتن پس پول رو پس بده گفتم 10 میلیونم گذاشتم روش موهامو لایت کردم دیگه پولی وجود نداره فقط زیبایی مونده و بس lidaasafaii",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542181,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4765
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798552420.0,
+      "hash": "3c06d3f5f0c92d3f68c1093c",
+      "norm_text": "رییس سازمان بودجه امسال سخت ترین سال بودجه ای در 100 سال اخیره",
+      "channel": "rapkiingnews",
+      "msg_id": 105878,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4766
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798552519.0,
+      "hash": "e9cecb4974593ef5f0cb07b9",
+      "norm_text": "متوسط حقوق دولتی در کوبا حدود 7 دلار هست گوشت و میوه گیر نمیاد آب و برق نیست بلند مدت قطع میشه منظورم اینه حدی برای بدبختی نیست و ما هنوز کلی جا داریم برای بیشتر بگا رفتن _ᐤᑋ_",
+      "channel": "uttweet",
+      "msg_id": 133975,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4767
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798553461.0,
+      "hash": "d61ca9dcf02aef0bcbc69ba9",
+      "norm_text": "استقلال نخستین شکستش را تجربه کرد خیبر دو استقلال یک opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542187,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4771
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798553117.0,
+      "hash": "f433401f3330ef2696bd0f4b",
+      "norm_text": "یک دختر بستنی فروش تو ایالت بیهار به علت زیبایی بین هندی ها محبوب شده و از کل هند، میان چند ساعت تو صف می مونن و جلوی دختره آهنگ می خونن تا دلش رو به دست بیارن من هم برای زجر دادن خودم هرچی ویدیوی آهنگ خوندن برای دختره هست رو پیگیری می کنم و می بینم _henry _",
+      "channel": "uttweet",
+      "msg_id": 133977,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4769
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798553221.0,
+      "hash": "96b28706a65c6dd638ca87ed",
+      "norm_text": "تو وفادار نیستی، تو معتاد به رنجی چند ماه گذشته، اون آدم داره زندگیشو میکنه، دیت رفته یه رابطه جدید داره و اصلا یادش رفته صدای تو چجوری بود، اما تو هنوز روی سنگ قبر رابطه ای که جنازه اش خاکستر شده داری تنفس مصنوعی میدی شادی مادی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542186,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4770
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798553284.0,
+      "hash": "46e281e51409f0aa9aae3c49",
+      "norm_text": "breaking us extends ban on american flights over cuba until 2 pm est 19 00 gmt follow",
+      "channel": "insiderpaper",
+      "msg_id": 46759,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1898
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798553714.0,
+      "hash": "4e8d985a4bb372e48ed65e27",
+      "norm_text": "به مناسبت ورود ترم اولی ها به دانشگاه می خوام یادی کنم از روز اولی که رفتم با محیط دانشگاه آشنا بشم، آقاهه ازم پرسید رشته ت چیه؟ هول شدم گفتم تجربی tarannom",
+      "channel": "sut_tw",
+      "msg_id": 157757,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4772
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798553763.0,
+      "hash": "ac5efc70b2d8b95a586a1516",
+      "norm_text": "فک کن کل پس اندازتو دلار کنی بعد بیایی خونه ببینی خورده شده یه مامان نقاش",
+      "channel": "sut_tw",
+      "msg_id": 157758,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4773,
+        4774
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798553823.0,
+      "hash": "b1622cca324b22195a55c377",
+      "norm_text": "من واقعا انسان کاغذ پرسن ای هستم اگر بخوام چیزی رو یاد بگیرم باید بنویسم یا حداقل زیرش خط بکشم اینکه زل بزنم به اسکرین لپ تاپ و چیزی در مغزم فرو بره برام تعریف نشده ست دابی",
+      "channel": "sut_tw",
+      "msg_id": 157760,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4775
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798553881.0,
+      "hash": "ff8b5de7f65693db922f06bf",
+      "norm_text": "شما هم تو خونه از اونایید که لباس گرم می پوشن یا از اونایی که با تیشرت درجه بخاری رو زیاد می کنن؟ اگه جزو دسته اولید، بدونید یه نفر خیلی ازتون عصبانیه این ویدیو رو با صدا ببینید opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542188,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4776
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798553882.0,
+      "hash": "fb927284f690486becce746d",
+      "norm_text": "تکست بده تپش قلب بگیریم، چقدر بی بخاری بابا daniel michael blake day lewis",
+      "channel": "sut_tw",
+      "msg_id": 157761,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4777
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798553942.0,
+      "hash": "8d73abbc41bb8445854e3f6b",
+      "norm_text": "مادرم میگفت موقع انار دون کردن اگه دونه ش نیافتاد زمین میری بهشت، الان جوری دون کردم که آدرسم اینجوری میشه جهنم، طبقه منفی هفت، انتهای موتورخونه، جنب منبع انبساط خونسرد",
+      "channel": "sut_tw",
+      "msg_id": 157762,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4778
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798553965.0,
+      "hash": "b3808cbba367e80f58f83746",
+      "norm_text": "دموکرات ها از همین حالا قول تصویب قطعنامه قانون اختیارات جنگی و استیضاح روز اول ترامپ به خاطر حملاتش به کوبا را داده اند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40681,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1899
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798554018.0,
+      "hash": "7b621536b6aae29e7e06d7cd",
+      "norm_text": "چه ایده کیوتی t",
+      "channel": "sut_tw",
+      "msg_id": 157763,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4779
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798554027.0,
+      "hash": "42a9b2fb6e94f2b2307e9043",
+      "norm_text": "کمونیست بودن در یک کشور آزاد آسان است؛ اما دشوار، آزاد بودن در یک کشور کمونیستی است _سه نقطه_",
+      "channel": "uttweet",
+      "msg_id": 133978,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4780
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798554062.0,
+      "hash": "27a5d60439177232e512a4c7",
+      "norm_text": "این حسی که از داخل پریود شدی از بیرون نه ه",
+      "channel": "sut_tw",
+      "msg_id": 157764,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4781
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798554243.0,
+      "hash": "4f76b34c3fbdbb7e8a3aa114",
+      "norm_text": "این قضیه که بعد بغل کردن کسی که دوسش داری بوی عطرشو می گیری خیلی دوست داشتنیه raha",
+      "channel": "sut_tw",
+      "msg_id": 157767,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4782
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/105767",
-    "sut_tw/157552",
-    "mohem_mat/148418",
-    "aqvalanam/35509",
-    "officialpersiatwiter/541744",
-    "mohem_mat/148419",
-    "officialpersiatwiter/541745",
-    "footfun2020/202391",
-    "mohem_mat/148420",
-    "mohem_mat/148421",
-    "officialpersiatwiter/541746",
-    "mohem_mat/148422",
-    "mohem_mat/148423",
-    "sut_tw/157553",
-    "uttweet/133819",
-    "ir_breakingnews/40616",
-    "mamlekate/105757",
-    "officialpersiatwiter/541747",
-    "sut_tw/157554",
-    "koz_lism/31830",
-    "rapkiingnews/105768",
-    "ir_breakingnews/40617",
-    "dirty_kids/410320",
-    "officialpersiatwiter/541748",
-    "dirty_kids/410321",
-    "dirty_kids/410322",
-    "mohem_mat/148424",
-    "comentive/45191",
-    "uttweet/133820",
-    "ir_breakingnews/40618",
-    "uttweet/133821",
-    "bbtoday/99942",
-    "officialpersiatwiter/541749",
-    "sut_tw/157555",
-    "mohem_mat/148425",
-    "footfun2020/202392",
-    "dirty_kids/410325",
-    "uttweet/133822",
-    "officialpersiatwiter/541750",
-    "ir_breakingnews/40620",
-    "bbtoday/99945",
-    "bbtoday/99946",
-    "officialpersiatwiter/541751",
-    "comentive/45194",
-    "dirty_kids/410326",
-    "dirty_kids/410327",
-    "uttweet/133823",
     "mohem_mat/148426",
     "officialpersiatwiter/541752",
     "uttweet/133824",
@@ -8086,6 +8041,53 @@
     "officialpersiatwiter/542177",
     "jebhe_parsi/44243",
     "uttweet/133973",
-    "officialpersiatwiter/542178"
+    "officialpersiatwiter/542178",
+    "officialpersiatwiter/542179",
+    "insiderpaper/46757",
+    "insiderpaper/46758",
+    "dirty_kids/410562",
+    "dirty_kids/410563",
+    "uttweet/133974",
+    "officialpersiatwiter/542180",
+    "koz_lism/31859",
+    "officialpersiatwiter/542181",
+    "rapkiingnews/105878",
+    "footfun2020/202499",
+    "uttweet/133975",
+    "footfun2020/202500",
+    "officialpersiatwiter/542182",
+    "officialpersiatwiter/542183",
+    "uttweet/133976",
+    "negaaraan_ac/13175",
+    "officialpersiatwiter/542184",
+    "rapkiingnews/105879",
+    "officialpersiatwiter/542185",
+    "footfun2020/202502",
+    "uttweet/133977",
+    "mohem_mat/148600",
+    "officialpersiatwiter/542186",
+    "insiderpaper/46759",
+    "officialpersiatwiter/542187",
+    "chehreye_shahrestan/44546",
+    "rapkiingnews/105880",
+    "sut_tw/157757",
+    "sut_tw/157758",
+    "sut_tw/157760",
+    "officialpersiatwiter/542188",
+    "sut_tw/157761",
+    "sut_tw/157762",
+    "ir_breakingnews/40681",
+    "sut_tw/157763",
+    "uttweet/133978",
+    "sut_tw/157764",
+    "persiannbloomberg/74594",
+    "persiannbloomberg/74595",
+    "officialpersiatwiter/542189",
+    "vahidonline/79614",
+    "sut_tw/157765",
+    "persiannbloomberg/74596",
+    "sut_tw/157766",
+    "sut_tw/157767",
+    "sut_tw/157768"
   ]
 }
