@@ -4,7 +4,7 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40685,
+    "ir_breakingnews": 40687,
     "geopoliticintel": 13609,
     "bbtoday": 99961,
     "vahidonline": 79617,
@@ -12,11 +12,11 @@
     "twitter_neviss": 62645,
     "insiderpaper": 46771,
     "disclosetv": 22517,
-    "mohem_mat": 148616,
-    "persiannbloomberg": 74619,
-    "mazene": 125291,
+    "mohem_mat": 148617,
+    "persiannbloomberg": 74621,
+    "mazene": 125293,
     "negaaraan_ac": 13177,
-    "aqvalanam": 35565,
+    "aqvalanam": 35567,
     "factnameh": 6683,
     "hooshvand": 858,
     "masoudsharings": 1301,
@@ -38,355 +38,28 @@
     "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
     "startup360": 10656,
-    "wbnet": 108251,
+    "wbnet": 108252,
     "nooshdaroo_web": 1852,
-    "sut_tw": 157787,
-    "dirty_kids": 410600,
-    "jebhe_parsi": 44245,
+    "sut_tw": 157793,
+    "dirty_kids": 410604,
+    "jebhe_parsi": 44246,
     "futballbadtv": 275798,
-    "rapkiingnews": 105896,
-    "koz_lism": 31862,
-    "comentive": 45235,
+    "rapkiingnews": 105897,
+    "koz_lism": 31863,
+    "comentive": 45241,
     "dailyofethnicjokes": 8678,
-    "chehreye_shahrestan": 44549,
-    "shaantaazhgar": 12305,
+    "chehreye_shahrestan": 44550,
+    "shaantaazhgar": 12308,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 133992,
-    "officialpersiatwiter": 542230,
-    "footfun2020": 202513
+    "uttweet": 133997,
+    "officialpersiatwiter": 542247,
+    "footfun2020": 202515
   },
   "recent_posts": [
-    {
-      "ts": 1798493276.0,
-      "hash": "dde4eb813c36f90ad80cbb3b",
-      "norm_text": "ویدیویی از عروسی دختر سیاوش چراغی پور بازیگر نقش اقای امیری لیسانسه ها که بخاطر حرفای احساسیش کلی وایرال شده اون اقای امیری هم زن داره نوه داره من نه",
-      "channel": "dirty_kids",
-      "msg_id": 410500,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4556
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798493309.0,
-      "hash": "e9f75446344538ca5945e645",
-      "norm_text": "اگه مشکل زود انزالی دارید به دوست دخترتون بگید پلانک بزنه مشکلتونو حل نمیکنه ولی دوست دخترتون میفهمه 60 ثانیه زمان زیادیه",
-      "channel": "rapkiingnews",
-      "msg_id": 105862,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4557
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798493316.0,
-      "hash": "0415e908d081fc9cdcfd8887",
-      "norm_text": "امشب پرچم کوبا رو آوردن تو تجمعات شبانه چرخوندن",
-      "channel": "dirty_kids",
-      "msg_id": 410501,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4558
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798493439.0,
-      "hash": "016dfe86f90675d94d90525f",
-      "norm_text": "اجرای مدل تولید تصویر در قالب فایل فونت با پروژه neuron ttf پروژه ای تجربی با نام neuron ttf یک مدل 12٫5 مگابایتی تولید تصویر از متن بر پایه latent diffusion را درون یک فایل فونت با فرمت ttf جاسازی کرده است این مدل بدون نیاز به gpu، نصب کتابخانه ها یا هرگونه وابستگی نرم افزاری، مستقیما روی دستگاه اجرا می شود این فونت قادر است ظرف حدود 300 میلی ثانیه تصویر تولید کند و روی هر سیستمی با موتور رندر متن سازگار کار می کند glyphs maxbridgland com هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 856,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        801
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798493462.0,
-      "hash": "fa92bede5e6cd3d3cd8e3505",
-      "norm_text": "ترامپ خطاب به مکرون که گفته بود حملات آمریکا به کوبا باید متوقف بشه مکرون، رییس جمهور سابق فرانسه یه سری حرفایی زده که اصلا به اون و کشورش ربطی نداره خود مردم کوبا اینجا خوشحالن بعد تو میگی جنگ بده و حمله نکنیم؟ بهتره مراقب کشور خودت باشی تا یه وقت یهویی توش انقلاب نشه",
-      "channel": "dirty_kids",
-      "msg_id": 410502,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4559
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798493893.0,
-      "hash": "a127d3ae31b6914e34f4bc95",
-      "norm_text": "چپ ها این صحنه ها رو می بینن و به کوبا می گن جزیره آزادی",
-      "channel": "twitter_neviss",
-      "msg_id": 62622,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1778,
-        1779,
-        1780,
-        1781
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494020.0,
-      "hash": "bea5371ce0990be392316d42",
-      "norm_text": "وقتی فکر میکردی آدم هایی که اسمشون رو زیاد شنیدی از دوستات، حرف های مهمی دارن بزنن",
-      "channel": "aqvalanam",
-      "msg_id": 35551,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        802
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494417.0,
-      "hash": "eb10d07c306d080f0002612f",
-      "norm_text": "breaking australian prime minister says he opposes us strikes on cuba follow",
-      "channel": "insiderpaper",
-      "msg_id": 46740,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1782
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494430.0,
-      "hash": "633c77cd43e3952a130dfaed",
-      "norm_text": "دخترای بدنسازمون اصلا تو یه لیگ دیگه بازی میکنن",
-      "channel": "koz_lism",
-      "msg_id": 31854,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4560
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494581.0,
-      "hash": "f1fc1ed44d40b936e265647b",
-      "norm_text": "یه ویجت فوق العاده کاربردی برای ویندوز 11 glassify ویجت های شیشه و لیکویید گلس رو میاره رو دسکتاپ ویندوزت؛ همون حس شیشه ی مایع آیفون و مک های جدید، بدون ادیتور پیچیده و ساعت ها تنظیم ساعت و تقویم میلادی و هجری آب وهوا با پیش بینی چند روزه ویجت سیستمی باتری و حافظه موزیک، نوت و اوقات شرعی تم و والپیپر شیشه ای شخصی سازی رو هر المان دانلودش از microsoft store رایگانه سایت رسمی نکته نصب و کلی ویجتش رایگانه، ولی همه ی ویجت ها و شخصی سازی کامل با نسخه ی pro باز می شه که رو ویندوز خرید یک باره و جداست اندروید و آیفون هم داره؛ مک به زودی میاد کد کلاد x com instagram youtube",
-      "channel": "codecloude",
-      "msg_id": 2746,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        803
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494649.0,
-      "hash": "940651923f907372e5c54c61",
-      "norm_text": "فیلد محسن آلوارز که در عملیات فلوریدای 4 باعث کشته شدن یک گردان سرباز کوبایی شده بود گفت ما تاکتیک های ناشناخته ای داریم که هنوز ازش استفاده نکردیم",
-      "channel": "dirty_kids",
-      "msg_id": 410504,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4561
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494691.0,
-      "hash": "f3a0c9357f12b67fe18f504a",
-      "norm_text": "تفاوت رهبران دینی و ملی رهبر حکومت دینی، مردم را خرج ایدیولوژی می کند برای او انسان وسیله است، نه مقصد جان آدم ها و حتی خود کشور، بهایی است که برای هدفی به اصطلاح بالاتر می پردازد اما وطن پرست برعکس است کشور و مردمش را بالا می برد، و اگر چیزی باید فدا شود، جان و خواسته خودش است، نه جان مردم",
-      "channel": "dirty_kids",
-      "msg_id": 410505,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4562
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494756.0,
-      "hash": "68f323ecd49748d52fec5fae",
-      "norm_text": "البته نامبرده جلوی ازبکستان هم رجز میخوند",
-      "channel": "aqvalanam",
-      "msg_id": 35553,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        804
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494841.0,
-      "hash": "a27a7963a2008f4a228fc72d",
-      "norm_text": "ترامپ خطاب به مکرون کوبا به تو چه ربطی دارد؟ مواظب باش در کشورت انقلاب نشود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74572,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1783
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798494900.0,
-      "hash": "bb671a1fef845b739c929716",
-      "norm_text": "یه رییس ستاد کل زده، شاخ غول که نشکسته من خودم سه تا رییس ستاد تو جیب کاپشنم دارم که از زمستون پارسال مونده توش مچاله شده",
-      "channel": "aqvalanam",
-      "msg_id": 35554,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        805
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798495599.0,
-      "hash": "c0c59000b965a4939e76760e",
-      "norm_text": "مردم کوبا از امشب ده ماه از کوبا جلوتریم",
-      "channel": "dirty_kids",
-      "msg_id": 410506,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4563
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798495687.0,
-      "hash": "9c19f7d030258dc78852e9ed",
-      "norm_text": "پرویز پرستویی 35 میلیون نفر به من فحش دادن و رکورد فحش خوردن در گینس دستمه در دفاع از جمهوری اسلامی لازم باشه انتحاری هم می زنم من از همه انقلابی ترم خب اینم خودش یه نوع رفراندومه دیگه ببین چقدر پست و کثیفی که 35 میلیون نفر بهت فحش دادن بقیه مردم هم اینترنت و فیلترشکن نداشتن تا بهت فحش بدن",
-      "channel": "dirty_kids",
-      "msg_id": 410507,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4564
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798495704.0,
-      "hash": "9ed501d78f8476c39598268d",
-      "norm_text": "یکساله من درد میخورم به جای غذا ، مادرت بمیره که گشنه رفتی",
-      "channel": "dirty_kids",
-      "msg_id": 410508,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4565
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798495773.0,
-      "hash": "22cd1f41236042316688f243",
-      "norm_text": "یه دختر کوبایی پس از ترک کشورش، برای اولین بار وارد سوپرمارکتی در جمهوری دومینیکن میشه و از دیدن قفسه های پر از کالا چنان شگفت زده میشه که واکنشش در جهان پربازدید میشه",
-      "channel": "dirty_kids",
-      "msg_id": 410509,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4566
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798496006.0,
-      "hash": "a1853b467d3f5d02a8f560eb",
-      "norm_text": "گوجه فردایی خرید 480 000 فروش 495 000",
-      "channel": "dirty_kids",
-      "msg_id": 410510,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4567
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798496042.0,
-      "hash": "886032a6a6d1f958d53fe322",
-      "norm_text": "این خانم خیلی عادی و راحت لاستیک تراکتور زا تعویض می کند تعویض لاستیکی به این بزرگی واقعا کار یک نفر نیست و قدرت بدنی و مهارت لازم دارد",
-      "channel": "dirty_kids",
-      "msg_id": 410511,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4568
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798496050.0,
-      "hash": "ca9179e0fd43e15caf5295be",
-      "norm_text": "",
-      "channel": "dirty_kids",
-      "msg_id": 410512,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4569
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798496056.0,
-      "hash": "a70ba3f0a225f4a8358a8f9a",
-      "norm_text": "کنید و 0 0 3 درصد بیشتر حسابت شارژ بشه پولت رو 0 0 3 درصد بیشتر کن در اندوبت شانس مال کساییه که ریسک می کنن؛ برد مال کساییه که هوشمندانه انتخاب می کنن اگر در 24 ساعت اول برنده نشدی، طبق شرایط طرح ضرر شما تضمین می شود همین حالا شروع کن و 24 ساعت اول را تجربه کن a7 همین حالا در ثبت نام کن undo20248autto click کانال اندوبت",
-      "channel": "dirty_kids",
-      "msg_id": 410513,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4570
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798496075.0,
-      "hash": "b33066aeeee64b03c7f887f6",
-      "norm_text": "just in moonfare a berlin based digital investment platform has reported a security incident involving unauthorised access to some of its systems confirming that some investors information was accessed",
-      "channel": "disclosetv",
-      "msg_id": 22510,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1784
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798496413.0,
-      "hash": "8114b15ac67ec9c60c70cfce",
-      "norm_text": "new anthropic confirms claude desktop secretly collected detailed information from some users computers including hardware network and system data as part of a now disabled test follow",
-      "channel": "insiderpaper",
-      "msg_id": 46741,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1785
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798496440.0,
-      "hash": "013e1b8815570310e889a3a6",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44534,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4571
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798496586.0,
-      "hash": "11eb2ea9a93028379d4ad701",
-      "norm_text": "گپ در خدمت باشیم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44535,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4572
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798497079.0,
       "hash": "58512acdddfbeeb2ca4f1c55",
@@ -5898,16 +5571,16 @@
       "has_media": true
     },
     {
-      "ts": 1798566182.0,
-      "hash": "4cb49fd4acd6a857326fd44f",
-      "norm_text": "فایرفاکس با قانون اتحادیه اروپا 8 میلیون کاربر جدید جذب کرد مدیرعامل موزیلا، اعلام کرد که فایرفاکس با اجرای قانون بازارهای دیجیتال اتحادیه اروپا بیش از 8 میلیون کاربر جذب کرده است این قانون از سال 2024 اپل و گوگل را ملزم به نمایش صفحه انتخاب مرورگر در گوشی های هوشمند کرده است نتایج پژوهشی مستقل نشان می دهد استفاده روزانه از فایرفاکس در اروپا نسبت به شرایط بدون اجرای این قانون، در آیفون 113 درصد و در اندروید 12 درصد بیشتر بوده است بااین حال، فایرفاکس در جریان مهاجرت کاربران از ویندوز 10 به ویندوز 11 یک میلیون کاربر از دست داده است فایرفاکس اکنون 205 میلیون کاربر فعال ماهانه دارد و سهم آن از باز",
-      "channel": "startup360",
-      "msg_id": 10656,
+      "ts": 1798568354.0,
+      "hash": "e27cb46416ecde6ee5dbac97",
+      "norm_text": "فایرفاکس در اروپا رشد کرد؛ ویندوز 11 یک میلیون کاربر ازش گرفت مدیرعامل موزیلا توی مصاحبه جدیدش با مجله fortune از اتفاقات جالبی درباره وضعیت فایرفاکس صحبت کرده ماجرا از قانون dma اتحادیه اروپا شروع می شه؛ قانونی که از سال 2024 اپل و گوگل رو مجبور کرده موقع راه اندازی گوشی، امکان انتخاب مرورگر رو به کاربرها نشون بدن نتیجه چی بوده؟ فایرفاکس به گفته مدیرعامل موزیلا، از طریق همین صفحه های انتخاب مرورگر بیش از 8 میلیون کاربر جذب کرده استفاده روزانه از فایرفاکس در آیفون های اتحادیه اروپا، نسبت به برآورد بدون اجرای این قانون، 113 درصد بیشتر شده این رشد برای اندروید 12 درصد بوده اما داستان ویندوز فرق ",
+      "channel": "wbnet",
+      "msg_id": 108252,
       "target": "-1005662011798",
       "sent_msg_ids": [
-        854
+        857
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1798566206.0,
@@ -6088,56 +5761,333 @@
         4863
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798568041.0,
+      "hash": "ed0da8c1cd2ab971ee299247",
+      "norm_text": "به دوستم گفتم مگه حاصل ازدواج فامیلی ای که انقدر خنگی ؟ گفت خیلی بیشعوری آره معلم علی الحساب",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542231,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4864
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798568271.0,
+      "hash": "23fd1b0d8a9bd125172563ca",
+      "norm_text": "اینم از جانفداهای کوبایی",
+      "channel": "koz_lism",
+      "msg_id": 31863,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4865
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798568288.0,
+      "hash": "69d35f1897fb3c35729135cb",
+      "norm_text": "ادعای رسانه های اسراییل نخست وزیر جدید این کشور از موساد خواسته است به جای تمرکز بر تغییر رژیم در ایران ، چیزی که بنیامین نتانیاهو به عنوان بالاترین اولویت موساد مشخص کرده بود، جلوگیری از توسعۀ برنامه هسته ای ایران را در اولویت قرار دهد",
+      "channel": "mohem_mat",
+      "msg_id": 148617,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1959
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798568427.0,
+      "hash": "e77deacbb1d0002f34f296c2",
+      "norm_text": "امروز راننده اسنپ با ذوق تعریف می کرد که نوه ش ناخن هاشو براش لاک صورتی زده؛ دلم رفت برای این همه مهربونی که حتی حاضر نشده لاک ناخناشو پاک کنه بعضی پدربزرگا واقعا فرشتننن مبی نا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542232,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4866
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798568471.0,
+      "hash": "c29e65c79e38e4a9c4a5d351",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45236,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4867
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798568495.0,
+      "hash": "accf099f88ba299e2a6fdb17",
+      "norm_text": "نماینده چین در سازمان ملل حملات نظامی آمریکا پس از ونزویلا و ایران به کوبا رسیده است، اجازه ندهیم قانون جنگل بر جهان حاکم شود بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74620,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1960
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798568642.0,
+      "hash": "bf76a891aa06391c88f439e3",
+      "norm_text": "پرامپت تشخیص مشکل و مراقبت از گیاه خانگی عکس گیاه مورد نظر به همراه پرامپت زیر را در gemini آپلود کنید make a cute practical 1 1 visual care guide from my plant photo generate the image directly no follow up questions keep the real plant pot leaves and damage untouched no beautifying or swapping add short clear persian labels with small curved arrows covering likely persian scientific name marked tentative if unsure light watering by soil dryness temp humidity soil drainage and 1 2 common vs visible issues with a quick check no certainty pastel pink blue cards cute icons clean persian font pho",
+      "channel": "persiannbloomberg",
+      "msg_id": 74621,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1961
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798568732.0,
+      "hash": "3e7419117dbbf7b5fd093898",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45237,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4868
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798568761.0,
+      "hash": "872998e759f9a343334092a5",
+      "norm_text": "سفارت آمریکا در بحرین کویت عربستان، اخطاری امنیتی برای شهروندان آمریکایی صادر کرده است و از احتمال بسته شدن فضای هوایی به دلیل تحولات اخیر در منطقه خبر داده است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542233,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4869
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798568821.0,
+      "hash": "38bafa0035f10e99e915569d",
+      "norm_text": "با شناختی که از جغرافیای ترامپ دارم، من اگه باکو بودم این چند وقت رو با چشم نیمه باز می خوابیدم vahid",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542234,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4870
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798569037.0,
+      "hash": "25c7ba43e4b7b06912860354",
+      "norm_text": "میدونم باید درس بخونم؟ بله میدونم اگه نخونم بدبخت میشم ؟ بله آیا درس میخونم؟ خیر sara",
+      "channel": "sut_tw",
+      "msg_id": 157788,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4871
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798569193.0,
+      "hash": "977066ed07e42d7b7cd5f38c",
+      "norm_text": "به صورت کلی میشه گفت هری پاتر قبلی رو تو ده دقیقه اول به مثابه یک هویج فروختم your local hooman",
+      "channel": "uttweet",
+      "msg_id": 133994,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4872
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798569303.0,
+      "hash": "f7061320b581a17928ff2b4c",
+      "norm_text": "تتر 297 000",
+      "channel": "mazene",
+      "msg_id": 125292,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1962
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798569631.0,
+      "hash": "a648c1c794c2bdaa3f7cdd34",
+      "norm_text": "امشب دکتر به پسرم گفت شما چقدر قشنگ حرف می زنی مشخصه زیاد کتاب می خونی پسرم گفت بله ولی علت اصلیش مامان عزیزمه که باهام با کلمات خوب حرف می زنه تا اطلاع بعدی هرکی با من کار داشت من تو آسمونام نسیم هستم",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542236,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4873
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798569634.0,
+      "hash": "bdf1ed557c9ddf6dd307c3f1",
+      "norm_text": "تاتنهام x برایتون ساعت 23 00 nas",
+      "channel": "footfun2020",
+      "msg_id": 202515,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4874
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798569639.0,
+      "hash": "1d81b74672d7248d2d76a338",
+      "norm_text": "بعد از گردش طولانی در سفر و رسیدن به هتل طنین",
+      "channel": "comentive",
+      "msg_id": 45240,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4875
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798569652.0,
+      "hash": "95992b2ec800e185e50a4d8d",
+      "norm_text": "بالاخره اسمشو پیدا کردم _ari_",
+      "channel": "uttweet",
+      "msg_id": 133996,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4876
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798569660.0,
+      "hash": "2b5e57c93b2a6fa1b6133064",
+      "norm_text": "در حالی که گرانی داره بیداد می کنه اینا تنها چیزی هستن که قیمت شوم ثابت مونده اینها رو هر شب میبرند میکنند و برمی گردانند میدان خدا شاهده یکی از دوستام می گفت",
+      "channel": "dirty_kids",
+      "msg_id": 410603,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4877
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798569661.0,
+      "hash": "9bbf4f14ef1b3e73950f0a36",
+      "norm_text": "حرومزاده این شکلیه دوستان",
+      "channel": "dirty_kids",
+      "msg_id": 410604,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4878
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798569812.0,
+      "hash": "803d83d9fbdcbc8420f4c8d3",
+      "norm_text": "نتانیاهو از تخلیه اقامتگاه دولتی نخست وزیری اسراییل خودداری می کند و گادی آیزنکوت، نخست وزیر جدید، را در هتل نگه می دارد نتانیاهو موافقت کرده بود که تا 10 ژانویه آنجا را ترک کند، اما اکنون اصرار دارد تا زمانی که کارهای امنیتی در منزل شخصی اش تمام شود، در آنجا بماند بن بست سیاسی بر سر اقامتگاه، اکنون نخست وزیر فعلی اسراییل را بدون خانه رسمی گذاشته است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40686,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1963
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798569909.0,
+      "hash": "eb192819a4acde4e061eeacd",
+      "norm_text": "بهترین شغل جهان بابای پولدار داشتنه ریدم تو نان بازو و پول حلال و زحمت کشی به ندرت",
+      "channel": "sut_tw",
+      "msg_id": 157791,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4879
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798570073.0,
+      "hash": "289f93019b1686fc77512d2e",
+      "norm_text": "کاش یه پسر گی تایلندی بودم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44550,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4880
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798570241.0,
+      "hash": "de57276a4c8f640e2fe63055",
+      "norm_text": "من در حال گفتن چیشده؟چیشده؟ وقتی بقیه دوستام دارن میخندن کیانا",
+      "channel": "comentive",
+      "msg_id": 45241,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4881
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798570381.0,
+      "hash": "7dbb9c6d348c3f1af951f240",
+      "norm_text": "دوستم تو درمونگاه یه نوزاد رو احیا کرده و نوزاد برگشته بهش میگم تو قهرمان زندگی اون آدمی بعدا زندگیشو مدیون توعه میگه حالا به شانس ماست بزرگ میشه مثل خودم افسرده میشه و سر هر بدبختیش میگه من ریدم تو سر اون دکتری که منو نجات داد she and her darkness",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542247,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4882
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798570473.0,
+      "hash": "bac26ba9d7330d61320ead9c",
+      "norm_text": "کانال 14 اسراییل به نقل از یک منبع امنیتی، ارزیابی ای را گزارش کرد مبنی بر اینکه حمله آمریکا به کوبا با هدف خنثی کردن قابلیت دقیق ایران برای ترور دونالد ترامپ انجام شده است این منبع خاطرنشان کرد که محل حمله کمتر از 450 کیلومتر از تفرجگاه ترامپ در مار یه لاگو در فلوریدا فاصله دارد و استدلال کرد که ساخت چنین قابلیتی در نزدیکی محل اقامت رییس جمهور آمریکا نشان دهنده قصد استفاده از آن در آینده است، بدون اینکه مدرکی برای اثبات این ادعاها ارایه دهد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40687,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1964
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798570551.0,
+      "hash": "77af059340d3a82d941ade02",
+      "norm_text": "مثل اینکه هر دو تحت تاثیر هری پاتر قرار گرفتن",
+      "channel": "aqvalanam",
+      "msg_id": 35566,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        858
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798570668.0,
+      "hash": "3fd7f0f75e049231a4e6635d",
+      "norm_text": "سبک وجود داشتن مشتبا به دهن همه مزه کرده",
+      "channel": "aqvalanam",
+      "msg_id": 35567,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        859
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410353",
-    "dirty_kids/410354",
-    "dirty_kids/410355",
-    "footfun2020/202405",
-    "nooshdaroo_web/1835",
-    "officialpersiatwiter/541804",
-    "mohem_mat/148446",
-    "dirty_kids/410356",
-    "officialpersiatwiter/541805",
-    "twitter_neviss/62578",
-    "twitter_neviss/62579",
-    "officialpersiatwiter/541806",
-    "uttweet/133849",
-    "officialpersiatwiter/541809",
-    "mohem_mat/148447",
-    "footfun2020/202406",
-    "uttweet/133850",
-    "mohem_mat/148448",
-    "uttweet/133851",
-    "uttweet/133852",
-    "dirty_kids/410357",
-    "uttweet/133853",
-    "officialpersiatwiter/541810",
-    "dirty_kids/410358",
-    "dirty_kids/410359",
-    "mohem_mat/148449",
-    "officialpersiatwiter/541811",
-    "persiannbloomberg/74494",
-    "persiannbloomberg/74495",
-    "persiannbloomberg/74496",
-    "mohem_mat/148450",
-    "officialpersiatwiter/541812",
-    "mohem_mat/148451",
-    "wbnet/108228",
-    "footfun2020/202407",
-    "mohem_mat/148452",
-    "officialpersiatwiter/541813",
-    "dirty_kids/410360",
-    "footfun2020/202409",
-    "dirty_kids/410361",
-    "rapkiingnews/105784",
-    "mazene/125234",
-    "koz_lism/31837",
-    "officialpersiatwiter/541814",
-    "footfun2020/202410",
-    "rapkiingnews/105785",
-    "officialpersiatwiter/541815",
     "mohem_mat/148453",
     "mohem_mat/148454",
     "officialpersiatwiter/541816",
@@ -8090,6 +8040,53 @@
     "mohem_mat/148616",
     "officialpersiatwiter/542230",
     "uttweet/133992",
-    "insiderpaper/46771"
+    "insiderpaper/46771",
+    "officialpersiatwiter/542231",
+    "koz_lism/31863",
+    "mohem_mat/148617",
+    "wbnet/108252",
+    "officialpersiatwiter/542232",
+    "comentive/45236",
+    "persiannbloomberg/74620",
+    "dirty_kids/410601",
+    "dirty_kids/410602",
+    "persiannbloomberg/74621",
+    "footfun2020/202514",
+    "comentive/45237",
+    "officialpersiatwiter/542233",
+    "uttweet/133993",
+    "officialpersiatwiter/542234",
+    "comentive/45238",
+    "comentive/45239",
+    "sut_tw/157788",
+    "rapkiingnews/105897",
+    "officialpersiatwiter/542235",
+    "uttweet/133994",
+    "mazene/125292",
+    "sut_tw/157789",
+    "jebhe_parsi/44246",
+    "sut_tw/157790",
+    "officialpersiatwiter/542236",
+    "footfun2020/202515",
+    "comentive/45240",
+    "uttweet/133996",
+    "dirty_kids/410603",
+    "dirty_kids/410604",
+    "shaantaazhgar/12306",
+    "ir_breakingnews/40686",
+    "uttweet/133997",
+    "sut_tw/157791",
+    "officialpersiatwiter/542237",
+    "shaantaazhgar/12308",
+    "chehreye_shahrestan/44550",
+    "sut_tw/157792",
+    "officialpersiatwiter/542246",
+    "comentive/45241",
+    "officialpersiatwiter/542247",
+    "ir_breakingnews/40687",
+    "sut_tw/157793",
+    "aqvalanam/35566",
+    "mazene/125293",
+    "aqvalanam/35567"
   ]
 }
