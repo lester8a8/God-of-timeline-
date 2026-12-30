@@ -15,7 +15,7 @@
     "mohem_mat": 148619,
     "persiannbloomberg": 74633,
     "mazene": 125296,
-    "negaaraan_ac": 13178,
+    "negaaraan_ac": 13179,
     "aqvalanam": 35574,
     "factnameh": 6683,
     "hooshvand": 861,
@@ -55,35 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134007,
+    "uttweet": 134008,
     "officialpersiatwiter": 542275,
     "footfun2020": 202524
   },
   "recent_posts": [
-    {
-      "ts": 1798531023.0,
-      "hash": "7660ecb1d38e18f865a50f24",
-      "norm_text": "یه استخر تازه تاسیس تو هند ظرف چند ساعت قهوه ای شد _آروین arvin_",
-      "channel": "uttweet",
-      "msg_id": 133955,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4633
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798531201.0,
-      "hash": "f211d2daac2e6e392b946ba4",
-      "norm_text": "یه مهندس به کونمون بستن اندازه شیش تا خر بالغ ازمون کار میکشن _مورفین_",
-      "channel": "uttweet",
-      "msg_id": 133956,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4634
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798531241.0,
       "hash": "71332a00a0a52fb64b85a59a",
@@ -6087,11 +6063,33 @@
         4987
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798602412.0,
+      "hash": "6ae9e90b098dc59c0669229f",
+      "norm_text": "وقتی صبح ها قبل از هشت بیدار می شم، حدود شش صبح، بازدهیم بیشتره کلا انگار از وقتی خورشید طلوع می کنه تا وقتی که غروب کنه می تونم کار کنم به محض اینکه غروب می شه، بدنم و عقل و هوشم می رن رو حالت پرواز",
+      "channel": "negaaraan_ac",
+      "msg_id": 13179,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        874
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798603815.0,
+      "hash": "5c4d3352b8ac943f6e3109ee",
+      "norm_text": "sandal",
+      "channel": "uttweet",
+      "msg_id": 134008,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4988
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/105804",
-    "rapkiingnews/105805",
     "officialpersiatwiter/541869",
     "dirty_kids/410375",
     "dirty_kids/410376",
@@ -8089,6 +8087,8 @@
     "chehreye_shahrestan/44553",
     "hooshvand/861",
     "persiannbloomberg/74633",
-    "uttweet/134007"
+    "uttweet/134007",
+    "negaaraan_ac/13179",
+    "uttweet/134008"
   ]
 }
