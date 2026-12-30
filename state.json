@@ -13,7 +13,7 @@
     "insiderpaper": 46776,
     "disclosetv": 22520,
     "mohem_mat": 148619,
-    "persiannbloomberg": 74632,
+    "persiannbloomberg": 74633,
     "mazene": 125296,
     "negaaraan_ac": 13178,
     "aqvalanam": 35574,
@@ -60,18 +60,6 @@
     "footfun2020": 202524
   },
   "recent_posts": [
-    {
-      "ts": 1798530421.0,
-      "hash": "91794c078c9577fda6d4c43d",
-      "norm_text": "دوست پسرم هیچ دوست اجتماعی دختری نداره ، با هیچکدوم از همکاراش گرم نمیگیره مزاحم نداره ، پیامی نمیاد براش از جنس مونث و این برام نگران کننده اس چون انگار تنها اسکولی که بهش پا داده من بودم nazanin",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542116,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4631
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798530781.0,
       "hash": "77bcadd6a7d96fa9e2dcf970",
@@ -6087,10 +6075,21 @@
         873
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798596169.0,
+      "hash": "e3fe7d3c5ed09ddde198796a",
+      "norm_text": "میزان واردات نفت چین از ایران در ماه نوامبر به فقط 170 هزار بشکه در روز کاهش یافت؛ رقمی که نشان دهنده افتی 93 درصدی نسبت به رکورد 2 5 میلیون بشکه ای ماه مارس است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74633,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1990
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "aqvalanam/35522",
     "officialpersiatwiter/541868",
     "rapkiingnews/105804",
     "rapkiingnews/105805",
@@ -8089,6 +8088,7 @@
     "bbtoday/99963",
     "bbtoday/99964",
     "chehreye_shahrestan/44553",
-    "hooshvand/861"
+    "hooshvand/861",
+    "persiannbloomberg/74633"
   ]
 }
