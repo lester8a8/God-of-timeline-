@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40691,
+    "ir_breakingnews": 40692,
     "geopoliticintel": 13609,
     "bbtoday": 99964,
     "vahidonline": 79617,
     "mamlekate": 105794,
-    "twitter_neviss": 62680,
-    "insiderpaper": 46778,
+    "twitter_neviss": 62681,
+    "insiderpaper": 46780,
     "disclosetv": 22521,
     "mohem_mat": 148645,
     "persiannbloomberg": 74642,
     "mazene": 125299,
-    "negaaraan_ac": 13182,
-    "aqvalanam": 35589,
+    "negaaraan_ac": 13184,
+    "aqvalanam": 35596,
     "factnameh": 6683,
     "hooshvand": 861,
     "masoudsharings": 1302,
@@ -41,326 +41,25 @@
     "wbnet": 108259,
     "nooshdaroo_web": 1856,
     "sut_tw": 157849,
-    "dirty_kids": 410652,
+    "dirty_kids": 410657,
     "jebhe_parsi": 44252,
     "futballbadtv": 275798,
-    "rapkiingnews": 105920,
-    "koz_lism": 31867,
+    "rapkiingnews": 105922,
+    "koz_lism": 31868,
     "comentive": 45263,
-    "dailyofethnicjokes": 8746,
-    "chehreye_shahrestan": 44556,
+    "dailyofethnicjokes": 8748,
+    "chehreye_shahrestan": 44558,
     "shaantaazhgar": 12313,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134034,
-    "officialpersiatwiter": 542331,
-    "footfun2020": 202537
+    "uttweet": 134035,
+    "officialpersiatwiter": 542338,
+    "footfun2020": 202539
   },
   "recent_posts": [
-    {
-      "ts": 1798554572.0,
-      "hash": "19b255b6cc38ec5b865d6a93",
-      "norm_text": "با این اوصاف پس دلمون واسه بنزین لیتری 10 هزار هم تنگ میشه",
-      "channel": "koz_lism",
-      "msg_id": 31860,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4786
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798554611.0,
-      "hash": "8585670dc184e775a81beec7",
-      "norm_text": "چه رقابت جذابی بشه بین کوبا ، جمهوری اسلامی و منچستر یونایتد واسه سقوط نکردن",
-      "channel": "dirty_kids",
-      "msg_id": 410565,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4787
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798554776.0,
-      "hash": "210fed79c23d36ca979826ca",
-      "norm_text": "سونی بدون کسب اجازه ی گیمرها از اطلاعات آن ها برای تعلیم هوش مصنوعی استفاده می کند اگر اهل بازی با پلی استیشن هستید، از این به بعد در فرایند آموزش هوش مصنوعی سونی هم مشارکت خواهید داشت؛ چه دل تان بخواهد و چه نه سونی با تغییر سیاست نامه ی حریم خصوصی پلی استیشن، به خودش اجازه داده از اطلاعات شخصی بازیکنان برای توسعه و آموزش مدل های هوش مصنوعی استفاده کند اما این شرکت چه اطلاعاتی از بازیکنان جمع آوری می کند؟ تصاویر ضبط شده از روند بازی، اقدامات شما در دنیای بازی و حتی نحوه ی گشت وگذارتان در منوها بازی هایی که تجربه می کنید، موسیقی هایی که می شنوید و محتوایی که دانلود می کنید یا به اشتراک می گذاری",
-      "channel": "nooshdaroo_web",
-      "msg_id": 1850,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        835,
-        836
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798555131.0,
-      "hash": "cc15dd6f403124cb5cba955f",
-      "norm_text": "بخرید تا بریزه",
-      "channel": "mazene",
-      "msg_id": 125281,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1905
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798555191.0,
-      "hash": "c9dc3da3db2808fd8c1d6a76",
-      "norm_text": "ترامپ الان ایران به شدت در تلاش است تا به توافقی دست پیدا کند؛ توافقی که برای ایالات متحده و در واقع برای تمام جهان، تاریخی و افسانه ای خواهد بود اما ایرانی ها به امید اینکه دموکرات ها همچنان حزب جمهوری خواه را به انواع مجازات ها و سرزنش ها تهدید کنند، از توافق خودداری می کنند این نشانه عظیم ضعف و چنددستگی در داخل ایالات متحده، به مثابه یک گواهی امید است که تا زمانی که این امید از ذهن های آن ها محو نشود، دستیابی به توافق را غیرممکن خواهد کرد ما با ایران در خط یک یاردی یک قدمی هدف قرار داریم ارتش ایران از بین رفته، اقتصادش نابود شده، نفتش از دست رفته، پولش تمام شده و روحیه اش فروپاشیده است؛ تنه",
-      "channel": "mohem_mat",
-      "msg_id": 148604,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1907
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798555209.0,
-      "hash": "850efbe0f3ffea055c2f8913",
-      "norm_text": "به من گفتی غمگینی ولی با دیگری خندیدی امیدوارم همیشه شاد باشی ولی اینکه من را فقط برای غم هایت خواستی غمگین ترم کرد این آدرهند",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542192,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4788
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798556558.0,
-      "hash": "4e91979b9e686633d32b6d3f",
-      "norm_text": "ترامپ ایران به شدت تمایل به دستیابی به یک توافق دارد، توافقی که برای ایالات متحده و در واقع، برای کل جهان، یک دستاورد بی نظیر خواهد بود، اما آن ها به دلیل تهدیدهای مداوم دموکرات ها به حزب جمهوری خواه با انواع و اقسام انتقام ها و تحقیرها، در این زمینه تعلل می کنند این نشانگر فوق العاده ضعف و تفرقه در داخل ایالات متحده، یک گواهی امید است که تا زمانی که این امید از ذهن های بسیار پلید آن ها رخت بربندد، دستیابی به یک توافق را غیرممکن خواهد کرد ما در آستانه دستیابی به توافقی با ایران هستیم، ارتش آن ها نابود شده، اقتصادشان از بین رفته، نفتشان از بین رفته، پولشان از بین رفته، روحیه آن ها از بین رفته ا",
-      "channel": "persiannbloomberg",
-      "msg_id": 74600,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1910
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798555561.0,
-      "hash": "3b84dc5bc8a247f364a05567",
-      "norm_text": "وقتی میفهمی دوست دخترت ماشین خریده m",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542194,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4790
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798555859.0,
-      "hash": "6caa2ee44d24b258f3501552",
-      "norm_text": "اونس طلای جهانی",
-      "channel": "mazene",
-      "msg_id": 125284,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1908
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798555931.0,
-      "hash": "ced3aa75a49e4245a352adf4",
-      "norm_text": "یه چالش بریم",
-      "channel": "rapkiingnews",
-      "msg_id": 105881,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4791
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798555981.0,
-      "hash": "43298080d2ff144c5fdfd38f",
-      "norm_text": "قبلترها یک مراجع تلفنی داشتم، میگفت همسرم به شدت ناسازگار شده و همش بهم تهمت شکاک بودن میزنه بهش گفتم الان کجاست؟ گفت رفته خرید گفتم تو کجایی گفت دارم یواشکی تعقیبش میکنم ببینم راست گفته یا نه همیشه اینکه حاضر نیستیم مشکلات خودمون رو قبول کنیم زندگی و روابطمون رو نابود میکنه کاتسوموتو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542195,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4792
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798556449.0,
-      "hash": "53566cf0beab416ee94e3204",
-      "norm_text": "250 بار خود حرومزادت، ننه جندت، پدر کصکشت و رهبر کصپر شده ات رو گاییدم",
-      "channel": "dirty_kids",
-      "msg_id": 410570,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4793
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798556473.0,
-      "hash": "bc11dec9e5d74924d60751ac",
-      "norm_text": "breaking zelensky warns russia planning massive attack before new year ceasefire read follow for more news",
-      "channel": "insiderpaper",
-      "msg_id": 46761,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1909
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798556558.0,
-      "hash": "f36e4a53d535bb97223070f7",
-      "norm_text": "خواهر جاویدنام سپهر ابراهیمی برادر من شهید نیست و جاویدنام است در واکنش به سواستفاده صدا و سیما از جاویدنامان بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74601,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1911
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798556558.0,
-      "hash": "ea8f52dee9e032333a0571c1",
-      "norm_text": "شاخه جدید تشکیل شده ارتش اسراییل که مبتنی بر هوش مصنوعی است، هدف خود را تهیه حدود 1 میلیون پهپاد، 10 هزار ربات زمینی و 1 هزار شناور دریایی خودکار تا پایان سال 2028 عنوان کرده است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74603,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1912
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798556719.0,
-      "hash": "3735b7ee349cc173f935e9e6",
-      "norm_text": "سه میش تو خورده می شه، داستان من گفته می شه چوپانی در بهای سه میش از دختری روستایی امری نامشروع می خواسته است دختر این گونه به چوپانی جواب می دهد که سه میش تو خورده می شه، داستان من گفته می شه امثال و حکم نگاران",
-      "channel": "negaaraan_ac",
-      "msg_id": 13176,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        837
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798556821.0,
-      "hash": "b9476aa4b3088a59205a6266",
-      "norm_text": "طرف قشنگ پتانسیل اینو داره به یکی از کاراکترای tekken تبدیل بشه امین",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542197,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4794
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798556874.0,
-      "hash": "2ae72c16bc92ec6f1a50c6dd",
-      "norm_text": "جلسه شورای امنیت سازمان ملل متحد در مورد حملات آمریکا به کوبا برگزار شد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40685,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1913
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798556878.0,
-      "hash": "ae6508c67602aa95ee0f3256",
-      "norm_text": "ولید فارس، تحلیلگر فاکس نیوز چند هفته دیگر آمریکا اخلاق را به مردم ایران نشان می دهد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74604,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1914
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798556927.0,
-      "hash": "3b6742345575838624fd46e7",
-      "norm_text": "به اصفهانیه میگن دوست داری بابات بمیره بهت ارث برسه؟ میگه آره ولی بیشتر دوست دارم بکشنش که هم دیه بگیرم هم ارث",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8677,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4795
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798556994.0,
-      "hash": "c2bf1074d6a682e698715e67",
-      "norm_text": "دانش نامه شاهنامه دیجی کالا صدرنشین فروش در بلک فرایدی شد دانش نامه مصور شاهنامه، اثر یاسر مالی که با همکاری دیجی کالا و نشر سایان منتشر شده، در صدر پرفروش ترین کتاب های دو ماه اخیر این فروشگاه اینترنتی قرار گرفت به گفته دیجی کالا، تیراژ اولیه 30 هزار نسخه ای این اثر در کمتر از سه ماه به مرحله چاپ دوم رسیده است مجموع فروش آنلاین و حضوری این کتاب از 28 هزار نسخه گذشته که بیش از نیمی از آن از مهرماه در دیجی کالا فروخته شده است شاهنامه در بلک فرایدی نیز با فروش هزاران جلد صدرنشین شد دیجی کالا در آبان و آذر نزدیک به 500 هزار جلد کتاب فروخته است کتاب های تکه هایی از یک کل منسجم ، مرگ ایوان ایلیچ ، ",
-      "channel": "startup360",
-      "msg_id": 10652,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        838
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798557082.0,
-      "hash": "54a1e76c412ecb29bbba9923",
-      "norm_text": "گفتگوی تلفنی وزرای خارجه ایران و امارات",
-      "channel": "mazene",
-      "msg_id": 125286,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1915
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798557121.0,
-      "hash": "15e4faa01b17e96349d280fa",
-      "norm_text": "breaking putin expressed solidarity with havana in call with cuba s president kremlin read follow for more news",
-      "channel": "insiderpaper",
-      "msg_id": 46762,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1916
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798557178.0,
-      "hash": "07ce4998c55cfb88afb5699c",
-      "norm_text": "همگی پیش کسوت هستین به هر حال",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44547,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4796
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798557180.0,
-      "hash": "6c12a0f5a85d022ab1bae712",
-      "norm_text": "برنی سندرز به ترامپ اختیار حمله به ایران، ونزویلا و کوبا را نداری سناتور منتقد آمریکایی در گفتگو با شبکه سی ان ان آقای رییس جمهور، قانون اساسی را بخوانید شما اختیار حمله به کشور دیگری را ندارید نه ونزویلا نه ایران نه کوبا کنگره جدید با اکثریت دموکرات باید صریح اعلام کند که دیگر هیچ پولی برای جنگ های غیرقانونی ترامپ پرداخت نخواهند کرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74605,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1917
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798557206.0,
       "hash": "094c128121ee5dca071a5846",
@@ -6097,44 +5796,309 @@
         911
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798626769.0,
+      "hash": "db3554d2315f7098c7b576d4",
+      "norm_text": "french luxury conglomerate kering shares drop after ceo compares clients to cows read follow",
+      "channel": "insiderpaper",
+      "msg_id": 46779,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2047
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798626842.0,
+      "hash": "2ee635a27bb27836e019d1ba",
+      "norm_text": "واکنش جالب حمید لولایی به ویدیویی که با هوش مصنوعی ازش ساختن؛ نامردا این چه لباسیه تن من کردید",
+      "channel": "dirty_kids",
+      "msg_id": 410653,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5116
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798626842.0,
+      "hash": "6a9d9aa40a77e97f2d436c8a",
+      "norm_text": "ازدواج همزمان دو زن ایرانی به اسم شبنم و بهشته با صاحب یک زرگری در امارات براساس شبکه العربیه، این دو زن پیش صاحب زرگری کار می کردند که عاشق اون میشن و باهم باهاش ازدواج میکنند",
+      "channel": "dirty_kids",
+      "msg_id": 410654,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5117
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798626914.0,
+      "hash": "e9b3f71ba2148c5a28733030",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44557,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5118
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798627114.0,
+      "hash": "a126d57564b0bebc75ef420d",
+      "norm_text": "این که تو بازار دلار کاغذی چنده اصلا اهمیتی نداره مهم اونه که دلار در کالا چه رقمی باشه یک نمونه قیمت mdfدر چین 12دلاره یعنی با دلار 300تومنی میشه3600 اما تو ایران کمترین قیمت 10 تومنه یعنی داره با دلار 900 تومنی محاسبه میشه فقط mdf نیستها،همه ی کالاها الان همینه دلار 300؟ هه",
+      "channel": "twitter_neviss",
+      "msg_id": 62681,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2048
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798627187.0,
+      "hash": "f01b04e9ca4bedfd81cb2323",
+      "norm_text": "میدونید چرا بابانویل داریم ولی مامان نویل نداریم؟ چون بعیده یه زن یه لباس رو هرسال بپوشه خخخخخخخ",
+      "channel": "koz_lism",
+      "msg_id": 31868,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5119
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798627236.0,
+      "hash": "5953ca6eeee169b5968caa7d",
+      "norm_text": "خود نظام هم متوجه شده باید از مکانیزم کسشر دفاعی استفاده کنه",
+      "channel": "aqvalanam",
+      "msg_id": 35591,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        912
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798627326.0,
+      "hash": "a817d1161b132e66f35f9a5f",
+      "norm_text": "به به بازار باشه آقای لیلاز پس بی دلیل نبود moka",
+      "channel": "uttweet",
+      "msg_id": 134035,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5120
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798627446.0,
+      "hash": "c7828584dce5064f7d590cee",
+      "norm_text": "من واقعا اپسیلونی درک از ستایش فصل های سرد ندارم فصلی که خونه سرده، بیرون سرده، همه جا سرد و بی روحه، نه میشه طبیعت رفت، هوا آکنده از آلودگی و بیماریه، آدما مدام سرفه می کنن و جهان انگار به یه دوره طولانی از ناخوشی فرورفته حتی میل آدم به زندگی هم سرده neolo",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542333,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5121
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798627669.0,
+      "hash": "50bd3114f4d6340a42d3a454",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8747,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5122
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798627800.0,
+      "hash": "77f3b7930f43f435186f7e25",
+      "norm_text": "روز خوبی برای لر بودن نیست با این وضعیت جوکای چنل",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8748,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5123
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798627820.0,
+      "hash": "d19114e40b5e504b73c6a1a7",
+      "norm_text": "الساندرو دل پیرو دوست داره فوتبال به جای 11 به 11، با 10 بازیکن در مقابل 10 بازیکن برگزار بشه؛ بعضی از بازی ها واقعا خسته کننده ان و بیش از حد تاکتیکی شدن من از این مدل فوتبال لذت نمی برم تیم ها سه چهار دقیقه فقط توپ رو حفظ می کنن و خیلی آروم جلو می رن، در حالی که تیم حریف عقب می کشه و با یه خط دفاعی منظم منتظر می مونه دوست دارم فوتبال رو آزادتر و با لذت و هیجان بیشتری ببینم ریک",
+      "channel": "footfun2020",
+      "msg_id": 202538,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5124
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798627897.0,
+      "hash": "a5d8b7a006196db34b9bc75d",
+      "norm_text": "از شنبه هفته آینده قراره اینترنت ها 40 درصد گرون تر بشه",
+      "channel": "rapkiingnews",
+      "msg_id": 105921,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5125
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798628019.0,
+      "hash": "d8166742f72002ee0df08347",
+      "norm_text": "هر وقت هم ردیف رییسی میشه یه نیترو میزنه تیک آف میکنه چندصدمتر جلوتر gtr vs supra",
+      "channel": "aqvalanam",
+      "msg_id": 35593,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        913
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798628121.0,
+      "hash": "500e6761039f8c378718e329",
+      "norm_text": "زنار کمربندی ویژه مسیحیان بوده و در کشورهای اسلامی بر کمر خود می بسته اند تا از مسلمانان تشخیص داده شوند، چیزی نوار مانند از جنس کتان یا ابریشم که کشیشان از دور گردن خود گذرانیده و دو سر آن را در جلوی سینه آویزان می کنند و به صلیب وصل است و البته به معنی کمربند زرتشتیان نیز آمده است عید مسیح رویش و عودالصلیب زلف رومی سلب حمایل و زنار در برش خاقانی بگویش که گفت او به خورشید و ماه به زنار و زردشت و فرخ کلاه فردوسی نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13184,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        914
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798628166.0,
+      "hash": "d3c9856bcf0df7d056a39ffd",
+      "norm_text": "حاجی آرمین 2afm حق داشت بعد شکست عشقی اونجوری جیغ میزد دهنم داره سرویس میشه houman",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542335,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5126
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798628189.0,
+      "hash": "9be27b9a75d40fac671c4d6d",
+      "norm_text": "just in bank of india hit by cyberattack hackers reportedly bypassed its multi factor authentication system and stole over 550 000 from 67 customer accounts through 175 unauthorized transactions indian media reports follow",
+      "channel": "insiderpaper",
+      "msg_id": 46780,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2049
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798628222.0,
+      "hash": "44de19b30bb2e9afceb76687",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44558,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5127
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798628509.0,
+      "hash": "e863dc7dd8db34c4ba1f2a13",
+      "norm_text": "چون تصورش سخته زیادن دیگه تصورش سخته چون کلیشه تثبیت شده وجود داره کلیشه تثبیت شده با زور و اختناق ایجاد شده زور و اختناق واکنش های تقابلی رو بیشتر می کنه واکنش های تقابلی هویت های جدید شکل میده زشته تو خاورمیانه دختر باشی این چیزارو ندونی",
+      "channel": "aqvalanam",
+      "msg_id": 35594,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        915
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798628526.0,
+      "hash": "5ceed32bc8641ec5e515e526",
+      "norm_text": "بتول عزیزم و همسر جوانم چراصبر نکردی از ماموریت شیراز مراجعت کنم و 1321 2 11 چشم ازجهان بربستی و چهار فرزندت را تنها گذاشتی سروان ایرانپور تاریخ میتونه و باید برای رفتن بتول و تنهایی سروان ایرانپور گریه کنه امروز نه سروان هست و احتمالا نه چهار بچه ای که",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542336,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5128
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798628542.0,
+      "hash": "73af24ed1a138aac98309ec4",
+      "norm_text": "سرمربی تیم والیبال شهرداری ارومیه کیک و ساندیس بازیکنا رو از تجمعات شبانه جمع می کنیم rgh",
+      "channel": "footfun2020",
+      "msg_id": 202539,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5129
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798628886.0,
+      "hash": "0cea681bf817ea6a46d1c91d",
+      "norm_text": "اینکه پسرا میتونن برن جلو واقعا یه آپشن خیلی خوبه واسشون ما دخترا انتخاب کردنمون مثل انتخاب واحده، از بین گزینه های موجوده شیرین یه لحظه",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542337,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5130
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798629009.0,
+      "hash": "be1c392d25746ba3be1e1ff7",
+      "norm_text": "اینکه یه کشور رو مثل لیلی ببینی و نسبت بهش مجنون باشی، یه فضیلت نیست، که بعد بخوای پزش رو بدی، یه اختلال روانیه ولی حتی همون مجنون هم نمی گفت خوب و بد لیلی رو با هم میخوام، میگفت لیلی هیچ نقصی نداره اینکه بگی بد داره ولی بدش هم میخوام، یعنی مشکلت از جنون",
+      "channel": "aqvalanam",
+      "msg_id": 35595,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        916
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798629239.0,
+      "hash": "e74d4b94c6db202ca50c82e0",
+      "norm_text": "بی نقص فرض کردن یه جور کوریه کور نهایتا میفته تو چاه وقتی افتاد تو چاه انکار نمیکنه که چاهه ولی بدی ها رو دوست داشتن اینه که بیفته تو چاه، بعد بگه چاه بهشته این باعث میشه چاهه رو هیچوقت پر نکنند شخص پرستی خیلی بهتر از جهنم پرستیه",
+      "channel": "aqvalanam",
+      "msg_id": 35596,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        917
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798629246.0,
+      "hash": "e41ea8812712871822d83a4a",
+      "norm_text": "از همه 30 ساله هایی که توی 18 سالگی فکر میکردم پیرن عذر میخوام و یاد گرفتم دیگه راجع به 40 ساله ها از این غلطا نکنم maryam",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542338,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5131
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "ir_breakingnews/40639",
-    "mohem_mat/148500",
-    "mohem_mat/148501",
-    "officialpersiatwiter/541933",
-    "twitter_neviss/62596",
-    "mohem_mat/148502",
-    "officialpersiatwiter/541936",
-    "mohem_mat/148503",
-    "uttweet/133885",
-    "geopoliticintel/13608",
-    "ir_breakingnews/40640",
-    "officialpersiatwiter/541937",
-    "footfun2020/202429",
-    "mohem_mat/148504",
-    "wbnet/108232",
-    "officialpersiatwiter/541938",
-    "koz_lism/31841",
-    "officialpersiatwiter/541939",
-    "ir_breakingnews/40641",
-    "ir_breakingnews/40642",
-    "mohammadaleph/3653",
-    "ir_breakingnews/40643",
-    "aqvalanam/35530",
-    "wbnet/108233",
-    "negaaraan_ac/13163",
-    "koz_lism/31842",
-    "mohem_mat/148505",
-    "uttweet/133886",
-    "mohem_mat/148506",
-    "officialpersiatwiter/541940",
-    "officialpersiatwiter/541941",
-    "officialpersiatwiter/541942",
-    "mohem_mat/148507",
-    "sut_tw/157623",
-    "uttweet/133887",
     "footfun2020/202430",
     "ir_breakingnews/40644",
     "sut_tw/157625",
@@ -8099,6 +8063,41 @@
     "comentive/45263",
     "aqvalanam/35589",
     "uttweet/134034",
-    "officialpersiatwiter/542331"
+    "officialpersiatwiter/542331",
+    "insiderpaper/46779",
+    "dirty_kids/410653",
+    "dirty_kids/410654",
+    "chehreye_shahrestan/44557",
+    "dirty_kids/410655",
+    "aqvalanam/35590",
+    "officialpersiatwiter/542332",
+    "twitter_neviss/62681",
+    "koz_lism/31868",
+    "aqvalanam/35591",
+    "uttweet/134035",
+    "officialpersiatwiter/542333",
+    "negaaraan_ac/13183",
+    "dailyofethnicjokes/8747",
+    "officialpersiatwiter/542334",
+    "dailyofethnicjokes/8748",
+    "ir_breakingnews/40692",
+    "footfun2020/202538",
+    "aqvalanam/35592",
+    "rapkiingnews/105921",
+    "aqvalanam/35593",
+    "negaaraan_ac/13184",
+    "officialpersiatwiter/542335",
+    "insiderpaper/46780",
+    "chehreye_shahrestan/44558",
+    "aqvalanam/35594",
+    "officialpersiatwiter/542336",
+    "footfun2020/202539",
+    "dirty_kids/410656",
+    "dirty_kids/410657",
+    "rapkiingnews/105922",
+    "officialpersiatwiter/542337",
+    "aqvalanam/35595",
+    "aqvalanam/35596",
+    "officialpersiatwiter/542338"
   ]
 }
