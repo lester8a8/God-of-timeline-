@@ -4,19 +4,19 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40724,
+    "ir_breakingnews": 40727,
     "geopoliticintel": 13609,
-    "bbtoday": 99973,
+    "bbtoday": 99975,
     "vahidonline": 79628,
     "mamlekate": 105802,
     "twitter_neviss": 62686,
     "insiderpaper": 46793,
-    "disclosetv": 22525,
+    "disclosetv": 22526,
     "mohem_mat": 148690,
     "persiannbloomberg": 74659,
     "mazene": 125310,
     "negaaraan_ac": 13186,
-    "aqvalanam": 35611,
+    "aqvalanam": 35612,
     "factnameh": 6683,
     "hooshvand": 864,
     "masoudsharings": 1302,
@@ -41,13 +41,13 @@
     "wbnet": 108269,
     "nooshdaroo_web": 1860,
     "sut_tw": 157902,
-    "dirty_kids": 410718,
+    "dirty_kids": 410727,
     "jebhe_parsi": 44260,
     "futballbadtv": 275798,
-    "rapkiingnews": 105975,
+    "rapkiingnews": 105976,
     "koz_lism": 31881,
     "comentive": 45288,
-    "dailyofethnicjokes": 8750,
+    "dailyofethnicjokes": 8754,
     "chehreye_shahrestan": 44563,
     "shaantaazhgar": 12322,
     "gamenei": 459,
@@ -55,227 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134085,
+    "uttweet": 134086,
     "officialpersiatwiter": 542455,
-    "footfun2020": 202581
+    "footfun2020": 202584
   },
   "recent_posts": [
-    {
-      "ts": 1798619160.0,
-      "hash": "9103d85c05207a4a358b0e11",
-      "norm_text": "بخش خصوصی به سند سامان دهی تبلیغات دیجیتال انتقاد کرد نمایندگان بخش خصوصی در روز پایانی نمایشگاه تبلیغات، برندینگ و بازاریابی، به الزام حضور کانون های آگهی، محدودیت قراردادهای مستقیم و دریافت عوارض از تراکنش های تبلیغاتی انتقاد کردند آنها هشدار دادند این مقررات ممکن است هزینه کسب وکارها را افزایش دهند و بازار غیررسمی را گسترش دهند سند سامان دهی تبلیغات دیجیتال، عبور دست کم 50 درصد از ارزش بازار تبلیغات از مسیر بازارگاه های مجاز طی دو سال و اختصاص دست کم 10 درصد از فضای تبلیغاتی رسانه ها و پلتفرم ها به کالاها و پیام های مروج ارزش های اسلامی و ایرانی را پیش بینی کرده است زهرا محسن پور، عضو کمیته",
-      "channel": "startup360",
-      "msg_id": 10663,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        896
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798619226.0,
-      "hash": "da780e8ca164850ba68b8c50",
-      "norm_text": "کی به این مدیر عاملا گفته محدوده ونک تا جردن جای مناسبی برای شرکت زدنه؟ آوا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542308,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5060
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798619408.0,
-      "hash": "8778fc88a6aaed3ed0611045",
-      "norm_text": "د آخه گوزو hanieع",
-      "channel": "sut_tw",
-      "msg_id": 157825,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5061
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798619433.0,
-      "hash": "08e3a80b4815f050268265b4",
-      "norm_text": "باور میکنید فردا دوباره پنجشنبه ست ؟",
-      "channel": "rapkiingnews",
-      "msg_id": 105917,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5062
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798619462.0,
-      "hash": "de8573bcb2ba4c90ea98691b",
-      "norm_text": "کوروش ذوالقرنین و سد یاجوج و ماجوج",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542309,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5063
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798619465.0,
-      "hash": "88f52ff53410441e9e35d01b",
-      "norm_text": "برای تنبیه بچه های خانواده خودشون هرچیزی رو ممکنه تجویز کنند، غیر از شلیک به سر",
-      "channel": "aqvalanam",
-      "msg_id": 35583,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        897
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798620025.0,
-      "hash": "87973f1bac27be5ec7435ef4",
-      "norm_text": "امسال تعداد کسایی که ارشد ثبت نام کردن از تعداد کسایی که کارشناسی ثبت نام کردن بیشتره مجنون",
-      "channel": "sut_tw",
-      "msg_id": 157827,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5064
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798620061.0,
-      "hash": "6d329e95feeb9d3a2f551c21",
-      "norm_text": "جوزپه ریتسو ایجنت فراتسی پیش فصل و قبل از ثبت قرارداد برای صحبت با گتوزو به فورملو محل تمرین لاتزیو رفته بودیم، گتوزو من و فراتسی رو متقاعد کرده بود تا باهاشون قرارداد ببندیم اما برای محکم کاری اجازه خروج به ما نداد و ما رو سه روز همونجا نگه داشت تا زمان نقل و انتقالات فرا برسه sm11",
-      "channel": "footfun2020",
-      "msg_id": 202533,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5065
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798620107.0,
-      "hash": "e52eddbb392c24780a053f04",
-      "norm_text": "وقتی اون سگی که 17 سال پیش تو دهات بهش یه تیکه نون خشک دادی می بینتت _the mohamahdi_",
-      "channel": "uttweet",
-      "msg_id": 134025,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5066
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798620122.0,
-      "hash": "fe05c123ea6600bb26c61e0d",
-      "norm_text": "شعور گاو vs شعور مسلمون",
-      "channel": "dirty_kids",
-      "msg_id": 410643,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5067
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798620122.0,
-      "hash": "a5c7937214f2fb0f72d357c8",
-      "norm_text": "عقل عرزشی ، غول مرحله آخر",
-      "channel": "dirty_kids",
-      "msg_id": 410644,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5068
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798620123.0,
-      "hash": "0bdb52bcfe6be0ff21047244",
-      "norm_text": "نمیدونم اسمش شور جوانیه یا دیوانگانی درخیابان تفسیرش با بینندگان ویدیو",
-      "channel": "dirty_kids",
-      "msg_id": 410645,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5069
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798620289.0,
-      "hash": "af1ac1c9a5fee0508796b6ef",
-      "norm_text": "just in india s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defenses reuters follow",
-      "channel": "insiderpaper",
-      "msg_id": 46777,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2038
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798620315.0,
-      "hash": "e0530775662dc9cb23a981aa",
-      "norm_text": "تو مصاحبه ی آخر، از مدیرعامل پرسیدم شما شرکت تون رو 5 سال دیگه کجا می بینید؟ آقای موبو",
-      "channel": "sut_tw",
-      "msg_id": 157828,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5070
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798620620.0,
-      "hash": "c9d909086f972083b862c123",
-      "norm_text": "میبینید چقدر به تخممونه کوبا داره چی میشه؟ کل دنیا هم به ما وقتی اینترنت نداشتیم همچین حسی داشتن jack wilson",
-      "channel": "sut_tw",
-      "msg_id": 157829,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5071
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798620721.0,
-      "hash": "8868ebdb331fb1ded5880408",
-      "norm_text": "یک آقایی اومد بنگاه میگه یک زمین دو هزار و خرده ایی متر تو همدان نزدیک گنجنامه دارم بنگاه محلی میگه متری 200 تا 300 می خرن، حساب کردن میشه بالای 500 میلیارد تومن پرسیدم چجوری خریدی میگه زمان جوانی با یک ماشین داغون تهاتر کردم بابا بزرگ کدومتون بوده همچین تهاتری کرده فارهه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542312,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5072
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798620917.0,
-      "hash": "b5e70c9873beafa82448b1f3",
-      "norm_text": "با این کتاب خوش گذشت چندین روایت از حیرت انسان در مواجهه با پیچیدگی جهان و تلاش اش برای فهم و شناخت هستی از کتاب های علمی و فلسفی که تنه به تنه ی ادبیات می زنند و در قالب روایت، مرز بین دانش و ادبیات رو محو می کنن خیلی خوشم میاد hamed",
-      "channel": "uttweet",
-      "msg_id": 134026,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5073
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798620920.0,
-      "hash": "ac1ad87829f924739dc2f26c",
-      "norm_text": "تو اینستا یه دختر لاغر داشت مرد ستیزی میکرد، یه نفر زیرش کامنت گذاشت بشنو از نی چون حکایت میکند سجی",
-      "channel": "sut_tw",
-      "msg_id": 157830,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5074
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798621082.0,
       "hash": "41e6eaa66909418ad6f68805",
@@ -6089,31 +5873,225 @@
         2167
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798666063.0,
+      "hash": "f7da2880ec8fb8243aeb8206",
+      "norm_text": "چالش حدس قومیت درجه سختی آسان",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8754,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5410
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798666976.0,
+      "hash": "9850ffeed3f7ca89dad9c9d0",
+      "norm_text": "تحقیقات روزنامه نیویورک تایمز نشان می دهد که ارتش اسراییل بارها اهدافی را در مناطق مسکونی و تجاری ایران مورد حمله قرار داده که در نتیجه آن دست کم 400 غیرنظامی کشته شده اند",
+      "channel": "bbtoday",
+      "msg_id": 99974,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2168
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798667023.0,
+      "hash": "547ca4ae68743e6808c26d82",
+      "norm_text": "لغو مرخصی شماری از نظامیان صهیونیست، استقرار سامانه های پدافند هوایی در دیمونا و استقرار پناهگاه های حفاظتی در مناطق شمالی فلسطین اشغالی گزارش شده است",
+      "channel": "bbtoday",
+      "msg_id": 99975,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2169
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798667040.0,
+      "hash": "9421a95f675706fb752a073c",
+      "norm_text": "تاکر کارلسون، مجری مشهور آمریکایی ایالات متحده بار دیگر در آستانه انجام موج جدیدی از حملات علیه ایران قرار دارد تصمیم گیری در این باره قرار است فردا در نشستی در واشنگتن انجام شود گفته می شود دونالد ترامپ، رییس جمهور آمریکا، به ازسرگیری عملیات گسترده نظامی تمایل پیدا کرده است؛ عملیاتی که ممکن است ظرف چند روز آینده آغاز شود پیت هگست، وزیر جنگ آمریکا، و برد کوپر، فرمانده سنتکام، پیشگامان تلاش برای آغاز جنگی جدید هستند هر دوی آن ها در تلاش بوده اند ترامپ را متقاعد کنند که بمباران بندر هاوانا در اوایل همین هفته، نشان دهنده قدرت نامحدود او به عنوان رییس جمهور آمریکاست هگست به ویژه در زمینه تاثیرگذار",
+      "channel": "uttweet",
+      "msg_id": 134086,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5411
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798667425.0,
+      "hash": "badddca4f842f1b1c45b464b",
+      "norm_text": "now californian ag rob bonta says that companies cannot break the law and use innovation as an excuse it s our duty and our responsibility to make sure children are safe offline and online as snap inc agrees to pay up to 500m settlement in child safety lawsuit read here",
+      "channel": "disclosetv",
+      "msg_id": 22526,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2170
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798667460.0,
+      "hash": "c078a6630ab83bca7618d771",
+      "norm_text": "سی ان ان به نقل از یک مقام آمریکایی فرماندهی مرکزی ایالات متحده جلسه ای در سطح بالا برای بررسی گزینه های نظامی در ایران برگزار کرد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40726,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2171
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798667552.0,
+      "hash": "46c91891ed51e353d0bd966a",
+      "norm_text": "گل دوم لیورپول به استون ویلا مک الیستر دقیقه 62 استون ویلا 2__2 لیورپول nas",
+      "channel": "footfun2020",
+      "msg_id": 202582,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5412
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798667674.0,
+      "hash": "03e41ac378c28be77ecb0c0b",
+      "norm_text": "قیمت بیت کوین پس از اینکه توسعه دهندگان تایید کردند که می توانند بیت کوین را بدون مسدود کردن کوین ها یا مسدود کردن تراکنش ها، در برابر کوانتوم مقاوم کنند، در حال افزایش است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40727,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2172
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668041.0,
+      "hash": "3da3ddae4487bd3de9f27e7b",
+      "norm_text": "دیگه نبینم سرورتو گرون بخری مطمنم این قیمتا رو باورتون نمیشه نامحدود یک ماهه تک کاربر 100 تومن نامحدود یک ماه سه کاربر 200 تومن یعنی خودتو خانوادتو با 200 تومن یک ماه وصل میکنی تازه نمیدونی که 20 تا هم لوکیشن متفاوت دارن همین الان از طریق رباتشون خریدتو انجام بده و زیر 1 دقیقه سرورتو تحویل بگیر",
+      "channel": "rapkiingnews",
+      "msg_id": 105976,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5413
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668494.0,
+      "hash": "a25c1aab5563676bafd70551",
+      "norm_text": "آتش بازی آبی ها در پورتمن رود تیم ژابی دوباره ترسناک شد nas",
+      "channel": "footfun2020",
+      "msg_id": 202583,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5414
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668541.0,
+      "hash": "383553e345c19de808e0ff15",
+      "norm_text": "همه چیز تو این مملکت غیر حضوریه حتی داماد تو عروسی خودش نگاه مهمونا عالیه",
+      "channel": "dirty_kids",
+      "msg_id": 410719,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5415
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668555.0,
+      "hash": "5a632d28b72ec56516097217",
+      "norm_text": "دعوای سحر امامی و سفیر ایران تو کوبا سر لفظ آقای ترامپ تو شبکه خبر سفیر اقای ترامپ باید بدونه که سحر امامی نگید اقای ترامپ اونم تو رسانه ملی و بخاطر احترام به رهبر شهید یه آدم بی تربیت رو با لفظ آقا صدا نمیکنن بگید ترامپ قمار باز سفیر ولی من دیپلماتم، ما برای وصل کردن آمدیمممم، نییی برای فصل کردن آمدیم سحر امامی بازم ربطی نداره خود عراقچی هم اومد اینجا نگفت آقای ترامپ سفیر منظورت چیه اشغال من خودم برادر شهیدم وا",
+      "channel": "dirty_kids",
+      "msg_id": 410720,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5416
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668588.0,
+      "hash": "0e2da3c0753ddb24aafca04f",
+      "norm_text": "تاکر کارلسون مجری مشهور نزدیک به ترامپ آمریکا در استانه اینه موج جدیدی از حملات رو علیه ایران شروع کنه و فردا تو واشنگتن راجبش تصمیم میگیرن ترامپ هم به حمله گسترده نظامی تمایل پیدا کرده و ممکنه تو چند روز اینده این حمله شروع بشه هگست، وزیر جنگ و کوپر فرمانده سنتکام خیلی تلاش میکنن که ترامپ رو برای شروع جنگ متقاعد کنن هگست علاقه زیادی به خون و خونریزی داره و از طریق دستیار ترامپ، ویدیوهای بسیار خشونت آمیز جنگی که تو اون انسانها با مهمات آمریکایی تکه تکه و سوزانده میشن رو نشون ترامپ میده و از طریق تحریک خودبزرگ بیینی ترامپ میخواد اونو برای حمله به ایران راضی کنه طرحی که هگست و کوپر درباره ایران ",
+      "channel": "dirty_kids",
+      "msg_id": 410721,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5417
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668610.0,
+      "hash": "abcd74742b4663ea0dbbcba4",
+      "norm_text": "یه دختر 14 ساله با دوستش رفتن ویلا دوست پسرش همراه با سه تا پسر دیگه و این ویدیو رو پست کردن تو تیک تاک",
+      "channel": "dirty_kids",
+      "msg_id": 410722,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5418
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668631.0,
+      "hash": "461ea7c7a16901dcee6285c5",
+      "norm_text": "این کلیپ، ماجرای دی ماه رو به زیباترین شکل به تصویر می کشه",
+      "channel": "dirty_kids",
+      "msg_id": 410723,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5419
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668722.0,
+      "hash": "b40775f8d64f8da386cb22e9",
+      "norm_text": "چه شیر پسری درود به شرفش گنگش بالا بود آقام ابو طاهر گناوه ای فارسی",
+      "channel": "dirty_kids",
+      "msg_id": 410724,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5420
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798668728.0,
+      "hash": "d7c8876aac3c8fa8fef2187d",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 410725,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5421
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798669211.0,
+      "hash": "22b45452b902b27c2d4a359a",
+      "norm_text": "طوفان قرمزها در نیمه دوم ویلاپارک به بدترین شکل ممکن سقوط کرد استون ویلا تو نیمه اول 2 0 جلو افتاد اما بعد از اخراج مینگز، کارشون سخت شد و لیورپول موفق شد کامبک بزنه nas",
+      "channel": "footfun2020",
+      "msg_id": 202584,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5422
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "mazene/125271",
-    "dailyofethnicjokes/8668",
-    "jebhe_parsi/44234",
-    "footfun2020/202465",
-    "mamlekate/105780",
-    "chehreye_shahrestan/44532",
-    "rapkiingnews/105842",
-    "twitter_neviss/62616",
-    "officialpersiatwiter/542050",
-    "dirty_kids/410474",
-    "dirty_kids/410475",
-    "mohem_mat/148536",
-    "officialpersiatwiter/542051",
-    "koz_lism/31851",
-    "rapkiingnews/105843",
-    "footfun2020/202466",
-    "footfun2020/202467",
-    "mohem_mat/148537",
-    "officialpersiatwiter/542052",
-    "mohem_mat/148538",
-    "ir_breakingnews/40671",
-    "footfun2020/202468",
     "twitter_neviss/62617",
     "jebhe_parsi/44235",
     "ir_breakingnews/40672",
@@ -8091,6 +8069,28 @@
     "ir_breakingnews/40723",
     "footfun2020/202581",
     "ir_breakingnews/40724",
-    "bbtoday/99973"
+    "bbtoday/99973",
+    "dailyofethnicjokes/8754",
+    "bbtoday/99974",
+    "bbtoday/99975",
+    "uttweet/134086",
+    "aqvalanam/35612",
+    "disclosetv/22526",
+    "ir_breakingnews/40725",
+    "ir_breakingnews/40726",
+    "footfun2020/202582",
+    "ir_breakingnews/40727",
+    "rapkiingnews/105976",
+    "footfun2020/202583",
+    "dirty_kids/410719",
+    "dirty_kids/410720",
+    "dirty_kids/410721",
+    "dirty_kids/410722",
+    "dirty_kids/410723",
+    "dirty_kids/410724",
+    "dirty_kids/410725",
+    "dirty_kids/410726",
+    "dirty_kids/410727",
+    "footfun2020/202584"
   ]
 }
