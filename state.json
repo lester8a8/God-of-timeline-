@@ -12,9 +12,9 @@
     "twitter_neviss": 62685,
     "insiderpaper": 46793,
     "disclosetv": 22524,
-    "mohem_mat": 148679,
+    "mohem_mat": 148680,
     "persiannbloomberg": 74655,
-    "mazene": 125304,
+    "mazene": 125305,
     "negaaraan_ac": 13185,
     "aqvalanam": 35605,
     "factnameh": 6683,
@@ -38,13 +38,13 @@
     "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
     "startup360": 10668,
-    "wbnet": 108266,
+    "wbnet": 108268,
     "nooshdaroo_web": 1859,
-    "sut_tw": 157889,
-    "dirty_kids": 410686,
-    "jebhe_parsi": 44257,
+    "sut_tw": 157890,
+    "dirty_kids": 410689,
+    "jebhe_parsi": 44258,
     "futballbadtv": 275798,
-    "rapkiingnews": 105947,
+    "rapkiingnews": 105951,
     "koz_lism": 31874,
     "comentive": 45277,
     "dailyofethnicjokes": 8749,
@@ -55,215 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134063,
-    "officialpersiatwiter": 542409,
-    "footfun2020": 202554
+    "uttweet": 134068,
+    "officialpersiatwiter": 542418,
+    "footfun2020": 202556
   },
   "recent_posts": [
-    {
-      "ts": 1798576509.0,
-      "hash": "2ac37689e271a7e50b319f82",
-      "norm_text": "ایران آزاد بشه این پلیس های خوبمون رو هم برمیگردونیم جای این آدم کشا میزاریم که کنارشون احساس امنیت کنید",
-      "channel": "dirty_kids",
-      "msg_id": 410614,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4945
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798576536.0,
-      "hash": "6b1e14b8eb9eff406e4b6e1b",
-      "norm_text": "یه کاپشن اکسم برام خریده بود به جون خودم اونو کلا سه بار پوشیده بود از سه سال پیش امروز اینجوری بودم کاپشن مشکی نپوشم و سفید بپوشم الان توی داروخونه دیدمش اون کاپشن هم تنم بود الان فکر می کنه من فقط این کاپشن رو دارم و از سه سال پیش یه سره دارم میپوشمش lilo",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542268,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4946
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798576537.0,
-      "hash": "5d2457e0864316d3d5241850",
-      "norm_text": "خبرنگار به وزیر آموزش و پرورش آیا تدابیری برای مقابله با سرمای کلاس های درس دارید؟ وزیر تدبیر نمیخواد دیگه، ناترازیه لباس گرم بپوشید sahn",
-      "channel": "uttweet",
-      "msg_id": 134005,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4947
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798576793.0,
-      "hash": "27e1bd8f0ca4affad53adb46",
-      "norm_text": "just in fbi is investigating a cyberattack at google in which a hacker stole proprietary code from two of its most advanced ai models ft follow",
-      "channel": "insiderpaper",
-      "msg_id": 46772,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1975
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798577136.0,
-      "hash": "c75c81c3fda7471a550283b1",
-      "norm_text": "خبرگزاری فارس پیگیری های مشخص کرد آمریکا 3 هفته پیش از طریق 3 واسطه به ایران نامه ای درباره مذاکرات ارسال کرده در پایان پیام مذکور شماره واتساپی داده شده تا ایران با طرف آمریکایی تماس برقرار کند و بی واسطه مذاکره نماید، اما از طرف ایران توجهی به این نامه",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542270,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4948
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798577401.0,
-      "hash": "c96ab156a6cd9808316a0e01",
-      "norm_text": "سعی نکنین بفهمین ترامپ چی می خواد ما سر این خیلی وقت گذاشتیم از سری توصیه های یک ایرانی به مردم کوبا vahid",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542271,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4949
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798577466.0,
-      "hash": "9289f2adca40cd568302398a",
-      "norm_text": "مثل اینکه این مصاحبه خیلی مرموش رو ناراحت کرد و فورا تو بازی امشب گل زد rgh",
-      "channel": "footfun2020",
-      "msg_id": 202521,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4950
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798577570.0,
-      "hash": "df91ad76eb7c163ca3dee153",
-      "norm_text": "جالبه دامن و سوتین و آرایش، نشونه زن بودنه ولی کروموزوم xx و رحم و واژن نشونه فاشیسم _آزادچهر_",
-      "channel": "uttweet",
-      "msg_id": 134006,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4952
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798577821.0,
-      "hash": "f7a169740bc2106dc947de15",
-      "norm_text": "یک تشک برقی داریم که از زیر گرمت میکنه یک پتوی برقی هم کادو گرفتم که از بالا گرم میکندت شبا موقع خواب احساس نان در تستر را دارم وقتی هردو رو روشن میکنم ams",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542273,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4953
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798577837.0,
-      "hash": "0409a8a422ce327dfee59395",
-      "norm_text": "عصبانیت عضوکمیسیون امنیت ملی مجلس از دیدار مرعشی ویتکاف",
-      "channel": "mazene",
-      "msg_id": 125295,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1976
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798577997.0,
-      "hash": "92aeea04802abf9a934a5ab2",
-      "norm_text": "نتیجه زنده تاتنهام 1__1 برایتون مرموش کوستولاس این پست اپدیت میشه nas",
-      "channel": "footfun2020",
-      "msg_id": 202522,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4954
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798578012.0,
-      "hash": "5f212250f9d5cadad7a7f686",
-      "norm_text": "آقا این روزا حواستون به بازار مس باشه، خیلیا میگن سودش می تونه از طلا هم بیشتر بشه من خودم یه مقدار از صراف خریدم؛ کلا دو دقیقه وقت گرفت و مستقیم با ریال خرید زدم امنیتش هم بالاست و خیالم راحته راستی الان به کاربرای جدیدش 25 گرم مس هم هدیه میده شمام اگه می خواید از بازار جا نمونید این لینکش",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542274,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4955
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798578013.0,
-      "hash": "be0f5b5ff619bdf2d16cf1f7",
-      "norm_text": "هر چی تو ذهنته بگو، ادوینو می سازه عکس ویدیو موسیقی، حتی با خواننده جواب سوال، متن، word، excel و ارایه gpt، claude و gemini هم توی پلن پلاس 30 سکه هدیه برای 500 نفر اول مثلا یه آهنگ و 10 تا عکس 30٪ تخفیف ماه اول تا 14 دی edvino30 فارسی، با پرداخت ریالی رایگان شروع کن",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542275,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4956
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798578150.0,
-      "hash": "4a8778176ae2826e36a242e8",
-      "norm_text": "چیزی نیست بخواب، صدای جنگنده اس",
-      "channel": "rapkiingnews",
-      "msg_id": 105907,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4957
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798578412.0,
-      "hash": "aa479cbdbd9abc0f8d800524",
-      "norm_text": "نیچه من مخالف رابطه جنسی نیستم چیزی که از آن متنفرم مردی است که آن را گدایی می کند و بدین سان خود را تسلیم زنی اغواگر می کند و اجازه می دهد که زن از طریق شهوتش او را کنترل کند",
-      "channel": "dirty_kids",
-      "msg_id": 410621,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4958
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798578435.0,
-      "hash": "bd3a9d2595e2b727277ff15c",
-      "norm_text": "نتیجه زنده منچستر سیتی 0__0 اورتون nas",
-      "channel": "footfun2020",
-      "msg_id": 202523,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4959
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798578613.0,
-      "hash": "2744e0fc87ef5c244cf052ce",
-      "norm_text": "می دونستی باشگاهی در آفریقا وجود داره که تو دو سال، تو سه کشور مختلف قهرمان لیگ شده ؟ می دونستی باشگاهی تو انگلیس وجود داره که با دو سرمربی هدایت می شه ؟ می دونستی یک بازی رسمی بین لیورپول و بارسلونا بخاطر یک برنامه تلویزیونی رسما به تعویق افتاد ؟ تو این کانال، علاوه بر روایت های کمتر شنیده شده، با مثال های فوتبالی به اعماق رازهای روان شناسی پی میبریم و همچنین نگاهی داریم به تاریخ و سیاست، و بررسی ویژه ی دربی های مهم جهان فوتبال",
-      "channel": "footfun2020",
-      "msg_id": 202524,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4960
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798578766.0,
       "hash": "373a8e5385d2f12f79d2e6ac",
@@ -6087,35 +5883,214 @@
         5272
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798651742.0,
+      "hash": "465103a07f7a030f34a606f8",
+      "norm_text": "کیم جونگ اون رهبر کره شمالی چند روز پیش با 5000 تا سرباز پاشده رفته پیست اسکی ای که دخترش میره و اونجا این عکسارو با سربازاش گرفته و منتشر کرده",
+      "channel": "rapkiingnews",
+      "msg_id": 105948,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5273,
+        5274
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798652131.0,
+      "hash": "f0ae188798644d1c3cb85c81",
+      "norm_text": "حرکت کوهنورد ها به سمت قله های سراسر کشور وقتی هواشناسی اعلام می کنه اوضاع جوی خیلی خرابه و صعود میتونه باعث مرگ بشه mikasa ackerman",
+      "channel": "uttweet",
+      "msg_id": 134064,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5275
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798652341.0,
+      "hash": "c4d7c6d52efba28e81de1cb8",
+      "norm_text": "دلم می خواست بزنم زیر گریه خودم را آب کنم تا شاید آتشم خاموش شود روزها در راه؛ شاهرخ مسکوب آن؛",
+      "channel": "uttweet",
+      "msg_id": 134065,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5276
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798652424.0,
+      "hash": "d22ca3447de5f257b9b7c885",
+      "norm_text": "طرف زنگ زده بهم میگه من یه گوشی خریدم کد انتقال مالکیتش میاد برا شما بخونش برام مگه پشت گوشم مخملیه دزد بی شرف؟ محسن بخشنده مهربان",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542411,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5277
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798652582.0,
+      "hash": "a1644bbd411d82ddac640de7",
+      "norm_text": "من عاااشق درس خوندن برای فهمیدن و یاد گرفتنم؛ ولی همینکه سایه ی امتحان و نمره و کنکور میوفته روی درس، اون هیجانم برای یاد گرفتن از بین می ره انگار دنیای رنگی یادگیری یهو تبدیل به یه دنیای سیاه سفید می شه maryam",
+      "channel": "uttweet",
+      "msg_id": 134066,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5278
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798652710.0,
+      "hash": "a27a6c475c85ff2aeea69baa",
+      "norm_text": "گزارشگر عرب رفته اندونزی و این شهروند همچین صحنه نابی رو رقم زد",
+      "channel": "dirty_kids",
+      "msg_id": 410687,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5279
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798652760.0,
+      "hash": "22c1a1c4a8a71e53505e8253",
+      "norm_text": "داداشا دارن تلاش میکنن زنده بمونن",
+      "channel": "dirty_kids",
+      "msg_id": 410688,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5280
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798652761.0,
+      "hash": "bf3ac411150b289942f38c77",
+      "norm_text": "به گفته رسانه های اماراتی در صورت جدایی آزمون، شباب الاهلی قصد داره حسین زاده رو جذب کنه و جایگزین آزمون کنه مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202556,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5281
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798652788.0,
+      "hash": "90ed42ff629d6b8231220e5a",
+      "norm_text": "هوا هوای شالگردن، بوسه روی گردن، coffee date و قدم زدن های طولانیه",
+      "channel": "rapkiingnews",
+      "msg_id": 105950,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5282
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798652811.0,
+      "hash": "95a2a3990499b2e9afdc04f0",
+      "norm_text": "یاییر لاپید، وزیر امور خارجه اسراییل، به کنسولگری اسراییل در میامی دستور داده است بدون تایید قبلی، به سفرهای اعضای کنست یا خانواده هایشان رسیدگی نکند یا در آن ها کمک نرساند چرا این موضوع مهم است این دستور به تسوری سیسو، کنسول کل اسراییل در میامی، ابلاغ شده است؛ او مدیرکل سابق حزب لیکود است که در دوران دولت قبلی به عنوان منصوب سیاسی منصوب شد این دستور عمدتا به بنیامین نتانیاهو، رهبر اپوزیسیون، و همسرش سارا مربوط می شود پسر آن ها، یاییر، چند سالی است که در میامی ساکن است",
+      "channel": "mohem_mat",
+      "msg_id": 148680,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2114
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798653032.0,
+      "hash": "728f9a7912a23fd003bb25f6",
+      "norm_text": "اتفاقی عجیب در زمین فوتبال در سومالی حمله افراد مسلح به زمین بازی و کشتن یکی از بازیکنان زکریا احمد سهل بازیکن فوتبال، در جریان بازی تیم های جوانان کاران و دارالسلام در سومالی کشته شد افراد مسلح ناشناس در وقت های اضافه مسابقه وارد زمین شدند و به او شلیک کردند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542415,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5283
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798653181.0,
+      "hash": "f8a70556238da8a6f30ca18d",
+      "norm_text": "واسه دوستم خواستگار سنتی اومده، رفتن با پسره تو اتاق صحبت کنن، دوستم خیلی سریع و قاطع پرسیده هدف شما از ازدواج چیه؟ بنده خدا پسره هم هول شده، جملات رو پس و پیش گفته من از بچگی دوست داشتم تشکیل بچه بدم و خانواده داشته باشم فلوکستین عبیدی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542416,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5284
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798653278.0,
+      "hash": "ccc0b9ffb8fd7e0ee7586bcb",
+      "norm_text": "تتر 301 000",
+      "channel": "mazene",
+      "msg_id": 125305,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2115
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798653541.0,
+      "hash": "cb2913d75738783ff316a700",
+      "norm_text": "نتانیاهو از حمله به ایران حمایت می کنیم نتانیاهو تنها چند هفته پیش از انتخابات، طرحی برای عملیاتی قدرتمند در ایران آماده کردیم که می توانست به سقوط این نظام منجر شود این طرح فکر می کنم 6 بار به تعویق افتاده، اما آماده و تیزتر از شمشیر است تسنیم",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542417,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5285
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798653901.0,
+      "hash": "8a8dba7017d94472830368f5",
+      "norm_text": "",
+      "channel": "wbnet",
+      "msg_id": 108267,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        939
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798653902.0,
+      "hash": "608777f8fb68a64e0ee62db2",
+      "norm_text": "windroid؛ ویندوز 10 موبایل رو روی اندروید اجرا کن تصور کن بدون روت کردن گوشی و بدون نصب ماشین مجازی، بتونی ویندوز 10 موبایل رو داخل اندروید اجرا کنی پروژه متن باز windroid دقیقا همین کار رو انجام می ده نسخه arm64 ویندوز 10 موبایل رو با یک هسته اختصاصی اجرا می کنه؛ یعنی فایل های اصلی ویندوز دست نخورده باقی می مونن و برنامه ها مستقیما روی پردازنده گوشی اجرا می شن امکانات اجرای محیط ویندوز با منوی استارت و تنظیمات اجرای برنامه هایی مثل edge، word، excel و outlook نصب برنامه های ویندوز با فرمت appx، msix و xap انتقال فایل بین اندروید و ویندوز پشتیبانی از برنامه های قدیمی arm32 پشتیبانی از لمس، صدا",
+      "channel": "wbnet",
+      "msg_id": 108268,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        940
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798653924.0,
+      "hash": "4a918ab355fc243eb79d3796",
+      "norm_text": "نسلی که مامان باباش قسطی خونه دار شد، داره قسطی بوت میخره اسپایدرزن",
+      "channel": "uttweet",
+      "msg_id": 134068,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5286
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "insiderpaper/46716",
-    "sut_tw/157668",
-    "officialpersiatwiter/542007",
-    "dailyofethnicjokes/8667",
-    "rapkiingnews/105831",
-    "ir_breakingnews/40648",
-    "uttweet/133909",
-    "sut_tw/157669",
-    "persiannbloomberg/74557",
-    "negaaraan_ac/13167",
-    "rapkiingnews/105832",
-    "ir_breakingnews/40649",
-    "officialpersiatwiter/542008",
-    "uttweet/133910",
-    "nooshdaroo_web/1842",
-    "ir_breakingnews/40650",
-    "footfun2020/202440",
-    "officialpersiatwiter/542009",
-    "sut_tw/157671",
-    "officialpersiatwiter/542010",
-    "insiderpaper/46717",
-    "sut_tw/157672",
-    "officialpersiatwiter/542011",
-    "officialpersiatwiter/542012",
-    "uttweet/133911",
-    "dirty_kids/410456",
     "dirty_kids/410457",
     "insiderpaper/46718",
     "ir_breakingnews/40651",
@@ -8089,6 +8064,32 @@
     "startup360/10668",
     "sut_tw/157889",
     "rapkiingnews/105947",
-    "officialpersiatwiter/542409"
+    "officialpersiatwiter/542409",
+    "rapkiingnews/105948",
+    "sut_tw/157890",
+    "officialpersiatwiter/542410",
+    "footfun2020/202555",
+    "uttweet/134064",
+    "uttweet/134065",
+    "officialpersiatwiter/542411",
+    "uttweet/134066",
+    "dirty_kids/410687",
+    "officialpersiatwiter/542412",
+    "dirty_kids/410688",
+    "footfun2020/202556",
+    "rapkiingnews/105950",
+    "mohem_mat/148680",
+    "uttweet/134067",
+    "officialpersiatwiter/542415",
+    "officialpersiatwiter/542416",
+    "mazene/125305",
+    "jebhe_parsi/44258",
+    "rapkiingnews/105951",
+    "dirty_kids/410689",
+    "officialpersiatwiter/542417",
+    "officialpersiatwiter/542418",
+    "wbnet/108267",
+    "wbnet/108268",
+    "uttweet/134068"
   ]
 }
