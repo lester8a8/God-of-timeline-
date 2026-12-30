@@ -6,7 +6,7 @@
     "iliaen": 4761,
     "ir_breakingnews": 40691,
     "geopoliticintel": 13609,
-    "bbtoday": 99962,
+    "bbtoday": 99964,
     "vahidonline": 79617,
     "mamlekate": 105793,
     "twitter_neviss": 62647,
@@ -48,7 +48,7 @@
     "koz_lism": 31866,
     "comentive": 45255,
     "dailyofethnicjokes": 8718,
-    "chehreye_shahrestan": 44552,
+    "chehreye_shahrestan": 44553,
     "shaantaazhgar": 12313,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,18 +60,6 @@
     "footfun2020": 202524
   },
   "recent_posts": [
-    {
-      "ts": 1798530084.0,
-      "hash": "b51d384e98b8945f47d8f55b",
-      "norm_text": "نیویورک تایمز حزب الله، عناصری را از نیروهای امنیتی سابق سوریه پس از سقوط اسد جذب کرده است حزب الله، عناصری را از رژیم اسد جذب کرده است که هدفشان ایجاد هرج و مرج علیه دولت جدید سوریه است حزب الله، کمبود نیروهای خود را با جذب عناصر سابق رژیم بشار اسد جبران کرده است",
-      "channel": "mazene",
-      "msg_id": 125277,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1849
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798530317.0,
       "hash": "ddd089b70b663f14d1144770",
@@ -6087,12 +6075,21 @@
         872
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798589234.0,
+      "hash": "e86d68eb7193aefa5eb116af",
+      "norm_text": "ویدیو جدید از جریان هلی برن آمریکا در اصفهان",
+      "channel": "bbtoday",
+      "msg_id": 99963,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        1989
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "uttweet/133869",
-    "dirty_kids/410374",
-    "officialpersiatwiter/541858",
     "comentive/45205",
     "aqvalanam/35522",
     "officialpersiatwiter/541868",
@@ -8089,6 +8086,9 @@
     "persiannbloomberg/74631",
     "persiannbloomberg/74632",
     "chehreye_shahrestan/44552",
-    "aqvalanam/35574"
+    "aqvalanam/35574",
+    "bbtoday/99963",
+    "bbtoday/99964",
+    "chehreye_shahrestan/44553"
   ]
 }
