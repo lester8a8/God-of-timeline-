@@ -4,11 +4,11 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40728,
+    "ir_breakingnews": 40729,
     "geopoliticintel": 13609,
     "bbtoday": 99975,
     "vahidonline": 79628,
-    "mamlekate": 105803,
+    "mamlekate": 105804,
     "twitter_neviss": 62686,
     "insiderpaper": 46793,
     "disclosetv": 22527,
@@ -60,30 +60,6 @@
     "footfun2020": 202584
   },
   "recent_posts": [
-    {
-      "ts": 1798621266.0,
-      "hash": "3155fa47e21009a7129af7f6",
-      "norm_text": "وقتی یه مرد نه میشنوه elin nazı",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542314,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5078
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798621289.0,
-      "hash": "7e3f8dd7daf37aeeb83f565d",
-      "norm_text": "وزارت خارجه آمریکا سیاست های جمهوری اسلامی اقتصاد ایران را به ورطه سقوط کشانده است؛ مردم ایران به احیای اقتصاد نیاز دارند، نه نمایش دیپلماتیک وزارت خارجه آمریکا با انتشار پیامی در حساب رسمی فارسی زبان خود، از برگزاری نشست سازمان همکاری های اقتصادی اکو به میزبانی جمهوری اسلامی انتقاد کرد و سیاست های این رژیم، از جمله اولویت دادن به جاه طلبی های هسته ای، هزینه های نظامی و حمایت از گروه های نیابتی را عامل انزوای مالی، سقوط ارزش پول ملی و تورم افسارگسیخته در ایران دانست ㅤ وزارت خارجه آمریکا رژیم ایران میزبان نشستی درباره شکوفایی اقتصادی است، در حالی که سیاست های خود این رژیم به انزوای مالی، سقوط ا",
-      "channel": "twitter_neviss",
-      "msg_id": 62679,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2040
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798621381.0,
       "hash": "3b16d3a0dfab8b70c083c48d",
@@ -6089,11 +6065,33 @@
         2175
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798672037.0,
+      "hash": "4f1cd6a6b1ae53731070866f",
+      "norm_text": "هشدارها در ریاض فعال شد",
+      "channel": "ir_breakingnews",
+      "msg_id": 40729,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2176
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798672803.0,
+      "hash": "bb7271c0c82fa26bc45b7c3c",
+      "norm_text": "فیلم جدیدی که از عملیات نجات خلبان آمریکایی منتشر شده",
+      "channel": "mamlekate",
+      "msg_id": 105804,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2177
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "negaaraan_ac/13170",
-    "uttweet/133926",
     "insiderpaper/46737",
     "officialpersiatwiter/542053",
     "dirty_kids/410477",
@@ -8091,6 +8089,8 @@
     "mamlekate/105803",
     "shaantaazhgar/12323",
     "ir_breakingnews/40728",
-    "chehreye_shahrestan/44564"
+    "chehreye_shahrestan/44564",
+    "ir_breakingnews/40729",
+    "mamlekate/105804"
   ]
 }
