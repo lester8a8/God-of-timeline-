@@ -55,23 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134006,
+    "uttweet": 134007,
     "officialpersiatwiter": 542275,
     "footfun2020": 202524
   },
   "recent_posts": [
-    {
-      "ts": 1798530781.0,
-      "hash": "77bcadd6a7d96fa9e2dcf970",
-      "norm_text": "تو مترو سمت واگن های خانوما یه تعداد آقا رفته بودن، مامور مترو هی می گفت آقایون برید اون سمت و کسی نمی رفت، اون وسط یه خانومه با ظاهر کاملا مدرن و امروزی برای تخریب اون عده آقا برگشت گفت ولشون کنید لابد آقا نیستن chiko",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542117,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4632
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798531023.0,
       "hash": "7660ecb1d38e18f865a50f24",
@@ -6087,10 +6075,21 @@
         1990
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798598741.0,
+      "hash": "5702ee5e49d996c4f9ed938e",
+      "norm_text": "شما اگه نیاز به اکسیژن نداشته باشی، تهران بهترین جا واسه زندگیه atom",
+      "channel": "uttweet",
+      "msg_id": 134007,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        4987
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/541868",
     "rapkiingnews/105804",
     "rapkiingnews/105805",
     "officialpersiatwiter/541869",
@@ -8089,6 +8088,7 @@
     "bbtoday/99964",
     "chehreye_shahrestan/44553",
     "hooshvand/861",
-    "persiannbloomberg/74633"
+    "persiannbloomberg/74633",
+    "uttweet/134007"
   ]
 }
