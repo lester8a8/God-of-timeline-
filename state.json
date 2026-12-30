@@ -12,8 +12,8 @@
     "twitter_neviss": 62685,
     "insiderpaper": 46793,
     "disclosetv": 22524,
-    "mohem_mat": 148680,
-    "persiannbloomberg": 74655,
+    "mohem_mat": 148681,
+    "persiannbloomberg": 74658,
     "mazene": 125305,
     "negaaraan_ac": 13185,
     "aqvalanam": 35605,
@@ -37,16 +37,16 @@
     "narimangharib": 1943,
     "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
-    "startup360": 10668,
-    "wbnet": 108268,
-    "nooshdaroo_web": 1859,
-    "sut_tw": 157890,
-    "dirty_kids": 410689,
+    "startup360": 10670,
+    "wbnet": 108269,
+    "nooshdaroo_web": 1860,
+    "sut_tw": 157893,
+    "dirty_kids": 410701,
     "jebhe_parsi": 44258,
     "futballbadtv": 275798,
-    "rapkiingnews": 105951,
-    "koz_lism": 31874,
-    "comentive": 45277,
+    "rapkiingnews": 105955,
+    "koz_lism": 31876,
+    "comentive": 45284,
     "dailyofethnicjokes": 8749,
     "chehreye_shahrestan": 44562,
     "shaantaazhgar": 12318,
@@ -55,336 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134068,
-    "officialpersiatwiter": 542418,
-    "footfun2020": 202556
+    "uttweet": 134073,
+    "officialpersiatwiter": 542426,
+    "footfun2020": 202560
   },
   "recent_posts": [
-    {
-      "ts": 1798578766.0,
-      "hash": "373a8e5385d2f12f79d2e6ac",
-      "norm_text": "یک قاضی فدرال اعلام کرده است که به احتمال زیاد دونالد ترامپ، رییس جمهور سابق، با فروش دسترسی زودهنگام به پست هایش در شبکه تروث سوشال به شرکت های وال استریت، قانون اساسی را نقض می کند این اقدام با مبلغ 100 000 دلار در ماه انجام می شود",
-      "channel": "mazene",
-      "msg_id": 125296,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1977
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798578804.0,
-      "hash": "08270b405b20011c48852ff2",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8684,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4961
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798579331.0,
-      "hash": "1e024a8692d515d1c36f6fe8",
-      "norm_text": "just in far left extremists are threatening a violent new year s eve in berlin over 500 riot targets are marked on a map which is circulated by extremists bild",
-      "channel": "disclosetv",
-      "msg_id": 22518,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1978
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798579376.0,
-      "hash": "236f354ded929a214db31641",
-      "norm_text": "به تازگی رابطه ای مد شده به اسم pet play به این شکله که دخترا با دوست پسر یا همون پارتنرشون مثل سگ رفتار می کنن به اونا قلاده می بندن و تو قفس نگهشون می دارن و کلا باهاشون مثل حیوون خونگی رفتار می کنن",
-      "channel": "dirty_kids",
-      "msg_id": 410622,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4962,
-        4963
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798579704.0,
-      "hash": "032f066b1d8cf265dfbed4ce",
-      "norm_text": "just in rare mother of pearl clouds light up the sky over oslo norway creating a spectacular rainbow colored display follow",
-      "channel": "insiderpaper",
-      "msg_id": 46773,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1979
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798579982.0,
-      "hash": "470ce15adc51d27a14fc6b6b",
-      "norm_text": "سرقت کدهای دو مدل gemini در پی نفوذ سایبری به محیط آزمایشی google گوگل تایید کرد در جریان یک حمله سایبری در روزهای 24 و 25 دسامبر، مهاجم با سوءاستفاده از اطلاعات هویتی یکی از کارکنان به محیط آزمایشی ابری این شرکت نفوذ کرده و کدهای مربوط به دو مدل gemini 4 hydrogen و gemini 4 carbon را به سرقت برده است هنوز مشخص نیست که نفوذگر به وزن های این مدل ها نیز دسترسی یافته است یا خیر هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 859,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        870
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798580413.0,
-      "hash": "f0be806dfab80eefe10edeb2",
-      "norm_text": "مدارس دخترونه دیگه عملا تبدیل شده به یه نمایش کمدی",
-      "channel": "koz_lism",
-      "msg_id": 31866,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4964
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798581027.0,
-      "hash": "2acc55748b69372a0ebc76c7",
-      "norm_text": "breaking north korea s kim says he has excellent personal relations with trump follow",
-      "channel": "insiderpaper",
-      "msg_id": 46775,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1981
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798581148.0,
-      "hash": "88da9a061ebe5d78cf85c61c",
-      "norm_text": "dead internet theory is happening in real time on linkedin bots posting for bots everyone posting nobody consuming",
-      "channel": "hooshvand",
-      "msg_id": 860,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        871
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798581402.0,
-      "hash": "f174af5814ab8cb9f4b9b71d",
-      "norm_text": "اگه یکی پیامتون رو توی تلگرام سین نزد و لست سینش براتون بسته بود، یک سکرت چت باهاش بسازید تا هروقت آنلاین شد متوجه بشید سمی باشید",
-      "channel": "rapkiingnews",
-      "msg_id": 105909,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4965
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798581614.0,
-      "hash": "e5abc9055e162d7aaea85520",
-      "norm_text": "breaking us faa reopens most cuban airspace including around havana to american airlines follow",
-      "channel": "insiderpaper",
-      "msg_id": 46776,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1982
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798581676.0,
-      "hash": "a87ed622feccc1efcdebbd0d",
-      "norm_text": "تو یکی از عروسی های مملکت فشفشه رو میگیرن رو عروس و دوماد و دوتاشون اینطوری بگا میرن میسوزون",
-      "channel": "dirty_kids",
-      "msg_id": 410626,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4966
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798581697.0,
-      "hash": "bda7ef1015ce76e0ee4a3e9d",
-      "norm_text": "برق کل پیروزی و افسریه رفت",
-      "channel": "rapkiingnews",
-      "msg_id": 105910,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4967
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798581715.0,
-      "hash": "a017ba9c0fa3dfe001a53632",
-      "norm_text": "مردم کوبا واسه رسیدن به آزادی خوشحالن اما عرزشی اینجا زوزه میکشه",
-      "channel": "dirty_kids",
-      "msg_id": 410631,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4968
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798581778.0,
-      "hash": "e58869aa6ca5b05f804c49cc",
-      "norm_text": "اینو دیدم یاد تحلیلهای رایفی پور افتادم",
-      "channel": "dirty_kids",
-      "msg_id": 410632,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4969
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798581808.0,
-      "hash": "b3a8c66124bc96755fe5cea7",
-      "norm_text": "اره حتما بعدش یه استان لر نشین جدید افتتاح میکنن به مرکزیت الیگودرز اسمشو میذارن بهشت",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8699,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4970
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798581812.0,
-      "hash": "99e714137726e9f4f46f1466",
-      "norm_text": "",
-      "channel": "dirty_kids",
-      "msg_id": 410634,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4971
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798581914.0,
-      "hash": "41951b59664599d820152831",
-      "norm_text": "گفته میشه صدای چندتا انفجار هم شنیده شده",
-      "channel": "rapkiingnews",
-      "msg_id": 105912,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4972
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798581932.0,
-      "hash": "db91ddf44db2098101442756",
-      "norm_text": "فهمیدم دوس پسر لرم قبلا خر میکرده خیلی حالم خوبه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8700,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4973
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798581983.0,
-      "hash": "d91e0a53995d58597a66fd79",
-      "norm_text": "یکجوری هم نوشته فهمیدم انگار اتم جدید کشف کرده از اینکه لر بوده باید متوجه میشدی دیگه از همون اول",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8701,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4974
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798582006.0,
-      "hash": "e8bcdb1098bf662651fc9049",
-      "norm_text": "مازندرانیا بهترین قوم دنیا هستن قبول نداری؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8702,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4975
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798582108.0,
-      "hash": "aa6716c353d03fbb1e0ebebc",
-      "norm_text": "هرچقدر میخوای ضجه بزن فارس سگ ریس جمهور تورک نهایت باید زیر کیر پزشکیان عو عو کنی یاشاسین آذربایجان تورک ملتی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8704,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4976
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798582252.0,
-      "hash": "893420ade168c04bda4921a7",
-      "norm_text": "قبول داری ایلامی ها بی نقص و همه چیز تمومن یا ثابت کنم؟",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8706,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4977
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798582356.0,
-      "hash": "0f944d55b88e5528fc1fa10b",
-      "norm_text": "فکر کن رقابت رو با فاکینگ سمنان ببازی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8708,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4978
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798582422.0,
-      "hash": "28760913b198186ba5430d6e",
-      "norm_text": "اگه بخوای مشهدو درست کنی چیکارش میکنی",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8709,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4979
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798582521.0,
-      "hash": "764f4e4205508c7351e4f56d",
-      "norm_text": "8 دی ماه 1404 خیابان جمهوری تهران",
-      "channel": "mamlekate",
-      "msg_id": 105792,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1983
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798582555.0,
-      "hash": "ae096f0cb728d0f6cc8d3e5a",
-      "norm_text": "مشهد برای درست شدن باید پر از کرجی بشه",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8711,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4980
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798582609.0,
       "hash": "5821d238607de634cfc7d324",
@@ -5476,16 +5151,16 @@
       "has_media": true
     },
     {
-      "ts": 1798648432.0,
+      "ts": 1798654237.0,
       "hash": "db361e8dd898547bab6412be",
       "norm_text": "فرشته واقعا شهر عجیبه 3 فاکینگ نگهبان برای ماشینی که اخه چجوری از در اون پاساژ ببرمش بیرون",
       "channel": "rapkiingnews",
-      "msg_id": 105943,
+      "msg_id": 105952,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        5250
+        5290
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798648673.0,
@@ -6088,54 +5763,338 @@
         5286
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798654021.0,
+      "hash": "8c56f882a6214105dd807bee",
+      "norm_text": "12 فروردین بود صدای جنگنده اونقدر نزدیک بود که از خواب پریدم همسرم رو بیدار کردم ترسیده بودم که کلانتری نزدیک مون رو بزنن همسرم گفت نه بابا بخواب یکی داره پشت بوم خونه شون رو ایزوگام میکنه حالا جنگنده رو میدید اما اصرار داشت 12 فرودین 7 صبح صدای شعله ایزوگام کار همسایه ست سین_ثین",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542419,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5287
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798654069.0,
+      "hash": "e4888eb01db735c915e2a5e4",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45278,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5288
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798654214.0,
+      "hash": "354144f151687013528ffc45",
+      "norm_text": "وقتی داشتی مینوشتی مامان بزرگ یکی از اینفلوینسرها هستن یه لحظه خودت دچار شرم نشدی؟ _persian context_",
+      "channel": "uttweet",
+      "msg_id": 134069,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5289
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798654381.0,
+      "hash": "244274d3377c4f7205585635",
+      "norm_text": "با ماشین تصادف کردم مقصر من بودم نصف ماشین طرف رفت با داد و فریاد دوید سمتم که اخه زن حسابی داری چه غلطی میکنی؟ منم ترسیدم ازش، در ماشین باز بود هرکاری کردم بسته نمیشد همونطور که در باز بود شیشه شو دادم بالا پشمای مرده ریخته بود ملوچک",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542420,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5291
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798654525.0,
+      "hash": "2b0b986f2488b704bd76e2f9",
+      "norm_text": "تخت سلیمان؛ جایی که تاریخ، افسانه و طبیعت در سکوتی باشکوه به هم می رسند ویدیو از سعید افخم _ hadi_",
+      "channel": "uttweet",
+      "msg_id": 134070,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5292
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798654654.0,
+      "hash": "efd8b8a19d1c3b033adeb201",
+      "norm_text": "یه جوری برای پرادو 2025 سه تا نگهبان گذاشتین انگاری یه سبد گوجه ست",
+      "channel": "rapkiingnews",
+      "msg_id": 105953,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5293
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798654806.0,
+      "hash": "708df457d462c0daca9b9d9e",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45279,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5294
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798654882.0,
+      "hash": "eefa2c6ef531805feff563a0",
+      "norm_text": "آرون رمزی سرمربی بریستول سیتی شد مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202557,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5295
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655041.0,
+      "hash": "acc1ba19a8d17195b8679aa9",
+      "norm_text": "مردای 50 و 60 ساله وقتی میبینن یک زن 40 ساله عکس اپلود کرده زیرش نوشته از تنهایی خسته شدم اکانت فیک پسره حاج امین",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542422,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5296
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655219.0,
+      "hash": "a0921caa44cd52ce288057ee",
+      "norm_text": "تو رشد کن، عضوچی هواتو داره تا حالا برای رشد کانالت هزینه کردی، اما از ریزش ممبرها نگران بودی؟ از تلگرام استفاده می کنی، اما هنوز هیچ درآمدی ازش نداری؟ عضوچی برای هر دو نیاز راه حل داره صاحب کانال یا گروه تلگرامی هستی؟ برای افزایش ممبر واقعی دیگه نگران ریزش نباش از طریق ozvchi ممبر جذب کن و از جایگزینی اعضای ریزش کرده بهره مند شو دوست داری از تلگرام درآمد داشته باشی؟ بدون نیاز به سرمایه گذاری، در کانال ها و گروه های پیشنهادی عضو شو و به ازای هر جوین موفق، 500 تومان به کیف پولت اضافه کن یه هدیه ویژه هم برات داریم 10 000 تومان اعتبار هدیه برای 10 نفر اولی که به ozvchi بپیوندن؛ این اعتبار مستقیما",
+      "channel": "uttweet",
+      "msg_id": 134073,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5297
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655223.0,
+      "hash": "1f73d5b11d8342365b5454a0",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45280,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5298
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655281.0,
+      "hash": "8038e27f889769ae1a674413",
+      "norm_text": "به بردارزاده ی نه ساله ام میگم فکر میکنی تو 18سالگی قراره چیکار کنی؟ میگه نمیدونم احتمالا درگیر خواستگاری و ازدواجم nasrin",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542423,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5299
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798655433.0,
+      "hash": "407e05b591d9e45d849586b2",
+      "norm_text": "یکی از بهترین لذتهای زندگی اینه بری دوش بگیری بیای رو ی تختی که تازه ملافه و روبالشتیاشو شستی بخوابی tasmehtime",
+      "channel": "sut_tw",
+      "msg_id": 157891,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5300
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798655462.0,
+      "hash": "e802aa2e83dd5c41d7b9ef36",
+      "norm_text": "آقا اگه قهوه خورید ولی مثل من زیاد بلد نیستید فرق قهوه هارو یه بات هست با چند تا سوال میگه چی براتون خوبه من خودم اصلا حوصله خرید حضوری ندارم کارمو راه انداخت negin",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542424,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5301
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798655549.0,
+      "hash": "0283fecbf9ed92187d12fb4e",
+      "norm_text": "انتخابات انجمن فین تک 14 دی ماه برگزار می شود انتخابات هیات مدیره، بازرس و خزانه دار انجمن فین تک ایران، دوشنبه 14 دی ماه 1405 در مجمع عمومی عادی این انجمن برگزار خواهد شد این مجمع از ساعت 8 تا 13 در سالن امین الضرب خانه تشکل ها، واقع در ساختمان شماره سه اتاق بازرگانی تهران در خیابان شهید بهشتی برپا می شود بر اساس اعلام دبیرخانه انجمن، اعضا باید حق عضویت سالانه خود را تا پایان آذرماه تسویه کرده باشند، گواهی معتبر عضویت دریافت کنند و معرفی نامه رسمی مدیرعامل شرکت را در پورتال انجمن بارگذاری کنند همراه داشتن اصل معرفی نامه در روز مجمع نیز الزامی است انجمن فین تک در دوره های گذشته در تدوین پیش نو",
+      "channel": "startup360",
+      "msg_id": 10669,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        941
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655608.0,
+      "hash": "5429561ae04ca8b51057888f",
+      "norm_text": "mullvad browser 16 0 4 همون tor browser، ولی بدون کندی شبکه ی tor اگه فقط vpn بزنی، سایت ها باز هم از روی فینگرپرینت مرورگر، کوکی ها و اسکریپت های ردیاب می شناسنت mullvad browser دقیقا برای همین ساخته شده تیم tor project ساختتش و ایده ش ساده ست؛ کاری کنه همه ی کاربراش شبیه هم دیده بشن تا بین جمعیت گم بشی فقط به جای رد کردن ترافیک از شبکه ی tor، می ذاره با vpn خودت و سرعت عادی وب گردی کنی تو نسخه ی جدید 16 0 4 چی داریم؟ آپدیت پایه به firefox 153 9 0esr و آوردن اصلاحات امنیتی firefox 162 آپدیت افزونه های پیش فرض ublock origin 1 77 4 و noscript 13 6 40 1984 رفع باگ نمایش هشدار quad9 فایل های رسمی",
+      "channel": "wbnet",
+      "msg_id": 108269,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        942
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798655758.0,
+      "hash": "4320c9dccb3d1b6aeed17ed7",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45283,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5302
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655795.0,
+      "hash": "3f18d2e081922c16ee0936b4",
+      "norm_text": "تمام کاپل هایی که می بینین رابطه شونو توی توییتر پابلیک کردن و فقط بعد از گذشت یه مدت خیلی کوتاه، جدا شدن",
+      "channel": "dirty_kids",
+      "msg_id": 410694,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5303,
+        5304,
+        5305,
+        5306,
+        5307,
+        5308
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655795.0,
+      "hash": "37b82ac32bba31a7dca7d5d5",
+      "norm_text": "جدیدا پسرا روابطشون رو کات میکنن و به دخترا میگن تو منو فقط بخاطر بدنم میخوای",
+      "channel": "dirty_kids",
+      "msg_id": 410700,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5309
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798655821.0,
+      "hash": "ccadf5fec9a28dc88ed938eb",
+      "norm_text": "درس امشب قشنگ ترین رفتار توی رابطه حامی بودنه",
+      "channel": "rapkiingnews",
+      "msg_id": 105955,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5310
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798656011.0,
+      "hash": "a44083f0ca069d69f3ec35a0",
+      "norm_text": "دیشب تو کوچه یه گربه نازنازی پرشین دیدم داشت برا خودش ول می گشت، ترسیدم نکنه گم شده باشه، از ماشین پیاده شدم رفتم به مکانیکی سر کوچه گفتم آقا شما می دونید صاحب این گربه کیه؟گم نشده باشه یه آقای سیبیلوی روغنی بود گفت گربه خودمه بعد داد زد پشمککککک پشمکم دوید اومد تو مکانیکی مارشملو",
+      "channel": "sut_tw",
+      "msg_id": 157892,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5311
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798656028.0,
+      "hash": "1c103bacf2293fb7763ec868",
+      "norm_text": "ظرفیت تولید نفت ما روزی 4م بشکه ست اگر با کل ظرفیت تولید کنیم، به قیمت روز بفروشیم و پولشو درجا بگیریم میشه 129 میلیارد در سال فقط فروش 2026 مایکروسافت 332 میلیارد بوده و 700 میلیارد هم قرارداد باز داره ثروت زیر پا نیست، توی جمجمه ست ahmad",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542425,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5312
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798656036.0,
+      "hash": "9a727fbaf64b540977c3e791",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45284,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5313
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798656320.0,
+      "hash": "ba7cb693167e3b6cd59c2340",
+      "norm_text": "این که ژاپنی ها همدیگرو ترول می کنن از ژانرهای محبوبمه ehsan 𓄂",
+      "channel": "sut_tw",
+      "msg_id": 157893,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5314
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798656342.0,
+      "hash": "fe036e92a44614acc6500027",
+      "norm_text": "عموی عزیزی دارم که 3 هفته ست اینتوبه و در icu بستریه یک روز که حالش بهتر بود، قلم و کاغذ خواسته بود خطاب به پدرم چیزی بنویسه سلام و عرض ادب؛ دلتنگ گپ و گفتم شدید گر بود عمر، به میخانه روم بار دگر بجز از خدمت رندان نکنم کار دگر الان حالش بهتره خوشحالم و امیدوار terminatorsh",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542426,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5315
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798656531.0,
+      "hash": "375b86530bac49e0651e4005",
+      "norm_text": "فرهیختگان در پی انتشار اخباری پیرامون دیدار حسین مرعشی و استیو ویتکاف در ترکیه خبرنگار فرهیختگان کسب اطلاع کرد دبیرکل حزب کارگزاران سازندگی همچنان در ترکیه است و به کشور بازنگشته است",
+      "channel": "mohem_mat",
+      "msg_id": 148681,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2116
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798656561.0,
+      "hash": "88ca4b54ff7bc5193c887d4d",
+      "norm_text": "با 10 میلیارد تومان، کجای تهران می توان خانه خرید؟ داده های اختصاصی استارتاپ پنجره برای استارتاپ360 نشان می دهند در 150 محله از 440 محله تهران، امکان یافتن آپارتمانی بزرگ تر از 50 مترمربع و با عمر بنای کمتر از 20 سال با حدود 10 میلیارد تومان وجود دارد این بررسی بر اساس حدود 300 هزار آگهی انجام شده است باغ خزانه با 12٫7 درصد، حصارک با 12٫5 درصد، ارجمندی راد با 12 درصد، صاحب الزمان با 11٫8 درصد و زمزم با 11٫7 درصد بیشترین سهم آگهی های مناسب را دارند در هر 12 محله منطقه 17 آگهی مناسب وجود دارد، اما شانس خرید در مناطق 1، 2 و 3 بسیار پایین است با بودجه 10 میلیارد تومانی، بر اساس میانگین قیمت هر متر",
+      "channel": "startup360",
+      "msg_id": 10670,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        943
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410457",
-    "insiderpaper/46718",
-    "ir_breakingnews/40651",
-    "officialpersiatwiter/542013",
-    "koz_lism/31848",
-    "uttweet/133912",
-    "uttweet/133913",
-    "footfun2020/202441",
-    "negaaraan_ac/13168",
-    "ir_breakingnews/40652",
-    "officialpersiatwiter/542014",
-    "uttweet/133914",
-    "insiderpaper/46719",
-    "ir_breakingnews/40653",
-    "ir_breakingnews/40654",
-    "mohem_mat/148526",
-    "shaantaazhgar/12299",
-    "shaantaazhgar/12300",
-    "officialpersiatwiter/542015",
-    "shaantaazhgar/12301",
-    "ir_breakingnews/40655",
-    "persiannbloomberg/74558",
-    "persiannbloomberg/74559",
-    "insiderpaper/46720",
-    "officialpersiatwiter/542016",
-    "insiderpaper/46721",
-    "ir_breakingnews/40656",
-    "dirty_kids/410458",
-    "dirty_kids/410459",
-    "mazene/125265",
-    "persiannbloomberg/74560",
-    "footfun2020/202442",
-    "ir_breakingnews/40657",
-    "ir_breakingnews/40658",
-    "ir_breakingnews/40659",
-    "insiderpaper/46722",
-    "officialpersiatwiter/542018",
-    "officialpersiatwiter/542019",
-    "insiderpaper/46723",
-    "officialpersiatwiter/542020",
-    "comentive/45218",
-    "insiderpaper/46724",
-    "ir_breakingnews/40660",
-    "insiderpaper/46725",
-    "officialpersiatwiter/542021",
     "koz_lism/31849",
     "startup360/10646",
     "officialpersiatwiter/542022",
@@ -8090,6 +8049,51 @@
     "officialpersiatwiter/542418",
     "wbnet/108267",
     "wbnet/108268",
-    "uttweet/134068"
+    "uttweet/134068",
+    "officialpersiatwiter/542419",
+    "comentive/45278",
+    "nooshdaroo_web/1860",
+    "uttweet/134069",
+    "rapkiingnews/105952",
+    "dirty_kids/410690",
+    "dirty_kids/410691",
+    "officialpersiatwiter/542420",
+    "uttweet/134070",
+    "rapkiingnews/105953",
+    "comentive/45279",
+    "officialpersiatwiter/542421",
+    "rapkiingnews/105954",
+    "footfun2020/202557",
+    "footfun2020/202558",
+    "uttweet/134071",
+    "persiannbloomberg/74656",
+    "persiannbloomberg/74657",
+    "officialpersiatwiter/542422",
+    "persiannbloomberg/74658",
+    "uttweet/134073",
+    "comentive/45280",
+    "officialpersiatwiter/542423",
+    "sut_tw/157891",
+    "dirty_kids/410692",
+    "dirty_kids/410693",
+    "officialpersiatwiter/542424",
+    "comentive/45281",
+    "comentive/45282",
+    "startup360/10669",
+    "wbnet/108269",
+    "comentive/45283",
+    "dirty_kids/410694",
+    "dirty_kids/410700",
+    "rapkiingnews/105955",
+    "sut_tw/157892",
+    "officialpersiatwiter/542425",
+    "comentive/45284",
+    "footfun2020/202560",
+    "koz_lism/31876",
+    "sut_tw/157893",
+    "officialpersiatwiter/542426",
+    "dirty_kids/410701",
+    "mohem_mat/148681",
+    "startup360/10670"
   ]
 }
