@@ -10,16 +10,16 @@
     "vahidonline": 79617,
     "mamlekate": 105794,
     "twitter_neviss": 62679,
-    "insiderpaper": 46777,
-    "disclosetv": 22520,
-    "mohem_mat": 148640,
-    "persiannbloomberg": 74638,
+    "insiderpaper": 46778,
+    "disclosetv": 22521,
+    "mohem_mat": 148644,
+    "persiannbloomberg": 74642,
     "mazene": 125299,
     "negaaraan_ac": 13182,
-    "aqvalanam": 35583,
+    "aqvalanam": 35586,
     "factnameh": 6683,
     "hooshvand": 861,
-    "masoudsharings": 1301,
+    "masoudsharings": 1302,
     "codecloude": 2752,
     "caulfild": 12760,
     "geekalerts": 4144,
@@ -38,317 +38,28 @@
     "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
     "startup360": 10663,
-    "wbnet": 108257,
-    "nooshdaroo_web": 1854,
-    "sut_tw": 157832,
-    "dirty_kids": 410645,
-    "jebhe_parsi": 44251,
+    "wbnet": 108259,
+    "nooshdaroo_web": 1855,
+    "sut_tw": 157841,
+    "dirty_kids": 410647,
+    "jebhe_parsi": 44252,
     "futballbadtv": 275798,
-    "rapkiingnews": 105917,
-    "koz_lism": 31866,
+    "rapkiingnews": 105918,
+    "koz_lism": 31867,
     "comentive": 45257,
     "dailyofethnicjokes": 8746,
-    "chehreye_shahrestan": 44554,
+    "chehreye_shahrestan": 44555,
     "shaantaazhgar": 12313,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134029,
-    "officialpersiatwiter": 542314,
-    "footfun2020": 202534
+    "uttweet": 134031,
+    "officialpersiatwiter": 542323,
+    "footfun2020": 202535
   },
   "recent_posts": [
-    {
-      "ts": 1798549261.0,
-      "hash": "61d9c4664af799275ec6b3dc",
-      "norm_text": "آدم برقی چینی opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542171,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4741
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798549323.0,
-      "hash": "dbb3f06daec54927b30e09c3",
-      "norm_text": "یکی از بهترین جاهایی که میتونید دوم اسکرول کنید و میم های ترند ببینید تایماز میم 720 تومن هزینه تبلیغ شده جوین شو و گرنه ورشکسته میشم مهم",
-      "channel": "jebhe_parsi",
-      "msg_id": 44242,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4742
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798549411.0,
-      "hash": "b634845075a1883ece5f6d45",
-      "norm_text": "انتقاد حسام آرمندهی از حق السهم دولت؛ از کلش آو کلنز تا خدمات ابری حسام آرمندهی، هم بنیان گذار بازار و دیوار، از پیش نویس رگولاتوری برای دریافت سالانه 3 درصد از درآمد شرکت های مشمول دریافت پروانه خدمات ابری و میزبانی داده انتقاد کرد او خواستار حذف بند ششم ماده 7 این پیش نویس پیش از تصویب شد آرمندهی با یادآوری فیلترینگ کلش آو کلنز در سال 1395 گفت که در آن دوران شخصا شاهد درخواست یکی از سازمان ها برای دریافت 4 درصد از درآمد این بازی در ایران بوده است بازار پیش از آن امکان پرداخت ریالی را فراهم کرده بود و سوپرسل نیز زبان فارسی را به بازی اضافه کرده بود به گفته آرمندهی، دریافت 3 درصد از درآمد شرکت",
-      "channel": "startup360",
-      "msg_id": 10649,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        834
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798549435.0,
-      "hash": "43110def7cfb0b03a051b291",
-      "norm_text": "یکی از اساتید دانشگاه لو داد که امتحانات پایان ترم مجازیه",
-      "channel": "dirty_kids",
-      "msg_id": 410558,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4743,
-        4744
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798549466.0,
-      "hash": "2bde8433f9f33f605a95cb6d",
-      "norm_text": "قبض برق سفارتخانه روسیه در ایران 200 میلیارد تومان؛ مزرعه تولید بیت کوین در پوشش سفارتخانه",
-      "channel": "dirty_kids",
-      "msg_id": 410560,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4745
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798549522.0,
-      "hash": "0cbaaeb18436fa0169f5af5f",
-      "norm_text": "مامانم معتقده چون عکس دوست دخترم توی کیف پول و پشت گوشیمه پس درست تربیت شدم بچه لر",
-      "channel": "sut_tw",
-      "msg_id": 157750,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4746
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798549540.0,
-      "hash": "60ae711548c54e9af857957f",
-      "norm_text": "قبول دارین؟",
-      "channel": "dirty_kids",
-      "msg_id": 410561,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4747
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798549621.0,
-      "hash": "29e1cde4dff844ef69f0179f",
-      "norm_text": "شایان یو آهنگامو واسه پارتنرم میخونم نه اکسم",
-      "channel": "rapkiingnews",
-      "msg_id": 105876,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4748
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798549815.0,
-      "hash": "09f5f4353173124727d67335",
-      "norm_text": "آدمها به اندازه کافی ذوق نمیکنن وقتی بهشون میگم الو به ژاپنی میشه موشی موشی گوشی رو برمیدارن و میگن موشی موشی خیلی بامزه ست mani",
-      "channel": "sut_tw",
-      "msg_id": 157751,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4749
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798549831.0,
-      "hash": "54e81f2ce5ab3731690baf71",
-      "norm_text": "",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8675,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4750
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798549981.0,
-      "hash": "997fcca7986991d465394e2e",
-      "norm_text": "پشتیبانی ایکس بهم ایمیل زده توییت هات نشون میده غمگینی، چه کاری از دست ما بر میاد؟ ویزای آمریکا داداش به ایلان ماسک بگید ویزای آمریکا برام جور کنه، میرم تو اسپیس ایکس دکتر فضانوردا میشم نیماتونم",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542173,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4751
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798550116.0,
-      "hash": "8336ba88b6cbd17b71d94e36",
-      "norm_text": "واقعا این حفظ زبان فارسی خیلی مهمه من این رو وقتی فهمیدم که تو افغانستان به شدت کلمات بومی شون در دست فراموشی هست و شاید 70_80٪ کلمات، انگلیسی هستند؛ به عنوان مثل حتی یک فرد پیر هم به مداد، پنسیل میگه و قلم یا مداد یه کلمه باستانی به حساب میاد دیگه ثن ا",
-      "channel": "sut_tw",
-      "msg_id": 157752,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4752
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798550408.0,
-      "hash": "f37d591b67f206db5f77af3a",
-      "norm_text": "عجیب و پرتفکرترین ویدیویی که میتونید امسال ببینید؛ این ویدیو رو شده حتی چندبار ببینید و چندبارهم راجع بهش فکرکنید alireza",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542174,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4753
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798550417.0,
-      "hash": "0322d1a86256b00b79fbf519",
-      "norm_text": "تیپیکال خانواده ایرانی fatemeh",
-      "channel": "sut_tw",
-      "msg_id": 157753,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4754
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798550620.0,
-      "hash": "7a6d2cfa88097c78e96962de",
-      "norm_text": "شهاب، بلاگری که معرف حضور همتون هست با نانسی عجرم دیدار داشته و باهاش دابسمش گرفته",
-      "channel": "rapkiingnews",
-      "msg_id": 105877,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4755
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798550721.0,
-      "hash": "7a95c05df737347f302133d8",
-      "norm_text": "خوابگاه بهت دو واحد پاسور و سه واحد قومیت شناسی یاد میده کغوسان",
-      "channel": "sut_tw",
-      "msg_id": 157754,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4756
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798573744.0,
-      "hash": "4e6241d03e9fe683f529d308",
-      "norm_text": "وقوع حادثه امنیتی در نزدیکی خصب عمان سازمان عملیات تجارت دریایی انگلیس اعلام کرد گزارش دیرهنگام حمله ای در تنگه هرمز، نزدیک خصب عمان، دریافت کرده است بر اساس این گزارش، یک نفتکش هنگام خروج از تنگه هرمز، از اصابت پرتابه ای ناشناخته خبر داده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542258,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4904
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798550821.0,
-      "hash": "58fdd3c62de687b5f306ea3e",
-      "norm_text": "اگه سوگ ادمی که براتون عزیز بوده رو تجربه نکردید، شما در بهترین روز های زندگیتون به سر می برید باور کنید و قدرشو بدونید par",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542176,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4758
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798550891.0,
-      "hash": "5644cfaae5b7cce840e4c07a",
-      "norm_text": "new easypaisa digital bank users across pakistan are experiencing a prolonged service outage with customers reporting login failures and disrupted money transfers the digital bank has attributed the outage to system maintenance follow",
-      "channel": "insiderpaper",
-      "msg_id": 46756,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1896
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798551017.0,
-      "hash": "25b46fa6bfb830acab1ec09c",
-      "norm_text": "من در حالی که امتحانای حضوری از رگ گردن بهم نزدیک تره و هنوز حتی جزوه هامم ننوشتم janna",
-      "channel": "sut_tw",
-      "msg_id": 157756,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4759
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798551781.0,
-      "hash": "2079e73c63fd258f3682fde3",
-      "norm_text": "تورم ماهانه کشور در آذر ماه 6٫3 درصد تورم نقطه به نقطه 94٫9 درصد و نرخ تورم سالانه 83٫4 درصد بوده است مرکز آمار ایران بررسی تغییرات شاخص قیمت در گروه های مختلف نشان می دهد که در تورم ماهانه، گروه سبزی ها و حبوبات با 25٫3 درصد بیشترین افزایش قیمت را داشته است تابناک opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542179,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4760
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798551790.0,
-      "hash": "49f3fc65e15650022a6accb8",
-      "norm_text": "us raises travel warning for cuba citing unrest risk read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46758,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        1897
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798551885.0,
-      "hash": "db48586b722a37fedd60c392",
-      "norm_text": "هواپیما اومدددددد نسخه ی واقعی",
-      "channel": "dirty_kids",
-      "msg_id": 410563,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4761
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798551921.0,
-      "hash": "7e72f257d68faff8e662a7ae",
-      "norm_text": "پروپگاندا چیست؟ رییس جمهور کشوری با کاپشن در اتاقی تاریک مینشیند و بودجه 76تریلیونی برای صدا و سیما میبندد _الکی خوش_",
-      "channel": "uttweet",
-      "msg_id": 133974,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        4762
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798551961.0,
       "hash": "f850fba57141a3f7677c3570",
@@ -1157,14 +868,14 @@
       "has_media": true
     },
     {
-      "ts": 1798558904.0,
-      "hash": "4917e737a182495db9b3b597",
-      "norm_text": "خبرگزاری رسمی عراق به نقل از یک منبع توافق های جدیدی درباره انحصار سلاح و ادغام تمامی گروه ها در سازمان حشد شعبی حاصل شده است توافق شده است که پرونده انحصار کامل سلاح در دست دولت، پیش از پایان ماه ژوین آینده تعیین تکلیف شود تفاهم های جدید همچنین شامل توافق بر سر برقراری آرامش و کاهش تنش ها بوده است جماران",
-      "channel": "mohem_mat",
-      "msg_id": 148605,
-      "target": "-1005935478040",
+      "ts": 1798622419.0,
+      "hash": "9f5f51c5cbb5c355247b6fb7",
+      "norm_text": "به گزارش خبرگزاری عراقی شفق نیوز، در جریان ملاقات شب گذشته ابوحسین الحمیداوی دبیرکل کتایب حزب الله و علی الزیدی نخست وزیر عراق که با میانجیگری هادی العامری برگزار شد، دو طرف بر سر سازوکار تحویل سلاح های این گروه به دولت و ادغام نیروهای آن در واحدهای سازمان حشد الشعبی تا پایان ژوین 2027 توافق کرده اند آزادی اعضای بازداشت شده کتایب حزب الله و توقف تنش رسانه ای میان دو طرف نیز از دیگر موارد توافق بوده است sahn",
+      "channel": "uttweet",
+      "msg_id": 134030,
+      "target": "-1005939504325",
       "sent_msg_ids": [
-        1929
+        5085
       ],
       "has_media": false
     },
@@ -6095,49 +5806,298 @@
         5080
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798621716.0,
+      "hash": "0a3f0383644616b543af503d",
+      "norm_text": "یارو اومده کامنت گذاشته همه چیت عمله زاویه زدی چشاتو کشیدی همه جاتو ژل زدی دماغت عمله منم اینکارارو کنم خوشگل میشم وا خب برو بکن شبز",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542315,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5081
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798621910.0,
+      "hash": "e8b7994003c5dc139dc05961",
+      "norm_text": "هوش مصنوعی دیپ سیک با هزینه ی ناچیز 23 سنت به شبکه ی یک شرکت نفوذ کرد پژوهشگران شرکت آمریکایی thoughtful lab برای سنجش مهارت هوش مصنوعی در هک کردن، چند شبکه ی کامپیوتری سازمانی شبیه سازی کردند و از 32 مدل هوش مصنوعی مختلف خواستند به آن ها نفوذ کنند 13 مدل، از جمله برخی مدل های اوپن ای آی و آنتروپیک، اساسا زیر بار انجام این کار نرفتند اما در میان 19 مدل باقی مانده، نسخه ی جدید هوش مصنوعی چینی دیپ سیک deepseek v4 1 flash بالاترین امتیاز را کسب کرد در یکی از جالب ترین آزمایش ها، دیپ سیک کارش را از وب سایت عمومی شرکت آغاز کرد و ظرف 24 دقیقه به سروری دسترسی پیدا کرد که وظیفه ی انتشار نرم افزارهای ش",
+      "channel": "nooshdaroo_web",
+      "msg_id": 1855,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        898,
+        899
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798621945.0,
+      "hash": "a810d6aa2770fd399dd553b9",
+      "norm_text": "به آمریکا چه مربوطه ؟ یک عده ای بعد از حمله امریکا به کوبا،جهت توجیه این تجاوز، شروع کردند به تبلیغ درباره مظالم حکومت دیکتاتوری کوبا، اصلا حکومت کوبا ، پدرسوخته ترین و حرامزاده ترین و ظالم ترین حکومت دنیا که تا حدودی هم این طور هست و مردم بیچاره کوبا را هفتاد سال عقب نگهداشته است اما اولا همه این ها به آمریکا چه ربطی داره ؟ مگر آمریکا پلیس دنیاست ؟ بس کنید این فرهنگ نوکر منشی را و این ذهنیت ارباب و رعیتی تون را به روابط بین الملل و حقوق بین الملل تعمیم ندهید ثانیا مگر هدف امریکا و ترامپ از حمله به کوبا ، آزادی مردم بیچاره کوبا است ؟ مگر این تجاوز، جز بدبختی و بیچارگی مضاعف ، ثمره ای برای کوبا",
+      "channel": "mohem_mat",
+      "msg_id": 148641,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2041
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798622126.0,
+      "hash": "1e2e55c1ee960da959c493dc",
+      "norm_text": "میگه من میپوشم تو عکس بگیر چون موهام سفیده بافتش معلوم میشه مرد تو کی بودی که در این سن و سال هم دست از حمایت از بچه ات برنمیداری؟ مینا",
+      "channel": "sut_tw",
+      "msg_id": 157834,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5082
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798622410.0,
+      "hash": "0b018656dd3dca1cf99550e9",
+      "norm_text": "جوری که من از بغل حراست رد میشم وقتی داره به یه دانشجوی بدبخت دیگه ای گیر میده کوکب ناصری",
+      "channel": "sut_tw",
+      "msg_id": 157835,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5083
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798622411.0,
+      "hash": "51aa49f5f2f903ea37ce6acf",
+      "norm_text": "واسه مامانم دنبال پرستار میگشتم بزرگوارانی که شرایطشو نداشتن محترمانه تشکر میکردن و اما پاسخ یکی از اتباعو ببینید ومنم طبق قانون سوم نیوتن عزیز عمل کردم nel",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542319,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5084
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798622708.0,
+      "hash": "2b9e5ed7280fb56370c9da1f",
+      "norm_text": "تو همین life می خوام، متوجهید؟؟؟ تو همین life shenian",
+      "channel": "sut_tw",
+      "msg_id": 157836,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5086
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798622754.0,
+      "hash": "5999e4eb224de2a247e52553",
+      "norm_text": "ربکا چه استایلی زده",
+      "channel": "rapkiingnews",
+      "msg_id": 105918,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5087
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798622758.0,
+      "hash": "81b8179af7c11c9887ada31b",
+      "norm_text": "هوش مصنوعی داره مقالات علمی رو دونه دونه به توالت روانه می کنه اعداد رندوم، عکس های میکروسکوپ تکراری که نود درجه چرخانده شدن تا به نظر برسن یه عکس متفاوتند، سمپل های کپی پیست شده برای بزرگ تر جلوه دادن گروه کنترل ولی اینا واسه مقالاتیه که خود موضوع کاملا علمیه خیلی تو تولید علم ایران کنکاش نکردن هنوز، که مقالات درباره اینه که اگه زنجبیل رو بمالیم به کون مون حملات میگرن کمتر میشه یا نه",
+      "channel": "aqvalanam",
+      "msg_id": 35584,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        900
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798623037.0,
+      "hash": "98eb22761e892bcde19ab5c6",
+      "norm_text": "بهترین نصیحتی که شنیدم یا به اندازه گشادیت آرزو کن یا به اندازه آرزوت تنگ کن یا گه نخور someone who likes privacy",
+      "channel": "sut_tw",
+      "msg_id": 157837,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5088
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798623044.0,
+      "hash": "0d9f174d0d9b36d3d0cf1c1d",
+      "norm_text": "بفرمایید دکتر سلی تون هم سهمیه ای از آب دراومد",
+      "channel": "dirty_kids",
+      "msg_id": 410646,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5089
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623044.0,
+      "hash": "9ead7dbafb0fc7a82fa95024",
+      "norm_text": "یک جوان ایتالیایی به بهانه گرفتن عکس سلفی، قصد داشت با ضبط یک ویدیو بانو ملونی رو تحقیر و خراب کنه؛ اما نتیجه کاملا برعکس شد",
+      "channel": "dirty_kids",
+      "msg_id": 410647,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5090
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623108.0,
+      "hash": "21016f323f8dbed455df669a",
+      "norm_text": "آنجا بود که تماس گرفتیم و گفتیم لطفا بیشتر ازین ما را پیروز نکنید",
+      "channel": "aqvalanam",
+      "msg_id": 35585,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        901
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623126.0,
+      "hash": "672ec6283643f03807fd6b1f",
+      "norm_text": "یه مسابقه فوتبال تو سومالی بعد از اینکه هوادارای دو تیم به زمین هجوم بردن و با هم درگیر شدن، نیمه کاره رها شد پلیس واسه متفرق کردن جمعیت از گاز اشک آور استفاده کرد بعدا هم خبر رسید که احمد زکریا، فوتبالیست جوان، جونش رو از دست داده ریک",
+      "channel": "footfun2020",
+      "msg_id": 202535,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5091
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623259.0,
+      "hash": "71160c6896c3095379872bbe",
+      "norm_text": "just in iran says its military will expand the control operations from the eastern strait of hormuz to the gulf of oman and the northern indian ocean to counter the united states illegal naval blockade iran army spokesperson adds therefore transiting vessels are required to comply with the regulations and coordinate with the islamic republic of iran navy it is warned that those responsible for any violations will bear the consequences of any potential casualties and damage",
+      "channel": "disclosetv",
+      "msg_id": 22521,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2042
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623598.0,
+      "hash": "70da042969bd63d647351dba",
+      "norm_text": "",
+      "channel": "wbnet",
+      "msg_id": 108258,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        902
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623598.0,
+      "hash": "29e0470fd3cdb3c5953c02c7",
+      "norm_text": "tinydroid ؛ اجرای برنامه های اندروید روی ویندوز، بدون شبیه ساز سنگین یه پروژه جالب که می تونه برنامه های اندرویدی رو مستقیم روی ویندوز و لینوکس اجرا کنه؛ بدون اینکه مجبور باشی یه گوشی مجازی کامل راه بندازی جالب تر اینکه مصرف رمش خیلی پایینه شبیه ساز android studio حدود 2962 مگابایت رم tinydroid در حالت آماده حدود 6 مگابایت رم چطوری کار می کنه؟ نکته جذابش اینه که لازم نیست اندروید رو جداگانه نصب کنی یا ویندوزت رو تغییر بدی tinydroid مثل یه نرم افزار معمولی ویندوز اجرا می شه فایل apk رو می کشی داخل پنجره برنامه و اپلیکیشن اندرویدی همون جا اجرا می شه نه dual boot می خواد، نه پارتیشن بندی و نه نصب",
+      "channel": "wbnet",
+      "msg_id": 108259,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        903
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798623619.0,
+      "hash": "546dbe707399ef73fee46f0a",
+      "norm_text": "بعد از اون امتحانی که ادعات میشد تو یه روز جمعش میکنی naz",
+      "channel": "sut_tw",
+      "msg_id": 157839,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5092
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623662.0,
+      "hash": "0f1c86b32e1f005c40deedcb",
+      "norm_text": "یادش به خیر یه زمانی اینا رو برنامه نویسی می کردن و می ذاشتن اینستاگرام همه پراشون میریخت بعدشم دعوا میکردن که فلاتر بهتره یا react native یا کاتلین matin senpai",
+      "channel": "uttweet",
+      "msg_id": 134031,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5093
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623911.0,
+      "hash": "da58702688f8592ebe7cad80",
+      "norm_text": "شبکه سه یه سری پسری نوجوون رو آورده برای نماز، اونام این شاهکارو خلق کردن کریمخان",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542323,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5094
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798623957.0,
+      "hash": "10963f7a1299742166af86bd",
+      "norm_text": "و پیوسته در خانقاه بسته داشتی چون مسافر به در خانقاه رسیدی، او در پس در آمدی و گفتی مسافری یا مقیم؟ اگر مقیمی، درآی و اگر مسافری این خانقاه جای تو نیست، که روزی چند بباشی و ما با تو خوی کنیم آنگاه بروی و ما را در فراق تو طاقت نبود تذکرهالاولیاء آن؛",
+      "channel": "mohem_mat",
+      "msg_id": 148642,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2043
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798624066.0,
+      "hash": "061622361206582c0c2424d8",
+      "norm_text": "avesta jam کمونیست های روژاوا برای دفاع از کوبا اعلام آمادگی کرده اند تا برای کوبا بجنگند تا دیروز زیر چتر حمایت آمریکا بودن، امروز مدعی جنگ با امپریالیسم آمریکا از کوه های قندیل تا هاوانا پارانتز rojava lı komünistler açıklama yaptı küba halkını savunmak için savaşmaya hazırız dedi özgür tv",
+      "channel": "mohem_mat",
+      "msg_id": 148644,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2044
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798624210.0,
+      "hash": "e54a9f44345f953aa1c23c68",
+      "norm_text": "هر بار جلوی خونم پام رو میذارم از ماشین بیرون یکیشون یا دوتایی میپرن پشت پنجره emad nematollahi",
+      "channel": "sut_tw",
+      "msg_id": 157841,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5095
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798624336.0,
+      "hash": "7963a161ee34cce1aed32b07",
+      "norm_text": "حالا که طبقه بالای تایتانیک هم آب گرفته بیایید تطبیق پیدا کنیم",
+      "channel": "aqvalanam",
+      "msg_id": 35586,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        904
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74518",
-    "persiannbloomberg/74519",
-    "persiannbloomberg/74520",
-    "sut_tw/157619",
-    "mazene/125252",
-    "uttweet/133880",
-    "footfun2020/202425",
-    "officialpersiatwiter/541921",
-    "twitter_neviss/62591",
-    "ir_breakingnews/40623",
-    "uttweet/133881",
-    "sut_tw/157620",
-    "mohem_mat/148494",
-    "ir_breakingnews/40624",
-    "ir_breakingnews/40625",
-    "mazene/125253",
-    "twitter_neviss/62592",
-    "uttweet/133882",
-    "ir_breakingnews/40626",
-    "persiannbloomberg/74521",
-    "twitter_neviss/62593",
-    "officialpersiatwiter/541922",
-    "mazene/125255",
-    "persiannbloomberg/74522",
-    "ir_breakingnews/40627",
-    "twitter_neviss/62594",
-    "twitter_neviss/62595",
-    "ir_breakingnews/40628",
-    "mohem_mat/148495",
-    "persiannbloomberg/74523",
-    "persiannbloomberg/74524",
-    "uttweet/133883",
-    "persiannbloomberg/74526",
-    "mohem_mat/148496",
-    "insiderpaper/46701",
-    "persiannbloomberg/74527",
-    "mohem_mat/148497",
-    "ir_breakingnews/40629",
-    "persiannbloomberg/74530",
-    "persiannbloomberg/74531",
     "mazene/125256",
     "ir_breakingnews/40630",
     "persiannbloomberg/74532",
@@ -8097,6 +8057,46 @@
     "footfun2020/202534",
     "uttweet/134028",
     "uttweet/134029",
-    "sut_tw/157832"
+    "sut_tw/157832",
+    "officialpersiatwiter/542315",
+    "nooshdaroo_web/1855",
+    "mohem_mat/148641",
+    "persiannbloomberg/74640",
+    "officialpersiatwiter/542316",
+    "sut_tw/157834",
+    "persiannbloomberg/74641",
+    "persiannbloomberg/74642",
+    "sut_tw/157835",
+    "officialpersiatwiter/542319",
+    "uttweet/134030",
+    "koz_lism/31867",
+    "sut_tw/157836",
+    "rapkiingnews/105918",
+    "aqvalanam/35584",
+    "officialpersiatwiter/542320",
+    "sut_tw/157837",
+    "insiderpaper/46778",
+    "dirty_kids/410646",
+    "dirty_kids/410647",
+    "officialpersiatwiter/542321",
+    "jebhe_parsi/44252",
+    "aqvalanam/35585",
+    "footfun2020/202535",
+    "disclosetv/22521",
+    "sut_tw/157838",
+    "wbnet/108258",
+    "wbnet/108259",
+    "officialpersiatwiter/542322",
+    "sut_tw/157839",
+    "uttweet/134031",
+    "masoudsharings/1302",
+    "officialpersiatwiter/542323",
+    "sut_tw/157840",
+    "mohem_mat/148642",
+    "mohem_mat/148643",
+    "mohem_mat/148644",
+    "sut_tw/157841",
+    "aqvalanam/35586",
+    "chehreye_shahrestan/44555"
   ]
 }
