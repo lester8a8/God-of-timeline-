@@ -12,7 +12,7 @@
     "twitter_neviss": 62686,
     "insiderpaper": 46793,
     "disclosetv": 22527,
-    "mohem_mat": 148690,
+    "mohem_mat": 148691,
     "persiannbloomberg": 74659,
     "mazene": 125310,
     "negaaraan_ac": 13186,
@@ -60,18 +60,6 @@
     "footfun2020": 202584
   },
   "recent_posts": [
-    {
-      "ts": 1798621523.0,
-      "hash": "f1fa09bf9e440a2b2666a79a",
-      "norm_text": "ساینتیستیما مونیکا گلر",
-      "channel": "sut_tw",
-      "msg_id": 157832,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5080
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798621716.0,
       "hash": "0a3f0383644616b543af503d",
@@ -6089,10 +6077,21 @@
         5424
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798683540.0,
+      "hash": "b247db57d5e0055aa487678d",
+      "norm_text": "ملک حسنت را کز آن، صبح تجلی گوشه ای است لشکر خط قیروان تا قیروان خواهد گرفت صایب تبریزی",
+      "channel": "mohem_mat",
+      "msg_id": 148691,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2178
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/542053",
     "dirty_kids/410477",
     "dirty_kids/410478",
     "officialpersiatwiter/542054",
@@ -8091,6 +8090,7 @@
     "chehreye_shahrestan/44564",
     "ir_breakingnews/40729",
     "mamlekate/105804",
-    "chehreye_shahrestan/44565"
+    "chehreye_shahrestan/44565",
+    "mohem_mat/148691"
   ]
 }
