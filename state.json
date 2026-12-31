@@ -10,7 +10,7 @@
     "vahidonline": 79638,
     "mamlekate": 105813,
     "twitter_neviss": 62706,
-    "insiderpaper": 46805,
+    "insiderpaper": 46806,
     "disclosetv": 22527,
     "mohem_mat": 148746,
     "persiannbloomberg": 74714,
@@ -41,15 +41,15 @@
     "wbnet": 108292,
     "nooshdaroo_web": 1867,
     "sut_tw": 158005,
-    "dirty_kids": 410848,
+    "dirty_kids": 410853,
     "jebhe_parsi": 44274,
     "futballbadtv": 275798,
     "rapkiingnews": 106025,
     "koz_lism": 31892,
     "comentive": 45307,
-    "dailyofethnicjokes": 8773,
+    "dailyofethnicjokes": 8778,
     "chehreye_shahrestan": 44594,
-    "shaantaazhgar": 12341,
+    "shaantaazhgar": 12343,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
@@ -60,162 +60,6 @@
     "footfun2020": 202626
   },
   "recent_posts": [
-    {
-      "ts": 1798703019.0,
-      "hash": "7a06b945a22c2aae40e9b3b0",
-      "norm_text": "کانفیگ مرده رو زنده کن؛ snibypass بعضی کانفیگ ها سرورشون زنده ست، ولی راه رسیدن بهشون از ایران بسته ست؛ فیلتر اسم دامنه sni رو می خونه و اتصال رو همون اول قطع می کنه snibypass هم برای اندروید هست هم ویندوز؛ نسخه اندرویدش بدون روت و بدون مجوز vpn کار می کنه، بسته اول اتصال رو خرد می کنه تا فیلتر sni رو نفهمه و ترافیک رو از آی پی های تمیز خودش می فرسته خودش سرور و کانفیگ نداره؛ کنار کانفیگ خودت کار می کنه فقط با کانفیگ tls معمولی جواب می ده، بهترینش vless و vmess و trojan با ws یا grpc پشت کلودفلر با reality جواب نمی ده آموزش کامل قدم به قدم با عکس و حل خطاهای احتمالی، از جمله خطای dns مرورگر و ",
-      "channel": "wbnet",
-      "msg_id": 108273,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        968
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703206.0,
-      "hash": "ba69d5ae2ecbf378619976b0",
-      "norm_text": "نیویورک تایمز یه مقاله داده و میگه عسگری همون موقع که موساد بازجوییش میکرده کشته شده و نویسنده کیه؟ دینگگگگگگ فرناز",
-      "channel": "aqvalanam",
-      "msg_id": 35617,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        969
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703380.0,
-      "hash": "5c3dfac31d648eb1e288954b",
-      "norm_text": "بعد عموم رفته خواهر مامانمو گرفته",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44568,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5490
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703380.0,
-      "hash": "4e0af32d33f1bfce244d1c38",
-      "norm_text": "5 تا بچه اوردن یکیشون عقب افتاده بود",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44569,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5491
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703380.0,
-      "hash": "83816ba68315741844c7fb0f",
-      "norm_text": "تو 2 سالگی فوت کرد تو خیاط خونشون چالش کردن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44570,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5492
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703380.0,
-      "hash": "752acdbaca72a6e68e1eac90",
-      "norm_text": "بخاطر اینکه شناسنامشو باطل نکنن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44571,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5493
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703380.0,
-      "hash": "4f5095030b2e6e9fd75866f2",
-      "norm_text": "بعد شناسامشو استفاده کردن بجا یه بچه دیگه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44572,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5494
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703385.0,
-      "hash": "3c1b9e26742986dfb7340d67",
-      "norm_text": "می دونستید کلمه ی طولانی در اصل از too long میاد در طی زمان تبدیل شده به طولانگی و در نهایت طولانی مرسی از توجه تون _dutchman_",
-      "channel": "uttweet",
-      "msg_id": 134103,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5495
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703581.0,
-      "hash": "ec1531333381b198684f97ea",
-      "norm_text": "جدی قبلا یک سال حرمت نداشت؟ چه شمسیش چه میلادیش یک سال که می گذشت یک سری تغییرات عمده شکل گرفته بود، دنیا یه تغییر اساسی میکرد، پسر بچه ها مرد می شدن یهو، دختر بچه ها یه سروشکلی میگرفتن انگار قراره مادر شن به زودی و الان یک سال میگذره بدون هیچ تغییری، فقط تعداد فیلترشکنایی که رو گوشی نصب کردیم بیشتر میشه امیرحسین",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542487,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5496
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703821.0,
-      "hash": "8f3a1c69feb5bea8b269401e",
-      "norm_text": "ورجه وورجه این واژه در اصل برجه فروجه بوده که امروزه به این حالت درآمده است بنابراین به معنای جهش به بالا و پایین، و جست وخیز است نگاران",
-      "channel": "negaaraan_ac",
-      "msg_id": 13188,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        970
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798703882.0,
-      "hash": "607b5db507bd00a6e8b47abf",
-      "norm_text": "وسعت ایران انقدر زیاده که میتونی 79 تا از کشورهای دنیا رو داخلش جا بدی",
-      "channel": "koz_lism",
-      "msg_id": 31883,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5497
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798703949.0,
-      "hash": "0c36b6a081453ccf818062bd",
-      "norm_text": "رسانه های اسراییلی گزارش می دهند که انتظار می رود جارد کوشنر هفته آینده به اسراییل بیاید و جلسات کاری با گادی آیزنکوت، نخست وزیر، و آویگدور لیبرمن، وزیر دفاع، برگزار کند",
-      "channel": "ir_breakingnews",
-      "msg_id": 40730,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2198
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798704016.0,
-      "hash": "1a34587abf95c9514198abc2",
-      "norm_text": "دختر داییم تا 3 سالگی نداشته اسمشو زدن تو شناسنامه بابابزرگم الان رو ب موته هرچی میگیم اسم اینو درارید پس فردا ادعا ارث میکنه کسی قبول نمیکنه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44574,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5498
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798704016.0,
       "hash": "a35b5821cac2d8d986d6c8c5",
@@ -6085,22 +5929,165 @@
         2330
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798759303.0,
+      "hash": "eb00fce20bce5cdc503195ab",
+      "norm_text": "من چند تا پیام اسکجول دارم فردا روزی اومدید چنل دیدید فعالیت داشته نگید آره تو نت داشتی این حرفا",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8774,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5847
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759308.0,
+      "hash": "7c0d8aa1c891aa694b4e6984",
+      "norm_text": "من صرفا آینده نگر بودم جنده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8775,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5848
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759343.0,
+      "hash": "43e5b14b2d2be7e27759756b",
+      "norm_text": "آینده نگر خوابش میاد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8776,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5849
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759406.0,
+      "hash": "8c0719d97d5389e000c9e988",
+      "norm_text": "چرا امل ستیزی نکردی تا حالا ماهم ادمیم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8777,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5850
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759418.0,
+      "hash": "b7f6a1f0650cea5de3adf550",
+      "norm_text": "ما هم آدمیم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8778,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5851
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759596.0,
+      "hash": "5d8382c51897a7ac2e41b575",
+      "norm_text": "ترامپ گفته بود اگه توافق نشه از سال نو میلادی حملاتش رو شروع می کنه لاشی نذاشت 2 ساعت بگذره",
+      "channel": "dirty_kids",
+      "msg_id": 410849,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5852
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759714.0,
+      "hash": "fe32dd4618a8aebfa9520005",
+      "norm_text": "رسمی و تایید شده عملیات نظامی آمریکا در ایران شروع شد",
+      "channel": "shaantaazhgar",
+      "msg_id": 12342,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5853
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759791.0,
+      "hash": "0a73101e5c3f04ff4c2b10f1",
+      "norm_text": "اصفهان صدای انفجار ایا هدف کوه کلنگه؟ شنیده شدن صدای انفجار در قشم و سیریک",
+      "channel": "dirty_kids",
+      "msg_id": 410850,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5854
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798760604.0,
+      "hash": "122a7898a2f104bcbff1b269",
+      "norm_text": "آسمان ایران کلیر شد",
+      "channel": "dirty_kids",
+      "msg_id": 410851,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5855
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798760604.0,
+      "hash": "575e222b0939ddfd460218b7",
+      "norm_text": "اولین کلیپ انفجار بندر عباس",
+      "channel": "dirty_kids",
+      "msg_id": 410852,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5856
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798760756.0,
+      "hash": "e8a66d7d59e35d14e5bdfe60",
+      "norm_text": "پست ترامپ، ایالات متحده بیش از هر زمان دیگری در حال پیروزی است",
+      "channel": "dirty_kids",
+      "msg_id": 410853,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5857
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798761018.0,
+      "hash": "6e36194474602d4b639a10b3",
+      "norm_text": "فوری حامریکا تمله کرد",
+      "channel": "shaantaazhgar",
+      "msg_id": 12343,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5858
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798761172.0,
+      "hash": "1b24564448ffbe1e0602eb53",
+      "norm_text": "breaking trump says he has signed an order implementing the communist control act of 1954 targeting organizations seeking to illegally overthrow the u s government or conspire with cuba s communist regime",
+      "channel": "insiderpaper",
+      "msg_id": 46806,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2331
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/542231",
-    "koz_lism/31863",
-    "mohem_mat/148617",
-    "wbnet/108252",
-    "officialpersiatwiter/542232",
-    "comentive/45236",
-    "persiannbloomberg/74620",
-    "dirty_kids/410601",
-    "dirty_kids/410602",
-    "persiannbloomberg/74621",
-    "footfun2020/202514",
-    "comentive/45237",
-    "officialpersiatwiter/542233",
     "uttweet/133993",
     "officialpersiatwiter/542234",
     "comentive/45238",
@@ -8087,6 +8074,19 @@
     "dailyofethnicjokes/8773",
     "rapkiingnews/106025",
     "twitter_neviss/62705",
-    "twitter_neviss/62706"
+    "twitter_neviss/62706",
+    "dailyofethnicjokes/8774",
+    "dailyofethnicjokes/8775",
+    "dailyofethnicjokes/8776",
+    "dailyofethnicjokes/8777",
+    "dailyofethnicjokes/8778",
+    "dirty_kids/410849",
+    "shaantaazhgar/12342",
+    "dirty_kids/410850",
+    "dirty_kids/410851",
+    "dirty_kids/410852",
+    "dirty_kids/410853",
+    "shaantaazhgar/12343",
+    "insiderpaper/46806"
   ]
 }
