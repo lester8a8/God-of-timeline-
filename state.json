@@ -4,21 +4,21 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40729,
+    "ir_breakingnews": 40730,
     "geopoliticintel": 13609,
     "bbtoday": 99975,
     "vahidonline": 79629,
     "mamlekate": 105804,
-    "twitter_neviss": 62688,
+    "twitter_neviss": 62690,
     "insiderpaper": 46794,
     "disclosetv": 22527,
     "mohem_mat": 148705,
-    "persiannbloomberg": 74663,
+    "persiannbloomberg": 74664,
     "mazene": 125312,
-    "negaaraan_ac": 13187,
-    "aqvalanam": 35614,
+    "negaaraan_ac": 13188,
+    "aqvalanam": 35617,
     "factnameh": 6683,
-    "hooshvand": 864,
+    "hooshvand": 867,
     "masoudsharings": 1302,
     "codecloude": 2754,
     "caulfild": 12762,
@@ -38,402 +38,28 @@
     "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
     "startup360": 10673,
-    "wbnet": 108271,
+    "wbnet": 108274,
     "nooshdaroo_web": 1860,
-    "sut_tw": 157923,
-    "dirty_kids": 410730,
-    "jebhe_parsi": 44262,
+    "sut_tw": 157929,
+    "dirty_kids": 410733,
+    "jebhe_parsi": 44263,
     "futballbadtv": 275798,
-    "rapkiingnews": 105976,
-    "koz_lism": 31882,
+    "rapkiingnews": 105980,
+    "koz_lism": 31883,
     "comentive": 45288,
-    "dailyofethnicjokes": 8762,
-    "chehreye_shahrestan": 44566,
+    "dailyofethnicjokes": 8763,
+    "chehreye_shahrestan": 44578,
     "shaantaazhgar": 12323,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134102,
-    "officialpersiatwiter": 542481,
-    "footfun2020": 202587
+    "uttweet": 134104,
+    "officialpersiatwiter": 542491,
+    "footfun2020": 202590
   },
   "recent_posts": [
-    {
-      "ts": 1798630146.0,
-      "hash": "6542ccb79e0e9e87e106ea46",
-      "norm_text": "چای رو چرا مثل مغازه های عطاری می کنید آخه دارچین، هل، گل محمدی و زعفرون، نبات و این چیزا رو ول کن بابا یه چای سیاه تلخ و گس بریز، گلومون بسوزه، بشوره ببره این زندگی رو زینب کریمیان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542341,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5135
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798630459.0,
-      "hash": "5a732568e773d2757b7a291a",
-      "norm_text": "در لحظه مواجه شدن با این حرامیان حتی لحظه ای تعلل نکنید چون با انسان طرف نیستید",
-      "channel": "dirty_kids",
-      "msg_id": 410658,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5136
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798646821.0,
-      "hash": "72eb8d53e7a9005dcd0af835",
-      "norm_text": "فواد ایزدی مردم کوبا روزی 22 ساعت برق ندارند و مقاومت کردند ، معلوم نیست مردم ایران اگر روزی 18 ساعت برق نداشته باشند، مقاومت کنند ولی مردم کوبا مقاومت کردند؛ پ ن فواد تو چی؟ میتونی تحمل کنی؟ هیکل اندازه بوفالوت خبر از لایف استایلی که بتونه یا علاقه ای به مقاومت داشته باشه نداره _nima_",
-      "channel": "uttweet",
-      "msg_id": 134058,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5237
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798630649.0,
-      "hash": "436fc66367e47881ca4144d3",
-      "norm_text": "پدیده ی نادر ابرهای مرواریدی که امروز توی آسمون نروژ دیده شده",
-      "channel": "rapkiingnews",
-      "msg_id": 105924,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5137
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798630670.0,
-      "hash": "4284ed24c340d8d7db677b53",
-      "norm_text": "مهدی محمدی مشاور قالیباف خبر دیدار حسین مرعشی و ویتکاف صحت دارد و باید با او برخورد شود",
-      "channel": "mohem_mat",
-      "msg_id": 148647,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2051
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798630811.0,
-      "hash": "a5dc06fbe125b93f3548154c",
-      "norm_text": "ای کاش این قابلیت فیف کردن گربه ها تو انسان ها هم وجود داشت و میتونستی به اشخاصی که ازشون خوشت نمیاد فیف کنی helium",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542343,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5138
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798631017.0,
-      "hash": "fe726687b006438b3df8f6c1",
-      "norm_text": "new turkey removes russian air defence systems from country read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46781,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2052
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798631025.0,
-      "hash": "d3bf8aa1532978c62c8b7e4c",
-      "norm_text": "ادعای یک مقام دولتی عراق به الجزیره در دیدار بین الزیدی و کتایب حزب الله، تحویل سلاح های سنگین و متوسط به دولت مورد بحث قرار گرفت کتایب حزب الله دیگر حضور نظامی برای هدف قرار دادن منافع آمریکا ندارد",
-      "channel": "mohem_mat",
-      "msg_id": 148649,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2053
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798631110.0,
-      "hash": "483702cca15c81ec15841273",
-      "norm_text": "معماری ایرانی مگه چش بود که رفتین سراغ غیر این معلم همدانی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542344,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5139
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798631309.0,
-      "hash": "fceee916a3a6d3aeef00179e",
-      "norm_text": "",
-      "channel": "jebhe_parsi",
-      "msg_id": 44253,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5140
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798631429.0,
-      "hash": "c880755052e85a95a42a8e53",
-      "norm_text": "برخلاف ادعای تسنیم، ویتکاف در آمریکاست ایران 247 در حالی که خبرگزاری تسنیم شامگاه دوشنبه 7 دی ماه مدعی دیدار مخفیانه حسین مرعشی، دبیرکل حزب کارگزاران سازندگی، با استیو ویتکاف، فرستاده ویژه دونالد ترامپ، در ترکیه شده بود، گزارش تازه پایگاه خبری آمریکایی آکسیوس از حضور ویتکاف در یک نشست امنیتی در شهر سینسیناتی ایالت اوهایو آمریکا در روز سه شنبه 8 دی ماه حکایت دارد نشستی که با حضور جی دی ونس، معاون رییس جمهور آمریکا و مقام های امنیتی اسراییل برگزار شده است تسنیم در گزارش خود که ساعت 19 23 روز 7 دی منتشر شد، مدعی شده بود مرعشی در ترکیه دیداری شخصی و مخفیانه با ویتکاف داشته و در جریان آن درباره طرح",
-      "channel": "mohem_mat",
-      "msg_id": 148651,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2054
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798631586.0,
-      "hash": "c86d60080e999ad6cf1f2142",
-      "norm_text": "خیلی حس بدی دارم پامو از بوت درمیارم جلو خانم ناخنکار دراز میکنم ترمیم کنه، بابا مگه من کی هستم جلوت پامو دراز کنم خانم آمیتاباچان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542345,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5141
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798631617.0,
-      "hash": "c34c9f9058104e8124f5181c",
-      "norm_text": "",
-      "channel": "rapkiingnews",
-      "msg_id": 105926,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5142
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798631863.0,
-      "hash": "197c40fb6fc8fc3abf2cf0fd",
-      "norm_text": "تتر 299 000",
-      "channel": "mazene",
-      "msg_id": 125300,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2055
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798632004.0,
-      "hash": "83a5fd769decb39de6516d08",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44562,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5143
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798632066.0,
-      "hash": "795047c7d26cf165156595e5",
-      "norm_text": "بازار تهران از بالا y",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542346,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5144
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798632089.0,
-      "hash": "71af5e7d13c2f79dddda0c92",
-      "norm_text": "باز خوبی کوبا اینه که از این کصمغزا نداره",
-      "channel": "koz_lism",
-      "msg_id": 31870,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5145
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798632121.0,
-      "hash": "755e54a588280fda94ec0bb8",
-      "norm_text": "این بدافزار آیفون، آدرس سرور هکرها را از دل پیکسل های لوگوی تلگرام و نایکی پیدا می کند هزاران آیفون در بیش از 90 کشور جهان به بدافزارهایی آلوده شده اند که اطلاعات کاربران را برای هکرها می فرستند اما آنچه توجه پژوهشگران امنیتی را به یکی از این بدافزارها به نام p7 جلب کرده، روش نوآورانه ای است که برای پیدا کردن آدرس هکرها به کار می گیرد هکرها برای ارتباط با دستگاه های آلوده، ارسال دستور و دریافت اطلاعات سرقتی از سرورهایی به اسم فرماندهی و کنترل c2 استفاده می کنند که معمولا آدرس شان در کدهای بدافزار نوشته شده است اما پژوهشگران متوجه شده اند که سازندگان p7 به جای آدرس سرورهایشان، لینک دانلود چند ع",
-      "channel": "nooshdaroo_web",
-      "msg_id": 1857,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        919,
-        920
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798632302.0,
-      "hash": "b3e2c7c38fadf7b5b82ff7d2",
-      "norm_text": "just in ai models teach themselves to drive real cars read follow",
-      "channel": "insiderpaper",
-      "msg_id": 46782,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2056
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798632421.0,
-      "hash": "6d05d8e96c870f5bbf195c96",
-      "norm_text": "صبح استاد تو جمع اسم یه سندرم رو پرسید، میدونستما ولی یادم رفته بود خودش که جواب رو گفت هیجان زده شدم گفتم آفرین با تاسف سرش رو تکون داد گفت به من میگه آفرین ali agha",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542347,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5146
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798633104.0,
-      "hash": "ac12678a0df6738b77fec022",
-      "norm_text": "توهین وقیحانه نایب رییس جبهه اصلاحات به رهبر شهید راهبرد نه جنگ نه مذاکره که سالیان سال در کشور حاکم بود، ایران را به اینجا رسانده است ما الان هزینه های این راهبرد غلط را پرداخت می کنیم آیا دستگاه قضایی با این اظهارات وحدت شکنانه و ضدانسجام برخورد خواهد کرد؟ رجانیوز",
-      "channel": "mohem_mat",
-      "msg_id": 148652,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2057
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798633118.0,
-      "hash": "fa5c9f2f9a63bc9afa1fd5b6",
-      "norm_text": "من اولش خجالتیم بعدش پادکستم sepehr",
-      "channel": "uttweet",
-      "msg_id": 134038,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5147
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798633222.0,
-      "hash": "d0413f8c398b8e6450ad4640",
-      "norm_text": "من به نظرم از پشت 206 اومده پشت این نشسته ویدیو گرفته چون دستش آماده اس دنده رو عوض کنه pouyan",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542349,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5148
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798633381.0,
-      "hash": "0b9199da1296faa98e0d0099",
-      "norm_text": "من در حال رفتن زیر پست اینستاگرامی پسر عربی که سرطان داره و 6 ماه بیشتر زنده نیست تا توی کامنتا بنویسم خلیج همیشه فارس məmməd",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542350,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5149
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798633383.0,
-      "hash": "24beb4289cc08075b78c9ef4",
-      "norm_text": "حسین شریعتمداری باید به زیرساخت های منطقه و کابل اینترنت حمله کنیم و باب المندب را باید روی همه کشورها ببندیم",
-      "channel": "bbtoday",
-      "msg_id": 99965,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2058
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798633466.0,
-      "hash": "15758505f347ee3123c7286a",
-      "norm_text": "بریده ای از گزارش اخیر نیویورک تایمز حدود پنج روز پیش از آنکه ژنرال فرانک فرمانده وقت نیروهای زمینی از پایگاه ها در کویت بازدید کند، نتانیاهو در کاخ سفید آخرین استدلال های خود را در دفاع از آغاز جنگ مطرح می کرد مقامات نظامی و اطلاعاتی اسراییل، به اصرار نتانیاهو، آغاز جنگ را برای تابستان 2026 برنامه ریزی کرده بودند اما با گسترش اعتراضات ضدحکومتی در تهران در ماه ژانویه، زمان آغاز جنگ جلو افتاد نتانیاهو این شرایط را فرصتی برای کشاندن ترامپ به جنگی گسترده تر می دید که می توانست حکومت دینی ایران را به شدت تضعیف کند و حتی به سرنگونی آن بینجامد طرح اسراییل شامل تهاجم زمینی نیروهای کرد و به قدرت رساند",
-      "channel": "mohem_mat",
-      "msg_id": 148653,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2059,
-        2060
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798633496.0,
-      "hash": "0e5e576c16468ab72091c22a",
-      "norm_text": "دختر فیدل کاسترو پدرم پول مردم کوبا رو خرج میکرد تا در سرتاسر دنیا تبلیغ رژیم رو کنن _cyrustroops_",
-      "channel": "uttweet",
-      "msg_id": 134039,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5150
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798633621.0,
-      "hash": "706ad5a60ed32cd0037c3bfc",
-      "norm_text": "به عنوان معلمی که 12 سال فعالیتش را تمام کرده، می توانم بگویم دانش آموزان خیلی خطرناک تر از آن چیزی هستند که فکر می کنیم و هیچ تدبیری برای جلوگیری از بدی هایی که ممکن است در حق معلمان بکنند، اندیشیده نشده است خیلی تلخ است، اما واقعیت همین است نمونه خطی خطی کردن ماشین معلم دبستان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542351,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5151
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798633718.0,
-      "hash": "d8801519ec98cf099fd354cc",
-      "norm_text": "امسال درآمد ماهیانه در کوبا به 7 دلار میرسه به عبارتی با 84 دلار می شه یک مرد کوبایی 30 ساله رو یک سال به کار گرفت اون مرد تا آخر عمرش فقط 2500 دلار حقوق می گیره اگه زنده بمونه در ایران هم وضعیت چندان خوب نیست یک کارگر درطول زندگی اش درمجموع فقط 36 هزار دلار درآمد داره _رضا حاجیلو _",
-      "channel": "uttweet",
-      "msg_id": 134040,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5152
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798633817.0,
-      "hash": "35176924014fd72779d8d47e",
-      "norm_text": "من که برام عجیبه چرا از وقایع و دراماها و دورهمی های دانشگاه بی اطلاعم همچنین بنده هنگام اتمام کلاس ها mj bakhshi",
-      "channel": "sut_tw",
-      "msg_id": 157850,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5153
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798634041.0,
-      "hash": "eb34de452662395f820cc8c1",
-      "norm_text": "امروز جلوی در کافه منتظر دوستم بودم دوتا برش کیک هم تو دستم بود یهو یه دختره رد شد یه برش برداشت گفت قبول باشه رفت عیضا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542352,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5154
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798634333.0,
       "hash": "930f79365bba5125be2b44d8",
@@ -6092,59 +5718,381 @@
         5484
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798701614.0,
+      "hash": "2adf73ad553bc1ed3a8b24a3",
+      "norm_text": "قرار بود یه دوربین مخفی خنده دار باشه nima_zariif",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542482,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5485
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798701874.0,
+      "hash": "2daeec157b3e60b74a910b75",
+      "norm_text": "دوره آموزشی رایگان hugging face برای پس آموزش ایجنت ها روی مدل های متن باز hugging face دوره آموزشی جدید و رایگانی را برای مرحله پس آموزش post training منتشر کرده که بر آماده سازی مدل های متن باز کوچک برای فراخوانی ابزارها و تعامل چندمرحله ای تمرکز دارد این دوره روش های آموزش با نظارت sft روی ردپای عملکرد ایجنت ها، تقطیر دانش distillation از مدل های بزرگ تر و یادگیری تقویتی با grpo در محیط های تعاملی را پوشش می دهد این آموزش ها به توسعه دهندگان کمک می کند برای حفظ محرمانگی و کاهش هزینه ها، مدل های تخصصی 2 تا 3 میلیارد پارامتری کارآمد بسازند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 866,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        964
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798701901.0,
+      "hash": "0da31ffee165c80eef696ff8",
+      "norm_text": "دانشگاه یه جور جای سمی و مخربیه که این صحنه ها رو بوجود میاره آمریکا انبار پهپادی کوبا رو میزنه بعد عکس چندتا ازون پهپادها رو منتشر میکنه بعد حضرات کارشناس نظامی، که تو گوشه اتاق حرص میخورن که چرا آمریکا میتونه هرکاری دلش بخواد بکنه، فرمودن که اینا اسباب بازی ان خطر ندارن، بعد پالمر که شغلش اینه که جنگنده بدون سرنشین بسازه میاد میگه اسباب بازی چیه، اینارو یکم دیگه انگولک کنن میتونه بیاد دردسر درست کنه، بعد خانوم پروفسور کارشناس اروپایی در جوابش میگه اون موقع که ما کارشناسان داشتیم درباره پهپادها مطالعه می کردیم این پسره داشت با پلی استیشن بازی میکرد دانشگاه یه جوری بیشعوری رو تو ذهن شون نهادین",
+      "channel": "aqvalanam",
+      "msg_id": 35615,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        965
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798701923.0,
+      "hash": "ccc4067f8c6e60b369d58e13",
+      "norm_text": "رونمایی از مدل تولید و ویرایش تصویر qwen image 3 5 شرکت alibaba از مدل جدید qwen image 3 5 برای تولید و ادیت تصاویر رونمایی کرد این مدل در جدول ویرایش arena امتیاز 1 481 را به دست آورده که بالاتر از nano banana 3 و هم تراز با نسخه مدیوم gpt image 2 6 است از قابلیت های مهم این مدل می توان به حفظ پیکسل های دست نخورده در بیش از 100 دور ویرایش متوالی، پشتیبانی از 10 تصویر مرجع در یک پرامپت و خروجی بومی rgba اشاره کرد هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 867,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        966
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798702252.0,
+      "hash": "92d56fd59f8b6306916f44af",
+      "norm_text": "سر الکس فرگوسن امروز 85 ساله شد ریک",
+      "channel": "footfun2020",
+      "msg_id": 202588,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5486
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798702542.0,
+      "hash": "e4ddc2ed30b2a0e7a378d3d1",
+      "norm_text": "باباها وقتی انرژیشون زیاد می شه اون قدر شوخی می کنن تا بنیاد خونواده از هم بپاشه گورجه",
+      "channel": "sut_tw",
+      "msg_id": 157926,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5487
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798702862.0,
+      "hash": "36f6df6a51392a7d15eeb575",
+      "norm_text": "براتون مراسم یوگا صبحگاهی به اسم کوندالی آوردم مراسم دفع انرژی، حالا اگر شبیه ارضا شدنه دیگه خودتون ببخشید",
+      "channel": "dirty_kids",
+      "msg_id": 410731,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5488
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798702888.0,
+      "hash": "dcec6b5696d5af3fb1b983db",
+      "norm_text": "صبححح همگییی بخیرررر",
+      "channel": "rapkiingnews",
+      "msg_id": 105978,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5489
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798702988.0,
+      "hash": "5b7f85cc2244fb492e99e033",
+      "norm_text": "",
+      "channel": "wbnet",
+      "msg_id": 108272,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        967
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798703019.0,
+      "hash": "7a06b945a22c2aae40e9b3b0",
+      "norm_text": "کانفیگ مرده رو زنده کن؛ snibypass بعضی کانفیگ ها سرورشون زنده ست، ولی راه رسیدن بهشون از ایران بسته ست؛ فیلتر اسم دامنه sni رو می خونه و اتصال رو همون اول قطع می کنه snibypass هم برای اندروید هست هم ویندوز؛ نسخه اندرویدش بدون روت و بدون مجوز vpn کار می کنه، بسته اول اتصال رو خرد می کنه تا فیلتر sni رو نفهمه و ترافیک رو از آی پی های تمیز خودش می فرسته خودش سرور و کانفیگ نداره؛ کنار کانفیگ خودت کار می کنه فقط با کانفیگ tls معمولی جواب می ده، بهترینش vless و vmess و trojan با ws یا grpc پشت کلودفلر با reality جواب نمی ده آموزش کامل قدم به قدم با عکس و حل خطاهای احتمالی، از جمله خطای dns مرورگر و ",
+      "channel": "wbnet",
+      "msg_id": 108273,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        968
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703206.0,
+      "hash": "ba69d5ae2ecbf378619976b0",
+      "norm_text": "نیویورک تایمز یه مقاله داده و میگه عسگری همون موقع که موساد بازجوییش میکرده کشته شده و نویسنده کیه؟ دینگگگگگگ فرناز",
+      "channel": "aqvalanam",
+      "msg_id": 35617,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        969
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703380.0,
+      "hash": "5c3dfac31d648eb1e288954b",
+      "norm_text": "بعد عموم رفته خواهر مامانمو گرفته",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44568,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5490
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703380.0,
+      "hash": "4e0af32d33f1bfce244d1c38",
+      "norm_text": "5 تا بچه اوردن یکیشون عقب افتاده بود",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44569,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5491
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703380.0,
+      "hash": "83816ba68315741844c7fb0f",
+      "norm_text": "تو 2 سالگی فوت کرد تو خیاط خونشون چالش کردن",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44570,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5492
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703380.0,
+      "hash": "752acdbaca72a6e68e1eac90",
+      "norm_text": "بخاطر اینکه شناسنامشو باطل نکنن",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44571,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5493
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703380.0,
+      "hash": "4f5095030b2e6e9fd75866f2",
+      "norm_text": "بعد شناسامشو استفاده کردن بجا یه بچه دیگه",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44572,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5494
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703385.0,
+      "hash": "3c1b9e26742986dfb7340d67",
+      "norm_text": "می دونستید کلمه ی طولانی در اصل از too long میاد در طی زمان تبدیل شده به طولانگی و در نهایت طولانی مرسی از توجه تون _dutchman_",
+      "channel": "uttweet",
+      "msg_id": 134103,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5495
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703581.0,
+      "hash": "ec1531333381b198684f97ea",
+      "norm_text": "جدی قبلا یک سال حرمت نداشت؟ چه شمسیش چه میلادیش یک سال که می گذشت یک سری تغییرات عمده شکل گرفته بود، دنیا یه تغییر اساسی میکرد، پسر بچه ها مرد می شدن یهو، دختر بچه ها یه سروشکلی میگرفتن انگار قراره مادر شن به زودی و الان یک سال میگذره بدون هیچ تغییری، فقط تعداد فیلترشکنایی که رو گوشی نصب کردیم بیشتر میشه امیرحسین",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542487,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5496
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703821.0,
+      "hash": "8f3a1c69feb5bea8b269401e",
+      "norm_text": "ورجه وورجه این واژه در اصل برجه فروجه بوده که امروزه به این حالت درآمده است بنابراین به معنای جهش به بالا و پایین، و جست وخیز است نگاران",
+      "channel": "negaaraan_ac",
+      "msg_id": 13188,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        970
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798703882.0,
+      "hash": "607b5db507bd00a6e8b47abf",
+      "norm_text": "وسعت ایران انقدر زیاده که میتونی 79 تا از کشورهای دنیا رو داخلش جا بدی",
+      "channel": "koz_lism",
+      "msg_id": 31883,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5497
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798703949.0,
+      "hash": "0c36b6a081453ccf818062bd",
+      "norm_text": "رسانه های اسراییلی گزارش می دهند که انتظار می رود جارد کوشنر هفته آینده به اسراییل بیاید و جلسات کاری با گادی آیزنکوت، نخست وزیر، و آویگدور لیبرمن، وزیر دفاع، برگزار کند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40730,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2198
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798704016.0,
+      "hash": "1a34587abf95c9514198abc2",
+      "norm_text": "دختر داییم تا 3 سالگی نداشته اسمشو زدن تو شناسنامه بابابزرگم الان رو ب موته هرچی میگیم اسم اینو درارید پس فردا ادعا ارث میکنه کسی قبول نمیکنه",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44574,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5498
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798704016.0,
+      "hash": "a35b5821cac2d8d986d6c8c5",
+      "norm_text": "چون شناسنامه داییم گم شده بوده",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44575,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5499
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798704027.0,
+      "hash": "d9f8f0ed798ae9df13137418",
+      "norm_text": "واقعا تو لرستان چخبره؟؟",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44576,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5500
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798704259.0,
+      "hash": "8bbba4d463013f37282395d4",
+      "norm_text": "واقعا اسم یه سری محله های تهران خیلی بی ادبانست مثلا میدان whore یا half hoes _ramtin_",
+      "channel": "uttweet",
+      "msg_id": 134104,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5501
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798704426.0,
+      "hash": "407efc66d571ba34f2acd0dc",
+      "norm_text": "فقط ماییم که سالی سه تا سال نو داریم از یک ماه قبل از ژانویه، یک ماه قبل از محرم و یک ماه قبل از فروردین خودمونو واسه سال نوی میلادی و قمری و شمسی آماده می کنیم کلا یک چهارم سال درگیر سال نوییم alireza rezaei",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542489,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5502
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798704675.0,
+      "hash": "0a51799c539a6c3a256db828",
+      "norm_text": "ایشون هم مثل دنیل دی لوییس توی نقشش فرو رفته داره به رژیم سیگنال میده که تا آیزنکوت هست فرصت را غنیمت بشمرید و تسلیم بشید رژیم هم حواسش هست",
+      "channel": "twitter_neviss",
+      "msg_id": 62689,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2199
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798704715.0,
+      "hash": "59d0b70e10b45c81e58fa277",
+      "norm_text": "تسلیت به تک تک ممبرای چنل",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8763,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5503
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798704976.0,
+      "hash": "6e5474c699a980acf2f6b926",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44578,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5504
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798705189.0,
+      "hash": "d4e3ef3664feb68ffb42317c",
+      "norm_text": "فرناز فضیحی در تایمز نوشته که دستگاه اطلاعاتی جمهوری اسلامی در مورد جاسوس بودن شمخانی در حال تحقیق هستن شمخانی کسی بوده که جلسه بیت رهبری رو تنطیم کرده و همه رو دعوت کرده و حتی پاکپور رو به زور اورده تنها کسی که دم به تله نداده احمدرضا رادان بوده فصیحی همچنین ادعا میکنه چند نفر از افراد سپاه ولی امر و فرماندش مشروعی فر؟ در بازداشت هستن مشروعی فر البته در این یک سال مصاحبه داشته جطور ممکنه؟ فصیحی نوشته شب مرگ خامنه ای وقتی ملت ریختن توی خیابون قالیباف و لازیجانی دستور دادن خبر اعلام شه در صداوسیما و بسیجی ها خیابون رو قرق کنن گزارش های فصیحی رو همیشه باید در کانتکست دعواهای داخای سیاست ایران دی",
+      "channel": "twitter_neviss",
+      "msg_id": 62690,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2200
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798705206.0,
+      "hash": "75e8dca48caa9a71c7fc5323",
+      "norm_text": "این کار، کار بشدت اشتباه و خطرناکی هست کنتور و تابلوی برق برای نگارگری و نقاشی و خوشگلی نیست، درب های کنتور و تابلوی برق باید رنگ استاندارد و مشخصی داشته باشه تا در مواقع اضطراری مثل آتش سوزی، نیروهای آتش نشانی و امداد به سرعت پیداش کنن و برق رو قطع کنن با نقاشی و تغییر ظاهرش، دیگه به راحتی قابل شناسایی نیست و این کار ایمنی رو به خطر می ندازه البته باز هرجور خودتون صلاح میدونید sara",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542491,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5505
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/105857",
-    "uttweet/133934",
-    "officialpersiatwiter/542071",
-    "rapkiingnews/105858",
-    "dirty_kids/410488",
-    "dirty_kids/410489",
-    "mohem_mat/148546",
-    "officialpersiatwiter/542072",
-    "mohem_mat/148547",
-    "koz_lism/31853",
-    "bbtoday/99950",
-    "bbtoday/99951",
-    "officialpersiatwiter/542073",
-    "officialpersiatwiter/542074",
-    "bbtoday/99952",
-    "rapkiingnews/105859",
-    "dirty_kids/410490",
-    "bbtoday/99953",
-    "ir_breakingnews/40674",
-    "bbtoday/99954",
-    "codecloude/2744",
-    "uttweet/133935",
-    "officialpersiatwiter/542075",
-    "hooshvand/855",
-    "aqvalanam/35549",
-    "rapkiingnews/105860",
-    "footfun2020/202472",
-    "ir_breakingnews/40675",
-    "officialpersiatwiter/542076",
-    "dirty_kids/410491",
-    "dirty_kids/410492",
-    "officialpersiatwiter/542077",
-    "uttweet/133936",
-    "officialpersiatwiter/542078",
-    "uttweet/133937",
-    "ir_breakingnews/40676",
-    "chehreye_shahrestan/44533",
-    "officialpersiatwiter/542079",
-    "uttweet/133938",
-    "officialpersiatwiter/542080",
-    "ir_breakingnews/40677",
-    "officialpersiatwiter/542081",
-    "ir_breakingnews/40678",
-    "officialpersiatwiter/542082",
-    "shaantaazhgar/12304",
-    "ir_breakingnews/40679",
-    "footfun2020/202473",
-    "comentive/45228",
-    "dirty_kids/410494",
-    "dirty_kids/410495",
     "officialpersiatwiter/542083",
     "rapkiingnews/105861",
     "bbtoday/99955",
@@ -8094,6 +8042,56 @@
     "chehreye_shahrestan/44566",
     "footfun2020/202587",
     "officialpersiatwiter/542481",
-    "sut_tw/157923"
+    "sut_tw/157923",
+    "sut_tw/157924",
+    "officialpersiatwiter/542482",
+    "hooshvand/866",
+    "aqvalanam/35615",
+    "hooshvand/867",
+    "officialpersiatwiter/542483",
+    "aqvalanam/35616",
+    "footfun2020/202588",
+    "officialpersiatwiter/542484",
+    "jebhe_parsi/44263",
+    "sut_tw/157926",
+    "sut_tw/157929",
+    "rapkiingnews/105977",
+    "officialpersiatwiter/542485",
+    "dirty_kids/410731",
+    "dirty_kids/410732",
+    "dirty_kids/410733",
+    "rapkiingnews/105978",
+    "wbnet/108272",
+    "wbnet/108273",
+    "footfun2020/202589",
+    "officialpersiatwiter/542486",
+    "wbnet/108274",
+    "rapkiingnews/105980",
+    "aqvalanam/35617",
+    "chehreye_shahrestan/44568",
+    "chehreye_shahrestan/44569",
+    "chehreye_shahrestan/44570",
+    "chehreye_shahrestan/44571",
+    "chehreye_shahrestan/44572",
+    "uttweet/134103",
+    "officialpersiatwiter/542487",
+    "negaaraan_ac/13188",
+    "chehreye_shahrestan/44573",
+    "koz_lism/31883",
+    "ir_breakingnews/40730",
+    "chehreye_shahrestan/44574",
+    "chehreye_shahrestan/44575",
+    "chehreye_shahrestan/44576",
+    "officialpersiatwiter/542488",
+    "footfun2020/202590",
+    "uttweet/134104",
+    "officialpersiatwiter/542489",
+    "persiannbloomberg/74664",
+    "twitter_neviss/62689",
+    "dailyofethnicjokes/8763",
+    "officialpersiatwiter/542490",
+    "chehreye_shahrestan/44578",
+    "twitter_neviss/62690",
+    "officialpersiatwiter/542491"
   ]
 }
