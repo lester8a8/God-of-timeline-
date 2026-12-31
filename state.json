@@ -48,7 +48,7 @@
     "koz_lism": 31882,
     "comentive": 45288,
     "dailyofethnicjokes": 8754,
-    "chehreye_shahrestan": 44564,
+    "chehreye_shahrestan": 44565,
     "shaantaazhgar": 12323,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,18 +60,6 @@
     "footfun2020": 202584
   },
   "recent_posts": [
-    {
-      "ts": 1798621381.0,
-      "hash": "3b16d3a0dfab8b70c083c48d",
-      "norm_text": "ظاهرا زندگی من پروژه ی آزمایشی کاینات برای ساخت ترکیبی از کمدی و ژانر بقاست sardar",
-      "channel": "uttweet",
-      "msg_id": 134028,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5079
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798621523.0,
       "hash": "f1fa09bf9e440a2b2666a79a",
@@ -6089,10 +6077,21 @@
         2177
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798673574.0,
+      "hash": "bd122656b3076f99df89c113",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44565,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5424
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "insiderpaper/46737",
     "officialpersiatwiter/542053",
     "dirty_kids/410477",
     "dirty_kids/410478",
@@ -8091,6 +8090,7 @@
     "ir_breakingnews/40728",
     "chehreye_shahrestan/44564",
     "ir_breakingnews/40729",
-    "mamlekate/105804"
+    "mamlekate/105804",
+    "chehreye_shahrestan/44565"
   ]
 }
