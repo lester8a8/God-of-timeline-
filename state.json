@@ -7,7 +7,7 @@
     "ir_breakingnews": 40756,
     "geopoliticintel": 13609,
     "bbtoday": 99978,
-    "vahidonline": 79636,
+    "vahidonline": 79637,
     "mamlekate": 105813,
     "twitter_neviss": 62704,
     "insiderpaper": 46805,
@@ -15,7 +15,7 @@
     "mohem_mat": 148746,
     "persiannbloomberg": 74714,
     "mazene": 125337,
-    "negaaraan_ac": 13197,
+    "negaaraan_ac": 13198,
     "aqvalanam": 35625,
     "factnameh": 6686,
     "hooshvand": 868,
@@ -41,7 +41,7 @@
     "wbnet": 108292,
     "nooshdaroo_web": 1867,
     "sut_tw": 158005,
-    "dirty_kids": 410833,
+    "dirty_kids": 410847,
     "jebhe_parsi": 44274,
     "futballbadtv": 275798,
     "rapkiingnews": 106018,
@@ -57,117 +57,9 @@
     "watchyoutubefa": 8372,
     "uttweet": 134153,
     "officialpersiatwiter": 542649,
-    "footfun2020": 202625
+    "footfun2020": 202626
   },
   "recent_posts": [
-    {
-      "ts": 1798700414.0,
-      "hash": "15a320d77a06c916894a09ce",
-      "norm_text": "واقعا نرمال نیستید هرچه زودتر خودتون رو منهای میانگین جامعه کم کنید و بر انحراف معیار تقسیم atom",
-      "channel": "sut_tw",
-      "msg_id": 157920,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5476
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798700521.0,
-      "hash": "e018ae48f5b3b8a885de7408",
-      "norm_text": "خیابان شهرستانی، تهران دوشنبه 21 اسفند 1385 sasan farsani",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542479,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5477
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798700711.0,
-      "hash": "b87e1fb04e2c5e57a1b73b61",
-      "norm_text": "اونجا که استوری طرفو باز میکنم میبینم زیر یه دقیقه پیش اپلودش کرده سقوط منه واقعا amirali",
-      "channel": "sut_tw",
-      "msg_id": 157921,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5478
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798700826.0,
-      "hash": "249b1d20ea256c74f448a307",
-      "norm_text": "وقتی با یکی چس کردید و نمیخواید که پیامش رو سین بزنید، اگه طرف وویس داد تا گیرتون بندازه کافیه وارد قسمت search تلگرام بشید و از نوار پایین voice رو انتخاب کنید، حالا با نگهداشتن روی وویس اون شخص میتونید بفرستیدش توی saved messages تا بدون اینکه اون بفهمه گوشش بدید سمی باشید و مانا اسپایدرمن",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542480,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5479
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798700942.0,
-      "hash": "9ca5631e51ed062ade57cbb3",
-      "norm_text": "وای نت هگست سعی در متقاعد کردن ترامپ برای حمله به ایران دارد اما ونس، معاون رییس جمهور مخالفت کرده است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74660,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2194
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798700942.0,
-      "hash": "20ea6a2f698cd47388880ff3",
-      "norm_text": "علی قلهکی چنانچه جنگ شود، ایران قصد دارد بصورت پلکانی از امارات تا قبرس را زیر آتش ببرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74661,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2195
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798700942.0,
-      "hash": "7f89907418fbc721a9845ba8",
-      "norm_text": "یکی از تاسیسات نفتی تگزاس منفجر شد انفجار و آتش سوزی در تاسیسات نفتی شرکت گالف مکس در تگزاس آمریکا، به صدور دستور تخلیه فوری مناطق اطراف منجر شد این تاسیسات حدود یک سال پیش نیز شاهد حادثه ای مشابه بود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74662,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2196
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798700942.0,
-      "hash": "55ffeaebeb2ee65880deab01",
-      "norm_text": "سی ان ان ایران از کوبا به عنوان پایگاه عملیاتی استفاده می کند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74663,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2197
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798701015.0,
-      "hash": "a0d35d211623bed5172b296f",
-      "norm_text": "مهاجرت کنی پشیمون می شی، مهاجرت نکنی بازم پشیمون می شی ازدواج کنی پشیمون می شی، ازدواج نکنی بازم پشیمون می شی فرزند داشته باشی پشیمون می شی، نداشته باشی بازم پشیمون می شی رشته و شغلی که دوست داری رو انتخاب کنی پشیمون می شی، انتخاب نکنی بازم پشیمون می شی به نظر من، ما هر انتخابی که بکنیم، پشیمون خواهیم شد، چون مسیله انتخاب های ما نیست، بلکه رمانتیک کردن زندگی ایه که انتخاب نکرده ایم انسان همیشه مسیری رو که نرفته، جذاب تر و مرموزتر از مسیری می بینه که توی اون قدم گذاشته پس مسیله این نیست که انتخاب درستی بکنی، مسیله اینه که انتخاب کنی و تصمیم بگیری با کدوم پشیمونی زندگی خواهی کرد بله در زندگی، ما",
-      "channel": "sut_tw",
-      "msg_id": 157922,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5480
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798701017.0,
       "hash": "f0958b020ab216bae2c802d0",
@@ -6085,24 +5977,117 @@
         1017
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798753043.0,
+      "hash": "4b1ec4883e57df0a01dbdb91",
+      "norm_text": "جشن سال نو میلادی در هنگ کنگ، تایوان، دوبی",
+      "channel": "dirty_kids",
+      "msg_id": 410834,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5828
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798753813.0,
+      "hash": "3cd3f809bbe056e91b0a17ff",
+      "norm_text": "تو کرج دهه نودی ها برای سال نو میلادی پارتی گرفتن",
+      "channel": "dirty_kids",
+      "msg_id": 410837,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5829
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798753839.0,
+      "hash": "e3777c5b18fe2a5610954031",
+      "norm_text": "دستور کار چپ ایرانی؛ همسو با جمهوری اسلامی در آستانه سالگرد 18 و 19 دی ماه",
+      "channel": "dirty_kids",
+      "msg_id": 410838,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5830
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798754108.0,
+      "hash": "a3e37703d0df581a11ec2790",
+      "norm_text": "تقوی نیا، کارشناس صداوسیما ضدانقلاب هوش شیطنت به سرش نزنه، تفنگ ها چرب و آماده شده",
+      "channel": "dirty_kids",
+      "msg_id": 410839,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5831
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798754535.0,
+      "hash": "46208bfcf0b18cca08b0d09e",
+      "norm_text": "بهترین اتفاق 2026 قطع شدن صدای تخمی ضحاک برای همیشه بود روحش در آتش مانا باد",
+      "channel": "dirty_kids",
+      "msg_id": 410840,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5832
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798754564.0,
+      "hash": "47239afbba3aeea620e917cf",
+      "norm_text": "من از اول می گفتم دو نفر جاسوس هستند و باید اعدام شوند شمخانی و ظریف تا دیر نشده ظریف را اعدام کنید ببین چند بار گفتم",
+      "channel": "dirty_kids",
+      "msg_id": 410841,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5833
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798754607.0,
+      "hash": "9d98514b83fe76ba82c33ca1",
+      "norm_text": "استعداد سال نویی",
+      "channel": "dirty_kids",
+      "msg_id": 410843,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5834
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798754634.0,
+      "hash": "01b2908fc2e2d1b27470e815",
+      "norm_text": "",
+      "channel": "dirty_kids",
+      "msg_id": 410845,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5835
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798754881.0,
+      "hash": "58bdbf232e0221add8f516e3",
+      "norm_text": "می دونید که تمام دوره های ما پشتیبانی دارن و اگر زبونم لال مشکلی برای اینترنت ایجاد بشه فایل کلاس ها در برنامه های داخلی هم هستن و من هم هستم که اگه سوالی داشتید بپرسید پس در نبود اینترنت هم می تونید به دوره ها گوش بدید، یادمه پارسال بچه ها خیلی از وقت شون رو با شنیدن دوره ها گذروندن پیشنهاد من؟ چرا؟ اولی که مشخصه، کمک می کنه بنویسید و یاد می گیرید ببینید نویسندگان در مشکلات و سختی های این چنینی بود که اثری تولید کردن و دو دوره ی بعدی چون از تاریخ و پیوندش به ادبیات می گه صدایی که هیچوقت خاموش نشد و نمی شه یادآوری می کنه تاریخ و بزنگاه های تاریخی خودشون رو چطور در داستان ها نشون دادن",
+      "channel": "negaaraan_ac",
+      "msg_id": 13198,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1018
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410584",
-    "dirty_kids/410585",
-    "dirty_kids/410594",
-    "dirty_kids/410595",
-    "twitter_neviss/62644",
-    "rapkiingnews/105895",
-    "twitter_neviss/62645",
-    "persiannbloomberg/74613",
-    "persiannbloomberg/74614",
-    "persiannbloomberg/74615",
-    "persiannbloomberg/74616",
-    "persiannbloomberg/74617",
-    "rapkiingnews/105896",
-    "officialpersiatwiter/542225",
-    "persiannbloomberg/74618",
     "dirty_kids/410596",
     "startup360/10656",
     "mohammadaleph/3656",
@@ -8087,6 +8072,21 @@
     "rapkiingnews/106018",
     "dirty_kids/410832",
     "dirty_kids/410833",
-    "codecloude/2756"
+    "codecloude/2756",
+    "dirty_kids/410834",
+    "dirty_kids/410837",
+    "vahidonline/79637",
+    "dirty_kids/410838",
+    "dirty_kids/410839",
+    "footfun2020/202626",
+    "dirty_kids/410840",
+    "dirty_kids/410841",
+    "dirty_kids/410842",
+    "dirty_kids/410843",
+    "dirty_kids/410844",
+    "dirty_kids/410845",
+    "dirty_kids/410846",
+    "dirty_kids/410847",
+    "negaaraan_ac/13198"
   ]
 }
