@@ -4,17 +4,17 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40734,
+    "ir_breakingnews": 40736,
     "geopoliticintel": 13609,
-    "bbtoday": 99977,
+    "bbtoday": 99978,
     "vahidonline": 79629,
-    "mamlekate": 105806,
+    "mamlekate": 105807,
     "twitter_neviss": 62696,
-    "insiderpaper": 46797,
+    "insiderpaper": 46798,
     "disclosetv": 22527,
     "mohem_mat": 148715,
     "persiannbloomberg": 74673,
-    "mazene": 125319,
+    "mazene": 125320,
     "negaaraan_ac": 13193,
     "aqvalanam": 35624,
     "factnameh": 6683,
@@ -38,232 +38,28 @@
     "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
     "startup360": 10673,
-    "wbnet": 108276,
+    "wbnet": 108277,
     "nooshdaroo_web": 1865,
     "sut_tw": 157948,
-    "dirty_kids": 410756,
-    "jebhe_parsi": 44264,
+    "dirty_kids": 410759,
+    "jebhe_parsi": 44265,
     "futballbadtv": 275798,
-    "rapkiingnews": 105987,
+    "rapkiingnews": 105989,
     "koz_lism": 31885,
     "comentive": 45294,
     "dailyofethnicjokes": 8763,
-    "chehreye_shahrestan": 44580,
+    "chehreye_shahrestan": 44582,
     "shaantaazhgar": 12323,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134113,
-    "officialpersiatwiter": 542519,
-    "footfun2020": 202598
+    "uttweet": 134116,
+    "officialpersiatwiter": 542526,
+    "footfun2020": 202600
   },
   "recent_posts": [
-    {
-      "ts": 1798644991.0,
-      "hash": "3f51575c5f87644de383891a",
-      "norm_text": "breaking ukraine russia agree january swap of 500 pows each kyiv negotiator read follow for more news",
-      "channel": "insiderpaper",
-      "msg_id": 46787,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2095
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798645138.0,
-      "hash": "17a80173cc4b3da7ce5a4b90",
-      "norm_text": "just in pentagon warns china is rapidly strengthening its military power in preparation for a possible invasion of taiwan politico",
-      "channel": "insiderpaper",
-      "msg_id": 46788,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2096
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798645164.0,
-      "hash": "65f04c17957ac5e0491e5cf3",
-      "norm_text": "مینوتور 2026 از آخرین فیلمهای امسال که منتظرش بودم ساخته آخر آندره زیوگانیتسف افتخار سینمای روسیه و کارگردان مورد علاقه ام هست فیلم درامی اجتماعی و البته مثل همیشه انتقادی است نسبت به اوضاع روسیه و اولیگارشهای آن روابط زیوگانیتسف قبلا هم",
-      "channel": "mohem_mat",
-      "msg_id": 148669,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2097
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798645181.0,
-      "hash": "973a502e4e3d40d0ad94cc41",
-      "norm_text": "عاشق ترکیب خلسه و لیتو ام",
-      "channel": "rapkiingnews",
-      "msg_id": 105939,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5226
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798645217.0,
-      "hash": "6ed0285ae02df2e7c036a3de",
-      "norm_text": "یک شهروند کوبا در داخل کوبا میگه که منتظر حمله آمریکاست و این وضعیت اسفناکی که الان دارند در شان یک انسان نیست اما چپول گوزو معتقد هست که کوبایی نمی فهمه و باید مقاومت کنه _sashti_",
-      "channel": "uttweet",
-      "msg_id": 134055,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5227
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798645227.0,
-      "hash": "b1a72ec677ac2584172a2ef5",
-      "norm_text": "هفته پیش یکی از رزیدنتا به سال پایینش فحش داد دختره رفت شکایت کرد که این به من گفته خراب چندتا شاهدم با خودش برد امروز طرفو تعلیقش کردن محمد",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542386,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5228
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798645526.0,
-      "hash": "28333966c0c1592642afb106",
-      "norm_text": "حکومت عثمانی ایرانی بوده و هست اینهم از شمشیر سلطان سلیم اول آهای ترکها، بگین روش چی نوشته؟ برخی از مردمان امروزی ترکیه که مدعی هستن زمین و زمان ترک هست، آیا می تونین نوشته روی شمشیر سلطان عثمانی رو بخونید؟ نه تنها نمی تونید بخونید چون خط اجداد خودتون رو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542387,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5229
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798645529.0,
-      "hash": "5bad7a915952036dfab2b557",
-      "norm_text": "حاجی خیلی لب به لب داریم زندگی میکنیم الان گوشی منو بزنن یا بیفته از دستم بشکنه، دیگههه نمیتونم بخرم به معنای واقعی یا ماشین خرابی جدی داشته باشم دیگه نمیتونم از ماشینم استفاده کنم _زهرا_",
-      "channel": "uttweet",
-      "msg_id": 134056,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5230
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798645826.0,
-      "hash": "631d31fe22d5b6ed498574ed",
-      "norm_text": "ناگهانی 2026 all of a sudden 2026 ریوسوکه هاماگوچی در این فیلم 196 دقیقه ای هم مشابه drive my car برنده اسکار 2021 از هنر و گفتگو برای مواجهه با فقدان استفاده می کند، اما این بار از سوگواری فردی فراتر می رود و به مسیولیت اجتماعی ما",
-      "channel": "mohem_mat",
-      "msg_id": 148670,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2098
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798645918.0,
-      "hash": "b3104561b5ccc604409d91e0",
-      "norm_text": "یه آقا پسر رفته عمل بزرگ کردن باسن انجام داده تا به گفته خودش باسن بزرگ و برزیلی داشته باشه",
-      "channel": "dirty_kids",
-      "msg_id": 410677,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5231
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798645981.0,
-      "hash": "29669f41846480c89d94b0bc",
-      "norm_text": "خواهرم کیک پخته و امروز برده سر خاک بابام، عکس گذاشته که چون روز مرده براش کیک پختم و فکر میکنم که اون مرحومم کیکا رو خورده؛ چون ما دیگه کیکی ندیدیم yazdoon",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542388,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5232
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798646060.0,
-      "hash": "c686627ca9c05628655c7e5c",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45277,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5233
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798646061.0,
-      "hash": "3975b27ee09bccdfb331e45e",
-      "norm_text": "روزها زندگی شاید یک خیابان دراز است که هر روز زنی با زنبیلی از آن می گذرد زندگی شاید ریسمانی است که مردی با آن خود را از شاخه می آویزد زندگی شاید طفلی است که از مدرسه برمی گردد هشتم دی زادروز فروغ فرخزاد است شاعر، هنرمند و فیلمساز معاصر",
-      "channel": "mohem_mat",
-      "msg_id": 148671,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2099
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798646076.0,
-      "hash": "85b0ac3461e5d28617da6981",
-      "norm_text": "breaking putin discussed us strikes on cuba in call with trump kremlin aide read follow for more news",
-      "channel": "insiderpaper",
-      "msg_id": 46790,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2100
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798646337.0,
-      "hash": "4adb9753947453902da1c0b2",
-      "norm_text": "از شنبه تعرفه اینترنت اوپراتورها، adsl، فیبرنوری و تلفن ثابت دوباره 40 درصد گرون میشه تکمیلی مخابرات گفته دروغه و فعلا گرون نمی کنیم تا آخر ماه",
-      "channel": "dirty_kids",
-      "msg_id": 410679,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5234
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798646597.0,
-      "hash": "138e09ec08ca9732b00570e5",
-      "norm_text": "خوزه فلیکس دیاز در باشگاه ریال مادرید جود بلینگهام رو یه رهبر واقعی میبینن و بازیکنا و رختکن این تیم هم بلینگهام رو بازیکنی میدونن که وقتی تیم بهم ریخته س میتونه تیمو متحد کنه و بهش نظم بده قرارداد جود بلینگهام با ریال مادرید تا 2032 تمدید شده و به زودی اعلام رسمی میشه ریک",
-      "channel": "footfun2020",
-      "msg_id": 202551,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5235
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798646738.0,
-      "hash": "c571e9af1ca721e5cf8d16f5",
-      "norm_text": "new 2 taiwanese military jets catch fire after ground collision at tucson international airport read here",
-      "channel": "disclosetv",
-      "msg_id": 22523,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2101
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798646764.0,
       "hash": "fb6397ecbd09da44dc369873",
@@ -6087,35 +5883,214 @@
         5570
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798716427.0,
+      "hash": "73c408c3fb30f54fabc4566b",
+      "norm_text": "بالاخره شوهرمو راضی کردم که ماشینشو عوض کنه چون خرجش زیاد شده امروز مکانیکش برگشته گفته نه نمیخواد عوض کنی ماشین خوبیه بله این ماشین برای تنها کسی که خوبه برای مکانیکشه maryam",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542520,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5571
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798716750.0,
+      "hash": "8b2b90c24ff327c1b738ee96",
+      "norm_text": "گزارش شده است که یک هواپیمای مرتبط با دولت امارات متحده عربی در تهران فرود آمده است، درست همزمان با اینکه رییس جمهور آمریکا حملات جدیدی را علیه ایران بررسی می کند",
+      "channel": "mazene",
+      "msg_id": 125320,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2231
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798716902.0,
+      "hash": "a224b2d4262aa1d23bae5b19",
+      "norm_text": "ببخشید شما تاریخ امروزید؟ اخه خیلی 10 10 اید",
+      "channel": "rapkiingnews",
+      "msg_id": 105989,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5572
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798717041.0,
+      "hash": "a8c9bf0e8206c9af8384d566",
+      "norm_text": "محل تصادف فروغ فرخزاد؛ به فاصله شصت سال دروس، 1345 تقاطع لقمان ادهم و مرودشت دروس، 1405 تقاطع کماسایی و سوری نام ها عوض شدند، اما خاطره ها نه عکس از مفید _میم ر مفید_",
+      "channel": "uttweet",
+      "msg_id": 134114,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5573
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798717215.0,
+      "hash": "2cb281bbf09c69ad015bfd9f",
+      "norm_text": "بامزه کومبو",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542522,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5574
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798717310.0,
+      "hash": "458b9947180f69a673e84c3a",
+      "norm_text": "trump signs order banning cash transfers from us to somalia read follow",
+      "channel": "insiderpaper",
+      "msg_id": 46798,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2232
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798717562.0,
+      "hash": "44f7550280e750bd92fbdacd",
+      "norm_text": "بهترین شات برای یادگیری هکسره _persian context_",
+      "channel": "uttweet",
+      "msg_id": 134115,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5575
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798717627.0,
+      "hash": "4b21c93f770a6287feb8b126",
+      "norm_text": "تو دزفول، دختر شوهر دادن واقعا کمر خانواده عروس رو می شکنه خانواده دختر، علاوه بر اینکه باید جهیزیه کامل تهیه کنن، باید شب عروسی خرج شام خانواده خودشون رو هم تقبل کنن تازه یه مراسمی دارن به اسم هفته برارون که خانواده عروس باید 7 مدل غذا درست کنن و بفرستن خونه پدر داماد پیانیست",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542523,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5576
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798717833.0,
+      "hash": "b42e8f71d030f089a5025cf5",
+      "norm_text": "افشای نیویورک تایمز از طرح های محرمانه تهران برای جنگ؛ طرح 110 و اشتباه مرگبار در حفاظت از خامنه ای نویسنده فرناز فصیحی farnaz fassihi ترجمه با هوش مصنوعی، ویرایش و تلخیص توسط گزارش نیویورک تایمز بر یک تناقض اساسی تمرکز دارد جمهوری اسلامی از یک سو در حفاظت از عالی ترین مقام سیاسی و فرماندهان نظامی خود با شکستی اطلاعاتی و امنیتی مواجه شد، اما از سوی دیگر، برنامه ریزی گسترده پیش از جنگ به حکومت امکان داد پس از ازدست دادن بخش مهمی از رهبری خود به حیات ادامه دهد و جنگ را به بن بستی طولانی برای آمریکا و اسراییل تبدیل کند طرح 110 ؛ برنامه از پیش تصویب شده خامنه ای برای دوران پس از مرگ خود عباس عراقچ",
+      "channel": "bbtoday",
+      "msg_id": 99978,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2233,
+        2234
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798718047.0,
+      "hash": "3bd2039f4a91cd62ce972c5e",
+      "norm_text": "سال 2027 میلادی رسما در نیوزیلند آغاز شد شهر اوکلند زودتر از بسیاری از نقاط جهان به استقبال سال نو میلادی رفت؛ در این شهر اکنون اول ژانویه 2027 است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542524,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5577
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798718099.0,
+      "hash": "70026ffaf191d8c4b401f3d6",
+      "norm_text": "آماده سازی",
+      "channel": "ir_breakingnews",
+      "msg_id": 40735,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2235
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798718171.0,
+      "hash": "5f8dbe1c67a743a31a55e97c",
+      "norm_text": "وضعیت وخیمه غیرت در جامعه سه تا مرد با زن هاشون یه چالش رو اجرا کردن که کی میتونه با صدایی که درمیاره بقیه رو بخندونه و زن یکیشون به این شکل اه و ناله کرد فقط نگاه های اون یکی مرد به شوهره زنه که گویایی همه چیزه",
+      "channel": "jebhe_parsi",
+      "msg_id": 44265,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5578
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798718222.0,
+      "hash": "06a65a85a7915cd41729d3b1",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44582,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5579
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798718281.0,
+      "hash": "1d6997a717d49c4e306d8492",
+      "norm_text": "بیسکویت نیستید نمی توان برایتان ترد",
+      "channel": "uttweet",
+      "msg_id": 134116,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5580
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798718300.0,
+      "hash": "6d3054f465d785834688aa4c",
+      "norm_text": "آویگدور لیبرمن، وزیر دفاع اسراییل سیاست امنیتی ما روشن است هیچ گونه غافلگیری ای در کار نخواهد بود ما برای هرگونه تحولی در تمام جبهه ها، از جمله در قبال ایران، آمادگی داریم دستورالعمل های فرماندهی جبهه داخلی تغییری نکرده اند شهروندان باید تنها از دستورالعمل های رسمی پیروی کنند و به شایعات توجهی نکنند",
+      "channel": "ir_breakingnews",
+      "msg_id": 40736,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2236
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798718434.0,
+      "hash": "143e6a81e13cf9ae3e56c97d",
+      "norm_text": "گوگل می خواد نصب apk از خارج گوگل پلی رو سخت تر کنه اگه عادت داری برنامه ها رو از سایت رسمی، گیت هاب یا منابع دیگه دانلود و نصب کنی، این خبر رو بخون گوگل داره سیستم جدیدی برای شناسایی و تایید هویت توسعه دهنده های اندروید راه اندازی می کنه که قراره از سال 2027 به صورت گسترده اجرا بشه توسعه دهنده تاییدشده باشه فرقی نمی کنه برنامه رو از گوگل پلی دانلود کنی یا از سایت و گیت هاب؛ برای نصب با محدودیت انتظار 24 ساعته مواجه نمی شی توسعه دهنده تاییدنشده باشه اینجاست که داستان فرق می کنه اولین باری که بخوای حالت نصب برنامه های توسعه دهندگان تاییدنشده رو فعال کنی، باید 24 ساعت صبر کنی بعد از این انتظار، ",
+      "channel": "wbnet",
+      "msg_id": 108277,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        987
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798718527.0,
+      "hash": "79cb0da586d439fe2a4657f3",
+      "norm_text": "فیلمی از لحظه دستگیری سارق خودروی سرقتی پس از تعقیب و گریز در تهران سرکلانتر هفتم پلیس پیشگیری تهران بزرگ از دستگیری سارق یک دستگاه خودروی سرقتی پس از تعقیب و گریز با ماموران و شلیک به لاستیک خودرو خبر داد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542526,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5581
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74580",
-    "persiannbloomberg/74581",
-    "twitter_neviss/62629",
-    "aqvalanam/35563",
-    "sut_tw/157715",
-    "officialpersiatwiter/542107",
-    "footfun2020/202479",
-    "sut_tw/157716",
-    "mohem_mat/148565",
-    "uttweet/133950",
-    "officialpersiatwiter/542108",
-    "mohem_mat/148566",
-    "officialpersiatwiter/542109",
-    "twitter_neviss/62630",
-    "mohem_mat/148567",
-    "officialpersiatwiter/542110",
-    "dirty_kids/410518",
-    "officialpersiatwiter/542111",
-    "persiannbloomberg/74582",
-    "uttweet/133951",
-    "persiannbloomberg/74583",
-    "persiannbloomberg/74584",
-    "sut_tw/157719",
-    "mohem_mat/148568",
-    "mohem_mat/148569",
-    "officialpersiatwiter/542112",
     "sut_tw/157720",
     "mohem_mat/148570",
     "uttweet/133952",
@@ -8089,6 +8064,32 @@
     "comentive/45294",
     "officialpersiatwiter/542519",
     "uttweet/134113",
-    "dirty_kids/410756"
+    "dirty_kids/410756",
+    "officialpersiatwiter/542520",
+    "dirty_kids/410757",
+    "rapkiingnews/105988",
+    "chehreye_shahrestan/44581",
+    "mazene/125320",
+    "officialpersiatwiter/542521",
+    "rapkiingnews/105989",
+    "uttweet/134114",
+    "officialpersiatwiter/542522",
+    "insiderpaper/46798",
+    "mamlekate/105807",
+    "uttweet/134115",
+    "officialpersiatwiter/542523",
+    "dirty_kids/410758",
+    "dirty_kids/410759",
+    "footfun2020/202600",
+    "bbtoday/99978",
+    "officialpersiatwiter/542524",
+    "ir_breakingnews/40735",
+    "jebhe_parsi/44265",
+    "chehreye_shahrestan/44582",
+    "uttweet/134116",
+    "ir_breakingnews/40736",
+    "officialpersiatwiter/542525",
+    "wbnet/108277",
+    "officialpersiatwiter/542526"
   ]
 }
