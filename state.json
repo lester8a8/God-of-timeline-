@@ -7,9 +7,9 @@
     "ir_breakingnews": 40756,
     "geopoliticintel": 13609,
     "bbtoday": 99978,
-    "vahidonline": 79637,
+    "vahidonline": 79638,
     "mamlekate": 105813,
-    "twitter_neviss": 62704,
+    "twitter_neviss": 62706,
     "insiderpaper": 46805,
     "disclosetv": 22527,
     "mohem_mat": 148746,
@@ -41,13 +41,13 @@
     "wbnet": 108292,
     "nooshdaroo_web": 1867,
     "sut_tw": 158005,
-    "dirty_kids": 410847,
+    "dirty_kids": 410848,
     "jebhe_parsi": 44274,
     "futballbadtv": 275798,
-    "rapkiingnews": 106019,
+    "rapkiingnews": 106025,
     "koz_lism": 31892,
     "comentive": 45307,
-    "dailyofethnicjokes": 8767,
+    "dailyofethnicjokes": 8773,
     "chehreye_shahrestan": 44594,
     "shaantaazhgar": 12341,
     "gamenei": 459,
@@ -60,138 +60,6 @@
     "footfun2020": 202626
   },
   "recent_posts": [
-    {
-      "ts": 1798701241.0,
-      "hash": "36620facac28aebfcf2ff8b0",
-      "norm_text": "چلسی جدیدا بخاطر آستین مک فی، مربی ضربات آزاد، موقعیت های زیادی از این طریق خلق می کنه خبرنگار بعد از بازی دیشب ناراحت نمی شی اگه بهتون بگن ست پیس اف سی؟ ژابی آلونسو تا وقتی می بریم، هر چی دلتون می خواد می تونید بهمون بگید rgh",
-      "channel": "footfun2020",
-      "msg_id": 202587,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5483
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798701322.0,
-      "hash": "9cacb48c64dbb8f7dd01ab72",
-      "norm_text": "شرط اصلی داف بودن بیکار بودنه پیناکولادا",
-      "channel": "sut_tw",
-      "msg_id": 157923,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5484
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798701614.0,
-      "hash": "2adf73ad553bc1ed3a8b24a3",
-      "norm_text": "قرار بود یه دوربین مخفی خنده دار باشه nima_zariif",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542482,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5485
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798701874.0,
-      "hash": "2daeec157b3e60b74a910b75",
-      "norm_text": "دوره آموزشی رایگان hugging face برای پس آموزش ایجنت ها روی مدل های متن باز hugging face دوره آموزشی جدید و رایگانی را برای مرحله پس آموزش post training منتشر کرده که بر آماده سازی مدل های متن باز کوچک برای فراخوانی ابزارها و تعامل چندمرحله ای تمرکز دارد این دوره روش های آموزش با نظارت sft روی ردپای عملکرد ایجنت ها، تقطیر دانش distillation از مدل های بزرگ تر و یادگیری تقویتی با grpo در محیط های تعاملی را پوشش می دهد این آموزش ها به توسعه دهندگان کمک می کند برای حفظ محرمانگی و کاهش هزینه ها، مدل های تخصصی 2 تا 3 میلیارد پارامتری کارآمد بسازند هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 866,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        964
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798701901.0,
-      "hash": "0da31ffee165c80eef696ff8",
-      "norm_text": "دانشگاه یه جور جای سمی و مخربیه که این صحنه ها رو بوجود میاره آمریکا انبار پهپادی کوبا رو میزنه بعد عکس چندتا ازون پهپادها رو منتشر میکنه بعد حضرات کارشناس نظامی، که تو گوشه اتاق حرص میخورن که چرا آمریکا میتونه هرکاری دلش بخواد بکنه، فرمودن که اینا اسباب بازی ان خطر ندارن، بعد پالمر که شغلش اینه که جنگنده بدون سرنشین بسازه میاد میگه اسباب بازی چیه، اینارو یکم دیگه انگولک کنن میتونه بیاد دردسر درست کنه، بعد خانوم پروفسور کارشناس اروپایی در جوابش میگه اون موقع که ما کارشناسان داشتیم درباره پهپادها مطالعه می کردیم این پسره داشت با پلی استیشن بازی میکرد دانشگاه یه جوری بیشعوری رو تو ذهن شون نهادین",
-      "channel": "aqvalanam",
-      "msg_id": 35615,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        965
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798701923.0,
-      "hash": "ccc4067f8c6e60b369d58e13",
-      "norm_text": "رونمایی از مدل تولید و ویرایش تصویر qwen image 3 5 شرکت alibaba از مدل جدید qwen image 3 5 برای تولید و ادیت تصاویر رونمایی کرد این مدل در جدول ویرایش arena امتیاز 1 481 را به دست آورده که بالاتر از nano banana 3 و هم تراز با نسخه مدیوم gpt image 2 6 است از قابلیت های مهم این مدل می توان به حفظ پیکسل های دست نخورده در بیش از 100 دور ویرایش متوالی، پشتیبانی از 10 تصویر مرجع در یک پرامپت و خروجی بومی rgba اشاره کرد هوش وند",
-      "channel": "hooshvand",
-      "msg_id": 867,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        966
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798702252.0,
-      "hash": "92d56fd59f8b6306916f44af",
-      "norm_text": "سر الکس فرگوسن امروز 85 ساله شد ریک",
-      "channel": "footfun2020",
-      "msg_id": 202588,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5486
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798702542.0,
-      "hash": "e4ddc2ed30b2a0e7a378d3d1",
-      "norm_text": "باباها وقتی انرژیشون زیاد می شه اون قدر شوخی می کنن تا بنیاد خونواده از هم بپاشه گورجه",
-      "channel": "sut_tw",
-      "msg_id": 157926,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5487
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798702862.0,
-      "hash": "36f6df6a51392a7d15eeb575",
-      "norm_text": "براتون مراسم یوگا صبحگاهی به اسم کوندالی آوردم مراسم دفع انرژی، حالا اگر شبیه ارضا شدنه دیگه خودتون ببخشید",
-      "channel": "dirty_kids",
-      "msg_id": 410731,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5488
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798702888.0,
-      "hash": "dcec6b5696d5af3fb1b983db",
-      "norm_text": "صبححح همگییی بخیرررر",
-      "channel": "rapkiingnews",
-      "msg_id": 105978,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5489
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798702988.0,
-      "hash": "5b7f85cc2244fb492e99e033",
-      "norm_text": "",
-      "channel": "wbnet",
-      "msg_id": 108272,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        967
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798703019.0,
       "hash": "7a06b945a22c2aae40e9b3b0",
@@ -6085,25 +5953,141 @@
         5837
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798757769.0,
+      "hash": "a2a18ef597dd5e836f559aad",
+      "norm_text": "بندرعباس صدای انفجار",
+      "channel": "rapkiingnews",
+      "msg_id": 106021,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5838
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798758156.0,
+      "hash": "bd1eeb876456d156ace6e357",
+      "norm_text": "پیام های دریافتی بندرعباس سلام بندرعباسو فکر میکنم زد حونه وحشتناک و شدید لرزید با یک انفجار بسیار بلند 2 23 یه ده دقیقه پیش بندرعباس و زدن نت قطع بود نتونستم اطلاع بدم صدای انفجار شدید بندرعباس صدای انفجار بندرعباس ساعت 2 25 سلام وحید جان بندرعباس رو زدن نمیدونم دقیق کجا بود اینترنت حدودا دو ساعته به شدت ضعیفه بزور وصل شدیم چند دقه پیشم صدای انفجار پیام هایی که بعد از انتشار این پست دریافت کردم بندر صدای انفجار شدید اومد خونه لرزید سلام،وحید جان،بندرعباس ساعت 2 23 صدای دو انفجار پشت سرهم سلام الان ساعت02 24 و ی صدا مثه انفجار بود موج نداشت و فقط ی صدا بود تکرار نداشت سلام ما خونمون چند متری د",
+      "channel": "vahidonline",
+      "msg_id": 79638,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2329
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798758299.0,
+      "hash": "45145f16d5227dfdf66c0558",
+      "norm_text": "قشم صدای انفجار",
+      "channel": "rapkiingnews",
+      "msg_id": 106022,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5839
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798758530.0,
+      "hash": "4986b26b4ba96ceafbe932b8",
+      "norm_text": "فوری و رسمی حملات آمریکا شروع شد، بندرعباس بمبارون شد جنوب ایران بمبارون شد قشم، بندرعباس و میناب توسط ارتش آمریکا مورد حمله قرار گرفت",
+      "channel": "dirty_kids",
+      "msg_id": 410848,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5840
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798758748.0,
+      "hash": "940559c00ce1d93f64c6beca",
+      "norm_text": "اصفهان صدای انفجار",
+      "channel": "rapkiingnews",
+      "msg_id": 106024,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5841
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798758959.0,
+      "hash": "4a85d5b767ba5ef083a03033",
+      "norm_text": "فکر کنم دوباره تموم شد",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8768,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5842
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798758963.0,
+      "hash": "209e42328706e50c9c33bbbd",
+      "norm_text": "یه چند ماه دوباره نت نباشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8769,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5843
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798758988.0,
+      "hash": "93265d7e0bfc17c314d9ac44",
+      "norm_text": "وای آقا دروغ چرا به قطعی چند ماهه اینترنت فکر میکنم میلرزم واقعا از ترس",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8770,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5844
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759081.0,
+      "hash": "bbbc7d8c36d03c5ccda0da8a",
+      "norm_text": "یه چنل ایتا بزن تا دیر نشده باید یه جایی برای مشهد ستیزی داشته باشیم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8771,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5845
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759131.0,
+      "hash": "4643f7faf83d1ac3f2c67747",
+      "norm_text": "مادر اینترنتو گاییدم از بس نت من کیریه نمیفهمیدم که اختلال افتاده",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8773,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5846
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798759277.0,
+      "hash": "8d92cbef5a2636bf94a9d8c8",
+      "norm_text": "گزارشاتی از انفجار در اصفهان هم رسیده که تابناک اصفهان رو کلا تکذیب کرد گزارش مردمی هم وجود نداره",
+      "channel": "twitter_neviss",
+      "msg_id": 62706,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2330
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/542226",
-    "koz_lism/31862",
-    "insiderpaper/46770",
-    "dirty_kids/410597",
-    "dirty_kids/410598",
-    "officialpersiatwiter/542227",
-    "footfun2020/202513",
-    "negaaraan_ac/13177",
-    "officialpersiatwiter/542228",
-    "uttweet/133991",
-    "dirty_kids/410599",
-    "dirty_kids/410600",
-    "mohem_mat/148616",
-    "officialpersiatwiter/542230",
-    "uttweet/133992",
-    "insiderpaper/46771",
     "officialpersiatwiter/542231",
     "koz_lism/31863",
     "mohem_mat/148617",
@@ -8087,6 +8071,22 @@
     "koz_lism/31892",
     "chehreye_shahrestan/44594",
     "rapkiingnews/106019",
-    "shaantaazhgar/12341"
+    "shaantaazhgar/12341",
+    "rapkiingnews/106020",
+    "rapkiingnews/106021",
+    "vahidonline/79638",
+    "rapkiingnews/106022",
+    "rapkiingnews/106023",
+    "dirty_kids/410848",
+    "rapkiingnews/106024",
+    "dailyofethnicjokes/8768",
+    "dailyofethnicjokes/8769",
+    "dailyofethnicjokes/8770",
+    "dailyofethnicjokes/8771",
+    "dailyofethnicjokes/8772",
+    "dailyofethnicjokes/8773",
+    "rapkiingnews/106025",
+    "twitter_neviss/62705",
+    "twitter_neviss/62706"
   ]
 }
