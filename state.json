@@ -9,12 +9,12 @@
     "bbtoday": 99975,
     "vahidonline": 79629,
     "mamlekate": 105804,
-    "twitter_neviss": 62686,
+    "twitter_neviss": 62687,
     "insiderpaper": 46793,
     "disclosetv": 22527,
-    "mohem_mat": 148692,
+    "mohem_mat": 148696,
     "persiannbloomberg": 74659,
-    "mazene": 125310,
+    "mazene": 125312,
     "negaaraan_ac": 13187,
     "aqvalanam": 35612,
     "factnameh": 6683,
@@ -38,16 +38,16 @@
     "mohammadaleph": 3656,
     "socialmediaanalysis": 1224,
     "startup360": 10673,
-    "wbnet": 108269,
+    "wbnet": 108271,
     "nooshdaroo_web": 1860,
-    "sut_tw": 157902,
+    "sut_tw": 157910,
     "dirty_kids": 410727,
-    "jebhe_parsi": 44260,
+    "jebhe_parsi": 44261,
     "futballbadtv": 275798,
     "rapkiingnews": 105976,
     "koz_lism": 31882,
     "comentive": 45288,
-    "dailyofethnicjokes": 8754,
+    "dailyofethnicjokes": 8762,
     "chehreye_shahrestan": 44565,
     "shaantaazhgar": 12323,
     "gamenei": 459,
@@ -55,336 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134091,
-    "officialpersiatwiter": 542455,
-    "footfun2020": 202584
+    "uttweet": 134097,
+    "officialpersiatwiter": 542466,
+    "footfun2020": 202585
   },
   "recent_posts": [
-    {
-      "ts": 1798622758.0,
-      "hash": "81b8179af7c11c9887ada31b",
-      "norm_text": "هوش مصنوعی داره مقالات علمی رو دونه دونه به توالت روانه می کنه اعداد رندوم، عکس های میکروسکوپ تکراری که نود درجه چرخانده شدن تا به نظر برسن یه عکس متفاوتند، سمپل های کپی پیست شده برای بزرگ تر جلوه دادن گروه کنترل ولی اینا واسه مقالاتیه که خود موضوع کاملا علمیه خیلی تو تولید علم ایران کنکاش نکردن هنوز، که مقالات درباره اینه که اگه زنجبیل رو بمالیم به کون مون حملات میگرن کمتر میشه یا نه",
-      "channel": "aqvalanam",
-      "msg_id": 35584,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        900
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798623037.0,
-      "hash": "98eb22761e892bcde19ab5c6",
-      "norm_text": "بهترین نصیحتی که شنیدم یا به اندازه گشادیت آرزو کن یا به اندازه آرزوت تنگ کن یا گه نخور someone who likes privacy",
-      "channel": "sut_tw",
-      "msg_id": 157837,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5088
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798623044.0,
-      "hash": "0d9f174d0d9b36d3d0cf1c1d",
-      "norm_text": "بفرمایید دکتر سلی تون هم سهمیه ای از آب دراومد",
-      "channel": "dirty_kids",
-      "msg_id": 410646,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5089
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623044.0,
-      "hash": "9ead7dbafb0fc7a82fa95024",
-      "norm_text": "یک جوان ایتالیایی به بهانه گرفتن عکس سلفی، قصد داشت با ضبط یک ویدیو بانو ملونی رو تحقیر و خراب کنه؛ اما نتیجه کاملا برعکس شد",
-      "channel": "dirty_kids",
-      "msg_id": 410647,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5090
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623108.0,
-      "hash": "21016f323f8dbed455df669a",
-      "norm_text": "آنجا بود که تماس گرفتیم و گفتیم لطفا بیشتر ازین ما را پیروز نکنید",
-      "channel": "aqvalanam",
-      "msg_id": 35585,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        901
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623126.0,
-      "hash": "672ec6283643f03807fd6b1f",
-      "norm_text": "یه مسابقه فوتبال تو سومالی بعد از اینکه هوادارای دو تیم به زمین هجوم بردن و با هم درگیر شدن، نیمه کاره رها شد پلیس واسه متفرق کردن جمعیت از گاز اشک آور استفاده کرد بعدا هم خبر رسید که احمد زکریا، فوتبالیست جوان، جونش رو از دست داده ریک",
-      "channel": "footfun2020",
-      "msg_id": 202535,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5091
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623259.0,
-      "hash": "71160c6896c3095379872bbe",
-      "norm_text": "just in iran says its military will expand the control operations from the eastern strait of hormuz to the gulf of oman and the northern indian ocean to counter the united states illegal naval blockade iran army spokesperson adds therefore transiting vessels are required to comply with the regulations and coordinate with the islamic republic of iran navy it is warned that those responsible for any violations will bear the consequences of any potential casualties and damage",
-      "channel": "disclosetv",
-      "msg_id": 22521,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2042
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623598.0,
-      "hash": "70da042969bd63d647351dba",
-      "norm_text": "",
-      "channel": "wbnet",
-      "msg_id": 108258,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        902
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623598.0,
-      "hash": "29e0470fd3cdb3c5953c02c7",
-      "norm_text": "tinydroid ؛ اجرای برنامه های اندروید روی ویندوز، بدون شبیه ساز سنگین یه پروژه جالب که می تونه برنامه های اندرویدی رو مستقیم روی ویندوز و لینوکس اجرا کنه؛ بدون اینکه مجبور باشی یه گوشی مجازی کامل راه بندازی جالب تر اینکه مصرف رمش خیلی پایینه شبیه ساز android studio حدود 2962 مگابایت رم tinydroid در حالت آماده حدود 6 مگابایت رم چطوری کار می کنه؟ نکته جذابش اینه که لازم نیست اندروید رو جداگانه نصب کنی یا ویندوزت رو تغییر بدی tinydroid مثل یه نرم افزار معمولی ویندوز اجرا می شه فایل apk رو می کشی داخل پنجره برنامه و اپلیکیشن اندرویدی همون جا اجرا می شه نه dual boot می خواد، نه پارتیشن بندی و نه نصب",
-      "channel": "wbnet",
-      "msg_id": 108259,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        903
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798623619.0,
-      "hash": "546dbe707399ef73fee46f0a",
-      "norm_text": "بعد از اون امتحانی که ادعات میشد تو یه روز جمعش میکنی naz",
-      "channel": "sut_tw",
-      "msg_id": 157839,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5092
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623662.0,
-      "hash": "0f1c86b32e1f005c40deedcb",
-      "norm_text": "یادش به خیر یه زمانی اینا رو برنامه نویسی می کردن و می ذاشتن اینستاگرام همه پراشون میریخت بعدشم دعوا میکردن که فلاتر بهتره یا react native یا کاتلین matin senpai",
-      "channel": "uttweet",
-      "msg_id": 134031,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5093
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623911.0,
-      "hash": "da58702688f8592ebe7cad80",
-      "norm_text": "شبکه سه یه سری پسری نوجوون رو آورده برای نماز، اونام این شاهکارو خلق کردن کریمخان",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542323,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5094
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798623957.0,
-      "hash": "10963f7a1299742166af86bd",
-      "norm_text": "و پیوسته در خانقاه بسته داشتی چون مسافر به در خانقاه رسیدی، او در پس در آمدی و گفتی مسافری یا مقیم؟ اگر مقیمی، درآی و اگر مسافری این خانقاه جای تو نیست، که روزی چند بباشی و ما با تو خوی کنیم آنگاه بروی و ما را در فراق تو طاقت نبود تذکرهالاولیاء آن؛",
-      "channel": "mohem_mat",
-      "msg_id": 148642,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2043
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798624066.0,
-      "hash": "061622361206582c0c2424d8",
-      "norm_text": "avesta jam کمونیست های روژاوا برای دفاع از کوبا اعلام آمادگی کرده اند تا برای کوبا بجنگند تا دیروز زیر چتر حمایت آمریکا بودن، امروز مدعی جنگ با امپریالیسم آمریکا از کوه های قندیل تا هاوانا پارانتز rojava lı komünistler açıklama yaptı küba halkını savunmak için savaşmaya hazırız dedi özgür tv",
-      "channel": "mohem_mat",
-      "msg_id": 148644,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2044
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798624210.0,
-      "hash": "e54a9f44345f953aa1c23c68",
-      "norm_text": "هر بار جلوی خونم پام رو میذارم از ماشین بیرون یکیشون یا دوتایی میپرن پشت پنجره emad nematollahi",
-      "channel": "sut_tw",
-      "msg_id": 157841,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5095
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798624336.0,
-      "hash": "7963a161ee34cce1aed32b07",
-      "norm_text": "حالا که طبقه بالای تایتانیک هم آب گرفته بیایید تطبیق پیدا کنیم",
-      "channel": "aqvalanam",
-      "msg_id": 35586,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        904
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798624382.0,
-      "hash": "cb6d99a17a81b1ee9557e012",
-      "norm_text": "وقتی ذوقی که میکنه با ذوقی که محاسبه کرده بودی و انتظار داشتی، فاصله داره نگین",
-      "channel": "comentive",
-      "msg_id": 45258,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5096,
-        5097
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798624421.0,
-      "hash": "8be234a699f4e9ff3188defe",
-      "norm_text": "دیگه وقتی برنامه ت اینه که بگی مشتبا از مصطفا بهتره باید مقدمه چینی هم بکنی",
-      "channel": "aqvalanam",
-      "msg_id": 35587,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        905
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798624475.0,
-      "hash": "807c35be1e33354766b9fee5",
-      "norm_text": "شما الان فکر کن پورن نبود ما اون کصارو نمیدیدم پسرا با شمام اولین کصی که از نزدیک دیدین حالا برا اکستون جنده ای هر کسی فکر میکردید کصای دیگه هم همون شکلین و به احتمال قوی گی میشدین",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44556,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5098
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798624867.0,
-      "hash": "7c82815a6ec824187bed5ccc",
-      "norm_text": "یه چیز جالب قیمت آپارتمان 100 متری نوساز در منطقه 5 تهران در سال1387معادل 870 سکه امامی بوده در سال 1405، همان واحد با امکانات کامل 105 سکه اگر سال 87 پول آن را سکه می خریدید، اکنون می توانستید بیش از 800 متر آپارتمان در منطقه 5 بخرید امیراحمد کاظمی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542325,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5099
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798624881.0,
-      "hash": "771662fe3002997518aad4f9",
-      "norm_text": "کوبا هم مثل غزه محاصره ست که نمیرن کمک یا چجوریه؟ دکتر مجانی، دارو مجانی، دخترهای لاتین، فضای ضدامپریالیسم ولی بدون نماز روزه، اقتصادی که همه تا ظهر خوابن، پر از کتاب و بدون چیزهای دیجیتال ایده آل نیست؟ آدم به کشور ایده آلش هم کمک نکنه پس به کی میخواد کمک کنه؟",
-      "channel": "aqvalanam",
-      "msg_id": 35588,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        908
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798624919.0,
-      "hash": "12d50809480c9b9cff2336fb",
-      "norm_text": "یه زمانی فیدل کاسترو دوتا ساعت رولکس روی یک مچ دستش می بست در یکی از مصاحبه های خودش ازش سوال کردن که چرا دو تا رولکس بستی؟ پاسخ داد یکیش به وقت هاوانا هست و یکیش به وقت مسکو حقوق یک کارگر در کوبا فقط 20 دلار در ماه بود ولی خودش روزی 1000 دلار سیگار برگ دود میکرد _persian immortal_",
-      "channel": "uttweet",
-      "msg_id": 134032,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5100
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798625032.0,
-      "hash": "5494a1d9a7c889213e3f8341",
-      "norm_text": "علی بابا از مدل تصویرساز qwen image 3 5 رونمایی کرد؛ بیش از 100 مرحله ویرایش تصویر بدون از دست رفتن ثبات بصری عملکردش خداس نسل جدید مدل تصویرساز qwen علاوه بر تولید تصویر، در زمینه درک بصری، استدلال و ویرایش دقیق تصاویر هم پیشرفت قابل توجهی داشته مهم ترین قابلیت ها تولید تصویر از متن و تصویر حفظ ثبات بصری در سطح پیکسل حتی پس از بیش از 100 مرحله ویرایش، طبق اعلام سازنده پشتیبانی از حداکثر 10 تصویر مرجع به صورت هم زمان ترکیب شخصیت ها، اشیا، محیط ها و سبک های مختلف ویرایش دقیق بخش های مشخص شده تصویر تولید مستقیم تصاویر بدون پس زمینه با پشتیبانی بومی از rgba تولید و ویرایش متن به ده ها زبان خروجی ",
-      "channel": "codecloude",
-      "msg_id": 2753,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        909
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798625120.0,
-      "hash": "369c06021ab057a1a0dc0175",
-      "norm_text": "به کیرم که ناراحت شدی، خودم اول ناراحت شده بودم لوبیا",
-      "channel": "sut_tw",
-      "msg_id": 157844,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5101
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798625226.0,
-      "hash": "2b66e1a2b0c9228e8358c8eb",
-      "norm_text": "تو فروشگاه و خواستم حلوا شکری بخرم، دیدم 700 گرمی داره و 350 گرمی بزرگه رو برداشتم و بعدش با خودم گفتم نه تو این برند رو نمیشناسی، اگه بد بود چی؟ به این نتیجه رسیدم که کوچیکه انتخاب بهتریه اومدم خونه داشتم توضیح میدادم که که چجوری بر هیجانم غلبه کردم،خانومم گفت هر دوتا رو خریدی سهیل",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542326,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5102
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798625412.0,
-      "hash": "ef88a6d70f22b8c282ede98f",
-      "norm_text": "رییس ما تو جهان سوم بزرگ شدیم، چه می فهمیم استراحت بخشی از مسیر پیشرفته؟ ما حتی وقتی از خستگی افتادیم، عذاب وجدان داریم که چرا افتادیم کمند",
-      "channel": "sut_tw",
-      "msg_id": 157845,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5103
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798625459.0,
-      "hash": "658bfbc24b28e6efb72cab1d",
-      "norm_text": "دیدار فوووق حساااااس منچستر یونایتد و ساندرلند رو با آپشن های تخصصی در melbet پیشبینی کنید امکان شارژ کارت بکارت، تتر و ترون قرعه کشی و آفر های جذاب با جوایز ویژه دانلود مستقیم اپلیکیشن اندروید اسپانسر رسمی لالیگا و یوونتوس پشتیبانی از زبان فارسی حرفه ای، مطمین و در کلاس جهانی پیشبینی کنید برای ورود به سایت فیلترشکن خود را خاموش کنید link melbet1 com link melbet1 com",
-      "channel": "comentive",
-      "msg_id": 45260,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5104
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798625646.0,
       "hash": "6e16f2f5d847c20bddf0b777",
@@ -6090,41 +5765,337 @@
         5429
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798694581.0,
+      "hash": "58639e19a0f33d997e4e8e4b",
+      "norm_text": "به تهرانیه میگن کی رو بیشتر دوست داری؟ میگه آره",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8762,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5430
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798694946.0,
+      "hash": "15336590b4f3f486eb1cec71",
+      "norm_text": "یه تکنیک هست به اسم زنجیره سازی عادت؛ این جوری که اگه می خوای یه عادت جدید بسازی، بچسبونیش به کاری که هر روز انجام میدی و کم کم جز عادت های روزانه ت میشه منم برنامه ریختم که بعد از مسواک زدن، پلانک برم و تمرین شکم انجام بدم؛ سر همین داستان من الان سه روزه مسواک نزدم الکترون بی بند و بار",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542456,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5431
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798695028.0,
+      "hash": "748270064e4a7528d2981c73",
+      "norm_text": "فلویور وقتی میبینه یه عنصر دیگه الکترون اضافی داره _zeinab_",
+      "channel": "uttweet",
+      "msg_id": 134092,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5432
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798695304.0,
+      "hash": "91f85abd7603f2c0063f6f4e",
+      "norm_text": "",
+      "channel": "wbnet",
+      "msg_id": 108270,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        960
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798695305.0,
+      "hash": "f10b67b1490a911c88c95baa",
+      "norm_text": "هشدار ریپوهای فیک کانفیگ؛ کانفیگی در کار نیست، تله است امروز یک ریپوی گیت هاب را بررسی کردیم که با اسم و توضیح حرفه ای، کانفیگ رایگان و تست شده برای همه پروتکل ها وعده می داد و بیش از صد ستاره هم گرفته بود نتیجه بررسی داخل ریپو هیچ فایل کانفیگ یا لینک اشتراکی وجود ندارد؛ نه vless، نه shadowsocks، هیچ کامیت هایش جعلی است؛ یک برنامه خودکار هر ساعت یک فایل مخفی را تغییر می دهد و پیام کامیت تصادفی می سازد تا ریپو فعال و تازه به نظر برسد هدف واقعی صفحه اش یک دکمه نصب با powershell برای ویندوز است؛ یعنی اجرای اسکریپت ناشناس روی سیستم شما این الگو را بشناسید ریپوی تازه ساخته با توضیح های پرطمطراق، ست",
+      "channel": "wbnet",
+      "msg_id": 108271,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        961
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798695609.0,
+      "hash": "e77197f03aa6a05059ce1049",
+      "norm_text": "انگشتای کشیده اتو کش بده تا آخر من i know what you are ebi شهلا",
+      "channel": "sut_tw",
+      "msg_id": 157905,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5433
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798695610.0,
+      "hash": "612fa1b2b4291584028083ea",
+      "norm_text": "کافیه زمستان برق و گاز مصرف نکنیم تا از بحران سرما عبور کنیم و به بهار برسیم عید هم سفر نریم تا بحران کمبود سوخت را پشت سر بگذاریم تابستان آب و برق مصرف نکنیم تا از بحران ناترازی عبور کنیم پاییز هم نفس نکشیم تا از بحران آلودگی هوا گذر کنیم کافیه زندگی نکنیم تا مملکت داری کنند _محمد پارسی_",
+      "channel": "uttweet",
+      "msg_id": 134093,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5434
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798695726.0,
+      "hash": "80cb47c06908751535d5662f",
+      "norm_text": "سال 2026 بدترین سال جنگی برای روسیه بود تو این سال در مجموع 40 کیلومتر مربع به قلمروش اضافه کرد و در عوض 500 هزار نفر نیروی نظامیش رو از دست داد hadi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542458,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5435,
+        5436,
+        5437
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798695911.0,
+      "hash": "1ea382cbb47756e5cee03bc8",
+      "norm_text": "یه بار که رفته بودم خونه دوست پسرم، ازونجایی که وسواسم زیاد بود قبلا، داشتم سینکشونو میسابیدم گفت دستت درد نکنه، ولی نکن مامانم میفهمه دختر اینجا بوده ما انقدر تمیز نمیکنیم همه چیو farnaz khatoon",
+      "channel": "sut_tw",
+      "msg_id": 157906,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5438
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798695975.0,
+      "hash": "6e68b16e837a098eeb7dad3b",
+      "norm_text": "خرید فیلترشکن پر سرعت و ارزان",
+      "channel": "jebhe_parsi",
+      "msg_id": 44261,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5439
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798696086.0,
+      "hash": "f30ba4270b65f2d653d17348",
+      "norm_text": "این آدمک هومونکولوسه، تصویر مغز ما از بدنمون این شکلیه اندازه اندام ها در این تصویر نشان دهنده اندازه واقعی آن ها نیست؛ بلکه نشان دهنده میزان منابع قشری اختصاص یافته به پردازش حسی یا کنترل حرکتی آن هاست دوماد ترامپ",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542461,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5440,
+        5441
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798696216.0,
+      "hash": "8c08f304baf7acb34b567cf7",
+      "norm_text": "خاطره فرزند آیت الله مصباح درباره نظرش درخصوص رهبری",
+      "channel": "mohem_mat",
+      "msg_id": 148693,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2182
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798696244.0,
+      "hash": "dc1815fa6d52921279efbc8f",
+      "norm_text": "roozbeh bolhari سی بی اس مقام های آمریکایی می گویند ارزیابی سازمان سیا حاکی از آن است که پهپادهای ساخت کوبا قادر به رسیدن به خاک اصلی ایالات متحده نیستند cia assessed cuban made drones couldn t reach u s mainland officials say cbs news",
+      "channel": "mohem_mat",
+      "msg_id": 148694,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2183
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798696520.0,
+      "hash": "160b4f93b7346f9bf4cf14e9",
+      "norm_text": "آهنگی که صبح موقع رفتن به سرکار برای خودم میخونم حالا داری میری با چشمای گریون خدا پشت و پناهت _newsha _",
+      "channel": "uttweet",
+      "msg_id": 134095,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5442
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798696682.0,
+      "hash": "c495bdcaa472e8d75975ae19",
+      "norm_text": "بارش برف و باران در کل کشور به جز سیستان و بلوچستان کارشناس هواشناسی به غیر از استان سیستان و بلوچستان، در بقیه نقاط کشور بارش باران و در ارتفاعات بارش برف را شاهد خواهیم بود opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542464,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5443
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798696820.0,
+      "hash": "89fdaded9515b5901aceaf96",
+      "norm_text": "خیلی درس نخونده دارم خدا لعنتم کنه چقد هممون درس نخونده داریم خدا لعنتمون کنه divane",
+      "channel": "sut_tw",
+      "msg_id": 157908,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5444
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798696866.0,
+      "hash": "17d7b52bc5e739f364cab078",
+      "norm_text": "فروغ میخواست با سرویس بچه های مهدکودک تصادف نکنه اتومبیلش منحرف شد در خراب استیشن باز شد و سرش خورد به جدول کنار خیابان و از دنیا رفت همینقدر بدشانس و عجیب آمنو اسید",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542465,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5445
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798696880.0,
+      "hash": "7b580f46762a01ed985ceaa5",
+      "norm_text": "ترامپ قانون مصوب مجلس را امضا کرد که طبق آن واردات خودروهای چینی به ایالات متحده را تا دست کم سال 2042 ممنوع می کند",
+      "channel": "mohem_mat",
+      "msg_id": 148695,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2184
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798696906.0,
+      "hash": "d08c6ab327a83d67e4b8457c",
+      "norm_text": "میز صندلی نیستید نمی شود برایتان مبل stardust",
+      "channel": "uttweet",
+      "msg_id": 134096,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5446
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798696945.0,
+      "hash": "657e3ebf95c20fd0b31ee70b",
+      "norm_text": "قیمت نفت حدودا 4 درصد افزایش یافت، این در حالی است که گزارش هایی منتشر شده مبنی بر اینکه آمریکا در حال بررسی امکان انجام حملات جدید علیه ایران است",
+      "channel": "mazene",
+      "msg_id": 125311,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2185
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798697104.0,
+      "hash": "56a43ec77855cabc087ebddb",
+      "norm_text": "سی ان ان ترامپ به طور جدی در حال بررسی حمله به ایران از جمله تاسیسات هسته ای کوه کلنگ است",
+      "channel": "mazene",
+      "msg_id": 125312,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2186
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798697114.0,
+      "hash": "db80192a7348832cd6676423",
+      "norm_text": "شفق قطبی کم بود، حالا ابرهای مرواریدی هم به لیست آرزوهای کوچکم اضافه شد golazin hemati",
+      "channel": "sut_tw",
+      "msg_id": 157909,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5447
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798697226.0,
+      "hash": "1156ca33f02fcb0a285759a4",
+      "norm_text": "مدیرعامل کرینگ، مالک برند گوچی، در ویدیویی لورفته، مشتریانی را که سالانه 100 هزار یورو خرید می کنند دیوانه خواند و گفت مثل گاو می دوشیمشان تا از پا بیفتند ارزش سهام شرکت هم 3 درصد سقوط کرد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542466,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5448,
+        5449
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798697331.0,
+      "hash": "bd9ef53c1ebe69486a482ac3",
+      "norm_text": "سی ان ان به نقل از پنج منبع آگاه از گزارش های اطلاعاتی، نوشت نهادهای اطلاعاتی آمریکا ارزیابی کرده اند که حکومت کوبا همچنان ریشه دار و مستحکم است این منابع گفتند ساختار قدرت حاکم بر این کشور، با وجود بیش از یک سال افزایش فشارهای دولت دونالد ترامپ، هیچ نشانه ای از قرار داشتن در آستانه فروپاشی بروز نداده است us intelligence agencies have assessed that the cuban regime remains deeply entrenched and that the country s ruling power shows no signs that it is in danger of collapse despite more than a year of increased pressure from the trump administration according to five sources familiar with the r",
+      "channel": "mohem_mat",
+      "msg_id": 148696,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2187
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798697354.0,
+      "hash": "139158cbffe7deda824624e0",
+      "norm_text": "فرمین لوپز درباره ورزشگاه های خارج از خونه ای که از بازی توشون بیشتر لذت می بره برنابیو و ورزشگاه اسپانیول اونجاهاست که انگیزه مضاعف پیدا می کنی؛ یه ال کلاسیکو و یه دربی nas",
+      "channel": "footfun2020",
+      "msg_id": 202585,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5450
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798697410.0,
+      "hash": "8e389047683bd2e38fc14a34",
+      "norm_text": "کسانی که تحت حکمرانی کمونیست ها زندگی کرده اند با گوشت و پوست و خون خود تک تک این کلمات را تایید میکنند _shaw_media_",
+      "channel": "uttweet",
+      "msg_id": 134097,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5451
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798697414.0,
+      "hash": "31837ad37e92bae2aa25a985",
+      "norm_text": "اینکه برای گرفتن شغل درآمد مناسب باید بری جلوی دوربین و تولید محتوا کنی تا مردم بشناسنت، حس جنده بودن میده به آدم میاستنی",
+      "channel": "sut_tw",
+      "msg_id": 157910,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5452
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74569",
-    "officialpersiatwiter/542055",
-    "footfun2020/202469",
-    "twitter_neviss/62618",
-    "officialpersiatwiter/542056",
-    "uttweet/133929",
-    "mohem_mat/148541",
-    "dirty_kids/410479",
-    "dirty_kids/410480",
-    "dirty_kids/410481",
-    "dirty_kids/410482",
-    "uttweet/133930",
-    "officialpersiatwiter/542057",
-    "disclosetv/22507",
-    "officialpersiatwiter/542058",
-    "sut_tw/157684",
-    "uttweet/133931",
-    "mohem_mat/148542",
-    "sut_tw/157685",
-    "mazene/125272",
-    "rapkiingnews/105849",
-    "officialpersiatwiter/542059",
-    "sut_tw/157686",
-    "mohammadaleph/3655",
-    "officialpersiatwiter/542060",
-    "officialpersiatwiter/542061",
-    "sut_tw/157687",
-    "persiannbloomberg/74571",
-    "dirty_kids/410483",
-    "mamlekate/105781",
-    "mazene/125273",
-    "dirty_kids/410484",
     "dirty_kids/410485",
     "officialpersiatwiter/542062",
     "insiderpaper/46738",
@@ -8092,6 +8063,38 @@
     "uttweet/134089",
     "uttweet/134090",
     "negaaraan_ac/13187",
-    "uttweet/134091"
+    "uttweet/134091",
+    "dailyofethnicjokes/8762",
+    "officialpersiatwiter/542456",
+    "uttweet/134092",
+    "wbnet/108270",
+    "wbnet/108271",
+    "officialpersiatwiter/542457",
+    "sut_tw/157905",
+    "uttweet/134093",
+    "officialpersiatwiter/542458",
+    "sut_tw/157906",
+    "jebhe_parsi/44261",
+    "officialpersiatwiter/542461",
+    "sut_tw/157907",
+    "uttweet/134094",
+    "mohem_mat/148693",
+    "mohem_mat/148694",
+    "officialpersiatwiter/542463",
+    "uttweet/134095",
+    "officialpersiatwiter/542464",
+    "sut_tw/157908",
+    "twitter_neviss/62687",
+    "officialpersiatwiter/542465",
+    "mohem_mat/148695",
+    "uttweet/134096",
+    "mazene/125311",
+    "mazene/125312",
+    "sut_tw/157909",
+    "officialpersiatwiter/542466",
+    "mohem_mat/148696",
+    "footfun2020/202585",
+    "uttweet/134097",
+    "sut_tw/157910"
   ]
 }
