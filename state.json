@@ -44,12 +44,12 @@
     "dirty_kids": 410847,
     "jebhe_parsi": 44274,
     "futballbadtv": 275798,
-    "rapkiingnews": 106018,
-    "koz_lism": 31891,
+    "rapkiingnews": 106019,
+    "koz_lism": 31892,
     "comentive": 45307,
     "dailyofethnicjokes": 8767,
-    "chehreye_shahrestan": 44593,
-    "shaantaazhgar": 12340,
+    "chehreye_shahrestan": 44594,
+    "shaantaazhgar": 12341,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
@@ -60,30 +60,6 @@
     "footfun2020": 202626
   },
   "recent_posts": [
-    {
-      "ts": 1798701017.0,
-      "hash": "f0958b020ab216bae2c802d0",
-      "norm_text": "وایت تهرانی در حال تشکیل صف 5 کیلومتری جلوی رستوران 8 متری تازه تاسیسی که صندلی هاش رو توی خیابون چیده و ماکارونی با شلغم و بادمجون رو 2 میلیون می فروشه _the mohamahdi_",
-      "channel": "uttweet",
-      "msg_id": 134102,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5481
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798701028.0,
-      "hash": "53b8f4ee405d5d91d6612fde",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44566,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5482
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798701241.0,
       "hash": "36620facac28aebfcf2ff8b0",
@@ -6085,13 +6061,33 @@
         1018
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798755450.0,
+      "hash": "5a0ba33fd0b69f49d6918beb",
+      "norm_text": "کانفیگ توپ با 13 لوکیشن ترافیک نیم بها بخرید که از دست میدید",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44594,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5836
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798755766.0,
+      "hash": "3b942f2152ec2ff597540664",
+      "norm_text": "الان که اکثر کانفیگ ها قطع شدن آتریس همه سرورهاش وصله پینگ 100 با کلی لوکیشن مختلف پشتیبانی 24 ساعته آدرس ربات",
+      "channel": "shaantaazhgar",
+      "msg_id": 12341,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5837
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410596",
-    "startup360/10656",
-    "mohammadaleph/3656",
-    "persiannbloomberg/74619",
     "officialpersiatwiter/542226",
     "koz_lism/31862",
     "insiderpaper/46770",
@@ -8087,6 +8083,10 @@
     "dirty_kids/410845",
     "dirty_kids/410846",
     "dirty_kids/410847",
-    "negaaraan_ac/13198"
+    "negaaraan_ac/13198",
+    "koz_lism/31892",
+    "chehreye_shahrestan/44594",
+    "rapkiingnews/106019",
+    "shaantaazhgar/12341"
   ]
 }
