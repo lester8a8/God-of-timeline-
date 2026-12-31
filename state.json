@@ -12,7 +12,7 @@
     "twitter_neviss": 62686,
     "insiderpaper": 46793,
     "disclosetv": 22527,
-    "mohem_mat": 148691,
+    "mohem_mat": 148692,
     "persiannbloomberg": 74659,
     "mazene": 125310,
     "negaaraan_ac": 13186,
@@ -60,18 +60,6 @@
     "footfun2020": 202584
   },
   "recent_posts": [
-    {
-      "ts": 1798621716.0,
-      "hash": "0a3f0383644616b543af503d",
-      "norm_text": "یارو اومده کامنت گذاشته همه چیت عمله زاویه زدی چشاتو کشیدی همه جاتو ژل زدی دماغت عمله منم اینکارارو کنم خوشگل میشم وا خب برو بکن شبز",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542315,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5081
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798621910.0,
       "hash": "e8b7994003c5dc139dc05961",
@@ -6089,10 +6077,21 @@
         2178
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798685860.0,
+      "hash": "12b3efc9ae12f2f6f5e3f720",
+      "norm_text": "سی ان ان به نقل از مقامات ترامپ به طور جدی در حال بررسی حملات جدید به ایران است هدف قرار دادن کوه کلنگ در ایران از جمله مواردی است که ترامپ به طور جدی در حال بررسی آن است",
+      "channel": "mohem_mat",
+      "msg_id": 148692,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2179
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410477",
     "dirty_kids/410478",
     "officialpersiatwiter/542054",
     "uttweet/133927",
@@ -8091,6 +8090,7 @@
     "ir_breakingnews/40729",
     "mamlekate/105804",
     "chehreye_shahrestan/44565",
-    "mohem_mat/148691"
+    "mohem_mat/148691",
+    "mohem_mat/148692"
   ]
 }
