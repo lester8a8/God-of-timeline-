@@ -7,11 +7,11 @@
     "ir_breakingnews": 40756,
     "geopoliticintel": 13609,
     "bbtoday": 99978,
-    "vahidonline": 79638,
+    "vahidonline": 79639,
     "mamlekate": 105814,
     "twitter_neviss": 62706,
     "insiderpaper": 46806,
-    "disclosetv": 22528,
+    "disclosetv": 22529,
     "mohem_mat": 148746,
     "persiannbloomberg": 74714,
     "mazene": 125337,
@@ -44,7 +44,7 @@
     "dirty_kids": 410854,
     "jebhe_parsi": 44274,
     "futballbadtv": 275798,
-    "rapkiingnews": 106025,
+    "rapkiingnews": 106026,
     "koz_lism": 31892,
     "comentive": 45307,
     "dailyofethnicjokes": 8778,
@@ -60,30 +60,6 @@
     "footfun2020": 202626
   },
   "recent_posts": [
-    {
-      "ts": 1798704675.0,
-      "hash": "0a51799c539a6c3a256db828",
-      "norm_text": "ایشون هم مثل دنیل دی لوییس توی نقشش فرو رفته داره به رژیم سیگنال میده که تا آیزنکوت هست فرصت را غنیمت بشمرید و تسلیم بشید رژیم هم حواسش هست",
-      "channel": "twitter_neviss",
-      "msg_id": 62689,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2199
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798704715.0,
-      "hash": "59d0b70e10b45c81e58fa277",
-      "norm_text": "تسلیت به تک تک ممبرای چنل",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8763,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5503
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798704976.0,
       "hash": "6e5474c699a980acf2f6b926",
@@ -6085,12 +6061,33 @@
         2333
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798764064.0,
+      "hash": "4f2d3353ee444ed68163babc",
+      "norm_text": "هانا برنت، خبرنگار شبکه نیوزنیشن، در پی انتشار گزارش هایی درباره شنیده شدن صدای انفجار در ایران، به نقل از یک منبع در فرماندهی مرکزی ارتش آمریکا سنتکام نوشت خبر جعلی است هیچ حمله ای از سوی آمریکا صورت نگرفته است hannahbrandt_tv پیش تر استانداری هرمزگان گزارش هایی منتشرشده در شبکه های اجتماعی درباره حمله به فرودگاه بندرعباس را تکذیب کرده بود",
+      "channel": "vahidonline",
+      "msg_id": 79639,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2334
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798767690.0,
+      "hash": "931c1d341a6777a1591f8231",
+      "norm_text": "now rubio and musk walk in together at trump s new year s eve party at mar a lago",
+      "channel": "disclosetv",
+      "msg_id": 22529,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2335
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "sut_tw/157788",
-    "rapkiingnews/105897",
-    "officialpersiatwiter/542235",
     "uttweet/133994",
     "mazene/125292",
     "sut_tw/157789",
@@ -8087,6 +8084,9 @@
     "dirty_kids/410854",
     "chehreye_shahrestan/44598",
     "disclosetv/22528",
-    "mamlekate/105814"
+    "mamlekate/105814",
+    "vahidonline/79639",
+    "rapkiingnews/106026",
+    "disclosetv/22529"
   ]
 }
