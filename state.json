@@ -12,7 +12,7 @@
     "twitter_neviss": 62706,
     "insiderpaper": 46806,
     "disclosetv": 22531,
-    "mohem_mat": 148746,
+    "mohem_mat": 148747,
     "persiannbloomberg": 74719,
     "mazene": 125337,
     "negaaraan_ac": 13198,
@@ -60,18 +60,6 @@
     "footfun2020": 202626
   },
   "recent_posts": [
-    {
-      "ts": 1798705703.0,
-      "hash": "4f92c1f11b7985c03bd98575",
-      "norm_text": "قیمت نفت روز پنجشنبه، آخرین روز معاملاتی سال 2026، پس از انتشار گزارش هایی مبنی بر اینکه ترامپ در حال بررسی حملات جدید به ایران است، بیش از 4 درصد افزایش یافت نفت برنت با 4 23 درصد افزایش به 87 89 دلار در هر بشکه و نفت خام آمریکا با 4 47 درصد افزایش به 79 77 دلار در هر بشکه رسید",
-      "channel": "ir_breakingnews",
-      "msg_id": 40732,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2203
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798705806.0,
       "hash": "9b1142586601e732b34b6e16",
@@ -6085,10 +6073,21 @@
         2343
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798774561.0,
+      "hash": "d7b827fc467d6773646e5bba",
+      "norm_text": "صبح از لب لعل تو، پیام نمکینی است شام از شکن زلف گرهگیر تو چینی است صایب تبریزی",
+      "channel": "mohem_mat",
+      "msg_id": 148747,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2344
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "uttweet/133996",
     "dirty_kids/410603",
     "dirty_kids/410604",
     "shaantaazhgar/12306",
@@ -8087,6 +8086,7 @@
     "persiannbloomberg/74716",
     "persiannbloomberg/74717",
     "persiannbloomberg/74718",
-    "persiannbloomberg/74719"
+    "persiannbloomberg/74719",
+    "mohem_mat/148747"
   ]
 }
