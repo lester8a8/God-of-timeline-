@@ -6,19 +6,19 @@
     "iliaen": 4761,
     "ir_breakingnews": 40756,
     "geopoliticintel": 13609,
-    "bbtoday": 99978,
+    "bbtoday": 99982,
     "vahidonline": 79640,
-    "mamlekate": 105816,
-    "twitter_neviss": 62724,
-    "insiderpaper": 46808,
+    "mamlekate": 105817,
+    "twitter_neviss": 62725,
+    "insiderpaper": 46809,
     "disclosetv": 22531,
     "mohem_mat": 148764,
-    "persiannbloomberg": 74742,
+    "persiannbloomberg": 74749,
     "mazene": 125340,
     "negaaraan_ac": 13201,
     "aqvalanam": 35625,
     "factnameh": 6688,
-    "hooshvand": 868,
+    "hooshvand": 869,
     "masoudsharings": 1302,
     "codecloude": 2756,
     "caulfild": 12767,
@@ -35,332 +35,31 @@
     "makshufat": 74000,
     "sugarffrree": 1406,
     "narimangharib": 1943,
-    "mohammadaleph": 3657,
+    "mohammadaleph": 3658,
     "socialmediaanalysis": 1224,
     "startup360": 10678,
-    "wbnet": 108297,
+    "wbnet": 108298,
     "nooshdaroo_web": 1868,
-    "sut_tw": 158028,
-    "dirty_kids": 410863,
-    "jebhe_parsi": 44277,
+    "sut_tw": 158041,
+    "dirty_kids": 410865,
+    "jebhe_parsi": 44278,
     "futballbadtv": 275798,
-    "rapkiingnews": 106029,
+    "rapkiingnews": 106032,
     "koz_lism": 31893,
-    "comentive": 45307,
+    "comentive": 45309,
     "dailyofethnicjokes": 8779,
     "chehreye_shahrestan": 44605,
-    "shaantaazhgar": 12343,
+    "shaantaazhgar": 12344,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134166,
-    "officialpersiatwiter": 542690,
-    "footfun2020": 202630
+    "uttweet": 134167,
+    "officialpersiatwiter": 542699,
+    "footfun2020": 202632
   },
   "recent_posts": [
-    {
-      "ts": 1798721114.0,
-      "hash": "7dc114d2be2d6082aeaabc71",
-      "norm_text": "مردها هیچوقت بخاطر تو شغل و تحصیلاتشون رو کنار نمیذارن، هیچوقت از باورها و خانوادشون بخاطر تو نمیگذرن، هیچوقت ارتباطشون با دوستاشون رو بخاطر تو کم نمیکنن منافع و حفظ جایگاه اجتماعی و اطرافیانشون همیشه براشون اولویته تو این زمینه ها از مردها یاد بگیرید barbie",
-      "channel": "sut_tw",
-      "msg_id": 157954,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5595
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798721116.0,
-      "hash": "2748f561817419c2d9076864",
-      "norm_text": "تو لیگ کامرون یک داور به همسرش قول داده بود که داوری بازی روز تعطیل رو بذاره کنار و تو خونه پیشش بمونه وضعیت داور خوش قول وقتی کارگردان بازی تا ناموس روش زوم کرده فوتبالی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542533,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5596
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798721462.0,
-      "hash": "f615722d6e6fd9f368b1f64e",
-      "norm_text": "29 سالگی اینجوریه که تازه با پیامد های تصمیمات و عملکردت در گلدن تایم زندگیت مواجه میشی و فرو میپاشی par",
-      "channel": "sut_tw",
-      "msg_id": 157955,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5597
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798721467.0,
-      "hash": "1a58cb3884f8da82dc663e88",
-      "norm_text": "گوشیش زنگ خورد نوشته بود بیناموس جواب داد خیلی هم گرم خوش و بش کردن قطع کرد، پرسیدم کی بود؟ گفت موکلم گفتم پس چرا ؟ گفت پرونده اخلاقی داره saeedt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542534,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5598
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798721703.0,
-      "hash": "86f43d52aea12a4a23e46499",
-      "norm_text": "عراقچی حملات جدیدی ممکن است علیه کشور ما انجام شود و نیروهای مسلح ما آماده مقابله با هرگونه حمله هستند",
-      "channel": "rapkiingnews",
-      "msg_id": 105990,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5599
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798721977.0,
-      "hash": "f7685d8ee1b23a80dd105780",
-      "norm_text": "15 پیش بینی درباره آینده هوش مصنوعی در سال 2027 مصطفی سلیمان کارآفرین بریتانیایی حوزه هوش مصنوعی و از چهره های شناخته شده این صنعت که حال حاضر مدیرعامل بخش هوش مصنوعی مایکروسافت است و از بنیانگذاران دیپ مایند به شمار می رود در یادداشتی که در حساب اکس خود منتشر کرده، پیش بینی های خود را درباره چشم انداز هوش مصنوعی در سالی آینده میلادی ارایه داده است",
-      "channel": "mamlekate",
-      "msg_id": 105808,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2242
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798722082.0,
-      "hash": "c0a3f719140955ffde8f75e3",
-      "norm_text": "در 47 سال قبل در چنین روزهایی، ارتش سرخ شوروی برای دستیابی به آبهای گرم جنوب، کابل پایتخت افغانستان را اشغال کرد تا رویای فتح کامل افغانستان سریع محقق شود رویایی که هرگز به سرانجام نرسید صفحه نخست روزنامه جمهوری اسلامی 11 دی سال 1358 را مشاهده می کنید بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74676,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2243
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798722127.0,
-      "hash": "dbbac76d8983ba83075527d9",
-      "norm_text": "هیچ الاغی اونجا نبوده به این بی شرف موقع نوشتن این متن تبلیغاتی بگه شاید یکی باباش مرده؟ بردیا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542536,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5600
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798722136.0,
-      "hash": "a0c3320e0ae0c86b2b622c45",
-      "norm_text": "اکانت اتاق جنگ اسراییل ممکنه اسراییل طی 24 تا 72 ساعت آینده حملاتش به ایران رو از سر بگیره",
-      "channel": "rapkiingnews",
-      "msg_id": 105991,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5601
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798722363.0,
-      "hash": "fe2d36fe62a53e6b90b5993d",
-      "norm_text": "بچه که بودم تازه با کلمه حشری آشنا شده بودم نمیدونستم معنیش چیه فکر میکردم یه چیزی مثل اسپایدرمنه، تو خونه میدوییدم داد میزدم من حشری ام مادرم میگرفت منو مثل سگ میزد میگفتم چرا میزنی؟ حشری ام دیگه خب دوباره میگرفت منو میزد بابامم همیشه نگاه میکرد و پاره میشد از خنده تخم شربتی",
-      "channel": "sut_tw",
-      "msg_id": 157959,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5602
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798722427.0,
-      "hash": "1eba0ae180b34ffc318dcefd",
-      "norm_text": "پسر بچه4 ساله رو آوردند مطب خیلی شیک امد نشست رو صندلی به مامان باباش گفت لطفا شما بیرون باشید وقتی مطمین شد رفتند گفت ببین میخوام یه حرفی بین خودمون بمونه من از تو خوشم میاد میشه منتظرم بمونی اخه فسقلیییییی تو فقط 4سالته faryad",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542537,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5603
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798722543.0,
-      "hash": "e0410fcc602539f23703445e",
-      "norm_text": "من قبل دفاعم واقعا استرس داشتم، رفتم سرچ کردم دیدم پرانول تا 2 تا دوز 20 روزانه اوکیه 3 تا دوز 10 خوردم که تو رنج امن باقی بمونه؛ جوری داور رو دایورت کرده بودم که وسط حرفاش گفت این شتابزدگی تو تحقیق اصلا به آرامش الانتون نمیخوره حتی همین جمله هم به کتفم بود ویکی وایکینگ",
-      "channel": "sut_tw",
-      "msg_id": 157960,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5604
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798722728.0,
-      "hash": "c74f3e7724e4f893c58cb0be",
-      "norm_text": "آخرین فیلمی که در سال 2026 دیدم هم شد این فیلم کره ای در مورد یک زوج فقیر و آس وپاسه که پول خرید یک قهوه هم ندارن فیلم خوبیه پیشنهاد می کنم ببینید من خودم مدت هاست حوصله ی دیدن فیلم های کند رو ندارم نگران قدیمی بودن و سیاه وسفیدبودنش هم نباشید زمانش هم کمه و کلا 70 دقیقه ست ½ a day off 1968 dir lee man hui",
-      "channel": "caulfild",
-      "msg_id": 12765,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        989,
-        990
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798722756.0,
-      "hash": "3a83b4e4f39de6a5be32a3e3",
-      "norm_text": "آیت الله بی بی سی حتی تو هلند هم دستش رو شده و هیچ اعتباری نداره _ خبرنگار من از بی بی سی هستم شهروند هلندی فاک آف بی بی سی",
-      "channel": "dirty_kids",
-      "msg_id": 410768,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5605
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798722847.0,
-      "hash": "2922943139b6174f5526ea7a",
-      "norm_text": "بچه همسایه رو آوردیم خونمون مامانم براش بیسکوییت پوره کرده بده بهش بچه از رو فرش یه چیزی برداشته داره میخوره مامانم میگه پسرا اینجورین جلوشون طلام بذاری میرن دنبال آشغال flame",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542538,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5606
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798722929.0,
-      "hash": "3755a59284f12a2416f38d4e",
-      "norm_text": "نوشته بود که 2026 مثل این بود که موقع رد شدن از خیابون دو طرفتو نگاه کنی و یهو یه هواپیما بخوره بهت یانگ آمیکو",
-      "channel": "sut_tw",
-      "msg_id": 157962,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5607
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798722958.0,
-      "hash": "27a2c66f4e975b75f9ef7aba",
-      "norm_text": "حملات نیروی هوایی اسراییل به روستای شیعه تبنه در جنوب لبنان بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74678,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2244
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798722992.0,
-      "hash": "7354d1732678f1a6fe73faae",
-      "norm_text": "انسان هرچقدر متعصب تر باشد بهره هوشی پایین تری دارد ، کمتر می فهمد، ضدجامعه تر است، دروغ را بیشتر باور می کند و دنباله رو تر است آدم های متعصب به جای فکر کردن دستور می گیرند، بزرگترین جنایت ها را با تعصبشان انجام می دهند و یا توجیه می کنند _مجتبی_",
-      "channel": "uttweet",
-      "msg_id": 134118,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5608
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798723056.0,
-      "hash": "e86e4461347678c47b43f0ca",
-      "norm_text": "کاش شغلی بود به اسم کتاب خوانی کتاب مفت میدادند و می گفتند بخوان؛ این یک بسته اسکانس هم علی الحساب حقوقت پوریا افرا",
-      "channel": "uttweet",
-      "msg_id": 134119,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5609
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798723084.0,
-      "hash": "ad5c49aed5e77510057fab65",
-      "norm_text": "شما که ریدین تو حضوری رفتن ما، امتحانارو هم آنلاین کنید دیگه bardia بردیا",
-      "channel": "sut_tw",
-      "msg_id": 157963,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5610
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798723216.0,
-      "hash": "11e74633414d4c48bdbebe3c",
-      "norm_text": "من نمیدونم اینا واقعیه یا نه اعتقادی هم به این چیزا ندارم ولی ترس از این چیزا دارم ترس از اینکه نزدیک ترین آدمای زندگیت که به تخت و بالش و کمد اتاقت دسترسی دارن یه همچین کارایی میکنن ترس از بی اعتمادی به عزیزترین آدمای زندگیم roya",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542539,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5611
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798723262.0,
-      "hash": "68e77dfb4919146a582a56b2",
-      "norm_text": "شما یادتون نمیاد ما بچه بودیم تلویزیون یه برنامه ای به اسم درشهر پخش می کرد موزیک پس زمینه اش کاملا جنایی بود ولی محتوا چی بود؟ مردم می اومدن می گفتن یه پل اینجا نیست که ما بتونیم بریم اونور خیابون irina sergeyevna prozorova",
-      "channel": "sut_tw",
-      "msg_id": 157964,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5612
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798723312.0,
-      "hash": "d8fb455b3e860f67678d081c",
-      "norm_text": "پزشکیان قبل از جنگ، از رهبر شهید دستور داشتیم که مسیله را حل کنیم و در مذاکره انعطاف زیادی هم به خرج دادیم",
-      "channel": "mohem_mat",
-      "msg_id": 148719,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2245
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798723381.0,
-      "hash": "1c3b5cfe0f7efb75358f835f",
-      "norm_text": "توی نیوزیلند سال 2027 رسما آغاز شد",
-      "channel": "rapkiingnews",
-      "msg_id": 105992,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5613
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798723443.0,
-      "hash": "63214a4ee2d7395499f97693",
-      "norm_text": "کوتاه ترین دیتی که داشتم 60 ثانیه هم نشد سوار ماشینش شدم سلام کردم به جای جواب سلام گفت چقدر در ماشینو محکم بستی اینا قفلشون حساسه، پیاده شدم با تمام قدرت در ماشینو کوبیدم اومدم خونه بلاکش کردم بزرگوار هنوزم تو واتساپ میاد فحش میده بلاک میکنم باز با یه شماره جدید ادامه میده مارکوشیلو",
-      "channel": "sut_tw",
-      "msg_id": 157965,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5614
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798723577.0,
       "hash": "a77e55747ec3cec815856866",
@@ -2528,16 +2227,16 @@
       "has_media": true
     },
     {
-      "ts": 1798743368.0,
-      "hash": "7fb8c681389458b3373e6510",
+      "ts": 1798795965.0,
+      "hash": "926aa807a3ec6184b1bb093c",
       "norm_text": "محسن هاشمی، فرزند اکبر هاشمی رفسنجانی، رییس جمهور پیشین ایران، اصالت خاطراتی را که اخیرا یک کانال تلگرامی از پدرش منتشر کرده، تایید کرد بخش هایی از این خاطرات که در کانال تلگرامی جدیدی به نام رسانه ثلث منتشرشده است، حاوی جزییاتی تازه از پایان جنگ با عراق، انتخابات ریاست جمهوری 1392 و مذاکرات هسته ای در لوزان فرانسه است این خاطرات همچنین جزییاتی را از نحوه تصمیم گیری های آیت الله علی خامنه ای، رهبر پیشین ایران، درباره پرونده هسته ای و اختلافات او با دولت حسن روحانی، بر سر مذاکرات هسته ای فاش کرده است محسن هاشمی گفت که تمام بخش های منتشرنشده خاطرات پدرش در اختیار او است و به تدریج در اختیار افکا",
-      "channel": "mohem_mat",
-      "msg_id": 148738,
+      "channel": "bbtoday",
+      "msg_id": 99980,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        2294
+        2393
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798743499.0,
@@ -5664,14 +5363,14 @@
       "has_media": false
     },
     {
-      "ts": 1798790874.0,
-      "hash": "f321d9a0fca23a2f66c3c2a9",
-      "norm_text": "ترامپ آنها از اصطلاح خود من، یعنی مسلح و آماده شلیک locked and loaded ، استفاده کردند آن ها اصطلاح من را کپی کردند",
-      "channel": "mazene",
-      "msg_id": 125339,
+      "ts": 1798795344.0,
+      "hash": "a19a821f12c301d092659d1b",
+      "norm_text": "iran says it is locked and loaded after media reports trump is planning strikes president trump i never talk about strikes but they are misbehaving they even used my term locked and loaded they copied my term",
+      "channel": "insiderpaper",
+      "msg_id": 46809,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        2381
+        2392
       ],
       "has_media": true
     },
@@ -6049,14 +5748,14 @@
       "has_media": true
     },
     {
-      "ts": 1798794635.0,
-      "hash": "3cf23ab169d44b8aa998752a",
-      "norm_text": "فوری گزارش های تایید نشده از صدای انفجار در بندرعباس بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74742,
-      "target": "-1005935478040",
+      "ts": 1798797508.0,
+      "hash": "6e65c57ea134f417ccaa99c2",
+      "norm_text": "صدای شنیده شده ظهر امروز در بندرعباس مربوط به شلیک نیروهای خودی به سمت تنگه هرمز بوده و هیچ اصابتی در بندرعباس رخ نداده است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542697,
+      "target": "-1005939504325",
       "sent_msg_ids": [
-        2391
+        5957
       ],
       "has_media": false
     },
@@ -6083,57 +5782,309 @@
         5941
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798795520.0,
+      "hash": "023858dd12f7cef942d2ee61",
+      "norm_text": "ادعای واشنگتن پست ترامپ تلویحا گفته که قصد دارد کوه کلنگ، تاسیسات هسته ای مرموز ایران، را بمباران کند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542691,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5942
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798795621.0,
+      "hash": "2edb810df87b5351d8ab17ca",
+      "norm_text": "بدترین قسمت فالو کردن همکارا اینه که هرچی بذاری قراره کل شرکت بفهمن و درموردت حرف بزنن roji boujee",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542692,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5943
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798796018.0,
+      "hash": "c92c5cbf407f53b766aa5c21",
+      "norm_text": "بلند آسمان جایگاه من است تصویری زیبا از فرزند ایران جانفدای میهن تیمسار نادر جهانبانی به همراه همسر و دخترش روانش در آرامش ابدی",
+      "channel": "dirty_kids",
+      "msg_id": 410864,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5944
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798796018.0,
+      "hash": "13980c7120d5b0c8f19ff7a7",
+      "norm_text": "هر چه کشیدیم از جنده های بی حجاب بود تو صف انتخابات و خایه مالی",
+      "channel": "dirty_kids",
+      "msg_id": 410865,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5945
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798796157.0,
+      "hash": "4d57cf403ee577e3e84f8cf4",
+      "norm_text": "یک روستایی همدانی 3 هزار بذر بلوط برای زاگرس کاشت یکی از همیاران طبیعت روستای تاریک دره در استان همدان امسال بیش از 3 هزار بذر بلوط کاشته تا به احیای جنگل های زاگرس کمک کند؛ اقدامی که به گفته رییس اداره کل منابع طبیعی و آبخیزداری همدان، ادامه سه سال فعالیت مستمر مردمی برای احیا و گسترش پوشش جنگلی منطقه است ایسنا",
+      "channel": "bbtoday",
+      "msg_id": 99981,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2394
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798796163.0,
+      "hash": "108e4f3dddc73e5a1b5ebcea",
+      "norm_text": "از سری کارهایی که جهت داف بودن باید انجام بدید بی تفاوت بودن و بی میل و رغبت به نظر رسیدنه واستون کله ی ننشونو آوردن؟ عه عزیزم ممنون و مشغول کار دیگه شدن قلبشونو از سینه دراوردن تقدیم کردن؟ آخی چه بامزه، مرسی هیجان زدگی در حد مرگ، بوسیدن مکرر طرف و گریه، خارج از کانسپته میو میوزاد",
+      "channel": "sut_tw",
+      "msg_id": 158031,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5946
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798796342.0,
+      "hash": "9945357aed20c887d347a053",
+      "norm_text": "دوره کارشناسی یه همکلاسی داشتم عاشق این بود که یکروز مهاجرت کنه بره سیول و رشته موردعلاقشو اونجا ادامه بده حتی ساعت گوشیش هم با سیول تنظیم بود امروز استوری گذاشت و نوشت یک صبح زیبای برفی در سیول براش نوشتم خیلی خوشحال شدم برات زی",
+      "channel": "sut_tw",
+      "msg_id": 158032,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5947
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798796511.0,
+      "hash": "2646c67507468f6bb10d75b4",
+      "norm_text": "بارش برف در قزوین به 14 سانتی متر رسید بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74744,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2395
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798796511.0,
+      "hash": "31c7330d03e6a5814396b229",
+      "norm_text": "جاده چالوس باوجود تداوم بارش برف بازگشایی شد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74747,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2396
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798796511.0,
+      "hash": "4eafd2ff38d68fe4b23c3ad4",
+      "norm_text": "برف دیشب نیاوران؛ تهران بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74748,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2397
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798796521.0,
+      "hash": "c1c34356f34843701b5dea2d",
+      "norm_text": "تسلا فیلمی از فوتبال بازی کردن ربات هاش منتشر کرده rgh",
+      "channel": "footfun2020",
+      "msg_id": 202632,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5948
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798796522.0,
+      "hash": "4772ba0ad831dce3d5ecc5cf",
+      "norm_text": "از وقتی دانشگاه مجازی شده هوای بیرون خونه رو تنفس نکردم و آفتابو ندیدم شبیه زندانیای آزکابان شدم delaram 𐔌 ˬ 𐦯",
+      "channel": "sut_tw",
+      "msg_id": 158033,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5949
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798796708.0,
+      "hash": "8303dc11f344a3df296d60f8",
+      "norm_text": "تهرانیا به آدم حس پشت کوهی بودن میدن آخه گوزو مگه مدرسه نرفتی که نمیدونی بوشهر کجاست چطور من اسم شهرستانای خراسان جنوبی هم بلدم i wish i was dead already",
+      "channel": "sut_tw",
+      "msg_id": 158034,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5950
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798796713.0,
+      "hash": "91b66a0b553ece5802dfcc37",
+      "norm_text": "پ ن پگ شدن یعنی مرد از ناحیه مقعد توسط زن تحریک بشه یا دخول با دیلدو کمری",
+      "channel": "comentive",
+      "msg_id": 45308,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5951
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798796729.0,
+      "hash": "ab814fcc1a25f644006fbe02",
+      "norm_text": "برای ناهار اولین روز سال نو، این سبزی پلو تن ماهی با ته دیگ کوکو سبزی رو درست کنید و کیفش رو ببرید saba",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542695,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5952
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798796883.0,
+      "hash": "08ad99a26e86ff351ff2269a",
+      "norm_text": "درود به کفش پاشنه بلند نوک تیز هرچی پاشنه بلند تر و باریک تر ،slutty تر و سکسی تر بی تا",
+      "channel": "sut_tw",
+      "msg_id": 158035,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5953
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798797016.0,
+      "hash": "2645e0794028e25b953b1250",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45309,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5954
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798797181.0,
+      "hash": "8bb67bd83543bbf8f741662b",
+      "norm_text": "از یه مغازه همیشگی خرید کردم کارت همراهم نبود طبق روال شماره کارت خواستم ازش گفت ندارم گفتم چرا داشتید که گفت کم سوادم و از پیامک سر در نمیارم چندنفر الکی گفتن زدیم و نزدن دیگه برداشتمش خلاصه لعنت به کسایی که تو این شرایط بد اقتصادی اعتماد هام خراب میکنند خودباور",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542696,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5955
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798797243.0,
+      "hash": "32c49e454916516d0340df4f",
+      "norm_text": "عاشق ادماییم که فارسی رو c2 صحبت میکنن parniya",
+      "channel": "sut_tw",
+      "msg_id": 158037,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5956
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798797616.0,
+      "hash": "e4dc60ec66455b359a5f9797",
+      "norm_text": "بحث حقوق پزشک رو بندازین وسط میفهمین ما تو ایران تقریبا راست گرا نداریم بندیا",
+      "channel": "sut_tw",
+      "msg_id": 158038,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5958
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798797627.0,
+      "hash": "8857afc592991ab5af0d477c",
+      "norm_text": "نمایش عملکرد کاملا خودمختار ربات optimus gen 3 شرکت tesla شرکت tesla درباره optimus gen 3 اعلام کرد تمامی فعالیت های دیده شده کاملا خودمختار هستند و هیچ گونه کنترل یا هدایت از راه دور teleop در آن ها وجود ندارد به گفته این شرکت، این فرایندها به طور کامل بر پایه دوربین ها و پردازش هوش مصنوعی مستقر روی خود ربات انجام می شوند هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 869,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1031
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798797661.0,
+      "hash": "78a66a0b1068eaf7a30d2c2a",
+      "norm_text": "یه فیلمبردار عروسی که از دست تخس بازی این بچه خسته شده بود این شکلی با هلی شات میفته دنبالش و بصورت فوق العاده ازش انتقام میگیره عبدالله",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542698,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5959
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798797923.0,
+      "hash": "1dcc474a67e10b2673f43c60",
+      "norm_text": "شما سری قبلی هم تعهد گرفتی، اپراتور هم به ریش من و شما خندید این سری هم می خنده سری های بعدی هم می خنده، دوره شما هم تموم میشه، به بعدی ها می خنده ما هم اینجا نشستیم درگیر وی پی ان و هوش مصنوعی و بن و احراز هویتیم با بودجه 81 میلیاردی کوروش چایچی",
+      "channel": "uttweet",
+      "msg_id": 134167,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5960
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798797965.0,
+      "hash": "da60d530b9940f17743e2a07",
+      "norm_text": "تقریبا هیچ کس در موردش حرف نمی زنه، ولی خیلی وحشتناکه که بفهمی افسردگی و اضطراب چقدر باعث فراموشی و از دست رفتن حافظه می شن فرید",
+      "channel": "sut_tw",
+      "msg_id": 158040,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5961
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798798144.0,
+      "hash": "0cdbfd908652891e3cf87425",
+      "norm_text": "وقتی با دختر دیدمش رفتم جلو با لبخند به دختره دست دادم گفتم شما دوس دختر فلانی هستی؟ گفت اره گفتم چند وقته؟ گفت یک سال گفتم خوشبختم منم پنج ساله دوس دخترشم coco",
+      "channel": "sut_tw",
+      "msg_id": 158041,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5962
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dailyofethnicjokes/8709",
-    "dailyofethnicjokes/8710",
-    "mamlekate/105792",
-    "dailyofethnicjokes/8711",
-    "dailyofethnicjokes/8712",
-    "dailyofethnicjokes/8713",
-    "dailyofethnicjokes/8714",
-    "rapkiingnews/105913",
-    "dailyofethnicjokes/8715",
-    "dailyofethnicjokes/8716",
-    "dailyofethnicjokes/8717",
-    "dailyofethnicjokes/8718",
-    "disclosetv/22519",
-    "mamlekate/105793",
-    "disclosetv/22520",
-    "persiannbloomberg/74628",
-    "persiannbloomberg/74629",
-    "persiannbloomberg/74630",
-    "persiannbloomberg/74631",
-    "persiannbloomberg/74632",
-    "chehreye_shahrestan/44552",
-    "aqvalanam/35574",
-    "bbtoday/99963",
-    "bbtoday/99964",
-    "chehreye_shahrestan/44553",
-    "hooshvand/861",
-    "persiannbloomberg/74633",
-    "uttweet/134007",
-    "negaaraan_ac/13179",
-    "uttweet/134008",
-    "startup360/10658",
-    "uttweet/134009",
-    "uttweet/134010",
-    "negaaraan_ac/13180",
-    "mohem_mat/148620",
-    "mohem_mat/148621",
-    "mohem_mat/148622",
-    "uttweet/134011",
-    "sut_tw/157801",
-    "officialpersiatwiter/542276",
-    "jebhe_parsi/44249",
-    "persiannbloomberg/74634",
-    "sut_tw/157802",
-    "officialpersiatwiter/542277",
-    "sut_tw/157803",
-    "persiannbloomberg/74635",
-    "officialpersiatwiter/542278",
-    "sut_tw/157804",
     "uttweet/134012",
     "footfun2020/202525",
     "mohem_mat/148623",
@@ -8085,6 +8036,54 @@
     "persiannbloomberg/74742",
     "officialpersiatwiter/542689",
     "mamlekate/105816",
-    "officialpersiatwiter/542690"
+    "officialpersiatwiter/542690",
+    "insiderpaper/46809",
+    "officialpersiatwiter/542691",
+    "footfun2020/202631",
+    "officialpersiatwiter/542692",
+    "shaantaazhgar/12344",
+    "bbtoday/99979",
+    "jebhe_parsi/44278",
+    "bbtoday/99980",
+    "dirty_kids/410864",
+    "dirty_kids/410865",
+    "twitter_neviss/62725",
+    "wbnet/108298",
+    "bbtoday/99981",
+    "sut_tw/158031",
+    "officialpersiatwiter/542693",
+    "persiannbloomberg/74743",
+    "sut_tw/158032",
+    "mamlekate/105817",
+    "persiannbloomberg/74744",
+    "persiannbloomberg/74745",
+    "persiannbloomberg/74746",
+    "persiannbloomberg/74747",
+    "persiannbloomberg/74748",
+    "footfun2020/202632",
+    "sut_tw/158033",
+    "officialpersiatwiter/542694",
+    "mohammadaleph/3658",
+    "sut_tw/158034",
+    "comentive/45308",
+    "officialpersiatwiter/542695",
+    "sut_tw/158035",
+    "comentive/45309",
+    "sut_tw/158036",
+    "officialpersiatwiter/542696",
+    "sut_tw/158037",
+    "persiannbloomberg/74749",
+    "officialpersiatwiter/542697",
+    "sut_tw/158038",
+    "hooshvand/869",
+    "bbtoday/99982",
+    "officialpersiatwiter/542698",
+    "sut_tw/158039",
+    "rapkiingnews/106030",
+    "uttweet/134167",
+    "sut_tw/158040",
+    "officialpersiatwiter/542699",
+    "rapkiingnews/106032",
+    "sut_tw/158041"
   ]
 }
