@@ -4,17 +4,17 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4763,
-    "ir_breakingnews": 40763,
-    "geopoliticintel": 13610,
+    "ir_breakingnews": 40767,
+    "geopoliticintel": 13613,
     "bbtoday": 99982,
-    "vahidonline": 79645,
+    "vahidonline": 79647,
     "mamlekate": 105819,
     "twitter_neviss": 62733,
     "insiderpaper": 46813,
     "disclosetv": 22531,
-    "mohem_mat": 148805,
-    "persiannbloomberg": 74769,
-    "mazene": 125353,
+    "mohem_mat": 148810,
+    "persiannbloomberg": 74775,
+    "mazene": 125359,
     "negaaraan_ac": 13205,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -39,255 +39,27 @@
     "socialmediaanalysis": 1224,
     "startup360": 10681,
     "wbnet": 108309,
-    "nooshdaroo_web": 1871,
+    "nooshdaroo_web": 1872,
     "sut_tw": 158105,
-    "dirty_kids": 410907,
-    "jebhe_parsi": 44287,
+    "dirty_kids": 410916,
+    "jebhe_parsi": 44288,
     "futballbadtv": 275798,
-    "rapkiingnews": 106066,
+    "rapkiingnews": 106067,
     "koz_lism": 31904,
-    "comentive": 45316,
-    "dailyofethnicjokes": 8785,
-    "chehreye_shahrestan": 44611,
-    "shaantaazhgar": 12344,
+    "comentive": 45317,
+    "dailyofethnicjokes": 8787,
+    "chehreye_shahrestan": 44612,
+    "shaantaazhgar": 12349,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134202,
-    "officialpersiatwiter": 542788,
-    "footfun2020": 202649
+    "officialpersiatwiter": 542796,
+    "footfun2020": 202650
   },
   "recent_posts": [
-    {
-      "ts": 1798749014.0,
-      "hash": "92893accc8e073063b2b549e",
-      "norm_text": "repost",
-      "channel": "comentive",
-      "msg_id": 45307,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5793
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749030.0,
-      "hash": "56137cfd39f096c4275992fd",
-      "norm_text": "welcome to 2027",
-      "channel": "ir_breakingnews",
-      "msg_id": 40755,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2321
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749042.0,
-      "hash": "ab92e1732c706ea009206362",
-      "norm_text": "وارد 2027 شدیم",
-      "channel": "shaantaazhgar",
-      "msg_id": 12335,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5794
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798749055.0,
-      "hash": "bba18e9e82053a654fa4583b",
-      "norm_text": "به 2027 خوش آمدید",
-      "channel": "rapkiingnews",
-      "msg_id": 106013,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5795
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798749061.0,
-      "hash": "9bbe233145bcaa3f4b214abe",
-      "norm_text": "وارد سال نو میلادی 2027 هم شدیم امیدوارم برای همه دوستان به خصوص کسانی که از این تقویم استفاده می کنند سال بهتری باشه و البته مثل همیشه به امید روزهای بهتر برای میهن عزیزمان",
-      "channel": "mohem_mat",
-      "msg_id": 148746,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2322
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798749062.0,
-      "hash": "ac09cb26f43c39eb0083b704",
-      "norm_text": "سال 2027 مبارک تو این سال براتون زندگی پر از عشق، رسیدن، بوس و بغل، سلامتی، لحظه های کوچیکی که توش پر از معنی زنده بودن و زندگی میده، جشن گرفتن موفقیت های کوچیک و بزرگ، هنر، موزه گردی، سفر، کار و پول، فیلم و کتاب های خوب، خونه ی گرم و صمیمی آرزو میکنم aliceinwonderland",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542638,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5796
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749078.0,
-      "hash": "0294950a8989c898e92b2214",
-      "norm_text": "سال 2027 هم رسید و هنوز جان حسین رونقی در خطره",
-      "channel": "shaantaazhgar",
-      "msg_id": 12336,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5797
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798749153.0,
-      "hash": "f21913d4281424c7ce34578f",
-      "norm_text": "از وقتی پای بروسلی و مارکس به این بازی کثیف باز شد یه روز خوش ندیدم",
-      "channel": "dirty_kids",
-      "msg_id": 410821,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5798
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749190.0,
-      "hash": "4b0b7cb0b6f0c7361dd75712",
-      "norm_text": "رولف بیورکلوند، ستاره سابق تیم ملی سوید، بخاطر اینکه موش صحرایی انگشت پاش رو گاز گرفته و عفونت به قسمت های بالاتر رسیده، مجبور شده پای چپش رو قطع کنه rgh",
-      "channel": "footfun2020",
-      "msg_id": 202625,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5799
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749201.0,
-      "hash": "e12ccd80d89848c75c58ec63",
-      "norm_text": "توی سال 2027، برات آرزوی ویتامین آ دارم آرامش آزادی آدمای درست آینده روشن برات آرزوی ویتامین ب دارم بدون جمهوری اسلامی بدون تورم بدون آخوند بدون استرس",
-      "channel": "dirty_kids",
-      "msg_id": 410822,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5800
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798749225.0,
-      "hash": "befa342b66cfbf910f413dde",
-      "norm_text": "آغاز سال نو میلادی در دبی",
-      "channel": "dirty_kids",
-      "msg_id": 410823,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5801
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749228.0,
-      "hash": "a666a0b49aba4e83f5d29b6c",
-      "norm_text": "دبی، در حال حاضر opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542639,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5802
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749343.0,
-      "hash": "801e70367fa667d2fdc66c52",
-      "norm_text": "الان ترامپ همینطور که داره از لای انجیل دلارهای تانخورده درمیاره و عیدی میده، با فرمانده سنتکام در مورد حملات جدید به ایران بحث میکنه",
-      "channel": "shaantaazhgar",
-      "msg_id": 12337,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5803
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798749422.0,
-      "hash": "22d1f38017c00246bf9a6a6a",
-      "norm_text": "آتش بازی در آسمان هنگ کنگ شب سال نو میلادی opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542640,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5804
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749542.0,
-      "hash": "fa089a5024963592424bb25b",
-      "norm_text": "کانکت رو بزنید ، حدودا دو سه دقیقه بدون اینکه هیچ فیلترشکنی فرعی دیگه وصل باشه صبر کنید تا بهترین کانفیگ ها رو متناسب با نت شما پیدا کنه برای تنظیمات پیشرفته تیک ادونس مود فعال کنید",
-      "channel": "wbnet",
-      "msg_id": 108291,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        1014
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749677.0,
-      "hash": "b6c306cf91a440db135b6b58",
-      "norm_text": "ترامپ در تروث سوشال اولین نفری که در فضای مجازی بگوید سال 2027 تا اینجاش که خوب بود ترور خواهد شد",
-      "channel": "shaantaazhgar",
-      "msg_id": 12338,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5805
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798749683.0,
-      "hash": "deeb81476c9ec0c2fa3d3d7e",
-      "norm_text": "پایان سال 2026 و آغاز سال 2027 بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74711,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2323
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798749686.0,
-      "hash": "c1bd2557094329d5af58164d",
-      "norm_text": "جشن سال نو دوبی اینجا هم قطعی برق و اینترنت و آنفولانزا و تورم",
-      "channel": "dirty_kids",
-      "msg_id": 410824,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5806
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798750007.0,
-      "hash": "7a7a03bffcfc635d11da9f0c",
-      "norm_text": "دانس قدرجونی به مناسبت سال جدید",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44593,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5807
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798750121.0,
       "hash": "ef47f23e51b28b55d6789a85",
@@ -2704,16 +2476,16 @@
       "has_media": false
     },
     {
-      "ts": 1798793426.0,
-      "hash": "275d53c913079e2d6c078e49",
-      "norm_text": "معاریو عبری موسسه دفاعی تخمین می زند که احتمال غافلگیری ایران برای بار سوم تقریبا غیرممکن است اسراییل در حال آماده سازی برای این احتمال است که تهران ممکن است یک حمله پیش دستی انجام دهد",
-      "channel": "mazene",
-      "msg_id": 125340,
+      "ts": 1798825086.0,
+      "hash": "f8b960e42355c3c20ff74d2e",
+      "norm_text": "معاریو طبق ارزیابی ارتش اسراییل احتمال غافلگیر کردن ایران برای سومین بار تقریبا وجود ندارد نهاد های امنیتی اسراییل بر این باورند که آمریکا مدت کوتاهی پیش از آغاز حمله، ارتش اسراییل را در جریان قرار خواهد داد به احتمال زیاد برای لو نرفتن عملیات افکار عمومی اسراییل از قبل در جریان این موضوع قرار نخواهد گرفت نشانه های آشکاری از فعالیت ارتش اسراییل برای افزایش آمادگی عملیاتی وجود دارد انتخاب",
+      "channel": "mohem_mat",
+      "msg_id": 148806,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        2389
+        2473
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1798793513.0,
@@ -6031,14 +5803,14 @@
       "has_media": false
     },
     {
-      "ts": 1798824400.0,
-      "hash": "62cb2791d72b7bd9b30f67a6",
-      "norm_text": "بریتانیا در حال تخلیه تیم سفارت خود در ایران است",
-      "channel": "mazene",
-      "msg_id": 125352,
+      "ts": 1798825591.0,
+      "hash": "2e57f13348ee804d85995dd7",
+      "norm_text": "بریتانیا به دلیل وضعیت امنیتی، کارکنان بریتانیایی به طور موقت از ایران خارج شده اند سفارت ما همچنان از راه دور به فعالیت خود ادامه می دهد fcdotravelgovuk ترجمه ماشین وزارت امور خارجه، مشترک المنافع و توسعه بریتانیا fcdo توصیه می کند از هرگونه سفر به ایران خودداری کنید اگر تبعه بریتانیا هستید و هم اکنون در ایران به سر می برید، چه مقیم باشید و چه مسافر، ادامه حضورتان در این کشور و خطراتی را که با ماندن در آن می پذیرید، به دقت بسنجید اتباع بریتانیا و افراد دوتابعیتی بریتانیایی ایرانی به شدت در معرض خطر دستگیری، بازجویی یا بازداشت قرار دارند صرف داشتن گذرنامه بریتانیایی یا ارتباط با بریتانیا می تو",
+      "channel": "vahidonline",
+      "msg_id": 79647,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        2468
+        2477
       ],
       "has_media": true
     },
@@ -6077,63 +5849,239 @@
         6141
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798824905.0,
+      "hash": "303411574666e7661223837e",
+      "norm_text": "آکسیوس اختصاصی گفت وگوی ترامپ و آیزنکوت پیش از نشست مقام های آمریکایی درباره ایران در نخستین روز سال نو میلادی ترجمه ماشین به گفته دو مقام آمریکایی و یک منبع دیگر مطلع از این تماس تلفنی، رییس جمهور ترامپ روز پنجشنبه با گادی آیزنکوت، نخست وزیر اسراییل، درباره ایران گفت وگو کرد چرا مهم است این تماس در شرایطی انجام شد که بحث ها میان ترامپ و مشاورانش درباره اینکه آیا عملیات رزمی گسترده علیه ایران را از سر بگیرند یا نه، شدت گرفته است منابع می گویند اگر ترامپ تصمیم به اجرای این عملیات بگیرد، انتظار می رود اسراییل نیز به حملات بپیوندد یک مقام آمریکایی گفت انتظار می رود ترامپ روز جمعه نشست دیگری دربار",
+      "channel": "vahidonline",
+      "msg_id": 79646,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2470,
+        2471
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798824973.0,
+      "hash": "91bec1a5bd62916afa068c33",
+      "norm_text": "آکسیوس دونالد ترامپ و جرد کوشنر، مشاور ارشدش، روز پنجشنبه در مورد ایران گفتگو کردند",
+      "channel": "mazene",
+      "msg_id": 125354,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2472
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798825208.0,
+      "hash": "6bddd7d8890a0d3ca9d179bf",
+      "norm_text": "آقای میوه فروش پرسید ببخشید انگور رو برای مصرف خاصی میگیرین؟امروز همه دنبال انگور بودن نمیدونم آقا اگر درست کردن بخت و اقبالم مصرف خاص محسوب میشه، بله r",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542789,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6142
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798825240.0,
+      "hash": "9f8fcfc94fd452b8650a1d27",
+      "norm_text": "انتقال جی جی گابریل به ریال مادرید رسمی شد ریال توافق کرده که منچستریونایتد بخاطر این انتقال شکایت نکنه و همه چیز با صفا و صمیمیت حل شد rgh",
+      "channel": "footfun2020",
+      "msg_id": 202650,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6143
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798825267.0,
+      "hash": "6473da06fc5ec3330dbfaa95",
+      "norm_text": "ترامپ قصد دارد با مشاور امنیت ملی کاخ سفید درباره ایران دیدار و گفتگو کند 1405 10 11 2111",
+      "channel": "geopoliticintel",
+      "msg_id": 13613,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2475
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798825433.0,
+      "hash": "febe659d86f05e582f7bdb01",
+      "norm_text": "کشف روشی تازه برای جاسوسی از وب گردی کاربران؛ کارت گرافیکتان ممکن است شما را لو بدهد فرض کنید بعد از خواندن یک خبر، بدون اینکه صفحه را ببندید، در تب دیگری از مرورگرتان مشغول تماشای یک موزیک ویدیو در یوتیوب می شوید فکر می کنید همان سایت خبری بتواند حدس بزند دقیقا کدام ویدیو را تماشا می کنید؟ آن هم بدون دسترسی به تاریخچه مرورگر، صدا یا تصویر کامپیوترتان؟ پژوهشگران امنیتی در تحقیقی تازه نشان داده اند که چنین کاری با بررسی الگوی فعالیت پردازنده گرافیکی gpu کامپیوترتان امکان پذیر است برای این نوع جاسوسی حتی نیازی به نصب بدافزار نیست و کد مخرب می تواند در دل یکی از تبلیغات همان سایت خبری پنهان شده ب",
+      "channel": "nooshdaroo_web",
+      "msg_id": 1872,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1054,
+        1055
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798825460.0,
+      "hash": "471161cee2e084c23fbc7200",
+      "norm_text": "ی آکسیوس به نقل از یک مقام آمریکایی ترامپ هنوز تصمیم نهایی خود را برای از سرگیری عملیات نظامی علیه ایران نگرفته است",
+      "channel": "mazene",
+      "msg_id": 125356,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2476
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798825498.0,
+      "hash": "4eaa92917944265f20645bb8",
+      "norm_text": "",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44612,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6144
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798825692.0,
+      "hash": "122aa3b3a89e600edfd3b44d",
+      "norm_text": "هلال احمر هنوز هلیکوپتر فراجا رو پیدا نکردیم",
+      "channel": "shaantaazhgar",
+      "msg_id": 12346,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6146
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798825735.0,
+      "hash": "6fbed85be468a12a7b9d4efb",
+      "norm_text": "انگاری مرسلی رفته زیر موتور چهار چرخ و ضربه مغزی شده، اکسشم دیانا گریه می کنه و میگه هر چقدر در حقم بدی کرد، ولی باز حقش این نبود",
+      "channel": "dirty_kids",
+      "msg_id": 410910,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6147
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798825988.0,
+      "hash": "439b0da42c52bd8ae63a8a9b",
+      "norm_text": "چه جمعه دلگیریه",
+      "channel": "rapkiingnews",
+      "msg_id": 106067,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6148
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798826114.0,
+      "hash": "ccc0b9ffb8fd7e0ee7586bcb",
+      "norm_text": "تتر 301 000",
+      "channel": "mazene",
+      "msg_id": 125357,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2478
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798826170.0,
+      "hash": "af07ea29e0ac6b27434c95d4",
+      "norm_text": "ترامپ با همراهی ملانیا، ایلان ماسک و روبیو در مهمانی",
+      "channel": "ir_breakingnews",
+      "msg_id": 40766,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2479
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798826273.0,
+      "hash": "625d9cfd4bb23ccf3c5e1db9",
+      "norm_text": "ونس با خانواده",
+      "channel": "ir_breakingnews",
+      "msg_id": 40767,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2480
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798826401.0,
+      "hash": "b7463eee7c1b25f90f5d5c9e",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45317,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6149
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798826575.0,
+      "hash": "ae01a37757d3bb49f5ab6c78",
+      "norm_text": "ژاپن کشوری که در آینده زندگی می کنه در بعضی خیابان های توکیو حتی آب میوه گیری هوشمند وجود داره که با پرداخت هزینه ای کم آب پرتغال تازه به شما تحویل میدن iman",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542795,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6150
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798826610.0,
+      "hash": "75b1f465a2c1506ed5ed174a",
+      "norm_text": "فوری شنیده شدن صدای خوردن انگور در قرارگاه خاتم الانبیاء",
+      "channel": "shaantaazhgar",
+      "msg_id": 12349,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6151
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798826618.0,
+      "hash": "4b90c9231f9775ded0c44308",
+      "norm_text": "تجسم من از فیس شیطان",
+      "channel": "dirty_kids",
+      "msg_id": 410915,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6152
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798826704.0,
+      "hash": "f35c08c3b5b7bd77fa6d0d7c",
+      "norm_text": "آخرین وضعیت تعطیلی مدارس کشور در روز شنبه 12 دی ایجرود زنجان چهار شهرستان خراسان جنوبی ابهر زنجان در مناطق برف گیر آذربایجان شرقی نیز اختیار تصمیم گیری درباره نحوه فعالیت مدارس به آموزش وپرورش مناطق واگذار شد تهران از لیست تعطیلی مدارس خارج شد تعطیلی حضوری مدارس قاینات در تمام مقاطع مدارس ماهنشان، ایجرود، سلطانیه و خرمدره در همه مقاطع و مدارس ابتدایی زنجان و سجاسرود غیرحضوری تاخیر یک ساعته آغاز مدارس در سپیدان و خرم بید فارس تعطیلی مدارس ابتدایی کوهین و طارم سفلی در روز شنبه قزوین تعطیلی مدارس ابتدایی ساردوییه و جبالبارز جیرفت تاخیر یک ساعته مدارس کوهرنگ در روز شنبه opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542796,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6153
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74645",
-    "persiannbloomberg/74646",
-    "persiannbloomberg/74647",
-    "persiannbloomberg/74648",
-    "uttweet/134047",
-    "mamlekate/105796",
-    "mamlekate/105797",
-    "rapkiingnews/105932",
-    "officialpersiatwiter/542367",
-    "shaantaazhgar/12318",
-    "uttweet/134048",
-    "koz_lism/31873",
-    "vahidonline/79618",
-    "vahidonline/79619",
-    "vahidonline/79620",
-    "officialpersiatwiter/542368",
-    "uttweet/134049",
-    "rapkiingnews/105933",
-    "persiannbloomberg/74649",
-    "bbtoday/99967",
-    "uttweet/134050",
-    "officialpersiatwiter/542369",
-    "mohem_mat/148662",
-    "insiderpaper/46785",
-    "mohem_mat/148663",
-    "uttweet/134051",
-    "mohem_mat/148664",
-    "officialpersiatwiter/542370",
-    "mohem_mat/148665",
-    "officialpersiatwiter/542371",
-    "mazene/125303",
-    "uttweet/134052",
-    "nooshdaroo_web/1858",
-    "officialpersiatwiter/542372",
-    "wbnet/108261",
-    "wbnet/108262",
-    "footfun2020/202546",
-    "officialpersiatwiter/542373",
-    "footfun2020/202547",
-    "wbnet/108263",
-    "officialpersiatwiter/542374",
-    "mazene/125304",
-    "mohem_mat/148666",
-    "rapkiingnews/105935",
-    "officialpersiatwiter/542375",
-    "rapkiingnews/105936",
-    "dirty_kids/410672",
-    "dirty_kids/410673",
-    "dirty_kids/410674",
-    "comentive/45264",
-    "startup360/10665",
-    "startup360/10666",
-    "officialpersiatwiter/542376",
-    "vahidonline/79621",
     "officialpersiatwiter/542377",
     "vahidonline/79622",
     "officialpersiatwiter/542378",
@@ -8079,6 +8027,60 @@
     "mazene/125353",
     "sut_tw/158105",
     "officialpersiatwiter/542788",
-    "uttweet/134202"
+    "uttweet/134202",
+    "jebhe_parsi/44288",
+    "persiannbloomberg/74770",
+    "persiannbloomberg/74771",
+    "vahidonline/79646",
+    "dirty_kids/410908",
+    "dirty_kids/410909",
+    "mazene/125354",
+    "geopoliticintel/13611",
+    "mazene/125355",
+    "mohem_mat/148806",
+    "geopoliticintel/13612",
+    "mohem_mat/148807",
+    "officialpersiatwiter/542789",
+    "mohem_mat/148808",
+    "footfun2020/202650",
+    "geopoliticintel/13613",
+    "officialpersiatwiter/542790",
+    "nooshdaroo_web/1872",
+    "mohem_mat/148809",
+    "mazene/125356",
+    "persiannbloomberg/74773",
+    "chehreye_shahrestan/44612",
+    "ir_breakingnews/40764",
+    "vahidonline/79647",
+    "officialpersiatwiter/542791",
+    "persiannbloomberg/74774",
+    "dailyofethnicjokes/8786",
+    "shaantaazhgar/12345",
+    "ir_breakingnews/40765",
+    "shaantaazhgar/12346",
+    "dirty_kids/410910",
+    "dirty_kids/410912",
+    "dirty_kids/410913",
+    "dirty_kids/410914",
+    "officialpersiatwiter/542792",
+    "shaantaazhgar/12347",
+    "officialpersiatwiter/542793",
+    "rapkiingnews/106067",
+    "mazene/125357",
+    "ir_breakingnews/40766",
+    "mohem_mat/148810",
+    "mazene/125358",
+    "ir_breakingnews/40767",
+    "officialpersiatwiter/542794",
+    "comentive/45317",
+    "dailyofethnicjokes/8787",
+    "persiannbloomberg/74775",
+    "mazene/125359",
+    "shaantaazhgar/12348",
+    "officialpersiatwiter/542795",
+    "shaantaazhgar/12349",
+    "dirty_kids/410915",
+    "dirty_kids/410916",
+    "officialpersiatwiter/542796"
   ]
 }
