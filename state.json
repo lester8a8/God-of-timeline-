@@ -14,7 +14,7 @@
     "disclosetv": 22531,
     "mohem_mat": 148769,
     "persiannbloomberg": 74749,
-    "mazene": 125341,
+    "mazene": 125342,
     "negaaraan_ac": 13202,
     "aqvalanam": 35625,
     "factnameh": 6688,
@@ -41,13 +41,13 @@
     "wbnet": 108298,
     "nooshdaroo_web": 1869,
     "sut_tw": 158048,
-    "dirty_kids": 410875,
+    "dirty_kids": 410877,
     "jebhe_parsi": 44279,
     "futballbadtv": 275798,
-    "rapkiingnews": 106033,
-    "koz_lism": 31893,
-    "comentive": 45309,
-    "dailyofethnicjokes": 8779,
+    "rapkiingnews": 106035,
+    "koz_lism": 31897,
+    "comentive": 45311,
+    "dailyofethnicjokes": 8780,
     "chehreye_shahrestan": 44605,
     "shaantaazhgar": 12344,
     "gamenei": 459,
@@ -55,72 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134169,
-    "officialpersiatwiter": 542706,
+    "uttweet": 134170,
+    "officialpersiatwiter": 542717,
     "footfun2020": 202632
   },
   "recent_posts": [
-    {
-      "ts": 1798726027.0,
-      "hash": "7bcd60e6b841e598a800cb05",
-      "norm_text": "ایوایو هاکامادا، بوکسور افسانه ای ژاپنی، 45 سال در صف اعدام بود و هر روز منتظر مرگ جرم ادعایی؟ قتل فجیع یک خانواده 4 نفره در 1966 مدیر کارخانه سویا، همسرش و دو فرزندشان یک دختر 19 ساله و یک پسر 14 ساله در جریان آتش سوزی کارخانه حکم بر اساس اعتراف زیر شکنجه و لباس های خونی ای صادر شد که پلیس جعل کرده بود 2024 رسما تبریه شد 2025 رکورد بالاترین غرامت تاریخ ژاپن را گرفت 217 میلیون ین 1 4 میلیون دلار برای 47 سال حبس اشتباهی چهار دهه انتظار برای طناب دار، به قیمت روزی 83 دلار، در حالی که قاتل واقعی آن خانواده 4 نفره، همچنان مجهول ماند اینم از سیستم قضایی ژاپن بر اساس قانون غرامت کیفری ژاپن، حداکثر م",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542549,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5634,
-        5635
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798726058.0,
-      "hash": "d3ec48852344572791e99d88",
-      "norm_text": "",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44587,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5636
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798726209.0,
-      "hash": "8dd6d0a158b3988fa808b24a",
-      "norm_text": "خوابیده بهتر میتونم درس بخونم مونیکا گلر",
-      "channel": "uttweet",
-      "msg_id": 134125,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5637
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798726447.0,
-      "hash": "03bdc1a3ab4f4eda01b103fa",
-      "norm_text": "یبارم بابام بهم گفت پسر قوی باش، یه مقطعی از زندگی هست که مجبوری سختی بکشی گفتم کدوم مقطع بابا؟ گفت از تولد تا مرگت محسن کلهر",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542551,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5638
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798726813.0,
-      "hash": "4f91493d84d3e4de01410a0b",
-      "norm_text": "داداش کوچیکم وقتی شب قبلش دعوا راه انداخته و میخواد جمعش کنه сbahari",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542552,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5639
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798726817.0,
       "hash": "dc6eaae6bd5de7a02fddd8c2",
@@ -6080,29 +6019,69 @@
         5977
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798801921.0,
+      "hash": "4e30ae6fe9e401e046f64bc4",
+      "norm_text": "سعدی واقعا چه ذهن شگفت انگیزی داشته که بیش از 700 سال پیش، تنها در یک بیت، داستانی روایت کرده که هم کمدیه، هم تراژدی و هم فلسفه ی زندگی شخصی همه شب بر سر بیمار گریست چون روز بشد، بمرد و بیمار بزیست رحیم عبدالملکی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542714,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5978
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798802002.0,
+      "hash": "ca80934ca312c6bb81df5271",
+      "norm_text": "وضعیت اینترنت خیلی خرابه",
+      "channel": "rapkiingnews",
+      "msg_id": 106034,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5979
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798802119.0,
+      "hash": "5ed930044b8243337e4b12e8",
+      "norm_text": "لبیک یا سیدمجتبی",
+      "channel": "dirty_kids",
+      "msg_id": 410876,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5980
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798802468.0,
+      "hash": "1ef7fd8527308a451e52195e",
+      "norm_text": "میدونی چرا دیگه تهران رو طهران نمینویسن؟ چون گفتن دیگه زشته تو اسم شهر هم سوراخ باشه",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8780,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5981
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798802967.0,
+      "hash": "89adcf1a5419df63e01156de",
+      "norm_text": "سرورای خودمون",
+      "channel": "rapkiingnews",
+      "msg_id": 106035,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5982
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74637",
-    "mohem_mat/148637",
-    "officialpersiatwiter/542286",
-    "footfun2020/202528",
-    "mamlekate/105794",
-    "twitter_neviss/62648",
-    "sut_tw/157813",
-    "twitter_neviss/62649",
-    "twitter_neviss/62650",
-    "twitter_neviss/62651",
-    "twitter_neviss/62655",
-    "twitter_neviss/62656",
-    "twitter_neviss/62657",
-    "twitter_neviss/62658",
-    "twitter_neviss/62659",
-    "officialpersiatwiter/542287",
-    "twitter_neviss/62660",
-    "jebhe_parsi/44250",
-    "sut_tw/157814",
-    "twitter_neviss/62661",
     "aqvalanam/35577",
     "officialpersiatwiter/542288",
     "dirty_kids/410637",
@@ -8082,6 +8061,26 @@
     "negaaraan_ac/13202",
     "officialpersiatwiter/542706",
     "rapkiingnews/106033",
-    "jebhe_parsi/44279"
+    "jebhe_parsi/44279",
+    "officialpersiatwiter/542711",
+    "officialpersiatwiter/542712",
+    "mazene/125342",
+    "officialpersiatwiter/542713",
+    "uttweet/134170",
+    "koz_lism/31894",
+    "officialpersiatwiter/542714",
+    "rapkiingnews/106034",
+    "officialpersiatwiter/542715",
+    "dirty_kids/410876",
+    "dirty_kids/410877",
+    "koz_lism/31895",
+    "officialpersiatwiter/542716",
+    "dailyofethnicjokes/8780",
+    "comentive/45310",
+    "comentive/45311",
+    "officialpersiatwiter/542717",
+    "koz_lism/31896",
+    "rapkiingnews/106035",
+    "koz_lism/31897"
   ]
 }
