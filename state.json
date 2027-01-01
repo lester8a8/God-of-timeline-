@@ -8,10 +8,10 @@
     "geopoliticintel": 13609,
     "bbtoday": 99978,
     "vahidonline": 79638,
-    "mamlekate": 105813,
+    "mamlekate": 105814,
     "twitter_neviss": 62706,
     "insiderpaper": 46806,
-    "disclosetv": 22527,
+    "disclosetv": 22528,
     "mohem_mat": 148746,
     "persiannbloomberg": 74714,
     "mazene": 125337,
@@ -41,14 +41,14 @@
     "wbnet": 108292,
     "nooshdaroo_web": 1867,
     "sut_tw": 158005,
-    "dirty_kids": 410853,
+    "dirty_kids": 410854,
     "jebhe_parsi": 44274,
     "futballbadtv": 275798,
     "rapkiingnews": 106025,
     "koz_lism": 31892,
     "comentive": 45307,
     "dailyofethnicjokes": 8778,
-    "chehreye_shahrestan": 44594,
+    "chehreye_shahrestan": 44598,
     "shaantaazhgar": 12343,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -60,54 +60,6 @@
     "footfun2020": 202626
   },
   "recent_posts": [
-    {
-      "ts": 1798704016.0,
-      "hash": "a35b5821cac2d8d986d6c8c5",
-      "norm_text": "چون شناسنامه داییم گم شده بوده",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44575,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5499
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798704027.0,
-      "hash": "d9f8f0ed798ae9df13137418",
-      "norm_text": "واقعا تو لرستان چخبره؟؟",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44576,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5500
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798704259.0,
-      "hash": "8bbba4d463013f37282395d4",
-      "norm_text": "واقعا اسم یه سری محله های تهران خیلی بی ادبانست مثلا میدان whore یا half hoes _ramtin_",
-      "channel": "uttweet",
-      "msg_id": 134104,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5501
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798704426.0,
-      "hash": "407efc66d571ba34f2acd0dc",
-      "norm_text": "فقط ماییم که سالی سه تا سال نو داریم از یک ماه قبل از ژانویه، یک ماه قبل از محرم و یک ماه قبل از فروردین خودمونو واسه سال نوی میلادی و قمری و شمسی آماده می کنیم کلا یک چهارم سال درگیر سال نوییم alireza rezaei",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542489,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5502
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798704675.0,
       "hash": "0a51799c539a6c3a256db828",
@@ -6085,13 +6037,57 @@
         2331
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798761353.0,
+      "hash": "5431622584487360aa4786b5",
+      "norm_text": "ایرانی از جنگ نمیترسه؛ از این می ترسه که توی تلگرام بخوابه، توی روبیکا بیدار شه خدایا به برکت این سال جدید مارا از روبیکا و بله به شدت دور بگردان",
+      "channel": "dirty_kids",
+      "msg_id": 410854,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5859
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798762454.0,
+      "hash": "b8393a012409312489c9f56c",
+      "norm_text": "پاشید مادر حضرت زهرا رو عن کردن",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44598,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5860
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798763136.0,
+      "hash": "c617e296ade82a45cff11b83",
+      "norm_text": "just in centcom denies reports of renewed u s attacks against iran tonight fake news no u s strikes newsnation",
+      "channel": "disclosetv",
+      "msg_id": 22528,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2332
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798763176.0,
+      "hash": "2194cc459f725c7d7c0f454b",
+      "norm_text": "سلام بندرعباس صدای انفجار بلندی شنیدم آسمون ابری هست اولش فک کردم رعد و برقه",
+      "channel": "mamlekate",
+      "msg_id": 105814,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2333
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "uttweet/133993",
-    "officialpersiatwiter/542234",
-    "comentive/45238",
-    "comentive/45239",
     "sut_tw/157788",
     "rapkiingnews/105897",
     "officialpersiatwiter/542235",
@@ -8087,6 +8083,10 @@
     "dirty_kids/410852",
     "dirty_kids/410853",
     "shaantaazhgar/12343",
-    "insiderpaper/46806"
+    "insiderpaper/46806",
+    "dirty_kids/410854",
+    "chehreye_shahrestan/44598",
+    "disclosetv/22528",
+    "mamlekate/105814"
   ]
 }
