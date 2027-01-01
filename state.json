@@ -4,22 +4,22 @@
     "telegram": 460,
     "channel1": 57,
     "iliaen": 4761,
-    "ir_breakingnews": 40757,
+    "ir_breakingnews": 40758,
     "geopoliticintel": 13609,
     "bbtoday": 99982,
     "vahidonline": 79640,
     "mamlekate": 105817,
     "twitter_neviss": 62725,
-    "insiderpaper": 46810,
+    "insiderpaper": 46812,
     "disclosetv": 22531,
     "mohem_mat": 148769,
-    "persiannbloomberg": 74749,
-    "mazene": 125342,
+    "persiannbloomberg": 74753,
+    "mazene": 125343,
     "negaaraan_ac": 13202,
     "aqvalanam": 35625,
-    "factnameh": 6688,
+    "factnameh": 6689,
     "hooshvand": 869,
-    "masoudsharings": 1302,
+    "masoudsharings": 1303,
     "codecloude": 2756,
     "caulfild": 12767,
     "geekalerts": 4144,
@@ -37,16 +37,16 @@
     "narimangharib": 1943,
     "mohammadaleph": 3658,
     "socialmediaanalysis": 1224,
-    "startup360": 10679,
+    "startup360": 10680,
     "wbnet": 108298,
     "nooshdaroo_web": 1869,
     "sut_tw": 158048,
-    "dirty_kids": 410877,
-    "jebhe_parsi": 44279,
+    "dirty_kids": 410880,
+    "jebhe_parsi": 44281,
     "futballbadtv": 275798,
-    "rapkiingnews": 106035,
-    "koz_lism": 31897,
-    "comentive": 45311,
+    "rapkiingnews": 106036,
+    "koz_lism": 31898,
+    "comentive": 45313,
     "dailyofethnicjokes": 8780,
     "chehreye_shahrestan": 44605,
     "shaantaazhgar": 12344,
@@ -55,227 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134170,
-    "officialpersiatwiter": 542717,
-    "footfun2020": 202632
+    "uttweet": 134171,
+    "officialpersiatwiter": 542723,
+    "footfun2020": 202633
   },
   "recent_posts": [
-    {
-      "ts": 1798726817.0,
-      "hash": "dc6eaae6bd5de7a02fddd8c2",
-      "norm_text": "وضعیت _پژواک_",
-      "channel": "uttweet",
-      "msg_id": 134126,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5640
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798726905.0,
-      "hash": "241eec732c9ab6a6d0a5505c",
-      "norm_text": "بر اساس گزارش سالانه نهاد آمار مجموعه فعالان حقوق بشر در ایران ویژه سال 2026، از مجموع 1327 گزارش گردآوری شده در رسته حق حیات، صدور حکم برای 258 نفر و اجرای حکم اعدام 1303 نفر به ثبت رسیده است که پنج مورد از اعدام ها در ملاعام اجرا شده اند همان طور که در نمودار توزیع استانی اعدام ها مشاهده می شود، استان خراسان رضوی با 10 3 درصد بیشترین سهم از اعدام های ثبت شده را به خود اختصاص داده و استان های اصفهان با 8 1 درصد و البرز با 6 9 درصد در رتبه های دوم و سوم قرار دارند hra_news",
-      "channel": "vahidonline",
-      "msg_id": 79630,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2252
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798727004.0,
-      "hash": "fee2a2b008b14cc66269457e",
-      "norm_text": "دلار آزاد دوباره به 300 هزار تومان رسید دلار در بازار آزاد تهران امروز پنجشنبه 10 دی به حدود 300 هزار تومان رسید یک سال پیش حدود 138 هزار تومان بود؛ یعنی قیمت آن بیش از دو برابر شده است بیشتر این افزایش در پنج ماه اخیر رخ داده است؛ دلار در مرداد حدود 194 هزار تومان بود کارشناسان اقتصادی در ایران کاهش درآمد نفتی در پی محاصره دریایی و تورم را از دلایل اصلی می دانند مرکز آمار تورم نقطه به نقطه آذر را 94٫9 درصد اعلام کرده است",
-      "channel": "vahidonline",
-      "msg_id": 79632,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2255
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798727112.0,
-      "hash": "9b5a9f7831036a7f03b75aaf",
-      "norm_text": "جغرافیای منطقه به روایت شاهنامه",
-      "channel": "dirty_kids",
-      "msg_id": 410774,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5641
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798727112.0,
-      "hash": "0bcffff7d35199baf8ba6bba",
-      "norm_text": "ما ایرانیان آنقدر اصیل و با درایت هستیم که نباید صرفا با تماشای یک سریال، چهره ای مقدس و بی نقص از یک شخصیت تاریخی در ذهنمان ساخته شود تاریخ را باید فراتر از قاب تلویزیون شناخت",
-      "channel": "dirty_kids",
-      "msg_id": 410775,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5642
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798727227.0,
-      "hash": "088fab62f84766d1121183ec",
-      "norm_text": "خانم جوان با عصا نشست تو تاکسی، راننده گفت ورزش کنی خوب می شی، خانم گفت نه من ام اس دارم گفت پس آب زیاد بخور",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542553,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5643
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798727271.0,
-      "hash": "bad000bcc8cf93328ea60a4f",
-      "norm_text": "کابینه ی دولت زن زندگی آزادی پاییز 1401",
-      "channel": "shaantaazhgar",
-      "msg_id": 12324,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5644
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798727373.0,
-      "hash": "141fa4f1763f6d10f5b53c62",
-      "norm_text": "اگر در یک حمله اتمی، تمام رهبران سیاسی و فرماندهان نظامی روسیه کشته شوند، چه کسی دستور حمله متقابل را صادر می کند؟ در دوران جنگ سرد، شوروی برای حل همین مسیله سیستمی طراحی کرد که در غرب به دست مرده معروف شد سیستمی برای انتقام، حتی بعد از مرگ اما اگر چنین سیستمی به اشتباه فعال شود چه اتفاقی می افتد؟ مستند دست مرده 16 دقیقه کوانتوم فیلد با حسام بختیارزاده تماشا در یوتیوب تماشا در آپارات بدون فیلترشکن",
-      "channel": "mohem_mat",
-      "msg_id": 148724,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2256
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798727587.0,
-      "hash": "b01c3ef8fcdcbcb2c157ca8d",
-      "norm_text": "پیرزنه بهم گفت یه سیگارم به من میدی؟ گفتم چندسالته؟ گفت براچی؟ گفتم به 18 ساله ها نمیدم لپاش گل انداخت خندید خدایا این وضع زندگی کسی که پیرزنارو میخندونه نباید باشه فردا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542554,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5645
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798727901.0,
-      "hash": "fd4e9b8a42a0137c197a158c",
-      "norm_text": "پیکرهای خونین شهروندان کشته شده در آباد تصاویر دریافتی با شرح در ویدیوی اول و 21 ساله دیده میشن که پنجشنبه 18 دی با شلیک مستقیم روبروی کلانتری 12 کشته شدند vahid ویدیوی سوم و چهارم و پنجم رو خود محسن عباسی فیلمبرداری",
-      "channel": "vahidonline",
-      "msg_id": 79633,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2257
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798727953.0,
-      "hash": "b1d6cc17e29605cdfa630a9b",
-      "norm_text": "400 میلیارد دلار از ارزش سهام ایالات متحده در اوپن بازار کاسته شد",
-      "channel": "ir_breakingnews",
-      "msg_id": 40737,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2258
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798728012.0,
-      "hash": "3e3931e226bbf3add9223063",
-      "norm_text": "روزی روزگاری نوکیا n95 در سپتامبر 2006 معرفی و در مارس 2007 عرضه شد این گوشی پرچم دار چندرسانه ای نوکیا با فروش بیش از بیش از 10 میلیون دستگاه یکی از موفق ترین گوشی های دوران خود بود از امکانات برجسته آن می توان به دوربین 5 مگاپیکسلی با لنز carl zeiss",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542555,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5646
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798728241.0,
-      "hash": "44be59843bac93b954f7b552",
-      "norm_text": "این جوری هم نبود که یهو بزنه عنش کنه، قبلش به شکل های مختلف خوار و خفیفش کرد",
-      "channel": "dirty_kids",
-      "msg_id": 410776,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5647
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798728241.0,
-      "hash": "cdc80d0ffc65608d7b8bcc53",
-      "norm_text": "یه ضرب المثل هست میگن به نام عیسی در شکم موسی حکایت مامانه هست دیجی انگار تازه مداحی رو گداشته کنار اومده تو این کار",
-      "channel": "dirty_kids",
-      "msg_id": 410777,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5648
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798728427.0,
-      "hash": "fa3796116d9454c3ccc44d19",
-      "norm_text": "اگر رسیدن پنچ شنبه و جمعه شما رو هیجان زده نمی کنه باید دوستاتو عوض کنی اگر برای شنبه انگیزه ای نداری باید شغلت رو عوض کنی اگر بی صبرانه منتظر شنبه هستی تا بری سر کار باید همسرت رو عوض کنی reza",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542556,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5649
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798728847.0,
-      "hash": "abf0d57b325a85a9a411879d",
-      "norm_text": "به خانومم میگم تولدت نزدیکه چی دوس داری برات بگیرم؟ میگه ما دی ماهیا که اصلا توقعی نداریم چیزی برام بگیری، ولی یه چیزی بگیر وقتی دیدمش بگم وااای این سرویس طلا مال منه؟؟؟ هیساکو",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542557,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5650
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798729267.0,
-      "hash": "155d73cf7e34aec27df3b5dd",
-      "norm_text": "بحث اشانتیون تو خریدهای قدیمیه، یادمه یه بار قند خریدیم، وقتی بازش کردیم دیدیم زیر درش یه بسته قرص متادون بود صاحب مغازه برای اینکه باباش نفهمه اونجا جاسازی کرده بوده، یادش رفته بود saman",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542558,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        5651
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798729453.0,
-      "hash": "cd59c89ba48de743350222bf",
-      "norm_text": "بازار کامودیتی",
-      "channel": "ir_breakingnews",
-      "msg_id": 40739,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2259
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798729499.0,
       "hash": "cc67cb3463e4437ad6fff01d",
@@ -3821,16 +3605,16 @@
       "has_media": false
     },
     {
-      "ts": 1798777742.0,
-      "hash": "6f99c922c928be581b27f18c",
-      "norm_text": "نفت و سپاه قسمت 302 پادکست هفتگی، اپیزود ویژه ای است که در آن، گزارش تحقیقی تازه فکت نامه درباره بودجه نیروهای نظامی و امنیتی در ایران را تشریح می کنیم یافته های این تحقیقات، به جز اینکه در گزارش های فارسی و انگلیسی فکت نامه منتشر شده، محور اصلی مقاله ای در نیویورک تایمز نیز بوده است در این قسمت، توضیح می دهیم که برای این تحقیقات، سراغ چه منابعی رفتیم، از سهمیه نفت خام نیروهای مسلح چه می دانیم، به تاریخچه ماجرا اشاره کرده ایم و درباره برخی اسناد مهمی که ابعاد فراقانونی این مساله را فاش کرده نیز حرف زده ایم پادکست فکت نامه را از همه اپلیکیشن های دریافت پادکست بشنوید هر هفته ساعت 8 صبح جمعه به و",
+      "ts": 1798803095.0,
+      "hash": "5eb6e02d707e7058f46f83ee",
+      "norm_text": "نفت و سپاه قسمت 302 پادکست هفتگی، اپیزود ویژه ای است که در آن، گزارش تحقیقی تازه فکت نامه درباره بودجه نیروهای نظامی و امنیتی در ایران را تشریح می کنیم یافته های این تحقیقات، به جز اینکه در گزارش های فارسی و انگلیسی فکت نامه منتشر شده، محور اصلی مقاله ای در نیویورک تایمز نیز بوده است در این قسمت، توضیح می دهیم که برای این تحقیقات، سراغ چه منابعی رفتیم، از سهمیه نفت خام نیروهای مسلح چه می دانیم، به تاریخچه ماجرا اشاره کرده ایم و درباره برخی اسناد مهمی که ابعاد فراقانونی این مساله را فاش کرده نیز حرف زده ایم حجم فایل صوتی 24 مگابایت پادکست فکت نامه را از همه اپلیکیشن های دریافت پادکست بشنوید هر ",
       "channel": "factnameh",
-      "msg_id": 6688,
+      "msg_id": 6689,
       "target": "-1005662011798",
       "sent_msg_ids": [
-        1019
+        1034
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1798780262.0,
@@ -6079,37 +5863,225 @@
         5982
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798803051.0,
+      "hash": "b5ec4fa6e7dda21a5080c54f",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45312,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5983
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798803138.0,
+      "hash": "61f01b03e3373981e063e1d0",
+      "norm_text": "با 50 میلیون چی بخریم؟",
+      "channel": "jebhe_parsi",
+      "msg_id": 44280,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5984
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798803392.0,
+      "hash": "2914cb8d24eae20fb58bb945",
+      "norm_text": "در 24 ساعت گذشته هیچ حمله ای علیه خاک ایران انجام نشده است گزارش های مربوط به حمله از امارات متحده عربی کاملا نادرست است صداهای شنیده شده در بندرعباس ناشی از تیراندازی نیروهای ایرانی به سمت تنگه هرمز بوده است",
+      "channel": "ir_breakingnews",
+      "msg_id": 40758,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2405
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798803481.0,
+      "hash": "1796da862945221c25bb7f52",
+      "norm_text": "اخر این ماه 25 سالم تموم میشه و من از بچگی به همه میگفتم میخوام 25 سالگی ازدواج کنم، شما شاهد مرگ یک رویا هستید لی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542718,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5985
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798803574.0,
+      "hash": "2ff4865744d5a57697288381",
+      "norm_text": "new australian ex minister questions 9 11 pentagon plane attack read follow",
+      "channel": "insiderpaper",
+      "msg_id": 46811,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2406
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798803584.0,
+      "hash": "644ac71543aa32adc54af34a",
+      "norm_text": "انزو مارسکا هیچ کدوم از بازیکنام درخواست انتقال در ژانویه رو ندادن می دونم بازیکنانی هستن که متاسفانه زیاد بازی نمی کنن و احتمالا 100 درصد راضی نیستن بنابراین باید آماده باشیم مورتی",
+      "channel": "footfun2020",
+      "msg_id": 202633,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5986
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798805321.0,
+      "hash": "3c9948189b6ad7ece306d505",
+      "norm_text": "حسن زاده فرمانده سپاه تهران در روز های شانزدهم تا نوزدهم دی ماه در میادین تهران رزمایش اقتدار دفاعی و امنیتی برگزار خواهد شد؛ سپس برنامه هایی با حضور کاروان های مقاومت در سطح پایتخت اجرا می شود بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74753,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2411
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798803771.0,
+      "hash": "9ba22f0315e7760175035d90",
+      "norm_text": "وضعیت طوریه که آدم میترسه تو تلگرام آف بشه گوشیو بزنه به شارژ بعد از یک ساعت برخط بشه تو روبیکا al",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542719,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5988
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798803903.0,
+      "hash": "dab53049a876a3ea90a5d167",
+      "norm_text": "وضعیت اینترنت مثل زن مسیولین خراب شده",
+      "channel": "dirty_kids",
+      "msg_id": 410879,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5989
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798804381.0,
+      "hash": "82125d6d504db3cf751602f6",
+      "norm_text": "به نظرم هرکس حق داره پولش رو، وقتش رو و زندگی ش رو اون جوری که دوست داره خرج کنه قرار نیست برای انتخاب هاش به کسی توضیح بده یا از کسی تایید بگیره تو هم اگر سبک زندگی کسی رو نمی پسندی، خب شبیهش زندگی نکن همین قدر ساده تا وقتی نقشی در به دست آوردن پول کسی نداری، در خرج کردنش هم صاحب نظر نیستی jinous",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542721,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5990
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798804516.0,
+      "hash": "17e03b10064c2252d49da482",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45313,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5991
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798804577.0,
+      "hash": "ed8b83ef80e995bce7af185f",
+      "norm_text": "بیشتر سرورا بگا رفتن",
+      "channel": "rapkiingnews",
+      "msg_id": 106036,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5992
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798804861.0,
+      "hash": "d2e403d552cbcc1818cf56ef",
+      "norm_text": "سوسیس رو عدسی حتی به ذهن مشهدی ها هم نرسیده بود",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542722,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5993
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798805033.0,
+      "hash": "4aec72dc8005a80cee0a15fd",
+      "norm_text": "اختلال بسیار شدید اینترنت در تهران و اکثر نقاط کشور بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74750,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2407
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798805033.0,
+      "hash": "b7a03d3ca1d75867060b1fc7",
+      "norm_text": "منصور المالک، تحلیلگر مشهور عربستانی جنگ علیه ایران از بامداد شنبه آغاز می شود بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74751,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2408
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798805168.0,
+      "hash": "1288723e058c12f0409f5f16",
+      "norm_text": "وزیر خارجه مصر فردا به تهران می آید سخنگوی وزارت امور خارجه از سفر بدر عبدالعاطی وزیر امور خارجه مصر، به تهران فردا شنبه خبر داد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74752,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2409
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798805222.0,
+      "hash": "274a0035523a55810df3e61d",
+      "norm_text": "ایده یک فیلم ترسناک دارم به این صورت که یک ایرانی تو آینده ماشین زمان میسازه بعد دستش میخوره برمیگرده میاد تو زمان ما گیر میفته پپر",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542723,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        5994
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798805282.0,
+      "hash": "249c0ce1c24d020168b099ed",
+      "norm_text": "new us says tariffs on canadian vehicles and auto parts to rise to 35 read follow",
+      "channel": "insiderpaper",
+      "msg_id": 46812,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2410
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "aqvalanam/35577",
-    "officialpersiatwiter/542288",
-    "dirty_kids/410637",
-    "dirty_kids/410638",
-    "dirty_kids/410639",
-    "sut_tw/157815",
-    "twitter_neviss/62662",
-    "dailyofethnicjokes/8746",
-    "uttweet/134018",
-    "chehreye_shahrestan/44554",
-    "sut_tw/157816",
-    "twitter_neviss/62663",
-    "aqvalanam/35578",
-    "officialpersiatwiter/542291",
-    "twitter_neviss/62664",
-    "aqvalanam/35579",
-    "wbnet/108255",
-    "sut_tw/157817",
-    "officialpersiatwiter/542292",
-    "uttweet/134019",
-    "sut_tw/157818",
-    "sut_tw/157819",
-    "officialpersiatwiter/542293",
-    "officialpersiatwiter/542294",
-    "sut_tw/157820",
-    "nooshdaroo_web/1854",
-    "officialpersiatwiter/542295",
-    "startup360/10660",
     "uttweet/134020",
     "sut_tw/157821",
     "officialpersiatwiter/542296",
@@ -8081,6 +8053,34 @@
     "officialpersiatwiter/542717",
     "koz_lism/31896",
     "rapkiingnews/106035",
-    "koz_lism/31897"
+    "koz_lism/31897",
+    "comentive/45312",
+    "factnameh/6689",
+    "jebhe_parsi/44280",
+    "jebhe_parsi/44281",
+    "masoudsharings/1303",
+    "ir_breakingnews/40758",
+    "officialpersiatwiter/542718",
+    "insiderpaper/46811",
+    "footfun2020/202633",
+    "dirty_kids/410878",
+    "uttweet/134171",
+    "officialpersiatwiter/542719",
+    "dirty_kids/410879",
+    "dirty_kids/410880",
+    "mazene/125343",
+    "officialpersiatwiter/542720",
+    "koz_lism/31898",
+    "officialpersiatwiter/542721",
+    "comentive/45313",
+    "rapkiingnews/106036",
+    "officialpersiatwiter/542722",
+    "startup360/10680",
+    "persiannbloomberg/74750",
+    "persiannbloomberg/74751",
+    "persiannbloomberg/74752",
+    "officialpersiatwiter/542723",
+    "insiderpaper/46812",
+    "persiannbloomberg/74753"
   ]
 }
