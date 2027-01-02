@@ -3,18 +3,18 @@
     "durov": 584,
     "telegram": 460,
     "channel1": 57,
-    "iliaen": 4817,
+    "iliaen": 4818,
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
     "bbtoday": 100100,
     "vahidonline": 79733,
-    "mamlekate": 105975,
-    "twitter_neviss": 62809,
-    "insiderpaper": 46825,
+    "mamlekate": 105978,
+    "twitter_neviss": 62810,
+    "insiderpaper": 46826,
     "disclosetv": 22554,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125494,
+    "mazene": 125497,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -37,16 +37,16 @@
     "narimangharib": 1943,
     "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
-    "startup360": 10688,
+    "startup360": 10689,
     "wbnet": 108311,
-    "nooshdaroo_web": 1872,
-    "sut_tw": 158170,
-    "dirty_kids": 411092,
-    "jebhe_parsi": 44294,
+    "nooshdaroo_web": 1873,
+    "sut_tw": 158179,
+    "dirty_kids": 411107,
+    "jebhe_parsi": 44295,
     "futballbadtv": 275798,
-    "rapkiingnews": 106197,
+    "rapkiingnews": 106203,
     "koz_lism": 31909,
-    "comentive": 45326,
+    "comentive": 45327,
     "dailyofethnicjokes": 8801,
     "chehreye_shahrestan": 44933,
     "shaantaazhgar": 12382,
@@ -55,407 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134272,
-    "officialpersiatwiter": 543123,
-    "footfun2020": 202659
+    "uttweet": 134273,
+    "officialpersiatwiter": 543131,
+    "footfun2020": 202661
   },
   "recent_posts": [
-    {
-      "ts": 1798849900.0,
-      "hash": "b6963552e59afce24483ac78",
-      "norm_text": "حملات هوایی به ایران، خانه های چند مقام عالی رتبه ایرانی را هدف قرار داد مقاصد شامل معاون اول رییس جمهور، رییس مجلس، وزیر دادگستری و وزیر کشور ایران است پناهگاهی متعلق به رهبر معظم انقلاب، سید مجتبی خامنه ای، هدف قرار گرفته است سه منبع ایرانی گفتند فرمانده کل سپاه، سپهبد احمد وحیدی، در آن لحظه همراه خامنه ای بوده است",
-      "channel": "twitter_neviss",
-      "msg_id": 62791,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2964
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849910.0,
-      "hash": "563d26b491767579abd0f13c",
-      "norm_text": "طبق اعلام نماینده کنگره، رو خانا، دموکرات ها قصد دارند در تاریخ سوم ژانویه، طرح استیضای دونالد ترامپ را به دلیل حملات مجدد ایالات متحده به ایران و کوبا، ارایه کنند",
-      "channel": "mazene",
-      "msg_id": 125440,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2965
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849927.0,
-      "hash": "b7e57c868846174ab7732035",
-      "norm_text": "تا حالا تو شرایط حساس و جنگی اینترنت نداشتم نمیدونم الان چطوری ازش استفاده کنم _𝜗𝜚 _",
-      "channel": "uttweet",
-      "msg_id": 134244,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6584
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849935.0,
-      "hash": "843db9d1a841b6455d8b47c7",
-      "norm_text": "فوووووری شبکه 14 اسراییل محسنی اژه ای ترور شد",
-      "channel": "dirty_kids",
-      "msg_id": 411026,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6585
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849949.0,
-      "hash": "ac7aa2ec0e4807ac8d67ac89",
-      "norm_text": "تهران رو ول نمیکنن چرا",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44852,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6586
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849951.0,
-      "hash": "586dea9276bb788d91a0ed6b",
-      "norm_text": "انقجارهای تهران ادامه دارد",
-      "channel": "bbtoday",
-      "msg_id": 100069,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2966
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849961.0,
-      "hash": "e16b67f5a80bcc6bbcebd88d",
-      "norm_text": "کوبا جان، هل نده، مدارکت کامل نیست _barwim_",
-      "channel": "uttweet",
-      "msg_id": 134245,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6587
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849966.0,
-      "hash": "6faf28dd3a35dcb9a0c2969c",
-      "norm_text": "خالو تهرونی؟",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44853,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6588
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849981.0,
-      "hash": "556f581d9950f9caab68904d",
-      "norm_text": "من از هر شنبه ای می خوام شروع کنم ترامپ هم از همون شنبه شروع می کنه جولانا",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542948,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6589
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849985.0,
-      "hash": "896ab02ca7208e45b512efd4",
-      "norm_text": "صدای جنگنده روی تهران",
-      "channel": "bbtoday",
-      "msg_id": 100070,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2967
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849988.0,
-      "hash": "9b1fab47aeb97482562a75af",
-      "norm_text": "تعداد حضورم در جنگ از تعداد حضورم در رابطه پیشی گرفت _unknown_",
-      "channel": "uttweet",
-      "msg_id": 134246,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6590
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849989.0,
-      "hash": "f69735ed70052f18c0cd3185",
-      "norm_text": "ساعت 04 02 صبح شنبه؛ صدای پهپاد در آسمان شیراز",
-      "channel": "iliaen",
-      "msg_id": 4797,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2968
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850020.0,
-      "hash": "4bbcb2612caf4f98e51e0258",
-      "norm_text": "برج میلاد رو کلا خاموش کردن برج میلاد چون سرورای نت ملی زیرش هست خاموش کردن احتمالا",
-      "channel": "mamlekate",
-      "msg_id": 105933,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2969
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850023.0,
-      "hash": "db58dbf499436c4d76cb606d",
-      "norm_text": "تنها سردار باقی مونده، سردار آزمونه",
-      "channel": "dirty_kids",
-      "msg_id": 411027,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6591
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850030.0,
-      "hash": "f6ffdcffbd548f6bbf5e1a3b",
-      "norm_text": "تا دقایقی دیگر بیانیه سپاه پاسداران انقلاب اسلامی",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44855,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6592
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850032.0,
-      "hash": "6741cd3ea047d25edc26bbc2",
-      "norm_text": "از نیویورک تایمز طی حملات هوایی به ایران، محل سکونت چندین مقام ارشد جمهوری اسلامی هدف قرار گرفته ا معاون اول رییس جمهور عارف رییس مجلس قالیباف وزیر دادگستری وزیر کشور",
-      "channel": "rapkiingnews",
-      "msg_id": 106165,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6593
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850055.0,
-      "hash": "c318ca4a097966f73f9b33e9",
-      "norm_text": "شورای عالی امنیت ملی جنگی فرامنطقه ای را بر دشمن تحمیل می کنیم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44856,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6594
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850080.0,
-      "hash": "4a35a103814b225b852e4cac",
-      "norm_text": "تو جای نامناسب سیکل خوابم زدن، اگه یه ربع اینور اونور بود الان سرحال تر بودم _potanciel_",
-      "channel": "uttweet",
-      "msg_id": 134247,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6595
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850087.0,
-      "hash": "c20803271e1aad30bb0e958f",
-      "norm_text": "واقعا جنگ با اینترنت وصل خیلی خوش می گذره _bardia_",
-      "channel": "uttweet",
-      "msg_id": 134248,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6596
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850102.0,
-      "hash": "2a07a45493888ba8010518ae",
-      "norm_text": "جنگنده ها تو اسمون تهران دارن میچرخن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44858,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6597
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850111.0,
-      "hash": "5500213fe80212e103239a36",
-      "norm_text": "فاکس نیوز ادعا کرده، این عملیات از لحاظ حجم و گستردگی حتی از جنگ های 40روزه و 12روزه هم بزرگ تره",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44859,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6598
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850138.0,
-      "hash": "c3ae7e3180ab2c9869239d50",
-      "norm_text": "just in explosions heard in dubai reports",
-      "channel": "disclosetv",
-      "msg_id": 22545,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2970
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850171.0,
-      "hash": "d40539809748668740a0088b",
-      "norm_text": "واشنگتن پست بن سلمان تلاش کرده بود ترامپ را از ازسرگیری حملات به ایران منصرف کند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74934,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2971
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850176.0,
-      "hash": "04663f3f1a7e8c3fb656ddbb",
-      "norm_text": "رسانه های خارجی همه دارن ترور مجتبی رو پوشش میدن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44861,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6599
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850181.0,
-      "hash": "701078ef781402f824d134e7",
-      "norm_text": "ساعت 04 00 صبح شنبه؛ تعداد 3 انفجار در محدوده فرودگاه مشهد شنیده شد",
-      "channel": "iliaen",
-      "msg_id": 4798,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2972
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850186.0,
-      "hash": "95a3ba931de4c74967954bb2",
-      "norm_text": "ساعت 3 58 فرمانیه صدای انفجار شدید اومد بالای شهرک محلاتی یه چیزی ترکید شهر قدس صدای انفجار زیاد شنیده میشه ولی نمی دونم کجاها رو میزنه",
-      "channel": "mamlekate",
-      "msg_id": 105934,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2973
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850189.0,
-      "hash": "d6ec89efd7f2223bd1472f92",
-      "norm_text": "عبدل السید، سناتور دموکرات میشیگان هنوز یک روز هم از سال 2027 نگذشته که ترامپ، روبیو و هگزث، دور دیگری از جنگی غیرقانونی و غیراخلاقی را در ایران به راه انداخته اند این جنگ باید پایان یابد اگر دولت ترامپ به آن پایان نمی دهد، ما خودمان این کار را برایشان انجام خواهیم داد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74935,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2974
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850191.0,
-      "hash": "91bf8a10893c46f87d995873",
-      "norm_text": "از نیویورک تایمز طبق گزارش ها، یکی از پناهگاه های مجتبی خامنه ای هدف حمله قرار گرفته گفته میشه سردار احمد وحیدی فرمانده کل سپاه پاسداران، هم موقع حمله، کنار مجتبی خامنه ای بوده",
-      "channel": "rapkiingnews",
-      "msg_id": 106166,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6600
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850275.0,
-      "hash": "662fc17df4cccc16738e1bf4",
-      "norm_text": "فرودگاه مهرآباد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44863,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6601
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850279.0,
-      "hash": "6e24b44598ccf64170f3358a",
-      "norm_text": "لنگرود ساعت 4 1 صدای انفجار تهران غرب جنت اباد ساعت 4 02 صدا جنگده و بعد هم صدای انفجار شدید در تبریز کوه عینالی را زدند و تجهیزات و دکل های صدا و سیما هم مورد هدف قرار گرفته و از نیم ساعت قبل در تبریز صدا و سیما قطع شده است",
-      "channel": "mamlekate",
-      "msg_id": 105935,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2975
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850293.0,
-      "hash": "8e76b4d6bb0b14383b09e6c4",
-      "norm_text": "مشهد رو دوباره زدن",
-      "channel": "rapkiingnews",
-      "msg_id": 106167,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6602
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850326.0,
-      "hash": "bc22dc4c085ea8c00ab2238c",
-      "norm_text": "کانال 12 اسراییلی لیستی گسترده از ترورها در حمله اولیه، شامل آیت الله مجتبی و 40 فرمانده ارشد",
-      "channel": "dirty_kids",
-      "msg_id": 411030,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6603
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850351.0,
-      "hash": "b208c292c4f616a17b99a8fe",
-      "norm_text": "منظورشون کویت فلک زدست احتمالا",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44864,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6604
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798850361.0,
       "hash": "f34be1d24dd19587618e1b65",
@@ -6078,61 +5682,406 @@
         6902
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798884901.0,
+      "hash": "265078db9b7bb11cb6d02b67",
+      "norm_text": "وزارت انرژی رژیم اسراییل در پی ارزیابی های امنیتی، وضعیت اضطراری در حوزه گاز طبیعی اعلام شده و فعالیت چندین میدان گازی فراساحلی به طور موقت متوقف شده است انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543124,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6903
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798884959.0,
+      "hash": "0d0f1a93eaf81e86c3872893",
+      "norm_text": "آموزش کار با فیلترشکن شیروخورشید بعد از اینکه آخرین نسخه شیروخورشید رو نصب کردید وارد اپ بشید و دسترسی های لازمه رو بهش بدید؛ بعد بیاید این قسمت به نام options این قسمت که نوشته رو بزنید more options بعد بیاید تیک قسمت beast mode رو روشن کنید اگر خودش روشنه دست نزنید و بعدش روی این قسمت کلیک کنید connection protocol در این مرحله یک پنجره باز میشه تیک رو بزارید روی حالت cdn fronting آی پی های تمیزی که توی چنل میزاریم رو شما کپی کنید و بزارید داخلش بدون هیچ گونه عدد یا حروف اضافه بخش cdn edge ips رو بزنید ایپی های تمیزی که از این به بعد میزاریم داخل چنل رو تو برنامه شیر و خورشید مثل آموزشی که دا",
+      "channel": "dirty_kids",
+      "msg_id": 411093,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6904
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885062.0,
+      "hash": "bbbbd3c85277f6692a6bba05",
+      "norm_text": "طی نیم ساعت اخیر؛ دور جدید حملات هوایی اسراییل و آمریکا به نقاطی در مشهد، بندرعباس، خرم آباد، دلیجان، کرج، خرمشهر، آبادان و اسلامشهر تهران گزارش شده است",
+      "channel": "dirty_kids",
+      "msg_id": 411096,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6905
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885062.0,
+      "hash": "c7012caa51547f908a3dc208",
+      "norm_text": "کمال پنحاسی، سخنگوی ایرانی ارتش اسراییل دلخوش نباشید به این مقدار",
+      "channel": "dirty_kids",
+      "msg_id": 411097,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6906
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885081.0,
+      "hash": "9ddc9c174073ee3d20e616d0",
+      "norm_text": "سخنگوی سپاه پاسداران انقلاب اسلامی سال ها حسرت تجارت امن در منطقه را به دلتان می گذاریم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543125,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6907
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885083.0,
+      "hash": "c8318bbfb4ba380509b255fe",
+      "norm_text": "بنده امروز وقتی ده دقیقه اینترنتم دیر وصل شد cake",
+      "channel": "sut_tw",
+      "msg_id": 158172,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6908
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885361.0,
+      "hash": "ba76f96b2d88fd0361bb9410",
+      "norm_text": "گاردین وزیر امور خارجه ایران، عباس عراقچی به رهبران منطقه ای گفته است که رهبر عالی مقام همچنان در قید حیات است",
+      "channel": "mazene",
+      "msg_id": 125496,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3173
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885323.0,
+      "hash": "494e2a9fd51ce61c0bab5669",
+      "norm_text": "یک مقام ارشد ایرانی اعلام کرد که ایران در صورت ادامه حملات به خود، تصمیم گرفته است بنادر، پایانه های نفت، زیرساخت های اینترنت زیردریایی و سایر تاسیسات منطقه ای را هدف قرار دهد و حملات خود به کشتی ها را نیز افزایش دهد رویترز",
+      "channel": "mazene",
+      "msg_id": 125495,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3172
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798886010.0,
+      "hash": "eed771af97965eaf0280687c",
+      "norm_text": "یک مقام اسراییلی اعلام کرد که ساختمانی که تصور می شد رهبر عالی ایران، مجتبی خامنه ای، در آن حضور داشته است، به طور کامل تخریب شده است والا",
+      "channel": "mazene",
+      "msg_id": 125497,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3178
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885431.0,
+      "hash": "1ad46cc3e2726ca956400d55",
+      "norm_text": "12 دی کامران دانشجو، وزیر پیشین علوم، تحقیقات و فناوری رژیم، به درک واصل شد",
+      "channel": "dirty_kids",
+      "msg_id": 411098,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6910
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885444.0,
+      "hash": "bc0de4aa336bf0b8ed25cd34",
+      "norm_text": "الان زیر میز دارم 12 تا آلپرازولام میخورم استووی",
+      "channel": "sut_tw",
+      "msg_id": 158174,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6911
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885485.0,
+      "hash": "36ff448ed511be2ca7488935",
+      "norm_text": "واکنش عرزشیا به 6 انگشتی بودن سخنگوی قرارگاه خاتم فقط سپهر",
+      "channel": "dirty_kids",
+      "msg_id": 411099,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6912
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885578.0,
+      "hash": "cf783fcfd705ccc99a34424c",
+      "norm_text": "خلاصه جنگ",
+      "channel": "jebhe_parsi",
+      "msg_id": 44295,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6913
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885601.0,
+      "hash": "abc5d49df1e35558e3c6fee4",
+      "norm_text": "شنبه 12 دی 1405 حدود 13 45 یه سوله تو همدان، اسدآباد زدن میگن داخل مواد منفجره سپاه بوده",
+      "channel": "mamlekate",
+      "msg_id": 105976,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3175,
+        3176
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885609.0,
+      "hash": "23ea3e9ed2b02b0cf078172d",
+      "norm_text": "بهترین کاری که به عنوان یه ایرانی خارج نشین در این شرایط می تونم بکنم، بسته نگه داشتن دهنم و حرف نزدن راجب مردم داخل ایرانه به شما هم پیشنهادش می کنم جاکومتی، پای بید کهن",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543126,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6914
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885623.0,
+      "hash": "9e0edeeedd5f022c9319898c",
+      "norm_text": "کله سیاه خاورمیانه ای و چه به انگور خوردن، پاشو برو آسنترا و فلوکستینت رو بخور kiddo",
+      "channel": "sut_tw",
+      "msg_id": 158175,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6915
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885683.0,
+      "hash": "965201f123638e22168f085f",
+      "norm_text": "انجمن تجارت الکترونیک تهران از آمادگی کسب وکارها برای خدمت رسانی به مردم خبر داد انجمن تجارت الکترونیک تهران، در پی حملات نظامی مشترک آمریکا و اسراییل به ایران، با انتشار بیانیه ای به نمایندگی از کسب وکارهای عضو خود، این حملات را محکوم کرد و جان باختن شماری از شهروندان ایرانی را به مردم و خانواده های آنان تسلیت گفت این انجمن با اشاره به تجربه کسب وکارهای اقتصاد دیجیتال ایران در دو جنگ گذشته و دیگر شرایط دشوار کشور اعلام کرد که این کسب وکارها با تلاش برای تداوم خدمات، تامین نیازهای روزمره شهروندان و کاهش دشواری های زندگی مردم، به مسیولیت اجتماعی خود عمل کرده اند انجمن تجارت الکترونیک تهران همچن",
+      "channel": "startup360",
+      "msg_id": 10689,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1077
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798885804.0,
+      "hash": "3256e55c15b7c23885eb7d72",
+      "norm_text": "بنظر میاد آمریکا و اسراییل تو عملیات ترور ها شکست خوردن سردار رادان و اژه ای و قالیباف اعلام سلامت کردن",
+      "channel": "rapkiingnews",
+      "msg_id": 106199,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6916
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885814.0,
+      "hash": "0882d59495dcc3bb39e37336",
+      "norm_text": "یه جوری ترسیدین انگار اولین جنگتونه، بابا شما از ناپلیون بیشتر جنگیدین نترسین ehsan",
+      "channel": "sut_tw",
+      "msg_id": 158176,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6917
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885861.0,
+      "hash": "a11c72e925319036eb367b5c",
+      "norm_text": "ساختن یک خانه چقدر طول کشیده است؛ از نخستین آجر تا آخرین میخی که عکس خانوادگی بر آن آویخته شد جنگ تمام این سال های زندگی را در یک کلمه خلاصه می کند خسارت motrebb",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543127,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6918
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885894.0,
+      "hash": "d78a0c48d0054f68bac76843",
+      "norm_text": "بندرعباس شدیدا زیر حملات قرار داره و تقریبا هر چیزی که مرتبط با سپاه هست داره هدف قرار می گیره و تعدادی از مردم بخاطر حملات درحال تخلیه موقت شهر هستند عراق داره شخم می خوره جنازه روی جنازه حشدالشعبی رو دارن عالی می زنن حماس با جمهوری اسلامی ابراز همدردی می کنیم انفجارهای شدید در نظنز کارخانه اصلی ماموت سمت اتوبان کرج قزوین رو بدجور زد",
+      "channel": "dirty_kids",
+      "msg_id": 411100,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6919
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798885897.0,
+      "hash": "4a849b1e392e4bf6a42bb160",
+      "norm_text": "بیا هی می گفتید مجتبی چرا عکس نمیده؟ یه عکس درحال مشق نوشتن داد بیرون ترور شد همینو میخواستید؟ u3fam از روی گل های قالی شناسایی شد m داشت درسشو میخوند ای بابا persia میگن از انعکاس روی خودکار بیک پیداش کردن owlish",
+      "channel": "mamlekate",
+      "msg_id": 105978,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3177
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886098.0,
+      "hash": "8116e8d21805b340828ab97c",
+      "norm_text": "حمله مجدد به نطنز",
+      "channel": "rapkiingnews",
+      "msg_id": 106200,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6920
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886105.0,
+      "hash": "ae022b8e7d7ccba082d02129",
+      "norm_text": "نسبت به کسی که جنگ سومشه، زیادی خایه کردم عمو هادی",
+      "channel": "sut_tw",
+      "msg_id": 158177,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6921
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886128.0,
+      "hash": "80e98f40a5e7579e1fde5501",
+      "norm_text": "فقط دو درصد وصلن",
+      "channel": "rapkiingnews",
+      "msg_id": 106201,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6922
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886236.0,
+      "hash": "eda65106dc244d9014f32ac1",
+      "norm_text": "پایگاه استیجاری هوایی امریکا در قبرس مورد اصابت موشک های ایرانی قرار گرفت",
+      "channel": "rapkiingnews",
+      "msg_id": 106202,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6923
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886282.0,
+      "hash": "d3c135664494ce53b800e8af",
+      "norm_text": "نت بلاکس کلا 2 درصد مردم ایران وصلن opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543129,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6924
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798886373.0,
+      "hash": "ada9803d5c756555a00d8e34",
+      "norm_text": "رونالدو بعد از بردن جایزه ش، مثل سلبریتی های هالیوود مصاحبه کرد و گفت خطاب به رهبران جهان، به تمام جنگ ها خاتمه بدید مردم به صلح نیاز دارن همه جنگ ها تو کل دنیا رو تموم کنید بعد درباره احتمال بازنشستگی گفت همسرم به من می گه بعد از زدن گل هزارم بازنشسته",
+      "channel": "footfun2020",
+      "msg_id": 202661,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6925
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886404.0,
+      "hash": "500b2f0bdda61069b69b9c33",
+      "norm_text": "کون درس خوندن asfandak",
+      "channel": "sut_tw",
+      "msg_id": 158178,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6926
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798886457.0,
+      "hash": "0ea6f68638d61b5530cfe770",
+      "norm_text": "سپاه دوتا پهپاد هرمس اسراییل رو تو جنوب زده",
+      "channel": "rapkiingnews",
+      "msg_id": 106203,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6927
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886588.0,
+      "hash": "a10e9e124e1859496d5ca131",
+      "norm_text": "کصکش این آسمونه یا خط دفاع منچستریونایتد؟",
+      "channel": "dirty_kids",
+      "msg_id": 411106,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6928
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886642.0,
+      "hash": "fa78d86a90a99edc49bcd819",
+      "norm_text": "نه به اون که قرن به قرن یه خامنه ای نمیمرد، نه به اینکه سالی یه خامنه ای سقط میشه",
+      "channel": "dirty_kids",
+      "msg_id": 411107,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6929
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798886706.0,
+      "hash": "3ac6d6d9804058d1ed4831a5",
+      "norm_text": "کل دنیا دارن سال نو رو جشن میگیرن، ما هم داریم کم کم با اینترنت جهانی خداحافظی میکنیم خار جبر جغرافیا رو گاییدم atefe",
+      "channel": "sut_tw",
+      "msg_id": 158179,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6930
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74755",
-    "officialpersiatwiter/542726",
-    "mohem_mat/148770",
-    "mohem_mat/148771",
-    "comentive/45314",
-    "persiannbloomberg/74756",
-    "dirty_kids/410881",
-    "dirty_kids/410882",
-    "mazene/125345",
-    "mohem_mat/148772",
-    "officialpersiatwiter/542727",
-    "officialpersiatwiter/542728",
-    "uttweet/134173",
-    "mohem_mat/148773",
-    "sut_tw/158049",
-    "mohem_mat/148774",
-    "persiannbloomberg/74757",
-    "mohem_mat/148775",
-    "mohem_mat/148776",
-    "sut_tw/158050",
-    "officialpersiatwiter/542729",
-    "uttweet/134174",
-    "iliaen/4762",
-    "koz_lism/31899",
-    "officialpersiatwiter/542730",
-    "sut_tw/158051",
-    "uttweet/134175",
-    "sut_tw/158052",
-    "nooshdaroo_web/1870",
-    "officialpersiatwiter/542731",
-    "sut_tw/158053",
-    "dirty_kids/410883",
-    "codecloude/2757",
-    "dirty_kids/410884",
-    "sut_tw/158054",
-    "officialpersiatwiter/542732",
-    "uttweet/134176",
-    "dirty_kids/410885",
-    "sut_tw/158055",
-    "rapkiingnews/106038",
-    "rapkiingnews/106039",
-    "officialpersiatwiter/542733",
-    "mohem_mat/148777",
-    "sut_tw/158056",
-    "mohem_mat/148778",
-    "koz_lism/31900",
-    "sut_tw/158057",
-    "uttweet/134177",
-    "sut_tw/158058",
-    "mohem_mat/148779",
-    "officialpersiatwiter/542734",
-    "jebhe_parsi/44284",
     "insiderpaper/46813",
     "ir_breakingnews/40759",
     "sut_tw/158059",
@@ -8080,6 +8029,58 @@
     "sut_tw/158169",
     "officialpersiatwiter/543123",
     "sut_tw/158170",
-    "dirty_kids/411092"
+    "dirty_kids/411092",
+    "officialpersiatwiter/543124",
+    "dirty_kids/411093",
+    "dirty_kids/411094",
+    "dirty_kids/411095",
+    "dirty_kids/411096",
+    "dirty_kids/411097",
+    "officialpersiatwiter/543125",
+    "sut_tw/158172",
+    "rapkiingnews/106198",
+    "sut_tw/158173",
+    "mazene/125495",
+    "mazene/125496",
+    "twitter_neviss/62810",
+    "insiderpaper/46826",
+    "dirty_kids/411098",
+    "sut_tw/158174",
+    "dirty_kids/411099",
+    "jebhe_parsi/44295",
+    "mamlekate/105976",
+    "officialpersiatwiter/543126",
+    "sut_tw/158175",
+    "startup360/10689",
+    "comentive/45327",
+    "rapkiingnews/106199",
+    "iliaen/4818",
+    "sut_tw/158176",
+    "officialpersiatwiter/543127",
+    "dirty_kids/411100",
+    "mamlekate/105978",
+    "mazene/125497",
+    "rapkiingnews/106200",
+    "officialpersiatwiter/543128",
+    "sut_tw/158177",
+    "rapkiingnews/106201",
+    "rapkiingnews/106202",
+    "nooshdaroo_web/1873",
+    "uttweet/134273",
+    "dirty_kids/411101",
+    "dirty_kids/411102",
+    "officialpersiatwiter/543129",
+    "footfun2020/202660",
+    "footfun2020/202661",
+    "sut_tw/158178",
+    "rapkiingnews/106203",
+    "dirty_kids/411103",
+    "dirty_kids/411104",
+    "officialpersiatwiter/543130",
+    "dirty_kids/411105",
+    "dirty_kids/411106",
+    "dirty_kids/411107",
+    "sut_tw/158179",
+    "officialpersiatwiter/543131"
   ]
 }
