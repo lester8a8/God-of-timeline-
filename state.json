@@ -9,12 +9,12 @@
     "bbtoday": 100100,
     "vahidonline": 79742,
     "mamlekate": 105988,
-    "twitter_neviss": 62811,
+    "twitter_neviss": 62816,
     "insiderpaper": 46834,
-    "disclosetv": 22556,
+    "disclosetv": 22557,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125516,
+    "mazene": 125517,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -40,15 +40,15 @@
     "startup360": 10694,
     "wbnet": 108311,
     "nooshdaroo_web": 1873,
-    "sut_tw": 158199,
+    "sut_tw": 158201,
     "dirty_kids": 411119,
-    "jebhe_parsi": 44297,
+    "jebhe_parsi": 44298,
     "futballbadtv": 275798,
-    "rapkiingnews": 106217,
+    "rapkiingnews": 106218,
     "koz_lism": 31910,
     "comentive": 45327,
-    "dailyofethnicjokes": 8801,
-    "chehreye_shahrestan": 44945,
+    "dailyofethnicjokes": 8803,
+    "chehreye_shahrestan": 44946,
     "shaantaazhgar": 12388,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -56,202 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134274,
-    "officialpersiatwiter": 543177,
-    "footfun2020": 202664
+    "officialpersiatwiter": 543186,
+    "footfun2020": 202666
   },
   "recent_posts": [
-    {
-      "ts": 1798853089.0,
-      "hash": "c009cd43c44e66817d0f2a67",
-      "norm_text": "نخست وزیر عراق الزیدی رییس جمهور کشور دوست و برادر ج ا عراق ، عبور موشک ها و هواپیماهای اسراییلی و آمریکایی از خاک عراق به سمت ایران را زیر نظر دارد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44907,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6647
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853109.0,
-      "hash": "2c70ea40dee86bd2760f3a87",
-      "norm_text": "ایران پاسخمان سریع، قاطع و تعیین کننده خواهد بود نمایندگی دایم ایران در دفتر سازمان ملل در ژنو با انتشار پیامی در شبکه اجتماعی ایکس به تجاوزات جدید آمریکا و رژیم صهیونیستی علیه ایران واکنش نشان داد در این بیانیه آمده است ایالات متحده و رژیم اسراییل بار دیگر تجاوز غیرقانونی خود علیه ایران را آغاز کرده اند؛ در نقض آشکار حقوق بین الملل و حمله ای گستاخانه به خود اصول، هنجارها و بنیان های حاکم بر روابط بین الملل نمایندگی ایران افزود این دو رژیم جنایتکار به بزرگ ترین تهدیدها برای بشریت، صلح بین المللی و منطقه ای، و امنیت جهانی تبدیل شده اند نمایندگی ایران تاکید کرد ایران تسلیم نخواهد شد ایران مرعوب ",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542969,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6648
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853114.0,
-      "hash": "6f6e14eefd7ffb913cf8786d",
-      "norm_text": "ترامپ فردا صبح، ساعت 9، یک کنفرانس خبری در مار آ لاگو برگزار خواهد شد، جایی که رییس ستاد مشترک نیروهای مسلح، ژنرال کین، وزیر جنگ، پیټ هیگست، مدیر سازمان سیا، جان رتکلیف، و مدیر سازمان اطلاعات ملی، جی کلیتون، درباره حملات بسیار موفقیت آمیز تاکنون به حامی اصلی تروریسم در جهان، جمهوری اسلامی ایران، بحث و اظهار نظر خواهند کرد من نیز در این جلسه حضور خواهم داشت از توجه شما به این موضوع سپاسگزارم رییس جمهور دونالد جی ترامپ",
-      "channel": "mazene",
-      "msg_id": 125461,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3042
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853140.0,
-      "hash": "990126e310877205c97ed7c3",
-      "norm_text": "نت قطعه",
-      "channel": "mamlekate",
-      "msg_id": 105940,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3043
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853178.0,
-      "hash": "2a20d3e1bf2df9d9b787ba62",
-      "norm_text": "مهر حمله هوایی به منطقه مسکونی شهرک مرزداران تبریز؛ چند نفر شهید و زخمی شد مدیرکل مدیریت بحران استانداری آذربایجان شرقی در پی حمله هوایی امشب به منطقه مسکونی شهرک مرزداران، تعدادی از شهروندان به شهادت رسیده و عده ای نیز مجروح شده اند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542970,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6649
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853179.0,
-      "hash": "0d901c53d89c6b1d93430ced",
-      "norm_text": "کانال 12 اسراییل آمریکا به کوه کلنگ حمله کرد",
-      "channel": "rapkiingnews",
-      "msg_id": 106185,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6650
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853185.0,
-      "hash": "9878b505612162b4b3e25364",
-      "norm_text": "president trump announces a news conference at 9am est tomorrow on the ongoing war in iran",
-      "channel": "bbtoday",
-      "msg_id": 100084,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3044
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853205.0,
-      "hash": "d35fdffb1d0ec26b39476736",
-      "norm_text": "چیتگر",
-      "channel": "iliaen",
-      "msg_id": 4805,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3045
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853221.0,
-      "hash": "0614ca45c158a79938264e87",
-      "norm_text": "میترسم بخوابم میخوام تا اخرین قطره نت پیشش باشم",
-      "channel": "rapkiingnews",
-      "msg_id": 106187,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6651
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853228.0,
-      "hash": "b538693912be19190867ad2e",
-      "norm_text": "ادعای ترامپ در شبکه truth social فردا صبح ساعت 9 00 به وقت آمریکا یک کنفرانس خبری در مار آ لاگو برگزار خواهد شد که در آن جزییات حمله علیه جمهوری اسلامی ایران، بررسی و مستند خواهد شد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542971,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6652
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853275.0,
-      "hash": "a3d27f3aab3ebc1019d72521",
-      "norm_text": "فاکس نیوز حملات به جمهوری اسلامی از خشکی، دریا و هوا آغاز شد؛ این یک اقدام محدود نیست جنیفر گریفین، خبرنگار حوزه دفاعی فاکس نیوز جمعه شب به وقت واشنگتن گزارش داد که، بمب افکن های بی 1 ایالات متحده ساعاتی پیش در یک ماموریت محرمانه، مستقیم از خاک آمریکا به سمت ایران پرواز کردند مقام ارشد دولت آمریکا بمب افکن های بی 1 و صدها جنگنده آمریکا و اسراییل عملیات خشم حماسی را از سر گرفتند منابع متعدد به صدای آمریکا گفتند که تازه ترین عملیات نظامی ایالات متحده و اسراییل نشان دهنده بازگشت به جنگ علیه رژیم ایران پس از تلاش ها برای دستیابی به یک توافق از طریق مذاکره با جمهوری اسلامی است پیت هگست هرگونه تهدید",
-      "channel": "mamlekate",
-      "msg_id": 105941,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3046
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853377.0,
-      "hash": "3491117292424f4cb820691d",
-      "norm_text": "به روبیکا پیوست به روبیکا پیوست به روبیکا پیوست",
-      "channel": "rapkiingnews",
-      "msg_id": 106188,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6653
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853391.0,
-      "hash": "407b2f6c3a5f90934d8bc3ad",
-      "norm_text": "شهرک خرازی تهران",
-      "channel": "iliaen",
-      "msg_id": 4806,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3047
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853429.0,
-      "hash": "78234b12d1cfe5fdb4ee3cfa",
-      "norm_text": "ترامپ و زبان فارسی",
-      "channel": "mamlekate",
-      "msg_id": 105942,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3048
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853443.0,
-      "hash": "b25b09a987d076fc85e97e0c",
-      "norm_text": "به ادعای فعالان رسانه ای اصولگرا سعید جلیلی در حمله به خانه اش در تهران کشته شد سعید جلیلی، نماینده رهبر جمهوری اسلامی در شورای عالی امنیت ملی، به ادعای شماری از فعالان رسانه ای اصولگرا بامداد شنبه 12 دی در تهران کشته شد آن ها می گویند خانه جلیلی هدف حمله قرار گرفته و اعضای خانواده اش هم کشته شده اند منابع رسمی جمهوری اسلامی این خبر را تایید نکرده اند این ادعا هم زمان با دور تازه حملات آمریکا و اسراییل علیه جمهوری اسلامی مطرح شده است",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44909,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6654
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853456.0,
-      "hash": "f195a671c9a3b0994ba799c3",
-      "norm_text": "صدور هشدار در کویت",
-      "channel": "vahidonline",
-      "msg_id": 79696,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3049
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798853460.0,
       "hash": "6950cb0364b3c11e9f4bfcca",
@@ -6068,44 +5876,211 @@
       "has_media": false
     },
     {
-      "ts": 1798895337.0,
-      "hash": "14687e2a97b1a0e34a888c61",
-      "norm_text": "سردار ابن الرضا، سرپرست سابق وزارت دفاع در حمله دشمن آمریکایی اسراییلی به شهادت رسید همسر ایشان نیز به همراه ایشان به شهادت رسیدند باشگاه خبرنگاران opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543177,
-      "target": "-1005939504325",
+      "ts": 1798896224.0,
+      "hash": "ad353237198a3da58b326ad2",
+      "norm_text": "ستاد کل نیروهای مسلح ایران با صدور بیانیه ای کشته شدن مجید ابن الرضا ، جانشین وزیر دفاع و پشتیبانی نیروهای مسلح و سرپرست پیشین این وزارتخانه ، به همراه همسرش بر اثر حمله آمریکا و اسراییل را تایید کرد ابن الرضا از فرماندهان سپاه پاسداران بود و سابقه سرپرستی وزارت دفاع از اسفند 1404 تا مهر 1405 را داشت او پس از کشته شدن عزیز نصیرزاده، وزیر پیشین دفاع ایران در اسفند 1404، به عنوان سرپرست این وزارت خانه معرفی شده بود",
+      "channel": "twitter_neviss",
+      "msg_id": 62812,
+      "target": "-1005935478040",
       "sent_msg_ids": [
-        7000
+        3219
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798896715.0,
+      "hash": "bcff11d40912fad26fd6bfbc",
+      "norm_text": "همزمان با آغاز دور جدید درگیری ها، سپاه پاسداران فاصله 20 مایل دریایی از آب های خلیج و همچنین دریای عمان را فاصله ایمن اعلام کرد و هشدار داد تمام نفتکش ها کمتر از یک ساعت فرصت دارند فاصله بگیرند",
+      "channel": "twitter_neviss",
+      "msg_id": 62816,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3223
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798895557.0,
+      "hash": "2caf26b099052a665233b404",
+      "norm_text": "new declassified intelligence released by u s says that the iran strike was necessary as iran is continuing to refine its chemical and biological warfare options with graphics showing the effects of a potential chemical weapons attack source",
+      "channel": "disclosetv",
+      "msg_id": 22557,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3218
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798896061.0,
+      "hash": "9eb5cad8ac69ac7e30fbd63b",
+      "norm_text": "سردار وحیدی ما قصد نداشتیم وارد فاز زدن زیرساخت ها بشویم اما دشمن اشتباه بزرگی کرد که به برخی پالایشگاه ها و زیرساخت ها حمله کرد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543178,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7002
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798896119.0,
+      "hash": "a8b01458eef0eb71bed6efd7",
+      "norm_text": "دست خدا عیان شد خامنه ای تمام شد",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44946,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7003
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798896264.0,
+      "hash": "5ae6931618b4a8421d0c991c",
+      "norm_text": "فعالیت پدافند در قبرس opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543179,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7004
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798896321.0,
+      "hash": "41f1f246fda06d89fce1b58c",
+      "norm_text": "طبق گزارش بلومبرگ، 20 درصد از ذخایر نفتی جهان اکنون در معرض خطر قرار دارد، زیرا درگیری بین ایالات متحده، اسراییل و ایران از سر گرفته شده است",
+      "channel": "mazene",
+      "msg_id": 125517,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3220
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798896376.0,
+      "hash": "250873ddd48eb7dae5b8627d",
+      "norm_text": "خبرگزاری تسنیم عبدالله آراسته ، دانشمند هسته ای ایران در حملات به تهران کشته شد",
+      "channel": "twitter_neviss",
+      "msg_id": 62813,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3221
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798896419.0,
+      "hash": "344fc66821b37bfb50b8df8c",
+      "norm_text": "وزیر امور خارجه ایران، عباس عراقچی، به cnn گفت که رهبر معظم مجتبی خامنه ای کشته نشده است، اما تایید کرد که در حملات چند تن از مقامات میان رده ایرانی جان باخته اند",
+      "channel": "twitter_neviss",
+      "msg_id": 62814,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3222
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798896851.0,
+      "hash": "425fdf9fcbde971c35379942",
+      "norm_text": "آموزش و پرورش استان خراسان شمالی مدارس تا اطلاع ثانوی غیر حضوری است امتحانات نیز تا اطلاع ثانوی لغو است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543182,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7005
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798897039.0,
+      "hash": "24f7cce5b52bfd208b589817",
+      "norm_text": "پهپادهای ایران در آسمان اربیل صدای انفجار در سفارت آمریکا در اربیل شنیده شد مهر opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543183,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7006
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798897203.0,
+      "hash": "188c98d749b4ccd4bd5b245a",
+      "norm_text": "من بعد از شنیدن صدای اولین موشک call me",
+      "channel": "sut_tw",
+      "msg_id": 158200,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7007
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798897219.0,
+      "hash": "6a4abdc52986c36cd76fe787",
+      "norm_text": "",
+      "channel": "jebhe_parsi",
+      "msg_id": 44298,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7008
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798897285.0,
+      "hash": "883904c90b1fabf1015a8e99",
+      "norm_text": "موج جدید حملات موشکی ایران به فلسطین اشغالی جبهه داخلی اسراییل از مردم خواست هر چی سریعتر وارد پناهگاهها شوند آژیرهای خطر در تل آویو و شمال فلسطین اشغالی فعال شده است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543184,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7009
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798897441.0,
+      "hash": "9d8f60b87a5e0da11a6f20dc",
+      "norm_text": "سپاه انهدام یک فروند پهپاد شناسایی رزمی mq 1 مسلح به موشک های هدایت شونده هلفایر را در آسمان بندرعباس opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543185,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7010
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798897522.0,
+      "hash": "003b22a1ad0eb50445f51344",
+      "norm_text": "بنازم دوباره همه قطع شدن منم به زور و بدبختی وصل موندم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8802,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7011
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798897679.0,
+      "hash": "fb4c6ddab7c7d36a9abb1562",
+      "norm_text": "تروخدا کانفیگ وصل بدید به زور پروکسی وصلم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8803,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7012
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "jebhe_parsi/44287",
-    "rapkiingnews/106054",
-    "dirty_kids/410898",
-    "dirty_kids/410899",
-    "dirty_kids/410900",
-    "dirty_kids/410902",
-    "uttweet/134189",
-    "officialpersiatwiter/542772",
-    "vahidonline/79642",
-    "uttweet/134190",
-    "officialpersiatwiter/542773",
-    "uttweet/134191",
-    "mohem_mat/148800",
-    "mohem_mat/148801",
-    "uttweet/134192",
-    "mohem_mat/148802",
-    "rapkiingnews/106056",
-    "rapkiingnews/106057",
-    "officialpersiatwiter/542774",
-    "mohem_mat/148803",
-    "sut_tw/158094",
-    "rapkiingnews/106059",
-    "dirty_kids/410903",
-    "dirty_kids/410905",
-    "rapkiingnews/106060",
     "officialpersiatwiter/542775",
     "sut_tw/158095",
     "persiannbloomberg/74763",
@@ -8080,6 +8055,31 @@
     "insiderpaper/46834",
     "rapkiingnews/106217",
     "officialpersiatwiter/543176",
-    "officialpersiatwiter/543177"
+    "officialpersiatwiter/543177",
+    "rapkiingnews/106218",
+    "disclosetv/22557",
+    "officialpersiatwiter/543178",
+    "chehreye_shahrestan/44946",
+    "twitter_neviss/62812",
+    "officialpersiatwiter/543179",
+    "footfun2020/202665",
+    "mazene/125517",
+    "twitter_neviss/62813",
+    "twitter_neviss/62814",
+    "officialpersiatwiter/543180",
+    "footfun2020/202666",
+    "twitter_neviss/62815",
+    "twitter_neviss/62816",
+    "officialpersiatwiter/543181",
+    "officialpersiatwiter/543182",
+    "officialpersiatwiter/543183",
+    "sut_tw/158200",
+    "jebhe_parsi/44298",
+    "officialpersiatwiter/543184",
+    "officialpersiatwiter/543185",
+    "sut_tw/158201",
+    "dailyofethnicjokes/8802",
+    "officialpersiatwiter/543186",
+    "dailyofethnicjokes/8803"
   ]
 }
