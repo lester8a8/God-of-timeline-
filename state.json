@@ -7,15 +7,15 @@
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
     "bbtoday": 100091,
-    "vahidonline": 79721,
+    "vahidonline": 79724,
     "mamlekate": 105961,
     "twitter_neviss": 62807,
-    "insiderpaper": 46813,
-    "disclosetv": 22552,
+    "insiderpaper": 46816,
+    "disclosetv": 22554,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
     "mazene": 125465,
-    "negaaraan_ac": 13209,
+    "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
     "hooshvand": 873,
@@ -41,7 +41,7 @@
     "wbnet": 108311,
     "nooshdaroo_web": 1872,
     "sut_tw": 158116,
-    "dirty_kids": 411076,
+    "dirty_kids": 411079,
     "jebhe_parsi": 44290,
     "futballbadtv": 275798,
     "rapkiingnews": 106197,
@@ -55,287 +55,11 @@
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134258,
-    "officialpersiatwiter": 543033,
+    "uttweet": 134260,
+    "officialpersiatwiter": 543047,
     "footfun2020": 202657
   },
   "recent_posts": [
-    {
-      "ts": 1798846884.0,
-      "hash": "2c724dd9bce94f96b8eafde2",
-      "norm_text": "آسمان ایران و عراق",
-      "channel": "dirty_kids",
-      "msg_id": 410997,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6505
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798846889.0,
-      "hash": "e955d9e608d28a49ba25ca68",
-      "norm_text": "فردیس",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44772,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6506
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798846896.0,
-      "hash": "7d1c9ca881eb6e91802c7895",
-      "norm_text": "بهار 1405",
-      "channel": "shaantaazhgar",
-      "msg_id": 12372,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6507
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798846911.0,
-      "hash": "5b5b1eb9c017dc3170aac039",
-      "norm_text": "تا قطع نشدیم برای همه تون و همه مردم ایران آرزوی سلامتی می کنم از هر گزندی دور باشید به امید پایان این روزهای سخت پایان جنگ و به امید صلح و آزادی و رفاه مراقب خودتون باشید روحیه تون رو همیشه خوب و بالا نگه دارید تندرست مردم ایران پاینده ایران خاک پاتون سلامت باشید _مهدی تدینی_",
-      "channel": "uttweet",
-      "msg_id": 134227,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6508
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798846927.0,
-      "hash": "6c1ea8ee89143d7692494296",
-      "norm_text": "هاکیم جفریز، رهبر دموکرات ها در مجلس نمایندگان دموکرات های مجلس نمایندگان، طرح قانونی الزام آور را برای پایان دادن به جنگ بی رویه و پرهزینه در ایران، پیش خواهند برد در اوایل هفته آینده ما از تمام ابزارهای موجود برای توقف این جنگ بی پایان که هزینه ها را برای مردم عادی آمریکا به شدت افزایش داده است، استفاده خواهیم کرد",
-      "channel": "mazene",
-      "msg_id": 125416,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2855
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798846931.0,
-      "hash": "fba04c68a09cbccee2958ebf",
-      "norm_text": "انتظار می رود حملات ایالات متحده به ایران نه چند ساعت، بلکه چند روز به طول انجامد فاکس نیوز بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74914,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2856
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798846947.0,
-      "hash": "c4d4951798d6326b625b3774",
-      "norm_text": "نتا دیگه کم کم داره قط میشه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44773,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6509
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798846962.0,
-      "hash": "2a59d517d6ccc7e44ce7135d",
-      "norm_text": "ابراهیم عزیزی شما این آتش را برپا کردید شعله های آن هیچ مرزی نمی شناسند هر تهدیدی با یک واکنش فوری و ویرانگر مواجه خواهد شد، بدون هیچ محدودیتی جغرافیایی تمام دارایی های ملموس و ناملموس آمریکا و اسراییل اکنون هدف هستند ما تعیین می کنیم که این ماجرا چه زمانی به پایان می رسد، نه شما",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44774,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6510
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798846963.0,
-      "hash": "f788b536e9e52dfc5ff53cc0",
-      "norm_text": "فاکس نیوز بمب افکن های بی 1 آمریکا در حملات به ایران مورد استفاده قرار گرفتند",
-      "channel": "mazene",
-      "msg_id": 125417,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2857
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798846973.0,
-      "hash": "c34b7f7a125aa19114e6e491",
-      "norm_text": "بازه زمانی 02 55 الی 03 05 صبح شنبه؛ گزارش ها از چند انفجار در رودسر گیلان و تنگه کنشت کرمانشاه حکایت دارد",
-      "channel": "iliaen",
-      "msg_id": 4785,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2858
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798846981.0,
-      "hash": "a2164e40794dc0fe0acb810f",
-      "norm_text": "",
-      "channel": "bbtoday",
-      "msg_id": 100058,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2859
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798846988.0,
-      "hash": "9cee611481a741787c799e3d",
-      "norm_text": "حکیم جفریز، رهبر دموکرات های مجلس نمایندگان آمریکا دموکرات های مجلس نمایندگان، طرحی الزام آور را برای پایان دادن به جنگ انتخابی، بی پروا و پرهزینه در ایران به جریان خواهند انداخت اوایل هفته آینده ما از تمامی ابزارهای در دسترس برای متوقف کردن این جنگ بی پایان استفاده خواهیم کرد؛ جنگی که هزینه های زندگی را برای آمریکایی های عادی به شدت افزایش داده است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74916,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2860
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847024.0,
-      "hash": "99f7af3ce4047d59e1f71ec8",
-      "norm_text": "حمله به پتروشیمی های سنندج و تبریز تکذیب شد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74917,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2861
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847032.0,
-      "hash": "92d1de177d77af1a42463b6d",
-      "norm_text": "حمله مجدد آمریکا و اسراییل به پایگاههای حشدالشعبی در کربلا بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74918,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2862
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847043.0,
-      "hash": "3457bbf057f968b466d910f4",
-      "norm_text": "گوگل رسما دیگه بالا نمیاد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44776,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6511
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847045.0,
-      "hash": "bf9e2d76760cfbc70c299d49",
-      "norm_text": "صدای انفجارهایی در مناطق تل آویو و قدس و شهرک های اسراییلی در مرکز کرانه باختری شنیده شد بیش از 60 موشک به سمت اسراییل شلیک شده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542923,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6512
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847047.0,
-      "hash": "33bc6a277e9c3f856e8ad592",
-      "norm_text": "دونالد ترامپ بزرگترین حمله تاریخ مدرن به ایران را شروع کردیم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44777,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6513
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847084.0,
-      "hash": "b3a788a62d38377a262c28c2",
-      "norm_text": "خبرنگار فاکس نیوز در تل آویو حجم عظیمی از موشک ها در حال شلیک است انفجارهای قوی شهر را به لرزه درآورده است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74919,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2863
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798847086.0,
-      "hash": "9b26a751443f3799d29a6d48",
-      "norm_text": "هیتلر کلا دو تا جنگ دید تو عمرش، من سه تا _آیدین داش آغلو_",
-      "channel": "uttweet",
-      "msg_id": 134228,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6514
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847097.0,
-      "hash": "1cc7663c241377efd04e8b08",
-      "norm_text": "ترامپ امشب، ایالات متحده به رژیم ملاها در یک حمله موشکی، هوایی و پهپادی حمله کرد، حمله ای که مانند آن به ندرت در دوران نظامی مدرن دیده شده است",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44778,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6515
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798847106.0,
-      "hash": "aaf040bdec1617ac24e497c3",
-      "norm_text": "بیانیه ارتش مهاجم اسراییل نشان از ادامه دار بودن جنگ و افزایش عمق آن دارد",
-      "channel": "bbtoday",
-      "msg_id": 100059,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2864
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847137.0,
-      "hash": "bb3f4337bed407dd48068852",
-      "norm_text": "در جنگ مجدد علیه ایران ارتش ایالات متحده از بمب افکن های b 1 استفاده کرده است 1405 10 12 0315",
-      "channel": "geopoliticintel",
-      "msg_id": 13615,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2865
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798847141.0,
-      "hash": "bc0de4aa336bf0b8ed25cd34",
-      "norm_text": "الان زیر میز دارم 12 تا آلپرازولام میخورم استووی",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542924,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6516
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798847157.0,
       "hash": "1d598456d351bc4eb29314f8",
@@ -5915,16 +5639,16 @@
       "has_media": false
     },
     {
-      "ts": 1798862426.0,
-      "hash": "835ace813a97728cc3c4887c",
-      "norm_text": "منابع عربی از شنیده شدن صدای انفجارهای شدیدی در کویت و امارات خبر می دهند opt",
+      "ts": 1798865221.0,
+      "hash": "4973ee3c8ecbba8dcd41bcd8",
+      "norm_text": "منابع خبری از شنیده شدن صدای چند انفجار مهیب در کویت خبر می دهند opt",
       "channel": "officialpersiatwiter",
-      "msg_id": 543019,
+      "msg_id": 543037,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        6746
+        6769
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798862682.0,
@@ -6077,38 +5801,285 @@
         3112
       ],
       "has_media": true
+    },
+    {
+      "ts": 1798864614.0,
+      "hash": "908fa6db4faa7bd8feb567fc",
+      "norm_text": "پیام های دریافتی وحید جان خرمشهر همچنان دارن میزنن صدا خیلی وحشتناکه خونه داره می لرزه سلام وحید جان خرمشهر چندین صدای انفجار همین الان ساعت 7 58 خرمشهرو الان زدن فکر کنم طرفای ساحلی بوده مطمین نیستم ولی خیلی نزدیک بود ساعت 7 55 دقیقه انفجار های مهیب در خرمشهر",
+      "channel": "vahidonline",
+      "msg_id": 79722,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3113
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798864745.0,
+      "hash": "fe583f158d9f5e491ad40762",
+      "norm_text": "دیگه تردیدی نمونده و همه ی فرضیه ها تایید شدن پایان نامه ی من تو بانک اهداف اسراییله alirezā",
+      "channel": "uttweet",
+      "msg_id": 134259,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6764
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798864824.0,
+      "hash": "d729d19f80ff658a1ae94487",
+      "norm_text": "نقطه ای در اطراف شهر خرمشهر مجددا مورد حمله موشکی قرار گرفت معاون امنیتی و انتظامی استانداری خوزستان از حمله موشکی مجدد دشمن آمریکایی اسراییلی به نقطه ای در اطراف شهر خرمشهر خبر داد پیش از این نیز در پی حمله موشکی آمریکا، نقاطی از استان خوزستان در شهرهای اهواز، اندیمشک، خرمشهر، دزفول و رامشیر مورد اصابت موشک قرار گرفت اخبار تکمیلی متعاقبا اطلاع رسانی خواهد شد ایسنا opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543035,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6765
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798864935.0,
+      "hash": "d4147911fcc36b699223b74b",
+      "norm_text": "پست اکانت سنتکام، ترجمه ماشین نیروهای آمریکایی با ازسرگیری عملیات خشم حماسی ، اهداف نظامی ایران را آماج حملات شدید قرار می دهند centcom",
+      "channel": "vahidonline",
+      "msg_id": 79723,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3114
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798864989.0,
+      "hash": "f09526acc60747892c7889ad",
+      "norm_text": "پروکسی",
+      "channel": "dirty_kids",
+      "msg_id": 411077,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6766
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798865041.0,
+      "hash": "c62b4a36a5ef2ce78e891198",
+      "norm_text": "آژیرهای هشدار بار دیگر در تل آویو و بخش های گسترده ای از فلسطین اشغالی به صدا در آمد مهر opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543036,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6767
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798865042.0,
+      "hash": "fcb4286a5724f5194c797e9a",
+      "norm_text": "وضعیت پایان نامه من 3 جنگ 0 دفاع maryam",
+      "channel": "uttweet",
+      "msg_id": 134260,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6768
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798865527.0,
+      "hash": "08e57c676f25c240f41a693e",
+      "norm_text": "دوستان با خیال راحت بخوابید پدافندا فعالن؛ نسبت به قدیمیش لول آپ شده",
+      "channel": "dirty_kids",
+      "msg_id": 411078,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6770
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798865761.0,
+      "hash": "e835fd4790d64b6c052861b3",
+      "norm_text": "ادارات البرز دور کار شدند مهر opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543039,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6771
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798865878.0,
+      "hash": "0e5d0d8aed0e12a657f9b93c",
+      "norm_text": "سپاه از ساعت 17 امروز 12 دی ماه 1405 به وقت تهران، پهلوگیری نفتکش ها در اسکله های نفتی خلیج فارس و دریای عمان ممنوع است بسم الله القاصم الجبارین فمن اعتدی علیکم فاعتدوا علیه بمثل مااعتدی علیکم دشمن بزدل و ناتوان از رویارویی نظامی، در حملات شب گذشته خود تعدادی از شخصیت های غیرنظامی علمی و سیاسی و همچنین زیرساخت های غیرنظامی شامل پل و پست های برق را هدف قرار داده است این حق مسلم ماست که برابر فرمان قرآنی، متقابلا اهداف زیرساختی را هدف قرار دهیم در این مرحله ابلاغ می کنیم که از ساعت 17 امروز 12 دی ماه 1405 به وقت تهران، پهلوگیری نفتکش ها در اسکله های نفتی خلیج فارس و دریای عمان ممنوع است و هر اسک",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543040,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6772
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798865949.0,
+      "hash": "b0eebf9a9044b80cf51c88ce",
+      "norm_text": "breaking iran s state media confirms that saeed jalili a senior adviser to supreme leader mojtaba khamenei is dead following a joint u s israeli airstrike in tehran",
+      "channel": "insiderpaper",
+      "msg_id": 46814,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3115
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798865997.0,
+      "hash": "8b8d0b7239acff2cdd7fc857",
+      "norm_text": "اینترنت داغونه مرتب این پیام برام میاد",
+      "channel": "dirty_kids",
+      "msg_id": 411079,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6773
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798866061.0,
+      "hash": "796f9b70cda9a396026da07f",
+      "norm_text": "یک هشدار اضطراری در قبرس به دلیل تهدید امنیتی در حال وقوع ارسال شد پایگاه هوایی آکروتیری raf هدف حمله قرار گرفته است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543041,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6774
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798866241.0,
+      "hash": "c49541482392496db6a13913",
+      "norm_text": "استانداری 13 نفر شهید و بیش از 20 تن مجروح در استان فارس معاون سیاسی، امنیتی و اجتماعی استاندار فارس مرکزی از دانشگاه شیراز که یک مرکز علمی و پژوهشی است، هدف قرار گرفت که خوشبختانه دانشجویان آسیبی ندیدند در پی حمله بامداد امروز دشمن اسراییلی آمریکایی به محل تجمع کامیون های حمل بار کربنات سدیم کاوه در فیروزآباد، متاسفانه تاکنون 13 نفر به شهادت رسیده و 20 نفر مجروح شده اند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543042,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6775
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798866317.0,
+      "hash": "c3c96274aeed00721c13f658",
+      "norm_text": "محسن رضایی نقاطی رو که دشمن باورش نمیشه ما اون ها رو شناسایی کردیم، هدف قرار خواهیم داد",
+      "channel": "vahidonline",
+      "msg_id": 79724,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3116
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798866381.0,
+      "hash": "9170e8394f86eba8e83663ff",
+      "norm_text": "breaking iran s internet connectivity has plunged amid the u s israeli military strikes netblocks reports",
+      "channel": "insiderpaper",
+      "msg_id": 46815,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3117
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798866413.0,
+      "hash": "533142e6358d6df168721de6",
+      "norm_text": "محسن رضایی آن چنان مشتی بر دهان دشمن خواهیم زد که در تاریخ نظیر آن را ندیده باشد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543043,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6776
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798866727.0,
+      "hash": "1479917e593752531fc80c89",
+      "norm_text": "برای روز مبادا بود انگار روز مبادا رسید نگاران در بله",
+      "channel": "negaaraan_ac",
+      "msg_id": 13210,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1075
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798867081.0,
+      "hash": "404ea9ef10911553fe524868",
+      "norm_text": "just in israeli military says it has begun a new wave of strikes on iran s ballistic missile arsenal and air defense systems",
+      "channel": "disclosetv",
+      "msg_id": 22554,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3120
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798867021.0,
+      "hash": "53a34457af131e9c84b31f77",
+      "norm_text": "ادارات سیستان و بلوچستان با یک سوم ظرفیت فعالیت می کنند دبیرخانه شورای اداری استان سیستان و بلوچستان با صدور اطلاعیه ای اعلان کرد که تمامی ادارات این استان تا اطلاع ثانوی با یک سوم ظرفیت نیروی انسانی فعالیت خود را ادامه خواهند داد مهر opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543046,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6777
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798867052.0,
+      "hash": "cbad2b2fdee46da2959af6bf",
+      "norm_text": "now former cia director mike pompeo on iran war i ve seen the target list for years the irgc is a couple hundred thousand people strong we should stay there until we complete that task where we free the iranian people",
+      "channel": "disclosetv",
+      "msg_id": 22553,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3119
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798867143.0,
+      "hash": "47b38b778a2d7da48766ddd1",
+      "norm_text": "صدای انفجاری مهیب در جبل علی، نزدیک دروازه وصل، دبی شنیده شد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543047,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6778
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798867209.0,
+      "hash": "a261bf5fcc07668342520468",
+      "norm_text": "ایران سرزمین شگفت آوری است تاریخ او از نظر رنگارنگی و گوناگونی کم نظیر است بزرگ ترین مردان و پست ترین مردان در این آب و خاک پرورده شده اند حوادثی که بر سر ایران آمده، بدان گونه است که در خور کشور برگزیده و بزرگی است فتح های درخشان داشته است و شکست های شرم آور، مصیبت های بسیار و کامروایی های بسیار گویی روزگار همۀ بلاها و بازی های خود را بر ایران آزموده است او را بارها لب پرتگاه برده و باز از افتادن بازش داشته ایران، شاید سخت جان ترین کشورهای دنیاست دوره هایی بوده است که با نیمه جانی زندگی کرده، اما از نفس نیفتاده؛ و چون بیمارانی که می خواهند نزدیکان خود را بیازمایند، درست در همان لحظه که همه از",
+      "channel": "negaaraan_ac",
+      "msg_id": 13211,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1076
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "dirty_kids/410857",
-    "twitter_neviss/62710",
-    "officialpersiatwiter/542663",
-    "uttweet/134156",
-    "twitter_neviss/62711",
-    "sut_tw/158022",
-    "officialpersiatwiter/542664",
-    "rapkiingnews/106027",
-    "twitter_neviss/62713",
-    "twitter_neviss/62714",
-    "twitter_neviss/62715",
-    "officialpersiatwiter/542665",
-    "sut_tw/158025",
-    "uttweet/134157",
-    "officialpersiatwiter/542666",
-    "sut_tw/158026",
-    "officialpersiatwiter/542667",
-    "twitter_neviss/62716",
-    "twitter_neviss/62718",
-    "rapkiingnews/106029",
-    "sut_tw/158027",
-    "twitter_neviss/62719",
-    "officialpersiatwiter/542668",
-    "twitter_neviss/62720",
-    "sut_tw/158028",
-    "officialpersiatwiter/542669",
-    "chehreye_shahrestan/44601",
-    "chehreye_shahrestan/44602",
-    "twitter_neviss/62721",
     "chehreye_shahrestan/44603",
     "twitter_neviss/62722",
     "jebhe_parsi/44277",
@@ -8079,6 +8050,35 @@
     "negaaraan_ac/13209",
     "officialpersiatwiter/543033",
     "startup360/10685",
-    "vahidonline/79721"
+    "vahidonline/79721",
+    "vahidonline/79722",
+    "officialpersiatwiter/543034",
+    "uttweet/134259",
+    "officialpersiatwiter/543035",
+    "vahidonline/79723",
+    "dirty_kids/411077",
+    "officialpersiatwiter/543036",
+    "uttweet/134260",
+    "officialpersiatwiter/543037",
+    "officialpersiatwiter/543038",
+    "dirty_kids/411078",
+    "officialpersiatwiter/543039",
+    "officialpersiatwiter/543040",
+    "insiderpaper/46814",
+    "dirty_kids/411079",
+    "officialpersiatwiter/543041",
+    "officialpersiatwiter/543042",
+    "vahidonline/79724",
+    "insiderpaper/46815",
+    "officialpersiatwiter/543043",
+    "officialpersiatwiter/543044",
+    "negaaraan_ac/13210",
+    "officialpersiatwiter/543045",
+    "insiderpaper/46816",
+    "officialpersiatwiter/543046",
+    "disclosetv/22553",
+    "disclosetv/22554",
+    "officialpersiatwiter/543047",
+    "negaaraan_ac/13211"
   ]
 }
