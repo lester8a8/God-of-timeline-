@@ -8,13 +8,13 @@
     "geopoliticintel": 13615,
     "bbtoday": 100100,
     "vahidonline": 79733,
-    "mamlekate": 105971,
+    "mamlekate": 105975,
     "twitter_neviss": 62809,
     "insiderpaper": 46825,
     "disclosetv": 22554,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125493,
+    "mazene": 125494,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -37,11 +37,11 @@
     "narimangharib": 1943,
     "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
-    "startup360": 10685,
+    "startup360": 10688,
     "wbnet": 108311,
     "nooshdaroo_web": 1872,
-    "sut_tw": 158159,
-    "dirty_kids": 411091,
+    "sut_tw": 158170,
+    "dirty_kids": 411092,
     "jebhe_parsi": 44294,
     "futballbadtv": 275798,
     "rapkiingnews": 106197,
@@ -49,225 +49,17 @@
     "comentive": 45326,
     "dailyofethnicjokes": 8801,
     "chehreye_shahrestan": 44933,
-    "shaantaazhgar": 12379,
+    "shaantaazhgar": 12382,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134272,
-    "officialpersiatwiter": 543111,
-    "footfun2020": 202658
+    "officialpersiatwiter": 543123,
+    "footfun2020": 202659
   },
   "recent_posts": [
-    {
-      "ts": 1798849635.0,
-      "hash": "385543e3f58ee9e78b1168bc",
-      "norm_text": "آیزنکوت بیانیه ای صادر کرد در این بیانیه از جمله گفت ممکنه این عملیات طولانی باشه _garaj_",
-      "channel": "uttweet",
-      "msg_id": 134243,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6577
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849661.0,
-      "hash": "94a7b358eb1ade8d267611af",
-      "norm_text": "باراک بتیش خبرنگار اسراییلی یک منبع آگاه به من گفت که فرمانده سپاه پاسداران انقلاب اسلامی، احمد وحیدی، نیز یکی از اهداف عملیات های تروریستی بوده است",
-      "channel": "mazene",
-      "msg_id": 125437,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2950
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849675.0,
-      "hash": "e87685ffc2df3a3eae16bf02",
-      "norm_text": "بیانیه دبیرخانه شورای عالی امنیت ملی بسم الله الرحمن الرحیم مردم سلحشور، قهرمان و صبور ایران سرافراز بار دیگر دشمن جنایتکار، تجاوز به خاک کشورمان را آغاز کرده است جمهوری اسلامی ایران اگرچه طالب جنگ نبود و در تمامی این مدت تلاش کرد تا از مسیرهای مسالمت آمیز حقوق ملت ایران را محقق کند، اما همزمان خود را برای چنین لحظه ای آماده ساخته بود و ان شاالله رزمندگان جانفدا و شجاع وطن، آمریکای جنگ طلب و رژیم کودک کش صهیونی و حامیان شان را همانگونه که رهبر شهید رضوان الله تعالی علیه فرمودند، بیچاره کرده و درسی تاریخی و فراموش نشدنی به آن ها خواهد داد ترتیبات اداره کشور پیش از این در شورای عالی امنیت ملی به",
-      "channel": "vahidonline",
-      "msg_id": 79681,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2951
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849697.0,
-      "hash": "4659c8fab1db41bc3f967391",
-      "norm_text": "انفجار بسیار شدید تهران",
-      "channel": "bbtoday",
-      "msg_id": 100068,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2952
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849709.0,
-      "hash": "1826e14abb0d122535c796f2",
-      "norm_text": "دبیرخانه شورای عالی امنیت ملی ترتیبات اداره کشور پیش از این در شورای عالی امنیت ملی به تصویب رسیده و مورد تایید مقام معظم رهبری قرار گرفته است و با پیش بینی های صورت گرفته توسط دولت خدمتگزار و سایر دستگاه های مربوطه مشابه آنچه در جنگ های اخیر شاهد بودیم ، به اذن الهی خللی در مدیریت کلان کشور و جریان خدمت رسانی به مردم ایجاد نخواهد شد",
-      "channel": "mazene",
-      "msg_id": 125438,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2953
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849741.0,
-      "hash": "ec85e0dc24f955d44c371ae3",
-      "norm_text": "من وقتی با صدای جنگنده بیدار شدم رها",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542947,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6578
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849742.0,
-      "hash": "b694845619f1efafee24fd2d",
-      "norm_text": "ساعت 03 58 صبح شنبه؛ جنگنده ها در حال پرواز در آسمان تهران هستند",
-      "channel": "iliaen",
-      "msg_id": 4796,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2954
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849748.0,
-      "hash": "fdbf50a0b39ced19dd108693",
-      "norm_text": "موشک جمهوری اسلامی که وسط راه نتونست ادامه بده روی شهر کرمانشاه شروع کرد چرخ زدن بعد برگشت خورد پشت شهرک صادقیه صدای گریه و دادوبیداد میاد از اون قسمت",
-      "channel": "mamlekate",
-      "msg_id": 105931,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2955
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849765.0,
-      "hash": "2f04f5fc14c370cfbb382f00",
-      "norm_text": "روبرو دانشگاه امام حسینیم دارن میرنن همچنان جنگنده میاد میره 3 54 کرج سه انفجار لامرد استان فارس ساعت 3 50 صدای دو انفجار سنگین اومد خونه لرزید",
-      "channel": "mamlekate",
-      "msg_id": 105932,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2956
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849776.0,
-      "hash": "42be045c6793d2cb2ffe2bf6",
-      "norm_text": "رسانه خبری چهره شهرستان این خبر رو تایید میکنه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44847,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6579
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849806.0,
-      "hash": "ad86f8d4738377ca0b90835d",
-      "norm_text": "تصاویر منتشر شده با شرح محل انفجار بامداد شنبه 12 دی ماه 1405 در مشهد",
-      "channel": "vahidonline",
-      "msg_id": 79682,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2957,
-        2958,
-        2959,
-        2960,
-        2961
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849808.0,
-      "hash": "7f2af8153146397aab4370dc",
-      "norm_text": "نیویورک تایمز گزارش هایی منتشر شده مبنی بر اینکه یک پناهگاه متعلق به مجتبی خامنه ای، رهبر عالی ایران، مورد حمله قرار گرفته است سه منبع ایرانی اعلام کردند که احمد وحیدی، فرمانده کل سپاه پاسداران انقلاب اسلامی، در زمان وقوع حادثه، همراه با آیت الله خامنه ای حضور داشته است",
-      "channel": "mazene",
-      "msg_id": 125439,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2962
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849831.0,
-      "hash": "de6537c11e69dace6d46682d",
-      "norm_text": "نیویورک تایمز احمید وحیدی همراه مجتبی خامنه ای در هنگام حملات تو مشهد بوده",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44848,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6580
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849841.0,
-      "hash": "a620db83315485660a73e373",
-      "norm_text": "یک تورک هیچ وقت دروغ نمیگه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44849,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6581
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849866.0,
-      "hash": "5b3f81485b9d6ce6ed1185d0",
-      "norm_text": "just in israel s eisenkot says joint massive and targeted operation with u s aims to degrade iran s nuclear and military capabilities",
-      "channel": "disclosetv",
-      "msg_id": 22544,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2963
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849873.0,
-      "hash": "9262170ff3b0b0e3837f4d8d",
-      "norm_text": "شبکه 14 اسراییل ترور محسنی اژه ای رو تایید کرد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44850,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6582
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849894.0,
-      "hash": "3f5ebc3716ccdd43a3e2d44a",
-      "norm_text": "آیزنکوت بعد از ماه ها مذاکره، شرکای آمریکایی ما به این نتیجه رسیدن که مسیر دیپلماتیک جوابگو نبوده",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44851,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6583
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798849900.0,
       "hash": "b6963552e59afce24483ac78",
@@ -5867,14 +5659,14 @@
       "has_media": false
     },
     {
-      "ts": 1798881017.0,
-      "hash": "716aa734318482583fd493a1",
-      "norm_text": "سرلشکر احمد وحیدی باز هم صدای عجز و لابه هایتان را برای پایان جنگ خواهیم شنید",
-      "channel": "mazene",
-      "msg_id": 125489,
-      "target": "-1005935478040",
+      "ts": 1798882861.0,
+      "hash": "645e28eb9385bc4964e6caa1",
+      "norm_text": "وحیدی فرمانده کل سپاه هم توییت زد بازهم صدای عجز و لابه هایتان را برای پایان جنگ خواهیم شنید اما با توکل به خداوند متعال، تنها ملت ایران تعیین کننده پایان جنگ خواهد بود opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543112,
+      "target": "-1005939504325",
       "sent_msg_ids": [
-        3164
+        6888
       ],
       "has_media": true
     },
@@ -6081,42 +5873,214 @@
         6887
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798882923.0,
+      "hash": "6e89de8e0409ee1f5004895e",
+      "norm_text": "کیرم دهنتون هیتلر کلا دو تا جنگ دید تو عمرش، من سه تا آیدین داش آغلو",
+      "channel": "sut_tw",
+      "msg_id": 158161,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6889
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798882963.0,
+      "hash": "3481b46640e8f9b228eadbd6",
+      "norm_text": "یک مقام ارشد ایرانی به شبکه سی ان ان گفت که ترامپ حملات جدیدی علیه ایران انجام داد تا توجه را از حجم شکست های دولت خود در داخل کشور منحرف کند",
+      "channel": "mazene",
+      "msg_id": 125494,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3168
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798883103.0,
+      "hash": "1fb0c49d16ffe3bb2fd565ee",
+      "norm_text": "آدم فکر میکنه بعد دو تا جنگ، آب دیده شده ولی صدای انفجار هرگز عادی نمیشه کی؟ من؟",
+      "channel": "sut_tw",
+      "msg_id": 158162,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6890
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798883283.0,
+      "hash": "d5c48e796fc42bc095baf4c5",
+      "norm_text": "دیشب زیر میز انگور خوردم الان زیر میز پناه گرفتم واقعا خاورمیانه برای همه نیست وانانولی",
+      "channel": "sut_tw",
+      "msg_id": 158163,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6891
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798883447.0,
+      "hash": "fc2563d3cfbd92821d8126d8",
+      "norm_text": "حملات آمریکا به مقر حشدالشعبی در عراق opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543114,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6892,
+        6893
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798883505.0,
+      "hash": "36f39bfc7ec28e48a81273eb",
+      "norm_text": "خبرنگار شبکه العهد عراق هنگام گزارش زنده از محل حمله قبلی در شهر کربلا، هدف حمله جدید آمریکا و اسراییل قرار گرفت و مجروح شد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543116,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6894
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798883651.0,
+      "hash": "6c4655fb364f18f45f01bfd7",
+      "norm_text": "ارتش سامانه های راداری و پدافندی پاتریوت ارتش آمریکا در پایگاه های عریفجان کویت و الخرج عربستان، توسط پهپادهای رزمی انهدامی آرش2، هدف قرار گرفت opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543117,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6895
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798883736.0,
+      "hash": "ac66fe1f23f6500cc068e7f4",
+      "norm_text": "بجز جلیلی و بیگ شگی هنوز خبر ترور کسی تایید نشده",
+      "channel": "shaantaazhgar",
+      "msg_id": 12381,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6896
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798883769.0,
+      "hash": "26689f2769195dc54b67f043",
+      "norm_text": "امروز 12 دی ماه ساعت 11 سمت استان البرز سمت شرکت ماموت رو 6 بار زدن دوباره اینا ایست بازرسی هاشونو گذاشتن تو ولیعصر به سمت ونک انقد نیرو کم دارن سربازا و کادریای پدافند هوایی رو آوردن واسه ایست بازرسی ها تهران 12 دی 12ظهر پایگاه بسیج باکری مستقر در کارخانه ایرانخودرو هدف قرار گرفت ساعت 9 صبح تهران 12 50 یه انفجار دیگه بندرعباس",
+      "channel": "mamlekate",
+      "msg_id": 105972,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3169
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798883911.0,
+      "hash": "a4b0a1b060148c6b12a077e5",
+      "norm_text": "ترامپ نقشه حملات و انفجارها در 159 نقطه ایران را بازنشر کرد",
+      "channel": "mamlekate",
+      "msg_id": 105973,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3170
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798883935.0,
+      "hash": "70e0c937a233497cc4df96e0",
+      "norm_text": "وضعیت پمپ بنزین هزار جریب اصفهان",
+      "channel": "mamlekate",
+      "msg_id": 105974,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3171
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798884258.0,
+      "hash": "e18c05a490cbe6d76376e0e4",
+      "norm_text": "یک مقام مسیول در بنادر عراق به شبکه تلویزیونی العربی گفت در پی انفجار دو پهپاد، عملیات بارگیری نفت در یکی از سکوهای نفتی نزدیک بندر بصره متوقف شده است انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543121,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6897
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798884541.0,
+      "hash": "e5a2492263d66d5beb81202f",
+      "norm_text": "روز دوم از سال 2027 naiive",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543122,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6898
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798884543.0,
+      "hash": "767a50f3edb0110eee35d4e8",
+      "norm_text": "مامانم در بعد دیگه ای داره زندگی می کنه paniki",
+      "channel": "sut_tw",
+      "msg_id": 158169,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6899
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798884715.0,
+      "hash": "ba526d8de815972813cde5c4",
+      "norm_text": "بازسازی خط آهن تهران مشهد تا ساعت 19 امروز سخنگوی راه آهن در گفت وگو با تسنیم دشمن به خطوط رفت و برگشت راه آهن تهران مشهد حمله کرده است بر این اساس در فاصله چند بلاک مانده به مشهد، خط آهن دچار خسارت شده است همکاران فنی راه آهن بلافاصه به محل اعزام شده و احتمالا تا ساعت 19 امروز یک خط از این خطوط به مدار خدمات رسانی باز می گردد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543123,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6900
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798884724.0,
+      "hash": "84a6fdf9da432f0c0848e44e",
+      "norm_text": "خدایا مارو دوباره کص در باغ این کانفیگ فروشای کسکش نکن aliz",
+      "channel": "sut_tw",
+      "msg_id": 158170,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6901
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798884742.0,
+      "hash": "a44e59a4d24d26dc3e5790c2",
+      "norm_text": "هر کی الان وصله یا کونش سفیده یا سیمکارتش",
+      "channel": "dirty_kids",
+      "msg_id": 411092,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6902
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "factnameh/6689",
-    "jebhe_parsi/44280",
-    "jebhe_parsi/44281",
-    "masoudsharings/1303",
-    "ir_breakingnews/40758",
-    "officialpersiatwiter/542718",
-    "insiderpaper/46811",
-    "footfun2020/202633",
-    "dirty_kids/410878",
-    "uttweet/134171",
-    "officialpersiatwiter/542719",
-    "dirty_kids/410879",
-    "dirty_kids/410880",
-    "mazene/125343",
-    "officialpersiatwiter/542720",
-    "koz_lism/31898",
-    "officialpersiatwiter/542721",
-    "comentive/45313",
-    "rapkiingnews/106036",
-    "officialpersiatwiter/542722",
-    "startup360/10680",
-    "persiannbloomberg/74750",
-    "persiannbloomberg/74751",
-    "persiannbloomberg/74752",
-    "officialpersiatwiter/542723",
-    "insiderpaper/46812",
-    "persiannbloomberg/74753",
-    "persiannbloomberg/74754",
-    "mazene/125344",
-    "officialpersiatwiter/542724",
-    "officialpersiatwiter/542725",
-    "rapkiingnews/106037",
-    "footfun2020/202634",
     "persiannbloomberg/74755",
     "officialpersiatwiter/542726",
     "mohem_mat/148770",
@@ -8083,6 +8047,39 @@
     "sut_tw/158157",
     "sut_tw/158158",
     "sut_tw/158159",
-    "officialpersiatwiter/543111"
+    "officialpersiatwiter/543111",
+    "officialpersiatwiter/543112",
+    "sut_tw/158161",
+    "mazene/125494",
+    "officialpersiatwiter/543113",
+    "sut_tw/158162",
+    "sut_tw/158163",
+    "officialpersiatwiter/543114",
+    "sut_tw/158164",
+    "startup360/10686",
+    "officialpersiatwiter/543116",
+    "shaantaazhgar/12380",
+    "sut_tw/158165",
+    "officialpersiatwiter/543117",
+    "shaantaazhgar/12381",
+    "mamlekate/105972",
+    "sut_tw/158166",
+    "mamlekate/105973",
+    "mamlekate/105974",
+    "officialpersiatwiter/543119",
+    "mamlekate/105975",
+    "officialpersiatwiter/543120",
+    "sut_tw/158167",
+    "officialpersiatwiter/543121",
+    "startup360/10687",
+    "startup360/10688",
+    "shaantaazhgar/12382",
+    "sut_tw/158168",
+    "footfun2020/202659",
+    "officialpersiatwiter/543122",
+    "sut_tw/158169",
+    "officialpersiatwiter/543123",
+    "sut_tw/158170",
+    "dirty_kids/411092"
   ]
 }
