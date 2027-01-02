@@ -7,14 +7,14 @@
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
     "bbtoday": 100100,
-    "vahidonline": 79733,
+    "vahidonline": 79739,
     "mamlekate": 105978,
     "twitter_neviss": 62810,
-    "insiderpaper": 46826,
-    "disclosetv": 22554,
+    "insiderpaper": 46829,
+    "disclosetv": 22556,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125497,
+    "mazene": 125501,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -37,317 +37,29 @@
     "narimangharib": 1943,
     "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
-    "startup360": 10689,
+    "startup360": 10690,
     "wbnet": 108311,
     "nooshdaroo_web": 1873,
-    "sut_tw": 158179,
-    "dirty_kids": 411107,
-    "jebhe_parsi": 44295,
+    "sut_tw": 158182,
+    "dirty_kids": 411112,
+    "jebhe_parsi": 44296,
     "futballbadtv": 275798,
-    "rapkiingnews": 106203,
-    "koz_lism": 31909,
+    "rapkiingnews": 106209,
+    "koz_lism": 31910,
     "comentive": 45327,
     "dailyofethnicjokes": 8801,
     "chehreye_shahrestan": 44933,
-    "shaantaazhgar": 12382,
+    "shaantaazhgar": 12383,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134273,
-    "officialpersiatwiter": 543131,
+    "officialpersiatwiter": 543142,
     "footfun2020": 202661
   },
   "recent_posts": [
-    {
-      "ts": 1798850361.0,
-      "hash": "f34be1d24dd19587618e1b65",
-      "norm_text": "تصویری از انفجار مشهد",
-      "channel": "mazene",
-      "msg_id": 125441,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2976
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850413.0,
-      "hash": "3aa283671e12ca2e2fea0707",
-      "norm_text": "زهران ممدانی شهردار مسلمان نیویورک و سناتور دموکرات ؛ حملات به جمهوری اسلامی رو محکوم میکنیم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44865,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6605
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850419.0,
-      "hash": "8c546736db0a30df827c9d52",
-      "norm_text": "israeli prime minister eisenkot on iran the regime accelerated its efforts to acquire nuclear capabilities and weapons of mass destruction that would pose a threat to israel the united states and the free world this is a situation we cannot accept the time has come read more",
-      "channel": "bbtoday",
-      "msg_id": 100071,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2977
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850411.0,
-      "hash": "acef3d687c7816d3f844739f",
-      "norm_text": "ارتش عراق چهار نقطه در عراق، از جمله سه مقر متعلق به سازمان حشدالشعبی، در حملات هدف قرار گرفته اند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74936,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2978
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850464.0,
-      "hash": "7b5449d01b9cb14b4a112ee2",
-      "norm_text": "انفجار های جدید مشهد",
-      "channel": "bbtoday",
-      "msg_id": 100072,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2979
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850467.0,
-      "hash": "a40daa2b1f6462d1c388c25f",
-      "norm_text": "امشب اینا ریدن تو قین آخوندا فیلم مال امشبه قبل از حمله اسراییل",
-      "channel": "dirty_kids",
-      "msg_id": 411031,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6606
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850479.0,
-      "hash": "f2726b9ff2f556e2f58f03ca",
-      "norm_text": "ساعت 04 06 صبح شنبه؛ فرودگاه مهرآباد هدف اصابت موشک قرار گرفت",
-      "channel": "iliaen",
-      "msg_id": 4799,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2980
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850496.0,
-      "hash": "85dc0ef2e80d4f3021369718",
-      "norm_text": "شبکه خبر از یه ساعت دیگه",
-      "channel": "dirty_kids",
-      "msg_id": 411032,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6607
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850586.0,
-      "hash": "81297c89021aeab798bab4ef",
-      "norm_text": "فوری گفته میشه سعید جلیلی، نماینده مجتبی خامنه ای در شورای عالی امنیت به همراه خونواده اش ترور شد",
-      "channel": "dirty_kids",
-      "msg_id": 411033,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6608
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850586.0,
-      "hash": "a0675a1d941b418d2f5f77ca",
-      "norm_text": "طبق گفته یک منبع آگاه، جان راتکلیف، مدیر سازمان سیا، حدود یک ساعت قبل از آغاز حملات آمریکا و اسراییل به ایران، به جیم هایمز، نماینده مجلس نمایندگان، و مارک وارنر، سناتور، که از اعضای ارشد کمیته های اطلاعاتی مجلس نمایندگان و سنا بودند، در مورد این موضوع اطلاع داد سی ان ان",
-      "channel": "mazene",
-      "msg_id": 125443,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2981
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850600.0,
-      "hash": "64ec2e1a102a911caada4466",
-      "norm_text": "just in jordan is responding to missiles in its airspace",
-      "channel": "disclosetv",
-      "msg_id": 22546,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2982
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850614.0,
-      "hash": "97b06d6cd05406605ff515a0",
-      "norm_text": "پمپ بنزین ها شلوغغغغغ",
-      "channel": "rapkiingnews",
-      "msg_id": 106168,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6609
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850636.0,
-      "hash": "1dd4a2e1086f57d3045d0d74",
-      "norm_text": "فاکس نیوز به نقل از منابع هواپیماهایی که منزل مجتبی خامنیی را با هدف ترور او هدف قرار دادند، اسراییلی بودند",
-      "channel": "mazene",
-      "msg_id": 125444,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2983
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850731.0,
-      "hash": "d84bac564b1cf7f29ad1a712",
-      "norm_text": "آغاز محدودیت های اینترنتی در ایران با آغاز حملات مجدد به ایران، بررسی های دیجیاتو نشان می دهد از دقایقی پیش دسترسی به اینترنت همراه و ثابت به شدت محدود شده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542952,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6610
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850733.0,
-      "hash": "5649792fb4e1412a464d16e7",
-      "norm_text": "در جریان حملات هماهنگ بامداد امروز شنبه، محل اقامت مجتبی خامنه ای، محسنی اژه ای، محمدباقر قالیباف و احمد وحیدی در تهران و مشهد، هدف اصابت موشک قرار گرفت اما تا کنون کشته شدن آن ها مشخص نیست",
-      "channel": "iliaen",
-      "msg_id": 4800,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2984
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850734.0,
-      "hash": "cde3bbb7bf8e0a492a089bce",
-      "norm_text": "جو مشهد بسیار امنیتیه",
-      "channel": "rapkiingnews",
-      "msg_id": 106169,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6611
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850739.0,
-      "hash": "9c54260406680d38dd778793",
-      "norm_text": "بیرون اصلا نرید",
-      "channel": "rapkiingnews",
-      "msg_id": 106170,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6612
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850770.0,
-      "hash": "65d5703b33c4270a8b54b142",
-      "norm_text": "آبشده پشت خط 107 600",
-      "channel": "mazene",
-      "msg_id": 125445,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2985
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850810.0,
-      "hash": "a4f7c59f49759c1567e63330",
-      "norm_text": "_himes_",
-      "channel": "uttweet",
-      "msg_id": 134249,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6613
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850815.0,
-      "hash": "685465011ad84fee519740bc",
-      "norm_text": "just in secretary of war hegseth says that recent intelligence shows iran has plots for assassination chemical weapons in american cities attacks on the strait of hormuz a renewed nuclear push and coordinated terrorist attacks to kill americans",
-      "channel": "disclosetv",
-      "msg_id": 22547,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2986
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850827.0,
-      "hash": "eec8cf771518a37ca7ea59ab",
-      "norm_text": "تصاویر هدف قرار گرفتن پایگاه ریاست سازمان حشد شعبی در منطقه سبز بغداد تابناک opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542953,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6614
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798850828.0,
-      "hash": "c9f6056f164bb578c85ba159",
-      "norm_text": "سلام شهرستان جاجرم خراسان شمالی سه بار صدای بمب اومد ساعت 3 و 50 دقیقه همه شیشه ها لرزید میگن کارخانه شمش و زدن جاجرم رو پنج بار زدن کرمانشاه 04 16 سنگین زدن",
-      "channel": "mamlekate",
-      "msg_id": 105936,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2987
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850843.0,
-      "hash": "68e2f37bf94710c036d522da",
-      "norm_text": "توی تاریخ بنویسین در سالگرد دی ماه، تمام سران نظام ترور شدن",
-      "channel": "dirty_kids",
-      "msg_id": 411035,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6615
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798850869.0,
-      "hash": "557d5126882071a65e349e2e",
-      "norm_text": "پزشکیان بجز من و پسرم تقریبا همه ترور شدند",
-      "channel": "shaantaazhgar",
-      "msg_id": 12377,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6616
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798850910.0,
       "hash": "1ff12a9a6cdc9ed4e0b49f3d",
@@ -4999,14 +4711,14 @@
       "has_media": false
     },
     {
-      "ts": 1798877334.0,
-      "hash": "d7f02b1989add584a0dccf06",
-      "norm_text": "مجتمع پتروشیمی واقع در شهر شازند، اراک مورد حمله قرار گرفت",
-      "channel": "mazene",
-      "msg_id": 125482,
+      "ts": 1798887098.0,
+      "hash": "0bf65b7fec6135f388a35267",
+      "norm_text": "معاون سیاسی و امنیتی استاندار مرکزی از وقوع انفجار و اصابت پرتابه ها به مجتمع پتروشیمی شازند در جریان حملات نظامی آمریکا و اسراییل خبر داد به گزارش صداوسیمای جمهوری اسلامی، حسن قمری روز شنبه دوازدهم دی اعلام کرد نیروهای امدادی به منطقه اعزام شده اند و جزییات بیشتر درباره این حمله به زودی منتشر خواهد شد هنوز اطلاعاتی درباره میزان خسارات واردشده به این مجتمع پتروشیمی و تلفات احتمالی این حمله منتشر نشده است",
+      "channel": "vahidonline",
+      "msg_id": 79734,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        3154
+        3179
       ],
       "has_media": true
     },
@@ -5155,16 +4867,17 @@
       "has_media": true
     },
     {
-      "ts": 1798879795.0,
-      "hash": "0b96fd5a7b3e974c447c57bc",
-      "norm_text": "ترامپ 159 نقطه را در 27 استان ایران هدف قرار دادیم opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543101,
-      "target": "-1005939504325",
+      "ts": 1798887700.0,
+      "hash": "1fb138208aaac4e901c46490",
+      "norm_text": "ترامپ انتشار نقشه ای از ایران و مناطقی که هدف حملات هوایی و موشکی و انفجار بودند را در تروث سوشیال، منتشر کرد 159 نقطه در 27 استان ایران بیشتر از اینکه اعلام رسمی باشه انگار درباره اینه که رسانه ها درباره چه نقاطی گزارش دادند ترجمه محتوای ستون سمت چپ تصویر ایران 1 ژانویه 2027 انفجارها و حملات 159 نقطه در 27 استان تهران تهران نیاوران، فرمانیه، نارمک، سعادت آباد، محلاتی، جنت آباد، مقر فرماندهی نیروی قدس ، فرودگاه مهرآباد، تهرانسر، شهرری، کهریزک، فشافویه، چیتگر، رباط کریم، اسلامشهر، شهریار، اندیشه، ملارد، شهر قدس، بیدگنه، صباشهر، پرند، قرچک، خجیر، پارچین، پاکدشت، ورامین، لواسان، پردیس، بومهن، رود",
+      "channel": "vahidonline",
+      "msg_id": 79737,
+      "target": "-1005935478040",
       "sent_msg_ids": [
-        6868
+        3185,
+        3186
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798879805.0,
@@ -5335,14 +5048,14 @@
       "has_media": true
     },
     {
-      "ts": 1798881904.0,
-      "hash": "4bd8f5e9532ca0ba87a07dcc",
-      "norm_text": "شهادت کامران دانشجو وزیر اسبق علوم در پی تجاوز آمریکا و اسراییل پیام تسلیت سیمایی صراف در پی شهادت وزیر اسبق علوم وزیر علوم، تحقیقات و فناوری در پیامی شهادت دکتر کامران دانشجو، وزیر اسبق علوم، تحقیقات و فناوری و خانواده وی را تسلیت گفت و این اقدام را محکوم کرد ایسنا opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543108,
-      "target": "-1005939504325",
+      "ts": 1798887152.0,
+      "hash": "de01ee1452ba94aa999998bb",
+      "norm_text": "کامران دانشجو، وزیر علوم در دولت نهم محمود احمدی نژاد و رییس سابق ستاد انتخابات وزارت کشور در زمان برگزاری دهمین دوره انتخابات ریاست جمهوری، به همراه همسر و دخترش در حملات هوایی آمریکا و اسراییل کشته شد حسین سیمایی، وزیر علوم، تحقیقات و فناوری دولت مسعود پزشکیان، این خبر را تایید و پیام تسلیتی صادر کرد کامران دانشجو در دولت محمود احمدی نژاد سمت های استانداری تهران، قایم مقام و معاون سیاسی وزیر کشور و سرپرستی وزارت کشور را نیز بر عهده داشت",
+      "channel": "vahidonline",
+      "msg_id": 79735,
+      "target": "-1005935478040",
       "sent_msg_ids": [
-        6877
+        3180
       ],
       "has_media": true
     },
@@ -5708,14 +5421,14 @@
       "has_media": false
     },
     {
-      "ts": 1798885062.0,
-      "hash": "bbbbd3c85277f6692a6bba05",
-      "norm_text": "طی نیم ساعت اخیر؛ دور جدید حملات هوایی اسراییل و آمریکا به نقاطی در مشهد، بندرعباس، خرم آباد، دلیجان، کرج، خرمشهر، آبادان و اسلامشهر تهران گزارش شده است",
-      "channel": "dirty_kids",
-      "msg_id": 411096,
+      "ts": 1798887013.0,
+      "hash": "aefe464d8597642342188a6a",
+      "norm_text": "هجوم دشمن اسراییلی امریکایی به پالایشگاه آبادان معاون امنیتی و انتظامی استانداری خوزستان اعلام کرد، پالایشگاه شهر آبادان مورد هجوم دشمن اسراییلی آمریکایی قرار گرفت اخبار تکمیلی متعاقبا اطلاع رسانی خواهد شد تسنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543133,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        6905
+        6933
       ],
       "has_media": false
     },
@@ -6079,51 +5792,297 @@
         6930
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798887004.0,
+      "hash": "556f581d9950f9caab68904d",
+      "norm_text": "من از هر شنبه ای می خوام شروع کنم ترامپ هم از همون شنبه شروع می کنه جولانا",
+      "channel": "sut_tw",
+      "msg_id": 158180,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6931
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887010.0,
+      "hash": "a20dc1253056e0e7cb52b6fa",
+      "norm_text": "چنل بله مارو بستن",
+      "channel": "rapkiingnews",
+      "msg_id": 106205,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6932
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887274.0,
+      "hash": "6e69bd1cca2c332166c4855a",
+      "norm_text": "متصل tg proxy server 62 60 190 253 port 8443 secret 1603010200010001fc030386e24c3add tg proxy server bastani mikhay co uk port 8443 secret 104462821249bd7ac519130220c25d09",
+      "channel": "dirty_kids",
+      "msg_id": 411108,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6934
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887313.0,
+      "hash": "e744d0135592a8aa4aba1b97",
+      "norm_text": "گاردین ایران به رهبران منطقه اطلاع داده است که ، سید مجتبی خامنه ای، زنده است",
+      "channel": "rapkiingnews",
+      "msg_id": 106208,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6935
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887422.0,
+      "hash": "350ef96bdbabccbde55cca37",
+      "norm_text": "باوجود حملات سنگین آمریکا و اسراییل و هدف قرار دادن رهبری نظام، تاکنون پاسخ سپاه پاسداران بسیار محدود و کم رمق بوده و حتی یک موشک با موفقیت در اسراییل و کشورهای عربی فرود نیامده است به نظر می رسد توان موشکی جمهوری اسلامی نسبت به دو جنگ قبل به شدت کاهش یافته است ترامپ هم دیشب گفت که هرجایی را بخواهیم می زنیم و هیچ غلطی نمی توانند بکنند",
+      "channel": "dirty_kids",
+      "msg_id": 411109,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6936
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887473.0,
+      "hash": "81c4896f703a4f3103886c3b",
+      "norm_text": "just in us israeli strikes hit major oil refinery in iran s southwest iranian media follow",
+      "channel": "insiderpaper",
+      "msg_id": 46827,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3181
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887481.0,
+      "hash": "397d2d0a784b0c38edd57d10",
+      "norm_text": "تو تاریخ بشر هیچ قومی اندازه ایرانی، تجربه این حجم از کورتیزول رو نداشته یاور همیشه مومن",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543136,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6937
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887557.0,
+      "hash": "738766eaa1791e9833f8e053",
+      "norm_text": "رسانه ها در ایران روز شنبه 12 دی از حمله به یک منطقه مسکونی در بندرعباس خبر دادند معاون سیاسی، امنیتی و اجتماعی استاندار هرمزگان هم گفت یک ساختمان مسکونی در این شهر هدف قرار گرفته است خبرگزاری تسنیم هم از کشته شدن چهار نفر شامل دو زن، یک دختر و یک پسر هم چنین مجروح شدن یک مرد خبر داده است در گزارش تصویری خبرنگار همشهری از محل حادثه، ساختمان های آسیب دیده از موج انفجار و خودروهای سوخته دیده می شود",
+      "channel": "vahidonline",
+      "msg_id": 79736,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3182
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798887584.0,
+      "hash": "96071224359d79b38b73b1a0",
+      "norm_text": "تعدادی پروکسی برای اینترنت ملی جهت اتصال کمی صبر کنید",
+      "channel": "dirty_kids",
+      "msg_id": 411111,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6938
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887585.0,
+      "hash": "c2a2cdf809cfe7fe3b2c8da2",
+      "norm_text": "شبکه 12 اسراییل رهبر ایران و فرمانده سپاه پاسداران ترور شدند",
+      "channel": "mazene",
+      "msg_id": 125501,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3183
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798887603.0,
+      "hash": "89fffd4fdbc38d0cd8576eaa",
+      "norm_text": "من فکر کنم پارسال زیر میز 12 تا کیر خورده بودم yas har",
+      "channel": "sut_tw",
+      "msg_id": 158182,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6939
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887661.0,
+      "hash": "9846f88570f36a4a46c0fc10",
+      "norm_text": "breaking iran confirms ali bagheri kani deputy secretary of iranian supreme national security council for international affairs has been killed in us israeli strikes",
+      "channel": "insiderpaper",
+      "msg_id": 46828,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3184
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887721.0,
+      "hash": "066441a29d3f24bbf2692eeb",
+      "norm_text": "مهر انفجار گسترده در بحرین بر اثر برخورد کلاهک سنگین موشک ایرانی opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543137,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6940
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798887780.0,
+      "hash": "1628c8661a80aff9c5520b8c",
+      "norm_text": "خبرگزاری صداوسیما روز شنبه 12 دی ماه از حمله به پالایشگاه نفت آبادان خبر داد صداوسیما می گوید آمریکا و اسراییل به این پالایشگاه حمله کرده اند پالایشگاه آبادان، قدیمی ترین مرکز تصفیه نفت خام ایران است",
+      "channel": "vahidonline",
+      "msg_id": 79738,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3187
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798887793.0,
+      "hash": "cff598b39ce321611d5ba757",
+      "norm_text": "نطنز مجددا مورد حمله دشمن قرار گرفت صداوسیما opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543138,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6941
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887830.0,
+      "hash": "9bba83171dc7d734e77944ba",
+      "norm_text": "",
+      "channel": "koz_lism",
+      "msg_id": 31910,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6942
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798887844.0,
+      "hash": "a0c580a02893326aa65e1d37",
+      "norm_text": "استان تهران برای حمایت از شرکت های دانش بنیان برنامه های جدیدی تدوین می کند حسین سپهری، رییس سازمان مدیریت و برنامه ریزی استان تهران، از پیگیری برنامه های حمایتی برای شرکت های دانش بنیان خبر داد او اعلام کرد حدود نیمی از شرکت های دانش بنیان کشور در تهران فعالیت می کنند و تامین مالی آنها در دستور کار قرار دارد سپهری تعداد شرکت های دانش بنیان تهران را در دو بخش از سخنان خود بیش از 5350 و 5153 مجموعه اعلام کرد او همچنین از پیگیری منابع تبصره 18، تخصیص اعتبار به صندوق نوآوری استان، جذب سرمایه گذاران و بازنگری در فرایندهای اداری پرداخت تسهیلات بانکی خبر داد پایداری شبکه برق نیز از مطالبات فعالان فن",
+      "channel": "startup360",
+      "msg_id": 10690,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1078
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798887947.0,
+      "hash": "664afb0f92cadd5c5b88129e",
+      "norm_text": "فوری کانال 12 عبری ارتش اسراییل اطمینان دارد که مجتبی خامنه ای، رهبر جمهوری اسلامی، در حمله هوایی به مشهد با موفقیت ترور شده است پتروشیمی و پالایشگاه آبادان هدف قرار گرفت",
+      "channel": "dirty_kids",
+      "msg_id": 411112,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6943
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798887978.0,
+      "hash": "a012e79142658059d51d49b5",
+      "norm_text": "حمله هوایی به کربلا opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543139,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6944
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798888143.0,
+      "hash": "add4b39a5ee41a988223e762",
+      "norm_text": "اکانت ارتش اسراییل نیم ساعت پیش درباره این ویدیو نوشت لحظه انهدام یک پرتابگر در غرب ایران و خنثی سازی شلیک موشک الان هم در پستی دیگر نوشتند ارتش اسراییل هم اکنون در حال انجام حمله ای گسترده به بزرگ ترین سایت غنی سازی اورانیوم در محدوده نطنز است",
+      "channel": "vahidonline",
+      "msg_id": 79739,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3188
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798888201.0,
+      "hash": "5f74d685e2ad08705329fc09",
+      "norm_text": "حمله پهپادی به ساختمان سفارت آمریکا در دوحه وزارت کشور قطر اعلام کرد ساختمان سفارت آمریکا در دوحه هدف حمله پهپادی قرار گرفته است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543141,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6945
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798888235.0,
+      "hash": "6e3d387ab7d5b29dad059bb7",
+      "norm_text": "هم اکنون حملات ایران با کویت",
+      "channel": "rapkiingnews",
+      "msg_id": 106209,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6946
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798888326.0,
+      "hash": "15e5e37c0f29e4ade34696a5",
+      "norm_text": "just in israeli military says it is now conducting a large scale attack to bomb the nuclear site in natanz central iran",
+      "channel": "disclosetv",
+      "msg_id": 22556,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3189
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798888381.0,
+      "hash": "3cdb2bdd59f59d2e2936a5c1",
+      "norm_text": "دیشب خواب دیدم 12 تا تن ماهی دارن 12 تا انگورو می خورن beercules",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543142,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6947
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "insiderpaper/46813",
-    "ir_breakingnews/40759",
-    "sut_tw/158059",
-    "uttweet/134178",
-    "officialpersiatwiter/542735",
-    "startup360/10681",
-    "ir_breakingnews/40760",
-    "mohem_mat/148780",
-    "mohem_mat/148781",
-    "officialpersiatwiter/542736",
-    "rapkiingnews/106040",
-    "mohem_mat/148782",
-    "sut_tw/158061",
-    "mohem_mat/148783",
-    "dirty_kids/410886",
-    "dirty_kids/410887",
-    "rapkiingnews/106041",
-    "codecloude/2758",
-    "mazene/125346",
-    "rapkiingnews/106042",
-    "officialpersiatwiter/542737",
-    "sut_tw/158063",
-    "wbnet/108299",
-    "sut_tw/158064",
-    "officialpersiatwiter/542738",
-    "jebhe_parsi/44285",
-    "mohem_mat/148784",
-    "mohem_mat/148785",
-    "koz_lism/31901",
-    "officialpersiatwiter/542739",
-    "mohem_mat/148786",
-    "uttweet/134179",
-    "persiannbloomberg/74758",
-    "mohem_mat/148788",
-    "uttweet/134180",
-    "officialpersiatwiter/542740",
-    "mohem_mat/148789",
-    "twitter_neviss/62726",
-    "persiannbloomberg/74759",
-    "rapkiingnews/106043",
-    "footfun2020/202635",
-    "officialpersiatwiter/542741",
     "officialpersiatwiter/542742",
     "chehreye_shahrestan/44606",
     "wbnet/108300",
@@ -8081,6 +8040,48 @@
     "dirty_kids/411106",
     "dirty_kids/411107",
     "sut_tw/158179",
-    "officialpersiatwiter/543131"
+    "officialpersiatwiter/543131",
+    "shaantaazhgar/12383",
+    "rapkiingnews/106204",
+    "sut_tw/158180",
+    "rapkiingnews/106205",
+    "officialpersiatwiter/543133",
+    "vahidonline/79734",
+    "rapkiingnews/106206",
+    "rapkiingnews/106207",
+    "disclosetv/22555",
+    "vahidonline/79735",
+    "officialpersiatwiter/543134",
+    "mazene/125498",
+    "dirty_kids/411108",
+    "sut_tw/158181",
+    "rapkiingnews/106208",
+    "jebhe_parsi/44296",
+    "dirty_kids/411109",
+    "mazene/125499",
+    "insiderpaper/46827",
+    "officialpersiatwiter/543136",
+    "mazene/125500",
+    "dirty_kids/411110",
+    "vahidonline/79736",
+    "dirty_kids/411111",
+    "mazene/125501",
+    "sut_tw/158182",
+    "insiderpaper/46828",
+    "vahidonline/79737",
+    "officialpersiatwiter/543137",
+    "vahidonline/79738",
+    "officialpersiatwiter/543138",
+    "koz_lism/31910",
+    "startup360/10690",
+    "dirty_kids/411112",
+    "officialpersiatwiter/543139",
+    "officialpersiatwiter/543140",
+    "vahidonline/79739",
+    "officialpersiatwiter/543141",
+    "rapkiingnews/106209",
+    "disclosetv/22556",
+    "insiderpaper/46829",
+    "officialpersiatwiter/543142"
   ]
 }
