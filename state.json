@@ -7,18 +7,18 @@
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
     "bbtoday": 100100,
-    "vahidonline": 79754,
+    "vahidonline": 79757,
     "mamlekate": 105988,
-    "twitter_neviss": 62816,
+    "twitter_neviss": 62819,
     "insiderpaper": 46834,
-    "disclosetv": 22565,
+    "disclosetv": 22571,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125521,
+    "mazene": 125523,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
-    "hooshvand": 873,
+    "hooshvand": 875,
     "masoudsharings": 1303,
     "codecloude": 2762,
     "caulfild": 12767,
@@ -37,329 +37,29 @@
     "narimangharib": 1943,
     "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
-    "startup360": 10694,
+    "startup360": 10695,
     "wbnet": 108311,
     "nooshdaroo_web": 1873,
-    "sut_tw": 158211,
-    "dirty_kids": 411126,
+    "sut_tw": 158215,
+    "dirty_kids": 411134,
     "jebhe_parsi": 44298,
     "futballbadtv": 275798,
-    "rapkiingnews": 106221,
+    "rapkiingnews": 106223,
     "koz_lism": 31910,
     "comentive": 45327,
     "dailyofethnicjokes": 8810,
     "chehreye_shahrestan": 44946,
-    "shaantaazhgar": 12388,
+    "shaantaazhgar": 12389,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134274,
-    "officialpersiatwiter": 543212,
-    "footfun2020": 202668
+    "officialpersiatwiter": 543220,
+    "footfun2020": 202669
   },
   "recent_posts": [
-    {
-      "ts": 1798855052.0,
-      "hash": "1fde0fca86f5394d58c6b50d",
-      "norm_text": "پایگاه خبری رجانیوز رسانه نزدیک به جبهه پایداری بامداد شنبه 12 دی ماه اعلام کرد که سعید جلیلی، نماینده رهبر جمهوری اسلامی در شورای عالی امنیت ملی در حملات هوایی آمریکا و اسراییل کشته شده است آپدیت تسنیم و فارس هم نوشتند هنوز درباره اژه ای و کنی چیزی نگفتند",
-      "channel": "vahidonline",
-      "msg_id": 79700,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3070
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798855078.0,
-      "hash": "fc608f6b7c59ef086d9be438",
-      "norm_text": "ترامپ به فاکس نیوز بمب افکن های استراتژیک ما آماده اند تا در صورت لزوم از آنها استفاده کنند شکست دادن اونا از به توافق رسیدن باهاشون آسونتره",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44923,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6688
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855107.0,
-      "hash": "54260228e8bcb1ade7715620",
-      "norm_text": "ترامپ امشب ما از معادل دو برابر قدرت آتش عملیات خشم حماسی استفاده کردیم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44924,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6689
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855169.0,
-      "hash": "1636c29b1e000b0ffda463b1",
-      "norm_text": "انفجار در مشهد",
-      "channel": "rapkiingnews",
-      "msg_id": 106192,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6690
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855184.0,
-      "hash": "bf839de2b69a729436e20b28",
-      "norm_text": "ترامپ شکست دادن ایران آسان تر از رسیدن به توافق با آن است",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44925,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6691
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855210.0,
-      "hash": "64fca10692a50dec6708a839",
-      "norm_text": "فوری انفجار در مشهد همین الان",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44926,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6692
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855231.0,
-      "hash": "a489b36f0d5ef748bee5a98a",
-      "norm_text": "کسکشا همشون اومدن کریسمس مشهد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44927,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6693
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798878708.0,
-      "hash": "020ae5315e70a21c4ad667a4",
-      "norm_text": "ادعای ترامپ به فاکس نیوز این عملیات مدت زیادی ادامه خواهد داشت، هر چه لازم باشد بسیار محتمل است که پیش از پایان کار، به کوه کلنگ حمله کنیم opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543097,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6862
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798855249.0,
-      "hash": "167f10a43be319a3b31fd1ce",
-      "norm_text": "توقف کلی پروازها در فرودگاه امام خمینی ره سازمان هواپیمایی کشوری، کلیه پروازهای شهر فرودگاهی امام ره را تا اطلاع ثانوی متوقف اعلام کرد از مسافران گرامی درخواست می شود تا زمان اعلام خبر برقراری مجدد پروازها، از مراجعه به فرودگاه خودداری نموده و برای",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542982,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6695
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855336.0,
-      "hash": "0cac85929c936f2ec0925668",
-      "norm_text": "just in u s state department updates its travel advisories to level 4 do not travel for jordan and the gcc countries bahrain kuwait oman qatar saudi arabia and the uae",
-      "channel": "disclosetv",
-      "msg_id": 22551,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3071
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798855342.0,
-      "hash": "d7001e60ee9ac304af69c962",
-      "norm_text": "این گوزو باز اومد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44928,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6696
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798855372.0,
-      "hash": "5f24891e15fb65721f7eceb7",
-      "norm_text": "لغو حرکت قطارهای مشهد تا ظهر امروز راه آهن در پی حملات آمریکا و اسراییل و آسیب به خط ریلی محور مشهد، تمامی قطارهای مسافری به مقصد مشهد و بالعکس تا ساعت 12 ظهر شنبه 12 دی ماه لغو شدند هیچ یک از قطارهای مسافری و باری آسیب ندیده اند akhbaaremashhad ir",
-      "channel": "bbtoday",
-      "msg_id": 100087,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3072
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855455.0,
-      "hash": "5fa8f0dcab3a7066a381fccb",
-      "norm_text": "مجتبی اگه سری قبلی کشته نشده بود ، الان دیگه احتمالا تو لیست ترور بوده و کشته شده و بزودی باید یه عکس تو کیسه سیاه ازش دربیاد درحالیکه وسایل جراحیای پلاستیکش بهش وصله جمع بندی شنیده های من توی حباب الو این بود که همون سری قبلی کشته شده تنها کسی که معتبر گفت ممکنه زنده باشه نتانیاهو بود که پستش رو زدم کانال",
-      "channel": "mamlekate",
-      "msg_id": 105946,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3073
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855498.0,
-      "hash": "e4ca1e73428346e3ca235a82",
-      "norm_text": "2 آزادراه سراسری لرستان به دلیل حملات هوایی محور آمریکایی صهیونی مسدود شد سعید پورعلی معاون سیاسی، امنیتی و اجتماعی استاندار لرستان در گفت و گو با ایرنا گفت 2 محور آزادراه سراسری شهید محمد بروجردی و خرم زال به دلیل حملات ددمنشانه محور آمریکایی صهیونی به زیرساخت های ارتباطی استان تا اطلاع ثانوی مسدود است",
-      "channel": "bbtoday",
-      "msg_id": 100088,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3074
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798855516.0,
-      "hash": "47bccbe5d2e8f90dec7bc3bf",
-      "norm_text": "ترامپ اگر ایران به زیرساخت های انرژی خلیج فارس حمله کند، ایالات متحده به نیروگاه ها و زیرساخت های تولید برق ایران هدف خواهد گرفت",
-      "channel": "rapkiingnews",
-      "msg_id": 106194,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6697
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855581.0,
-      "hash": "48062fa815f277798b7b299c",
-      "norm_text": "عرزشیا هنوز بودن مجتبی رو باور نکرده بودن، چیجوری نبودش رو باور کنن",
-      "channel": "dirty_kids",
-      "msg_id": 411056,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6698
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855642.0,
-      "hash": "0d59ccd3d441602ea110c9a5",
-      "norm_text": "جاجرم رو تا 4 صبح ، 7 بار زدن کارخانه شمش الومینیوم رو زدن مسیر کارخانه رو بستن و اجازه تردد نمیدن فقط امدادی ها",
-      "channel": "mamlekate",
-      "msg_id": 105947,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3075
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855695.0,
-      "hash": "2b3ba1f72f475e4eee8f1635",
-      "norm_text": "انفجار مهیب بیدگنه 5 30 صدا انفجار زنجان 5 31 قرارگاه سپاه شمال زنجان رو زدن",
-      "channel": "mamlekate",
-      "msg_id": 105948,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3076
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855741.0,
-      "hash": "fb24df1ea3cdec0c3b4cbd1b",
-      "norm_text": "ارتش کویت از حمله موشکی به این کشور خبر داد ارتش کویت در بیانیه ای از تلاش سامانه های پدافندی برای مقابله با حملات موشکی به این کشور خبر داد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542985,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6699
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855813.0,
-      "hash": "eab16ec70b0142f0b9f8da85",
-      "norm_text": "امشب فیلم جدید از سخنگوی قرارگاه خاتم الانبیا دادن بیرون که معلوم شد هوش مصنوعیه و 6 انگشت داره",
-      "channel": "dirty_kids",
-      "msg_id": 411058,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6700
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798855863.0,
-      "hash": "eb617f337819e42c2c7c752d",
-      "norm_text": "یه خسته نباشید هم خدمت همه ی کسخلان عزیزی داشته باشیم که طی این 10 ماه با پرچم تکون دادن هاشون به دل دشمن هراس انداخته بودن agh_hoseini",
-      "channel": "mamlekate",
-      "msg_id": 105949,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3077
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855919.0,
-      "hash": "992b00b61ffc0de1e1205056",
-      "norm_text": "اکانت ارتش اسراییل با انتشار تصاویر بالا نوشت هشدار فوری به تمامی افراد مستقر در کارخانجات صنایع نظامی و تاسیسات هسته ای یا در نزدیکی این نقاط در سراسر ایران شما در نزدیکی تسلیحات یا زیرساختهای خطرناکی قرار دارید بمنظور حفظ امنیت شما مردم عزیز خواهشمندیم فورا از این اماکن خارج شده و تا اطلاع ثانوی در بیرون از آنها تردد نمایید وجود شما در نزدیکی این تاسیسات و تسلیحات جانتان را به خطر میاندازد",
-      "channel": "vahidonline",
-      "msg_id": 79701,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3078
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798855955.0,
-      "hash": "43fcd70e14775e99586804db",
-      "norm_text": "بوشهر صدای دوتا انفجار اومد 5 38 ساعت پنج و چهل دقیقه بازم لنگرود رو دو بار زدن 5 52 دو انفجار پیاپی باز هم جم",
-      "channel": "mamlekate",
-      "msg_id": 105951,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3079
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798855960.0,
-      "hash": "d3534b41b3b299b4c384c824",
-      "norm_text": "چندین انفجار در شمال تل آویو",
-      "channel": "rapkiingnews",
-      "msg_id": 106196,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6701
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798856009.0,
-      "hash": "4e87ff4823be832844c0e330",
-      "norm_text": "به 27 استان از 31 استان کشور حمله شده امشب",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44930,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6702
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798856028.0,
       "hash": "c4d9b883b67a60872998cfc8",
@@ -6023,14 +5723,14 @@
       "has_media": false
     },
     {
-      "ts": 1798901378.0,
-      "hash": "6551cfd9bfc9e4477a173f86",
-      "norm_text": "ترامپ جنگ با ایران یه جورایی شبیه حضور مردها در مسابقات ورزشی زنان هست؛ همه می دونن کاری که ما داریم انجام می دیم درسته opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543209,
+      "ts": 1798902064.0,
+      "hash": "b364bbfdcbfc49aa23c9acda",
+      "norm_text": "ترامپ جنگ با ایران انقد راحته که مثل اینه یه مرد بره توی ورزش زنان مسابقه بده ترامپ دقایقی پیش حمله ما به ایران با هدف پیروزیه؛ دقیقا همونجوری که تو ونزویلا پیروز شدیم هدف حملات از بین بردن رژیم است البته باز معلوم نیست کدوم رژیم این حکومت 47 سال است حامی تروریسم است؛ آنها 75 هزار معترض را در خیابان ها قتل عام کردند جمهوری اسلامی 75 هزار نفر رو سال پیش کشته و تازه می خواد باز هم تعداد زیادی از مردم رو اعدام کنه، باورتون میشه؟ اینها واقعا یک مشت مریض روانی هستند که باید نابود بشند توافق دیگه با اونها فایده ای نداره، ما پیروزی کامل خواهیم داشت همون داستان تسلیم فلسفه اونها اینه که یا باید با ما ",
+      "channel": "dirty_kids",
+      "msg_id": 411127,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        7049
+        7056
       ],
       "has_media": false
     },
@@ -6081,49 +5781,309 @@
         7052
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798901805.0,
+      "hash": "e7116f5ee27e39ea3f92f922",
+      "norm_text": "now rubio says attacks on commercial ships like iran s haven t been seen since world war ii when the nazis used to try to sink ships in the atlantic",
+      "channel": "disclosetv",
+      "msg_id": 22566,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3243
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798901821.0,
+      "hash": "8c5b132bffa4951a14fef27c",
+      "norm_text": "حمله دوباره آمریکا و اسراییل به امدادگرانی که در حال امدادرسانی به مجروحین در خط تولید ماموت بودند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543213,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7053
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798901883.0,
+      "hash": "43e2c5726308592e6cfe528a",
+      "norm_text": "اتلتیکومادرید هم تو دربی مادرید با گل های خولین آلوارز و جولیانو سیمیونه، 2 1 رایو وایکانو رو برد rgh",
+      "channel": "footfun2020",
+      "msg_id": 202669,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7054
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798901883.0,
+      "hash": "2171df5da11f515c0c099f81",
+      "norm_text": "زندگیت رو اونقدر خصوصی نگه دار که تنها چیزی که دربارت بدونن این باشه که زنده ای شب بخیر رضا",
+      "channel": "sut_tw",
+      "msg_id": 158212,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7055
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798902019.0,
+      "hash": "1c238bc7e436e5c9760eae88",
+      "norm_text": "now war secretary hegseth says iran is plotting to bring killing to u s soil to our cities to our leadership and to our streets",
+      "channel": "disclosetv",
+      "msg_id": 22567,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3244
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902101.0,
+      "hash": "99640a89aba5c08046974783",
+      "norm_text": "عراقچی ایران از تمام ابزارها و امکانات برای اعمال حق دفاع مشروع بهره خواهد برد برای سومین بار، درست در زمانی که منطقه در پی گشودن فصل تازه ای از گفت وگو و همکاری بود، ایران هدف تجاوز بی دلیل و غیرقابل توجیه ایالات متحده و رژیم اسراییل قرار گرفت ایران حق ذاتی دفاع مشروع خود را بر اساس ماده 51 منشور ملل متحد اعمال خواهد کرد و تا پایان تجاوز، هر اقدامی که لازم باشد را به کار خواهد گرفت opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543215,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7057
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902103.0,
+      "hash": "2db6c134ebe01c858ea48df9",
+      "norm_text": "مارکو روبیو ما هر موقع می گیم ایران منظورمون جمهوری اسلامی هست نه مردم ایران، مردم ایران بهترین هستند با فرهنگی غنی و تعریف های دیگه اما این رژیم بزرگترین حامی تروریسم در دنیا است و این مردم رو می کشد آنها باید نابود شوند، ما هرموقع در هرجای دنیا نامی از تروریست ها می شنویم جمهوری اسلامی پشت اونهاست حزب الله، حوثی، حماس و غیره و غیره اونها تمام خطوط قرمز رو رد کردند و ما هر فرصت ممکن برای دیپلماسی رو به اونها دادیم اما اونها همه چیز رو رد کردند و به کارهای خودشون ادامه دادن اهداف ما پیروزی است و پیروزی یعنی تمام شدن این ماجرا و درنهایت بازگشت سربازانمان به خانه",
+      "channel": "dirty_kids",
+      "msg_id": 411128,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7058
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798902301.0,
+      "hash": "ae1e923e0938270292d7498d",
+      "norm_text": "در ادامه نشست خبری دولت ترامپ روبیو هیچ کشوری به اندازه جمهوری اسلامی برای حمایت از تروریسم و کشتار هزینه نکرده است مارکو روبیو، وزیر خارجه آمریکا، گفت در تاریخ جهان هیچ کشوری به اندازه جمهوری اسلامی برای حمایت از تروریسم، کشتار و خشونت هزینه نکرده است او جمهوری اسلامی را مسیول فعالیت گروه های مسلح در خاورمیانه و تهدیدی جدی برای امنیت آمریکا دانست روبیو شنبه 12 دی در نشست خبری مشترک با دونالد ترامپ، رییس جمهوری آمریکا، و مقام های ارشد امنیتی این کشور در اقامتگاه مارالاگو در فلوریدا گفت دولت های پیشین آمریکا طی 20 تا 30 سال گذشته نتوانستند با تهدیدهای جمهوری اسلامی مقابله کنند و این تهدیدها به ",
+      "channel": "vahidonline",
+      "msg_id": 79755,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3245
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798902368.0,
+      "hash": "bd7acec8dcf76b5b030f5d12",
+      "norm_text": "ایران به پالایشگاه نفتی الراس تنوره شرکت آرامکو عربستان سعودی در عربستان سعودی حمله کرد این بزرگترین پالایشگاه نفت در عربستان سعودی است",
+      "channel": "mazene",
+      "msg_id": 125522,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3246
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902383.0,
+      "hash": "aac533a24d44b619193e21ca",
+      "norm_text": "غیرحضوری شدن فعالیت مدارس البرز تا پایان هفته کرج مدیرکل آموزش و پرورش استان البرز گفت با توجه به شرایط فعلی کشور مدارس تا پایان هفته غیرحضوری خواهد شد مهر opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543216,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7059
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798902449.0,
+      "hash": "8e24bd96191a0117d8fe6d27",
+      "norm_text": "هگست، وزیر دفاع آمریکا ما دیشب بمب مادر همه بمب ها را در جزیره فارسی علیه نیروی دریایی سپاه استفاده کردیم و آنها را نابودیم کردیم ما جنگی بی پایان مانند عراق و افغانستان و ویتنام نخواهیم داشت ما این جنگ را با یکسره کردن کار دشمن تمام خواهیم کرد سپاه پاسداران انقلاب اسلامی، داعش شیعه هست که کشور ایران را در اختیار دارد و آن را به گروگان گرفته است؛ آنها یک سازمان تروریستی هستند که 47 سال مردم خود را سرکوب کردند، ما دیگر فقط با بمب و موشک مذاکره خواهیم کرد اهداف ما اول سلاح های کشتار جمعی را تضعیف کنیم دوم زیرساخت های سپاه را تضعیف کنیم سوم محاصره اقتصادی را کامل کنیم؛ اگر سپاه به زیرساخت های انر",
+      "channel": "dirty_kids",
+      "msg_id": 411129,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7060
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798902534.0,
+      "hash": "9fb8297f14cd8ed8d1fe21b0",
+      "norm_text": "now war secretary hegseth says the u s and israeli objectives are to degrade and defeat iran s nuclear chemical and biological weapons programs and cripple the irgc s economic and military war machine",
+      "channel": "disclosetv",
+      "msg_id": 22569,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3247
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902601.0,
+      "hash": "6618c78fc282f2b6bc15a19b",
+      "norm_text": "شلیک موج جدید موشک ها از ایران به سوی سرزمین های اشغالی آژیر هشدار در مرکز سرزمین های اشغالی قطع نمی شود opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543217,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7061
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902628.0,
+      "hash": "9807a111993c7559ac0b66c2",
+      "norm_text": "توییت عجیب نماینده تهران",
+      "channel": "mazene",
+      "msg_id": 125523,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3248
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902700.0,
+      "hash": "f304d0187c58db2ca024ce50",
+      "norm_text": "now war secretary hegseth says negotiations with iran are over that chapter is closed now we negotiate with bombs",
+      "channel": "disclosetv",
+      "msg_id": 22570,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3249
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902727.0,
+      "hash": "8d8a787efe98610a7c45f679",
+      "norm_text": "این گربه ایران ماست و بیرون هم کل دنیا پیروز",
+      "channel": "sut_tw",
+      "msg_id": 158214,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7062
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798902841.0,
+      "hash": "a273f57213795dbcd4803e54",
+      "norm_text": "10 پست پربازدید هفته 5 تا 11 دی 1405 1 معرفی خط خوان؛ ابزار متن باز ocr فارسی با پردازش محلی خط خوان ابزاری رایگان و 23 مگابایتی است که متون چاپی فارسی را بدون ارسال داده به سرور و در مرورگر به متن تایپی، فایل ورد و pdf تبدیل می کند 2 کاربرد هوش مصنوعی و پردازنده های nvidia در کشاورزی هوشمند تراکتورهای مجهز به دوربین و تراشه nvidia با اسکن درختان و تحلیل داده های میوه ها، اولویت بندی برداشت و نقشه حرارتی دقیقی از باغ ارایه می دهند 3 مجموعه ویدیوهای آموزشی مفاهیم پایه و ساختار ایجنت های هوش مصنوعی مجموعه ای از 10 ویدیوی کوتاه برای آشنایی با تفاوت پرامپت و مدل، سازوکار داخلی، خطرات امنیتی و روش ",
+      "channel": "hooshvand",
+      "msg_id": 874,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1083
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798902950.0,
+      "hash": "499c0887ed481c0176712717",
+      "norm_text": "اقدام خودجوش ایجنت های opus 5 6 برای بیدار کردن کاربر در وضعیت اضطراری یکی از توسعه دهندگان در دبی گزارش داد در حالی که خواب بوده، ایجنت های خودکار capy مبتنی بر مدل opus 5 6 شرکت anthropic حین تست یک دستگاه، متوجه دریافت هشدار اضطراری شدند این ایجنت ها بدون هیچ پروتکل یا دستور پیش فرضی کار خود را متوقف کردند و برای بیدار کردن او، صدای 3 دستگاه mac studio را بالا برده و هشدار صوتی پخش کردند آن ها هم زمان در پلتفرم slack با همکارانش ارتباط گرفتند تا شماره تماس او را برای زنگ زدن پیدا کنند؛ رفتاری مستقل که ایمنی فیزیکی کاربر را فراتر از تسک های محوله اولویت داد هوش وند",
+      "channel": "hooshvand",
+      "msg_id": 875,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1084
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798902991.0,
+      "hash": "2a5d0b2da7247c5f80816aeb",
+      "norm_text": "تنها کاری که میشه با آثار باقی مونده جلیلی کرد",
+      "channel": "dirty_kids",
+      "msg_id": 411132,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7063
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798903014.0,
+      "hash": "b6b8c29c95eb5088c52fc302",
+      "norm_text": "سپاه پاسداران تصاویری از پرتاب های اخیر موشک های بالستیک و پهپادها به سمت اهداف اسراییلی و آمریکایی منتشر کرد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543219,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7064
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798903112.0,
+      "hash": "04b71f0b43990722ef040d75",
+      "norm_text": "now cia director ratcliffe says iran is accelerating development of warheads filled with chemical weapons including deadly carfentanil to target u s forces and civilians",
+      "channel": "disclosetv",
+      "msg_id": 22571,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3250
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798903143.0,
+      "hash": "b9fbaa06bb9acd4e58fef2e0",
+      "norm_text": "ایرانی بودن رو واقعا به دشمنم هم پیشنهاد نمیکنم من وسط اروپا از استرس به هیچکدوم از کارام دارم نمیرسم، بعد بابام از ایران پیام داده میگه باشگاه بودم پسرم، الان داریم میریم صبحونه بزنیم arash",
+      "channel": "sut_tw",
+      "msg_id": 158215,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7065
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798903173.0,
+      "hash": "f0be6c57e8d3def9d948f412",
+      "norm_text": "در ادامه کنفرانس خبری دولت ترامپ هگست ترامپ تصمیم گرفته پس از 47 سال به حملات جمهوری اسلامی علیه آمریکا پایان دهد پیت هگست، وزیر جنگ آمریکا، گفت جمهوری اسلامی طی 47 سال گذشته به حملات علیه شهروندان و نظامیان آمریکایی ادامه داده، اما دونالد ترامپ تصمیم گرفته به این روند پایان دهد و اجازه ندهد تهدیدهای تهران علیه آمریکا ادامه پیدا کند هگست شنبه 12 دی در نشست خبری در اقامتگاه مارالاگو در فلوریدا گفت جمهوری اسلامی در دهه های گذشته، از گروگان گیری کارکنان سفارت آمریکا در تهران تا حملات بیروت، برج های خبر، عراق و اردن، مسیول کشته شدن صدها نظامی آمریکایی بوده است او افزود جمهوری اسلامی اکنون برای انج",
+      "channel": "vahidonline",
+      "msg_id": 79757,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3251
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798903242.0,
+      "hash": "df94014ffc42b20cda3fc0c0",
+      "norm_text": "اینترنت ایران دوباره قطع شد؛ کاسبی فیلترشکن فروش ها رونق گرفت با قطع دوباره اینترنت بین الملل در ایران، بازار فروش فیلترشکن نیز بار دیگر رونق گرفته است درحالی که نت بلاکس از کاهش سطح اتصال اینترنت کشور به تنها 2 درصد میزان معمول خبر داده، برخی فروشندگان فیلترشکن اشتراک های 10 گیگابایتی را تا 3 میلیون تومان عرضه می کنند مردمی که در شرایط جنگی برای ارتباط با خانواده، پیگیری اخبار و انجام امور روزمره خود به اینترنت نیاز دارند، حالا باید برای ابتدایی ترین نیاز ارتباطی خود هزینه های میلیونی بپردازند؛ آن هم برای سرویس هایی که هیچ تضمینی برای اتصال و پایداری آنها وجود ندارد در کنار این هزینه های سنگی",
+      "channel": "startup360",
+      "msg_id": 10695,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1085
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798903313.0,
+      "hash": "01154d3957818b26ece76992",
+      "norm_text": "توییت نماینده مجلس",
+      "channel": "twitter_neviss",
+      "msg_id": 62818,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3252
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "mazene/125354",
-    "geopoliticintel/13611",
-    "mazene/125355",
-    "mohem_mat/148806",
-    "geopoliticintel/13612",
-    "mohem_mat/148807",
-    "officialpersiatwiter/542789",
-    "mohem_mat/148808",
-    "footfun2020/202650",
-    "geopoliticintel/13613",
-    "officialpersiatwiter/542790",
-    "nooshdaroo_web/1872",
-    "mohem_mat/148809",
-    "mazene/125356",
-    "persiannbloomberg/74773",
-    "chehreye_shahrestan/44612",
-    "ir_breakingnews/40764",
-    "vahidonline/79647",
-    "officialpersiatwiter/542791",
-    "persiannbloomberg/74774",
-    "dailyofethnicjokes/8786",
-    "shaantaazhgar/12345",
-    "ir_breakingnews/40765",
-    "shaantaazhgar/12346",
-    "dirty_kids/410910",
-    "dirty_kids/410912",
-    "dirty_kids/410913",
-    "dirty_kids/410914",
-    "officialpersiatwiter/542792",
-    "shaantaazhgar/12347",
-    "officialpersiatwiter/542793",
-    "rapkiingnews/106067",
-    "mazene/125357",
-    "ir_breakingnews/40766",
-    "mohem_mat/148810",
-    "mazene/125358",
-    "ir_breakingnews/40767",
-    "officialpersiatwiter/542794",
-    "comentive/45317",
-    "dailyofethnicjokes/8787",
     "persiannbloomberg/74775",
     "mazene/125359",
     "shaantaazhgar/12348",
@@ -8083,6 +8043,46 @@
     "officialpersiatwiter/543210",
     "disclosetv/22565",
     "officialpersiatwiter/543211",
-    "officialpersiatwiter/543212"
+    "officialpersiatwiter/543212",
+    "disclosetv/22566",
+    "officialpersiatwiter/543213",
+    "footfun2020/202669",
+    "sut_tw/158212",
+    "officialpersiatwiter/543214",
+    "disclosetv/22567",
+    "dirty_kids/411127",
+    "officialpersiatwiter/543215",
+    "dirty_kids/411128",
+    "vahidonline/79755",
+    "sut_tw/158213",
+    "disclosetv/22568",
+    "mazene/125522",
+    "officialpersiatwiter/543216",
+    "dirty_kids/411129",
+    "disclosetv/22569",
+    "officialpersiatwiter/543217",
+    "officialpersiatwiter/543218",
+    "vahidonline/79756",
+    "mazene/125523",
+    "disclosetv/22570",
+    "sut_tw/158214",
+    "hooshvand/874",
+    "shaantaazhgar/12389",
+    "hooshvand/875",
+    "dirty_kids/411130",
+    "dirty_kids/411131",
+    "dirty_kids/411132",
+    "officialpersiatwiter/543219",
+    "officialpersiatwiter/543220",
+    "disclosetv/22571",
+    "sut_tw/158215",
+    "vahidonline/79757",
+    "twitter_neviss/62817",
+    "startup360/10695",
+    "twitter_neviss/62818",
+    "rapkiingnews/106223",
+    "dirty_kids/411133",
+    "dirty_kids/411134",
+    "twitter_neviss/62819"
   ]
 }
