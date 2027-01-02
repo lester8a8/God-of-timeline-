@@ -8,16 +8,16 @@
     "geopoliticintel": 13615,
     "bbtoday": 100102,
     "vahidonline": 79760,
-    "mamlekate": 105992,
-    "twitter_neviss": 62830,
-    "insiderpaper": 46838,
+    "mamlekate": 105995,
+    "twitter_neviss": 62831,
+    "insiderpaper": 46839,
     "disclosetv": 22574,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125527,
+    "mazene": 125530,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
-    "factnameh": 6690,
+    "factnameh": 6691,
     "hooshvand": 875,
     "masoudsharings": 1303,
     "codecloude": 2762,
@@ -37,18 +37,18 @@
     "narimangharib": 1943,
     "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
-    "startup360": 10697,
+    "startup360": 10698,
     "wbnet": 108311,
     "nooshdaroo_web": 1873,
-    "sut_tw": 158223,
-    "dirty_kids": 411138,
+    "sut_tw": 158226,
+    "dirty_kids": 411141,
     "jebhe_parsi": 44298,
     "futballbadtv": 275798,
-    "rapkiingnews": 106229,
+    "rapkiingnews": 106234,
     "koz_lism": 31910,
     "comentive": 45331,
     "dailyofethnicjokes": 8810,
-    "chehreye_shahrestan": 44947,
+    "chehreye_shahrestan": 44948,
     "shaantaazhgar": 12391,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -56,238 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134274,
-    "officialpersiatwiter": 543238,
-    "footfun2020": 202673
+    "officialpersiatwiter": 543245,
+    "footfun2020": 202677
   },
   "recent_posts": [
-    {
-      "ts": 1798859716.0,
-      "hash": "986c5dd271ef385ad64d66ee",
-      "norm_text": "پیام های دریافتی وحید خیلی بد بود صداش اهواز انفجار بسیار شدید انفجار دوباره در اهواز اهواز سه انفجار سنگین اهواز دوباره الان صدا وحشتناک تر بود پیام هایی هم درباره شنیده شدن صدای انفجار در آبادان و خرمشهر و بندر لنگه دریافت کردم",
-      "channel": "vahidonline",
-      "msg_id": 79715,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3106
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798859718.0,
-      "hash": "9fb5b8828999897b7a90f3ec",
-      "norm_text": "موج جدید حملات موشکی ایران به تل آویو رسانه های عبری از آغاز موج جدید حملات ایران علیه اسراییل خبر دادند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543004,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6728
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798859876.0,
-      "hash": "7d28753ab8081fbd20da801f",
-      "norm_text": "اکانت ارتش اسراییل با انتشار ویدیوی بالا نوشت نخستین مستندات از حمله به ایران نیروی هوایی هم اکنون در حال انجام موج های جدیدی از حملات در ایران است که صدها سایت نظامی در غرب و مرکز ایران، از جمله پرتابگرهای موشک و سامانه های پدافند هوایی متعلق به رژیم ایران را هدف قرار می دهد هم زمان با این حملات، سامانه پدافند هوایی به صورت شبانه روزی برای رهگیری تهدیدها و دفاع از کشور اسراییل در حال فعالیت است",
-      "channel": "vahidonline",
-      "msg_id": 79716,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3107
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798859947.0,
-      "hash": "e675e0d1fc848f01b1d122ab",
-      "norm_text": "مهر دانشگاه شیراز مورد هدف قرار گرفت در ساعت 5 25 دقیقه بامداد امروز یک سوله تحقیقاتی در بخش جهانپارس بالای رصدخانه دانشگاه شیراز با دو فروند موشک مورد هدف قرار گرفت اصابت این موشک ها باعث به لرزه درآمدن ساختمان و شیشه های خوابگاه مفتح و دستغیب شد خوشبختانه هیچ آسیبی متوجه دانشجویان ساکن خوابگاه نشده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543005,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6729
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798859958.0,
-      "hash": "bd08b63c2d53d687e3652854",
-      "norm_text": "از نجف اباد ساعت 06 18 صبح شنبه، از پادگان انبیا موشک شلیک کردند دیشب هم به اینجا حمله کرده بودن این پادگان توی جنگهای قبلی هم تقریبا هر روز جزو اهداف بود",
-      "channel": "mamlekate",
-      "msg_id": 105961,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3108
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798859992.0,
-      "hash": "d40dbbbf95586be0eeacf63b",
-      "norm_text": "فوردو رو مجدد زدن تایید نشده بود تا الان که خبرگزاری داخلی مهر تاییدش کرد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44932,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6730
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798860035.0,
-      "hash": "84b56a87f2aa476e7913a7f8",
-      "norm_text": "فعالیت مجدد پدافند هوایی در تهران تسنیم opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543006,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6731
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798860154.0,
-      "hash": "75559ab35ddd475dba286633",
-      "norm_text": "ادارات استان فارس شنبه 12 دی دورکار شدند استانداری فارس از دورکاری ادارات و دستگاه های اجرایی مستقر در استان و غیرحضوری شدن فعالیت آموزشی مدارس و دانشگاه ها در روز شنبه 12 دی ماه 1405 خبر داد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543007,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6732
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798860223.0,
-      "hash": "c5b920674fcc2ed3b8fa4751",
-      "norm_text": "نمایی از آسمان اسراییل که از لبنان ضبط شده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543008,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6733
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798860727.0,
-      "hash": "9e36bc566e5da1aafb33c9e8",
-      "norm_text": "پیام های دریافتی قم ساعت 6 56 3 تا صدا امد قم بد داره صدا میاد 2 3 تا صدا اومد قم ، ساعت 6 55 و6 59 صدای چهار یا پنج انفجار پشت سرهم قم سه تا انفجار خیلی شدید شیشه ها لرزید",
-      "channel": "vahidonline",
-      "msg_id": 79717,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3109
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798860794.0,
-      "hash": "5b096335c1d96a586abf8acf",
-      "norm_text": "دو توییت اخیر سعید جلیلی قبل از ترور شدنش دشمنان فک نکنن میتونن قسر برن، تنها چیزی که این روزا درد مردم رو خوب می کنه، انتقامه",
-      "channel": "dirty_kids",
-      "msg_id": 411072,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6734
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798860852.0,
-      "hash": "4e562f1c8bed7802d009e24e",
-      "norm_text": "تصویری از ترور هدفمند دیگر در منطقه 22 تهران",
-      "channel": "dirty_kids",
-      "msg_id": 411073,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6735
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798860942.0,
-      "hash": "bbd8f089d97ebad0537db78b",
-      "norm_text": "با اعلام استانداری خوزستان، ادارات استان امروز دورکار شدند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543009,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6736
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798861255.0,
-      "hash": "4f65ac5a03834adb5cd600bd",
-      "norm_text": "فعال شدن آژیرهای خطر در بحرین منابع خبری از به صدا درآمدن آژیرهای خطر در بحرین خبر می دهند و وزارت کشور بحرین نیز در پیامی به ساکنان این کشور نسبت به وجود خطر هشدار داده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543014,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6737
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798861393.0,
-      "hash": "14b5548d57a9437a43d61efb",
-      "norm_text": "این دیگه استرس نیست فکر کنم پارکینسون گرفتم pew",
-      "channel": "uttweet",
-      "msg_id": 134252,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6738
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798861397.0,
-      "hash": "945cbde9da40c7e5817d896e",
-      "norm_text": "رسانه ها در ایران به نقل از سازمان انرژی اتمی از حمله آمریکا و اسراییل به سایت هسته ای فردو در قم خبر دادند سازمان انرژی اتمی همچنین اعلام کرده که در بررسی های انجام شده از سوی مرکز نظام ایمنی هسته ای کشور و با توجه به تمهیدات و تدابیر ایمنی پیش بینی شده، هیچ گونه خطری از نظر آلودگی پرتوی، اطراف سایت مذکور را تهدید نمی کند",
-      "channel": "vahidonline",
-      "msg_id": 79718,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3110
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798861419.0,
-      "hash": "c528e345f8ae12fcf425bc10",
-      "norm_text": "شاخص پیتزا شاخص شورت نلکس",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543015,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6739
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798861482.0,
-      "hash": "008ab3ed8bff85927242c711",
-      "norm_text": "الان از این تصویر فقط اون سرویس استکان نعلبکی باقی مونده",
-      "channel": "dirty_kids",
-      "msg_id": 411074,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6740
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798861669.0,
-      "hash": "177aa3991c6a962fe7602733",
-      "norm_text": "هم اکنون ساعت 7 صبح شنبه؛ حملات و انفجارهای مهیب در قم گزارش شده است",
-      "channel": "dirty_kids",
-      "msg_id": 411075,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6741
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798861677.0,
       "hash": "bcfb6e9aa24c0db63c0d0320",
@@ -6082,41 +5854,241 @@
         7092
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798907407.0,
+      "hash": "be371024f03107e728cca4ab",
+      "norm_text": "هرکی که وصله مهندسه یا یه مهندس وصلش کرده sepeره",
+      "channel": "sut_tw",
+      "msg_id": 158224,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7093
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798907521.0,
+      "hash": "969be5f5d65359648aa7cbba",
+      "norm_text": "فوری اخبار اولیه از هدف قرار گرفتن پایگاه های آمریکایی مستقر در جمهوری آذربایجان opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543240,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7094
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798907569.0,
+      "hash": "c45bf8c56fb726d29ddf5761",
+      "norm_text": "آغاز موج جدید حملات سپاه به اسراییل",
+      "channel": "rapkiingnews",
+      "msg_id": 106230,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7095
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798907606.0,
+      "hash": "5bc11480d3555b643f6cc7f0",
+      "norm_text": "دبی سیم کارت یه سری از ایرانیا رو قطع کردن urgent action needed the id document you provided for registration of your account is not updated your account is suspended please visit one of etisalat stores along with your valid id document to renew your registered information این مسج واسه مون اومده همه ی دوستام که اتصالات داشتن سیم کارتونشون بن شده خودمم همینطور ولی سیم کارت دو مشکلی نداره تا الان سیم کارت های du هم مشکل خورده من هیچ تماس یا پیامکی هم با ایران نداشتم",
+      "channel": "mamlekate",
+      "msg_id": 105993,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3277
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798907777.0,
+      "hash": "38af7f820f1cc36cf0ad0e7f",
+      "norm_text": "صدای انفجار تو بروجرد 12 دی ساعت 19 59",
+      "channel": "mamlekate",
+      "msg_id": 105994,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3278
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798907857.0,
+      "hash": "5b8d84368472c2b39c567d85",
+      "norm_text": "این جنگ هم خیلی زود حوصله سر بر میشه",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44948,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7096
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798907881.0,
+      "hash": "7baa9fb4842117317aeccfbf",
+      "norm_text": "سخنگوی کاخ سفید سفارتخانه های ما در عراق کویت و بحرین هدف قرار گرفته اند؛ ایران قصد ترور مقامات آمریکایی را داشت فارس opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543241,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7097
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798908108.0,
+      "hash": "55ccc9f5e2378b34595e6b29",
+      "norm_text": "درباره حمله آمریکا با مادر همه بمب ها در جزیره فارسی چه می دانیم؟ بامداد 2 ژانویه 2027 12 دی 1405 ، آمریکا در آغاز دور جدید حملات خود در ایران، یک تیر بمب gbu 43 b moab را روی جزیره فارسی در خلیج فارس محل استقرار پایگاه دریایی سپاه، حدود 120 کیلومتری جنوب غربی بوشهر پرتاب کرد سنتکام در اطلاعیه خود گفته سپاه از این جزیره برای تهدید همسایگان و کشتیرانی تنگه هرمز استفاده می کرد وزیر جنگ آمریکا هم هدف قرار گرفتن جزیره و تاسیساتش را تایید کرد؛ اما ارزیابی خسارت یا تلفات تا این لحظه منتشر نشده است برخلاف برخی ادعاها، این بمب از سوی هواپیمای mc 130 کماندو پرتاب شد، نه b 1b که توانایی حمل آن را ندارد ",
+      "channel": "factnameh",
+      "msg_id": 6691,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1088,
+        1089,
+        1090,
+        1091,
+        1092
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798908181.0,
+      "hash": "38f67b79c6d7bd40d1809279",
+      "norm_text": "تهاجم سنگین موشکی نیروی دریایی سپاه علیه ناوشکن آمریکایی پل همیلتون روابط عمومی نیروی دریایی سپاه با استعانت از قدرت لایزال الهی، رزمندگان دلاور و دریادل نیروی دریایی سپاه پاسداران انقلاب اسلامی، در جریان یک تهاجم سنگین و پرشدت موشکی، ناوشکن آمریکایی پل همیلتون را در فاصله 290 کیلومتری جنوب بندر چابهار هدف قرار دادند قوا، تعقیب، پیگیری و برخورد با متجاوزان، بدون هیچ گونه محدودیت جغرافیایی صورت خواهد گرفت فارس opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543243,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7098
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798908304.0,
+      "hash": "093f84a8096672edd449693e",
+      "norm_text": "برگشتم خونه دیدم بابام نیست، در یک حرکت مهندسی معکوس زنگ زدم بهش االو، معلومه کجااایی؟ شوکه توضیح داد امدم خونه عمه ات، الان زود میام با شک گفتم گوشی بده بهش ببینم، کار دارم باهاش ابلالو",
+      "channel": "sut_tw",
+      "msg_id": 158226,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7099
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798908347.0,
+      "hash": "087c45a96ab5f4b8c866a651",
+      "norm_text": "جزیره فارسی که زدن زمین چمن فوتبال داره musa",
+      "channel": "mamlekate",
+      "msg_id": 105995,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3279
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798908396.0,
+      "hash": "cd0387ba70315cf310327284",
+      "norm_text": "تسنیم آغاز مجدد شلیک موشک ها از ایران به سوی اسراییل opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543244,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7100
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798908444.0,
+      "hash": "486b76ed01901e329020d204",
+      "norm_text": "breaking uk prime minister andy burnham on iran conflict the uk was not involved in these strikes and we do not support them",
+      "channel": "insiderpaper",
+      "msg_id": 46839,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3280
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798908491.0,
+      "hash": "0c2196ee1121b8b33e14e909",
+      "norm_text": "فوری باراک راوید؛ خبرنگار آکسیوس آیت الله مجتبی خامنه ای در حملات دیشب در مشهد کشته شد",
+      "channel": "twitter_neviss",
+      "msg_id": 62831,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3281
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798908601.0,
+      "hash": "0d9f8c67ae3ca9137ada40b3",
+      "norm_text": "حریم هوایی آذربایجان بسته شده است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543245,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7101
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798908764.0,
+      "hash": "872118d4e224b20ca7185d4c",
+      "norm_text": "ملی گلد از ثبت بیش از 22 هزار معامله طلا از آغاز جنگ خبر داد ملی گلد در گزارشی از عملکرد خود از آغاز جنگ تا ساعت 14 امروز، 12 دی ماه 1405، اعلام کرد که 13717 معامله خرید طلا، 8568 معامله فروش طلا و 6254 درخواست برداشت وجه از سوی کاربران یکتا ثبت شده است تعداد معاملات خرید طلا حدود 60 درصد بیشتر از فروش بوده است به گفته این پلتفرم، تمامی درخواست های برداشت وجه در یک چرخه پایا انجام شده اند و خدمات واریز و برداشت ریالی، خریدوفروش طلا و ثبت درخواست تحویل فیزیکی همچنان برقرار است این مجموعه از پیش بینی تمهیدات فنی برای تداوم خدمات در شرایط اختلال اینترنت خبر داده است ملی گلد اعلام کرده اختلال احتم",
+      "channel": "startup360",
+      "msg_id": 10698,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1093
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798908770.0,
+      "hash": "c5651972be2a65ad693bb423",
+      "norm_text": "مسیولان ارشد ایرانی به خبرگزاری رویترز گفته اند محسن رضایی، فرمانده سابق سپاه پاسداران، ممکن است در صورت تایید کشته شدن مجتبی، نقش رهبری را در مدیریت ایران ایفا کند",
+      "channel": "mazene",
+      "msg_id": 125529,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3282
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798908922.0,
+      "hash": "553cfc8ec07d5190c757ac71",
+      "norm_text": "بهترین گزارش جنگی",
+      "channel": "rapkiingnews",
+      "msg_id": 106233,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7102
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798909177.0,
+      "hash": "5ec4b1ca3e7fdddd64d0d00b",
+      "norm_text": "خرجت نیم گیگ کانفیگه",
+      "channel": "rapkiingnews",
+      "msg_id": 106234,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7103
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "rapkiingnews/106080",
-    "officialpersiatwiter/542819",
-    "persiannbloomberg/74781",
-    "persiannbloomberg/74782",
-    "persiannbloomberg/74783",
-    "persiannbloomberg/74784",
-    "persiannbloomberg/74785",
-    "officialpersiatwiter/542820",
-    "sut_tw/158114",
-    "officialpersiatwiter/542821",
-    "shaantaazhgar/12351",
-    "officialpersiatwiter/542822",
-    "koz_lism/31907",
-    "rapkiingnews/106082",
-    "dirty_kids/410925",
-    "dirty_kids/410926",
-    "officialpersiatwiter/542823",
-    "sut_tw/158116",
-    "uttweet/134208",
-    "jebhe_parsi/44290",
-    "persiannbloomberg/74786",
-    "uttweet/134209",
-    "officialpersiatwiter/542825",
-    "uttweet/134210",
-    "negaaraan_ac/13207",
-    "uttweet/134211",
-    "officialpersiatwiter/542826",
-    "officialpersiatwiter/542827",
-    "uttweet/134212",
-    "officialpersiatwiter/542828",
-    "uttweet/134213",
-    "persiannbloomberg/74787",
     "officialpersiatwiter/542829",
     "officialpersiatwiter/542830",
     "bbtoday/99983",
@@ -8084,6 +8056,38 @@
     "insiderpaper/46838",
     "footfun2020/202673",
     "officialpersiatwiter/543238",
-    "sut_tw/158223"
+    "sut_tw/158223",
+    "officialpersiatwiter/543239",
+    "sut_tw/158224",
+    "officialpersiatwiter/543240",
+    "rapkiingnews/106230",
+    "dirty_kids/411139",
+    "dirty_kids/411140",
+    "mamlekate/105993",
+    "footfun2020/202674",
+    "rapkiingnews/106231",
+    "sut_tw/158225",
+    "mamlekate/105994",
+    "chehreye_shahrestan/44948",
+    "officialpersiatwiter/543241",
+    "officialpersiatwiter/543242",
+    "factnameh/6691",
+    "officialpersiatwiter/543243",
+    "sut_tw/158226",
+    "mamlekate/105995",
+    "officialpersiatwiter/543244",
+    "insiderpaper/46839",
+    "footfun2020/202675",
+    "twitter_neviss/62831",
+    "mazene/125528",
+    "officialpersiatwiter/543245",
+    "footfun2020/202676",
+    "startup360/10698",
+    "mazene/125529",
+    "footfun2020/202677",
+    "dirty_kids/411141",
+    "mazene/125530",
+    "rapkiingnews/106233",
+    "rapkiingnews/106234"
   ]
 }
