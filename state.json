@@ -6,15 +6,15 @@
     "iliaen": 4817,
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
-    "bbtoday": 100091,
+    "bbtoday": 100100,
     "vahidonline": 79733,
     "mamlekate": 105971,
-    "twitter_neviss": 62808,
-    "insiderpaper": 46824,
+    "twitter_neviss": 62809,
+    "insiderpaper": 46825,
     "disclosetv": 22554,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125488,
+    "mazene": 125493,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -40,13 +40,13 @@
     "startup360": 10685,
     "wbnet": 108311,
     "nooshdaroo_web": 1872,
-    "sut_tw": 158145,
-    "dirty_kids": 411088,
+    "sut_tw": 158159,
+    "dirty_kids": 411091,
     "jebhe_parsi": 44294,
     "futballbadtv": 275798,
     "rapkiingnews": 106197,
     "koz_lism": 31909,
-    "comentive": 45325,
+    "comentive": 45326,
     "dailyofethnicjokes": 8801,
     "chehreye_shahrestan": 44933,
     "shaantaazhgar": 12379,
@@ -56,251 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134272,
-    "officialpersiatwiter": 543103,
-    "footfun2020": 202657
+    "officialpersiatwiter": 543111,
+    "footfun2020": 202658
   },
   "recent_posts": [
-    {
-      "ts": 1798849360.0,
-      "hash": "43bc6dfe736e57ffa798cca0",
-      "norm_text": "معاون سیاسی، امنیتی و اجتماعی استاندار لرستان 2 نقطه در خرم آباد و بروجرد طی حملات بامداد شنبه محور آمریکایی صهیونی مورد اصابت قرار گرفت بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74933,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2936
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849374.0,
-      "hash": "82211faa862afe33e59b53e8",
-      "norm_text": "نخست وزیر اسراییل، ایزنکوت، درباره ایران پس از ماه ها مذاکره، شرکای آمریکایی ما به این نتیجه رسیدند که مسیر دیپلماتیک با رژیم ایران در این مرحله به پایان رسیده است",
-      "channel": "twitter_neviss",
-      "msg_id": 62787,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2937
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849392.0,
-      "hash": "bfb8222ad37ccb081a0829f0",
-      "norm_text": "صدای انفجار بسیار شدید در تهران شنیده شد ساعت 3 50 جماران opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542943,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6570
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849401.0,
-      "hash": "e53f08b5dc481c9efad81806",
-      "norm_text": "گادی آیزنکوت، نخست وزیر اسراییل، شنبه 12 دی اعلام کرد اسراییل و آمریکا عملیات مشترک، دقیق و متمرکزی را با هدف تضعیف چشمگیر و بلندمدت توانمندی های هسته ای و نظامی جمهوری اسلامی آغاز کرده اند آیزنکوت گفت پس از ماه ها مذاکره، آمریکا به این نتیجه رسید که مسیر دیپلماتیک با جمهوری اسلامی در مقطع کنونی به بن بست رسیده است او افزود جمهوری اسلامی هم زمان تلاش های خود را برای دستیابی به توان هسته ای و تسلیحات کشتارجمعی شتاب بخشیده بود نخست وزیر اسراییل تاکید کرد نیروهای نظامی آمریکا و اسراییل بار دیگر شانه به شانه یکدیگر خواهند جنگید و برای تبدیل دستاوردهای نظامی به دستاوردهای راهبردی و دیپلماتیک بلندمد",
-      "channel": "vahidonline",
-      "msg_id": 79679,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2938,
-        2939
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849418.0,
-      "hash": "58ac941023a239184a237301",
-      "norm_text": "پیگیری های خبرنگار فارس در مشهد حاکی است در حمله دشمن آمریکایی صهیونی به این شهر تا این لحظه 20 نفر مجروح شده اند و 2 نفر نیز به شهادت رسیده اند",
-      "channel": "mazene",
-      "msg_id": 125435,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2940
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849425.0,
-      "hash": "e2cef083bc1545a99d75bc8f",
-      "norm_text": "نخست وزیر اسراییل، ایزنکوت، درباره ایران ممکن است این کار طولانی باشد، اما ما مصمم هستیم هدف ما برچیدن یک تهدید جدی و گشودن دریچه ای به سوی تغییر راهبردی مثبت است",
-      "channel": "twitter_neviss",
-      "msg_id": 62788,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2941
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849446.0,
-      "hash": "c8d9397853465bca81010941",
-      "norm_text": "ساعت 03 52 صبح شنبه؛ ورودی تونل سایت موشکی داراب فارس هدف اصابت موشک قرار گرفت این ورودی در سمت روستای زین آباد داراب بود",
-      "channel": "iliaen",
-      "msg_id": 4795,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2942
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849456.0,
-      "hash": "bce7e2abf7c5b14630f82733",
-      "norm_text": "طبق گزارش نیویورک تایمز، خانه های چهار مقام ارشد ایرانی، از جمله معاون اول رییس جمهور، محمد رضا عارف، رییس مجلس، محمد باقر قالیباف، رییس قوه قضاییه، غلام حسین محسنی اژه ای، و وزیر کشور، اسکندر مومنی، در این حملات مورد هدف قرار گرفتند",
-      "channel": "mazene",
-      "msg_id": 125436,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2943
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849460.0,
-      "hash": "d297574bf5af912c5c3b8a87",
-      "norm_text": "نخست وزیر اسراییل، ایزنکوت، درباره ایران همچنین می خواهم پیامی به دشمنان اسراییل در شمال، جنوب و شرق بدهم اشتباهات گذشته را تکرار نکنید و ما را دست کم نگیرید",
-      "channel": "twitter_neviss",
-      "msg_id": 62789,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2944
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849479.0,
-      "hash": "81b91e3fd1d566b8e56682da",
-      "norm_text": "فرودگاه پیام دوباره 3 53 3 53 صدای جنگنده و انفجار نسبتا نزدیک غرب تهران",
-      "channel": "mamlekate",
-      "msg_id": 105927,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2945
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849491.0,
-      "hash": "fd618a808847fb9797bb56f0",
-      "norm_text": "آیزنکوت هر هدفی که باعث ماندگاری ستون های جمهوری اسلامی باشد را هدف قرار خواهیم داد وزیر دفاع دولت آیزنکوت تمام اهداف حملات ما محقق خواهد شد و حملات چند مرحله ای خواهد بود",
-      "channel": "dirty_kids",
-      "msg_id": 411019,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6571
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849506.0,
-      "hash": "a1d20df9fb1d955a9423f622",
-      "norm_text": "واشینگتن پست شنبه 12 دی به نقل از یک مقام آمریکایی گزارش داد ده ها هواپیمای نظامی آمریکا، از جمله بمب افکن های دوربرد بی 1 و انواع جنگنده های نیروی هوایی و دریایی این کشور، در حملات جدید علیه جمهوری اسلامی مشارکت داشته اند این مقام آمریکایی به دلیل نداشتن مجوز گفت وگو با رسانه ها، به شرط فاش نشدن نامش با واشینگتن پست گفت وگو کرده است",
-      "channel": "vahidonline",
-      "msg_id": 79680,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2946
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849513.0,
-      "hash": "340fbe24f1af37b8937b0df9",
-      "norm_text": "برخی اخبار تایید نشده از انفجار در دبی خبر می دهند انتخاب opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542945,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6572
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849531.0,
-      "hash": "7e0c9e97e2b7ed56525a57f8",
-      "norm_text": "نخست وزیر اسراییل، آیزنکوت، درباره ایران روزهای پیش رو چالش برانگیز خواهند بود",
-      "channel": "twitter_neviss",
-      "msg_id": 62790,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2947
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849567.0,
-      "hash": "ae01b00c50c75899dfe84939",
-      "norm_text": "سلام بعضی از مردم میگن اصفهان صدای موشکه ولی اینطور نیست صدای پرواز در سطح پایین هواپیما هستش کرمان هم از ساعت 3وربع تا 3 40همش صدای جنگنده تو سطح پایین بود",
-      "channel": "mamlekate",
-      "msg_id": 105929,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2948
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849584.0,
-      "hash": "63e5d00e2584d065fc8c33d9",
-      "norm_text": "گردان امام حسین در رودسر گیلان بمباران شد",
-      "channel": "dirty_kids",
-      "msg_id": 411020,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6573
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849596.0,
-      "hash": "a5d2e1f8216cebadf6bab170",
-      "norm_text": "پشت فارسکو مهرآباد ساعت 3 52 تقریبا نمیدونم چی بود این پشت فارسکو رو 4 بار زد مجدد",
-      "channel": "mamlekate",
-      "msg_id": 105930,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2949
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849618.0,
-      "hash": "976341e83ec5222b73f83aa1",
-      "norm_text": "بیشتر سرورا بگا رفت",
-      "channel": "rapkiingnews",
-      "msg_id": 106164,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6574
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849621.0,
-      "hash": "c904c6f40b9a2aec36e1f69f",
-      "norm_text": "شبکه کان اسراییل مقام ارشد اسراییلی گفت حمله به ایران در جریان دیدار آیزنکوت و ترامپ در مارالاگو مورد توافق قرار گرفت پنجشنبه گذشته، کابینه به نخست وزیر آیزنکوت و وزیر جنگ لیبرمن اختیار داد تا زمان آغاز عملیات را تعیین کنند جزییات و شروط نهایی عملیات نیز در جریان تماس تلفنی ترامپ و آیزنکوت در همان روز نهایی شد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542946,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6575
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849626.0,
-      "hash": "a361efaf720eda60b485efdd",
-      "norm_text": "منابع عبری محسن رضایی ترور شد",
-      "channel": "shaantaazhgar",
-      "msg_id": 12376,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6576
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798849635.0,
       "hash": "385543e3f58ee9e78b1168bc",
@@ -6082,46 +5841,249 @@
         6870
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798880713.0,
+      "hash": "84f0d5ce4fe61eac9688d531",
+      "norm_text": "",
+      "channel": "comentive",
+      "msg_id": 45326,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6871
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798881004.0,
+      "hash": "ca116998b9c5ee2d498137fb",
+      "norm_text": "حیوانات در حال انقراض آینده مشخص تری دارن تا ایرانی cʜɪʜɪʀᴏ",
+      "channel": "sut_tw",
+      "msg_id": 158150,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6872
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798881017.0,
+      "hash": "716aa734318482583fd493a1",
+      "norm_text": "سرلشکر احمد وحیدی باز هم صدای عجز و لابه هایتان را برای پایان جنگ خواهیم شنید",
+      "channel": "mazene",
+      "msg_id": 125489,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3164
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798881076.0,
+      "hash": "8d54d009f423825e96bd8209",
+      "norm_text": "ربات وی پی ان هایی که کار میکنند الان قیمت جدید گذاشتند هر گیگ یک میلیون و پانصد هزار تومان 12 دی 1405",
+      "channel": "bbtoday",
+      "msg_id": 100099,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3165
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798881121.0,
+      "hash": "4b0c29ae18890c881aed9b20",
+      "norm_text": "شرکت قطر انرژی تمامی فعالیت های خود را در بنادر راس لفان و مسیعید تا اطلاع ثانوی به حالت تعلیق درآورده است این شرکت دلیل این تصمیم را تهدید مستقیم علیه بنادر منطقه اعلام کرده است به تمامی شناورها، از جمله نفتکش ها و کشتی های حامل گاز، دستور داده شده است فورا بنادر را ترک کنند انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543105,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6873
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798881304.0,
+      "hash": "352ffc27c6920e7cf7281b63",
+      "norm_text": "میوزاده",
+      "channel": "sut_tw",
+      "msg_id": 158151,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6874
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798881554.0,
+      "hash": "b19137d0cb085ee28b4a2dc8",
+      "norm_text": "breaking china condemns us israeli strikes on iran foreign ministry follow",
+      "channel": "insiderpaper",
+      "msg_id": 46825,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3166
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798881604.0,
+      "hash": "8151d6a3ac8686606ad41feb",
+      "norm_text": "جوری که من راحت خوابیده بودم و مطمین بودم اینجا رو هیچوقت نمیزنن از اینجا جنگ رو شروع کردن سایه",
+      "channel": "sut_tw",
+      "msg_id": 158152,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6875
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798881904.0,
+      "hash": "4bd8f5e9532ca0ba87a07dcc",
+      "norm_text": "شهادت کامران دانشجو وزیر اسبق علوم در پی تجاوز آمریکا و اسراییل پیام تسلیت سیمایی صراف در پی شهادت وزیر اسبق علوم وزیر علوم، تحقیقات و فناوری در پیامی شهادت دکتر کامران دانشجو، وزیر اسبق علوم، تحقیقات و فناوری و خانواده وی را تسلیت گفت و این اقدام را محکوم کرد ایسنا opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543108,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6877
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798881788.0,
+      "hash": "d460691e07f0c91edaa287c3",
+      "norm_text": "طبق گزارش axios، کاخ سفید، بلافاصله پس از آغاز عملیات، پیام های محرمانه به ایران ارسال کرد و از آن ها خواست تا از تشدید جنگ خودداری کنند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543107,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6876
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798881904.0,
+      "hash": "16fd590ea63f23974216ed0b",
+      "norm_text": "هر رفرشی که می کنم انتظار دارم نرفرشه این آدرهند",
+      "channel": "sut_tw",
+      "msg_id": 158153,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6878
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798882141.0,
+      "hash": "ffe1a8641569ede177227a6a",
+      "norm_text": "pپاکستان آماده میزبانی مجدد از آمریکا و ایران برای برگزاری مذاکرات هستیم فرمانده نیروی دریایی پاکستان با تاکید بر ضرورت باز ماندن مسیرهای دریایی برای تمامی کشورها، اعلام کرد که اسلام آباد آمادگی دارد بار دیگر میزبان مذاکرات میان آمریکا و ایران باشد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543109,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6879
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798882217.0,
+      "hash": "50c8a388e29a900f998c9949",
+      "norm_text": "ترامپ هم مثل ولدمورت وایمیسه پایان ترم تحصیلی حمله کنه 𝕶",
+      "channel": "sut_tw",
+      "msg_id": 158154,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6880
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798882321.0,
+      "hash": "6125a6e941a87592e4fbede7",
+      "norm_text": "تعطیلی مسابقات و اردوی تیم های ورزشی تا اطلاع ثانوی در پی حملات اخیر آمریکا و اسراییل به کشورمان و با توجه به شرایط موجود، معاونت توسعه ورزش قهرمانی و حرفه ای وزارت ورزش و جوانان از توقف برگزاری اردوهای تیم های ورزشی و مسابقات ورزشی در سراسر کشور تا اطلاع ثانوی خبر داد این تصمیم با هدف حفظ سلامت و امنیت ورزشکاران، مربیان، عوامل اجرایی و سایر اعضای جامعه ورزش کشور و متناسب با شرایط جاری اتخاذ شده است زمان ازسرگیری فعالیت اردوهای تیم های ورزشی و برگزاری مسابقات، با بررسی شرایط و تصمیم گیری معاونت توسعه ورزش قهرمانی و حرفه ای وزارت ورزش و جوانان، متعاقبا اعلام خواهد شد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543110,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6881
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798882383.0,
+      "hash": "aaf9e18d144590c591bc3b7d",
+      "norm_text": "شیطان اگه تصویر داشت",
+      "channel": "dirty_kids",
+      "msg_id": 411089,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6882
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798882383.0,
+      "hash": "4f3a17ef97e6b66346eaa4c7",
+      "norm_text": "بریم زیر میز دوازده تا کانفیگ بخوریم حالا حشمت کرایست",
+      "channel": "sut_tw",
+      "msg_id": 158156,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6883
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798882384.0,
+      "hash": "d7e8656d40a66ef8a84c0ef5",
+      "norm_text": "این بلاگرای تن لش چرا اینجورین؟یکی دیگه پی عشقو حال و تفریح بوده اجلش سر میرسه بعد اون باید مردم ایرانو حلال کنه؟",
+      "channel": "dirty_kids",
+      "msg_id": 411090,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6884
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798882530.0,
+      "hash": "22939e84156ea43bf2c565a1",
+      "norm_text": "وضعیت sana 𖹭",
+      "channel": "sut_tw",
+      "msg_id": 158158,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6885
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798882558.0,
+      "hash": "4dc7ca9e20a7abe5cabcd13a",
+      "norm_text": "باز شروع شد بهرادولوژی",
+      "channel": "sut_tw",
+      "msg_id": 158159,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6886
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798882726.0,
+      "hash": "e0726bbb03db839f1b72fbfe",
+      "norm_text": "استانداری مرکزی ایران مجتمع پتروشیمی شازند هدف پرتابه های دشمن قرار گرفت opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543111,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6887
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "mohem_mat/148768",
-    "officialpersiatwiter/542703",
-    "sut_tw/158048",
-    "dirty_kids/410872",
-    "dirty_kids/410873",
-    "mohem_mat/148769",
-    "officialpersiatwiter/542704",
-    "mazene/125341",
-    "officialpersiatwiter/542705",
-    "insiderpaper/46810",
-    "dirty_kids/410874",
-    "dirty_kids/410875",
-    "negaaraan_ac/13202",
-    "officialpersiatwiter/542706",
-    "rapkiingnews/106033",
-    "jebhe_parsi/44279",
-    "officialpersiatwiter/542711",
-    "officialpersiatwiter/542712",
-    "mazene/125342",
-    "officialpersiatwiter/542713",
-    "uttweet/134170",
-    "koz_lism/31894",
-    "officialpersiatwiter/542714",
-    "rapkiingnews/106034",
-    "officialpersiatwiter/542715",
-    "dirty_kids/410876",
-    "dirty_kids/410877",
-    "koz_lism/31895",
-    "officialpersiatwiter/542716",
-    "dailyofethnicjokes/8780",
-    "comentive/45310",
-    "comentive/45311",
-    "officialpersiatwiter/542717",
-    "koz_lism/31896",
-    "rapkiingnews/106035",
-    "koz_lism/31897",
-    "comentive/45312",
     "factnameh/6689",
     "jebhe_parsi/44280",
     "jebhe_parsi/44281",
@@ -8084,6 +8046,43 @@
     "mazene/125488",
     "officialpersiatwiter/543103",
     "mamlekate/105971",
-    "sut_tw/158145"
+    "sut_tw/158145",
+    "sut_tw/158146",
+    "comentive/45326",
+    "sut_tw/158148",
+    "bbtoday/100092",
+    "sut_tw/158149",
+    "bbtoday/100098",
+    "officialpersiatwiter/543104",
+    "sut_tw/158150",
+    "mazene/125489",
+    "mazene/125490",
+    "bbtoday/100099",
+    "officialpersiatwiter/543105",
+    "officialpersiatwiter/543106",
+    "sut_tw/158151",
+    "mazene/125491",
+    "mazene/125492",
+    "bbtoday/100100",
+    "insiderpaper/46825",
+    "footfun2020/202658",
+    "sut_tw/158152",
+    "mazene/125493",
+    "officialpersiatwiter/543107",
+    "officialpersiatwiter/543108",
+    "sut_tw/158153",
+    "officialpersiatwiter/543109",
+    "sut_tw/158154",
+    "sut_tw/158155",
+    "twitter_neviss/62809",
+    "officialpersiatwiter/543110",
+    "dirty_kids/411089",
+    "sut_tw/158156",
+    "dirty_kids/411090",
+    "dirty_kids/411091",
+    "sut_tw/158157",
+    "sut_tw/158158",
+    "sut_tw/158159",
+    "officialpersiatwiter/543111"
   ]
 }
