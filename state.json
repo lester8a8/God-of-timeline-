@@ -3,18 +3,18 @@
     "durov": 584,
     "telegram": 460,
     "channel1": 57,
-    "iliaen": 4820,
+    "iliaen": 4821,
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
-    "bbtoday": 100102,
-    "vahidonline": 79766,
-    "mamlekate": 105995,
-    "twitter_neviss": 62832,
-    "insiderpaper": 46839,
-    "disclosetv": 22576,
+    "bbtoday": 100109,
+    "vahidonline": 79767,
+    "mamlekate": 105997,
+    "twitter_neviss": 62833,
+    "insiderpaper": 46840,
+    "disclosetv": 22577,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125531,
+    "mazene": 125536,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6691,
@@ -37,329 +37,29 @@
     "narimangharib": 1943,
     "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
-    "startup360": 10698,
+    "startup360": 10699,
     "wbnet": 108311,
     "nooshdaroo_web": 1873,
-    "sut_tw": 158230,
-    "dirty_kids": 411142,
+    "sut_tw": 158237,
+    "dirty_kids": 411145,
     "jebhe_parsi": 44298,
     "futballbadtv": 275798,
-    "rapkiingnews": 106238,
+    "rapkiingnews": 106245,
     "koz_lism": 31910,
     "comentive": 45331,
     "dailyofethnicjokes": 8810,
-    "chehreye_shahrestan": 44952,
-    "shaantaazhgar": 12391,
+    "chehreye_shahrestan": 44961,
+    "shaantaazhgar": 12392,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134274,
-    "officialpersiatwiter": 543250,
-    "footfun2020": 202677
+    "officialpersiatwiter": 543257,
+    "footfun2020": 202678
   },
   "recent_posts": [
-    {
-      "ts": 1798864386.0,
-      "hash": "559267ffa599d4115847feab",
-      "norm_text": "آموزش وپرورش مدارس سراسر ایران غیرحضوری و ادارات استان تهران دورکار شدند وزارت آموزش وپرورش در پی حملات آمریکا و اسراییل به ایران اعلام کرد فعالیت آموزشی تمامی مدارس کشور، در همه مقاطع و هر دو نوبت صبح و عصر شنبه 12 دی، غیرحضوری خواهد بود و تمامی امتحانات این روز لغو می شود بر اساس این اطلاعیه، از یکشنبه 13 دی، تصمیم گیری درباره نحوه فعالیت مدارس و برگزاری امتحانات، متناسب با شرایط هر استان و در سطح استانی انجام خواهد شد استاندار تهران نیز اعلام کرد ادارات، وزارتخانه ها، سازمان ها و دستگاه های اجرایی مستقر در استان تهران از شنبه 12 دی تا اطلاع ثانوی به صورت دورکاری فعالیت خواهند کرد",
-      "channel": "vahidonline",
-      "msg_id": 79721,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3112
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798864614.0,
-      "hash": "908fa6db4faa7bd8feb567fc",
-      "norm_text": "پیام های دریافتی وحید جان خرمشهر همچنان دارن میزنن صدا خیلی وحشتناکه خونه داره می لرزه سلام وحید جان خرمشهر چندین صدای انفجار همین الان ساعت 7 58 خرمشهرو الان زدن فکر کنم طرفای ساحلی بوده مطمین نیستم ولی خیلی نزدیک بود ساعت 7 55 دقیقه انفجار های مهیب در خرمشهر",
-      "channel": "vahidonline",
-      "msg_id": 79722,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3113
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798864745.0,
-      "hash": "fe583f158d9f5e491ad40762",
-      "norm_text": "دیگه تردیدی نمونده و همه ی فرضیه ها تایید شدن پایان نامه ی من تو بانک اهداف اسراییله alirezā",
-      "channel": "uttweet",
-      "msg_id": 134259,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6764
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798864824.0,
-      "hash": "d729d19f80ff658a1ae94487",
-      "norm_text": "نقطه ای در اطراف شهر خرمشهر مجددا مورد حمله موشکی قرار گرفت معاون امنیتی و انتظامی استانداری خوزستان از حمله موشکی مجدد دشمن آمریکایی اسراییلی به نقطه ای در اطراف شهر خرمشهر خبر داد پیش از این نیز در پی حمله موشکی آمریکا، نقاطی از استان خوزستان در شهرهای اهواز، اندیمشک، خرمشهر، دزفول و رامشیر مورد اصابت موشک قرار گرفت اخبار تکمیلی متعاقبا اطلاع رسانی خواهد شد ایسنا opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543035,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6765
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798864935.0,
-      "hash": "d4147911fcc36b699223b74b",
-      "norm_text": "پست اکانت سنتکام، ترجمه ماشین نیروهای آمریکایی با ازسرگیری عملیات خشم حماسی ، اهداف نظامی ایران را آماج حملات شدید قرار می دهند centcom",
-      "channel": "vahidonline",
-      "msg_id": 79723,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3114
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798864989.0,
-      "hash": "f09526acc60747892c7889ad",
-      "norm_text": "پروکسی",
-      "channel": "dirty_kids",
-      "msg_id": 411077,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6766
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798865041.0,
-      "hash": "c62b4a36a5ef2ce78e891198",
-      "norm_text": "آژیرهای هشدار بار دیگر در تل آویو و بخش های گسترده ای از فلسطین اشغالی به صدا در آمد مهر opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543036,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6767
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798865042.0,
-      "hash": "fcb4286a5724f5194c797e9a",
-      "norm_text": "وضعیت پایان نامه من 3 جنگ 0 دفاع maryam",
-      "channel": "uttweet",
-      "msg_id": 134260,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6768
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798865527.0,
-      "hash": "08e57c676f25c240f41a693e",
-      "norm_text": "دوستان با خیال راحت بخوابید پدافندا فعالن؛ نسبت به قدیمیش لول آپ شده",
-      "channel": "dirty_kids",
-      "msg_id": 411078,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6770
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798865761.0,
-      "hash": "e835fd4790d64b6c052861b3",
-      "norm_text": "ادارات البرز دور کار شدند مهر opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543039,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6771
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798865878.0,
-      "hash": "0e5d0d8aed0e12a657f9b93c",
-      "norm_text": "سپاه از ساعت 17 امروز 12 دی ماه 1405 به وقت تهران، پهلوگیری نفتکش ها در اسکله های نفتی خلیج فارس و دریای عمان ممنوع است بسم الله القاصم الجبارین فمن اعتدی علیکم فاعتدوا علیه بمثل مااعتدی علیکم دشمن بزدل و ناتوان از رویارویی نظامی، در حملات شب گذشته خود تعدادی از شخصیت های غیرنظامی علمی و سیاسی و همچنین زیرساخت های غیرنظامی شامل پل و پست های برق را هدف قرار داده است این حق مسلم ماست که برابر فرمان قرآنی، متقابلا اهداف زیرساختی را هدف قرار دهیم در این مرحله ابلاغ می کنیم که از ساعت 17 امروز 12 دی ماه 1405 به وقت تهران، پهلوگیری نفتکش ها در اسکله های نفتی خلیج فارس و دریای عمان ممنوع است و هر اسک",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543040,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6772
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798865949.0,
-      "hash": "b0eebf9a9044b80cf51c88ce",
-      "norm_text": "breaking iran s state media confirms that saeed jalili a senior adviser to supreme leader mojtaba khamenei is dead following a joint u s israeli airstrike in tehran",
-      "channel": "insiderpaper",
-      "msg_id": 46814,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3115
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798865997.0,
-      "hash": "8b8d0b7239acff2cdd7fc857",
-      "norm_text": "اینترنت داغونه مرتب این پیام برام میاد",
-      "channel": "dirty_kids",
-      "msg_id": 411079,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6773
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798866061.0,
-      "hash": "796f9b70cda9a396026da07f",
-      "norm_text": "یک هشدار اضطراری در قبرس به دلیل تهدید امنیتی در حال وقوع ارسال شد پایگاه هوایی آکروتیری raf هدف حمله قرار گرفته است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543041,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6774
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798866241.0,
-      "hash": "c49541482392496db6a13913",
-      "norm_text": "استانداری 13 نفر شهید و بیش از 20 تن مجروح در استان فارس معاون سیاسی، امنیتی و اجتماعی استاندار فارس مرکزی از دانشگاه شیراز که یک مرکز علمی و پژوهشی است، هدف قرار گرفت که خوشبختانه دانشجویان آسیبی ندیدند در پی حمله بامداد امروز دشمن اسراییلی آمریکایی به محل تجمع کامیون های حمل بار کربنات سدیم کاوه در فیروزآباد، متاسفانه تاکنون 13 نفر به شهادت رسیده و 20 نفر مجروح شده اند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543042,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6775
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798866317.0,
-      "hash": "c3c96274aeed00721c13f658",
-      "norm_text": "محسن رضایی نقاطی رو که دشمن باورش نمیشه ما اون ها رو شناسایی کردیم، هدف قرار خواهیم داد",
-      "channel": "vahidonline",
-      "msg_id": 79724,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3116
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798866381.0,
-      "hash": "9170e8394f86eba8e83663ff",
-      "norm_text": "breaking iran s internet connectivity has plunged amid the u s israeli military strikes netblocks reports",
-      "channel": "insiderpaper",
-      "msg_id": 46815,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3117
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798866413.0,
-      "hash": "533142e6358d6df168721de6",
-      "norm_text": "محسن رضایی آن چنان مشتی بر دهان دشمن خواهیم زد که در تاریخ نظیر آن را ندیده باشد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543043,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6776
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798866727.0,
-      "hash": "1479917e593752531fc80c89",
-      "norm_text": "برای روز مبادا بود انگار روز مبادا رسید نگاران در بله",
-      "channel": "negaaraan_ac",
-      "msg_id": 13210,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        1075
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798867081.0,
-      "hash": "404ea9ef10911553fe524868",
-      "norm_text": "just in israeli military says it has begun a new wave of strikes on iran s ballistic missile arsenal and air defense systems",
-      "channel": "disclosetv",
-      "msg_id": 22554,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3120
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798867021.0,
-      "hash": "53a34457af131e9c84b31f77",
-      "norm_text": "ادارات سیستان و بلوچستان با یک سوم ظرفیت فعالیت می کنند دبیرخانه شورای اداری استان سیستان و بلوچستان با صدور اطلاعیه ای اعلان کرد که تمامی ادارات این استان تا اطلاع ثانوی با یک سوم ظرفیت نیروی انسانی فعالیت خود را ادامه خواهند داد مهر opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543046,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6777
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798867052.0,
-      "hash": "cbad2b2fdee46da2959af6bf",
-      "norm_text": "now former cia director mike pompeo on iran war i ve seen the target list for years the irgc is a couple hundred thousand people strong we should stay there until we complete that task where we free the iranian people",
-      "channel": "disclosetv",
-      "msg_id": 22553,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3119
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798867143.0,
-      "hash": "47b38b778a2d7da48766ddd1",
-      "norm_text": "صدای انفجاری مهیب در جبل علی، نزدیک دروازه وصل، دبی شنیده شد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543047,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6778
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798867209.0,
-      "hash": "a261bf5fcc07668342520468",
-      "norm_text": "ایران سرزمین شگفت آوری است تاریخ او از نظر رنگارنگی و گوناگونی کم نظیر است بزرگ ترین مردان و پست ترین مردان در این آب و خاک پرورده شده اند حوادثی که بر سر ایران آمده، بدان گونه است که در خور کشور برگزیده و بزرگی است فتح های درخشان داشته است و شکست های شرم آور، مصیبت های بسیار و کامروایی های بسیار گویی روزگار همۀ بلاها و بازی های خود را بر ایران آزموده است او را بارها لب پرتگاه برده و باز از افتادن بازش داشته ایران، شاید سخت جان ترین کشورهای دنیاست دوره هایی بوده است که با نیمه جانی زندگی کرده، اما از نفس نیفتاده؛ و چون بیمارانی که می خواهند نزدیکان خود را بیازمایند، درست در همان لحظه که همه از",
-      "channel": "negaaraan_ac",
-      "msg_id": 13211,
-      "target": "-1005662011798",
-      "sent_msg_ids": [
-        1076
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798867261.0,
-      "hash": "7ce4820aa6f2d2b752c1acf2",
-      "norm_text": "مرحله دوم عملیات فجر ارتش؛ حمله پهپادی ارتش به پایگاه المنهاد امارات ارتش جمهوری اسلامی ایران با صدور دومین اطلاعیه، از ادامه حملات پهپادی علیه پایگاه های دشمن آمریکایی صهیونی، خبر داد به گزارش روابط عمومی ارتش، متن اطلاعیه ارتش جمهوری اسلامی ایران به این شرح است بسم الله الرحمن الرحیم ملت بزرگ و قهرمان ایران با استعانت از خدای متعال، مرحله دوم عملیات فجر ارتش جمهوری اسلامی ایران با حمله انبوه پهپادهای رزمی انهدامی به رادارها و تاسیسات دشمن آمریکایی صهیونی در پایگاه المنهاد امارات اجرا شد ارتش جمهوری اسلامی ایران در این اطلاعیه تاکید کرده است، اهداف به روز شده نقاط استقرار پایگاه های دشمن آمری",
-      "channel": "officialpersiatwiter",
-      "msg_id": 543048,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6779
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798867441.0,
       "hash": "d5067367ad75801cf5f15913",
@@ -5794,16 +5494,16 @@
       "has_media": false
     },
     {
-      "ts": 1798908491.0,
-      "hash": "0c2196ee1121b8b33e14e909",
-      "norm_text": "فوری باراک راوید؛ خبرنگار آکسیوس آیت الله مجتبی خامنه ای در حملات دیشب در مشهد کشته شد",
-      "channel": "twitter_neviss",
-      "msg_id": 62831,
+      "ts": 1798911175.0,
+      "hash": "bd94870f8b85814c170bd613",
+      "norm_text": "توییت ترامپ آیت الله، مجتبی خامنه ای، درگذشتند، به همراه تعداد زیادی از بالاترین رتبه ترین ژنرال هایشان آیت الله، شخصیتی بودند که بیشترین مسیولیت را در قبال کمپین رو به رشد خشونت، سرکوب، تروریسم، قتل، توطیه های مرگبار، قتل عام و برنامه های توسعه سلاح های شیمیایی، بیولوژیکی و هسته ای در ایران داشتند، و در تمام این موارد، هدف آن ها آمریکایی ها و مقامات ارشد آمریکایی بود مرگ ایشان، یک پیروزی نظامی عظیم و یک پیروزی برای جهان است این، به وضوح، بزرگ ترین و مهم ترین لحظه جنگ است از توجه شما به این موضوع سپاسگزارم",
+      "channel": "mazene",
+      "msg_id": 125533,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        3281
+        3293
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798908601.0,
@@ -6080,58 +5780,309 @@
         3292
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798911015.0,
+      "hash": "b623aab330d32ef5a8bca94f",
+      "norm_text": "حافظ هفتصد سال پیش این شعر رو سر وده چه جورها که کشیدند بلبلان از دی به بوی آن که دگر نوبهار بازآید saeid vafa",
+      "channel": "sut_tw",
+      "msg_id": 158232,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7117
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798911041.0,
+      "hash": "a1b57a5e4239e32a573d2ef4",
+      "norm_text": "کس ننه ها نذاشتن سردار بیاد استقلال نه میبخشیم نه فراموش میکنیم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44953,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7118
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798911089.0,
+      "hash": "4cf56cbf0e5b59861fc682bb",
+      "norm_text": "الان اگه خود ترامپ هم بیاد امضا بده که نمی خواد فعلا به ایران حمله کنه یه سری رسانه مثل واشینگتن پست جو می دن که نه، می خواد حمله کنه وا بدید دیگه",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44954,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7119
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798911187.0,
+      "hash": "f9129e4c6d9346bd82f9bf05",
+      "norm_text": "just in trump posts that iran s supreme leader mojtaba khamanei has been assassinated source",
+      "channel": "disclosetv",
+      "msg_id": 22577,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3294
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798911212.0,
+      "hash": "1bd03c41b004e864d0538c4d",
+      "norm_text": "مخاطبان موسیقی هوش مصنوعی در اسپاتیفای 42 درصد کاهش یافتند تعداد شنوندگان ماهانه 19 هنرمند پرمخاطب موسیقی تولیدشده با هوش مصنوعی در اسپاتیفای از 30 3 میلیون به 17 6 میلیون نفر رسیده است داده های وب سایت soulless music نشان می دهند تنها یکی از این هنرمندان از ماه ژوین افزایش مخاطب داشته است پرمخاطب ترین هنرمند این گروه با نام mikeeysmind فعالیت می کند که بخش عمده مخاطبان خود را از طریق بازخوانی یکی از آثار استرومای، خواننده بلژیکی، با هوش مصنوعی جذب کرده است با وجود استقبال اولیه از این اثر، تعداد شنوندگان این هنرمند نیز 20 درصد کاهش یافته است نکته قابل توجه این است که کاهش تعداد شنوندگان این 1",
+      "channel": "startup360",
+      "msg_id": 10699,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1094
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798911304.0,
+      "hash": "a9652a4ac6585178d43b240f",
+      "norm_text": "به خودت میای میبینی اینترنتی که کل زندگیت بهش بنده قطعه مایا",
+      "channel": "sut_tw",
+      "msg_id": 158233,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7120
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798911389.0,
+      "hash": "3e61cacff79f4557236a0f48",
+      "norm_text": "تموم شد؟",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44957,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7121
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798911768.0,
+      "hash": "bdb89f99687aebc23fa9e4cd",
+      "norm_text": "ولی همین باعث میشه که حرف ترامپو تایید کنه که مرده",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44960,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7122
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798911795.0,
+      "hash": "fc30f28964b823f311a26111",
+      "norm_text": "عراق 3 روز عزای عمومی اعلام کرد در پی حملات ارتش آمریکا به مناطق مختلف عراق و شهادت بیش از 40 شهروند این کشور، دولت بغداد 3 روز عزای عمومی اعلام کرد تسنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543253,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7123
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798911903.0,
+      "hash": "be66dad59186dbae180ecb02",
+      "norm_text": "قرار بود 7 صبح پاشم درس بخونم ولی 7 صبح خوابیدم ایران عالیه حتما نصب کنید تا با دقیق ترین ورژن برنامه ریزی بتونید آشنا بشید stargirl",
+      "channel": "sut_tw",
+      "msg_id": 158235,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7124
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912032.0,
+      "hash": "fe1c7d2c584cfeab049925f5",
+      "norm_text": "ولی من هنوز صدای آقا مجتبی رو نشنیده بودم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44961,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7125
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912149.0,
+      "hash": "52c6ab6870bae787a96f3006",
+      "norm_text": "کارزار اسراییل علیه ایران دستکم 3 هفته طول خواهد کشید هیلل بیتون،خبرنگار شبکه 14 اسراییل",
+      "channel": "bbtoday",
+      "msg_id": 100103,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3295
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798912175.0,
+      "hash": "8936cbc9130d46a4baaec939",
+      "norm_text": "ادعای ترامپ امشب هم برای ایران شب سختی خواهد بود opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543255,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7126
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912204.0,
+      "hash": "401bdfdd7e87a67232f2ec39",
+      "norm_text": "اقا پسر اگر مهندسی سلام i 330",
+      "channel": "sut_tw",
+      "msg_id": 158236,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7127
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912239.0,
+      "hash": "a84c24aadbebd225e0829895",
+      "norm_text": "فوری فاکس نیوز درباره ترامپ امشب، امشب برای ایران سخت خواهد بود 21 15 تهران 1405 10 12 مشاهده خبر اصلی",
+      "channel": "bbtoday",
+      "msg_id": 100105,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3296
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912239.0,
+      "hash": "22d2430da217bc501b3d24b7",
+      "norm_text": "فوری دفتر نخست وزیر اسراییل آیزنکوت با ترامپ تماس گرفت و او را از کشته شدن رهبر ایران در حمله اولیه مطلع کرد 21 15 تهران 1405 10 12 مشاهده خبر اصلی",
+      "channel": "bbtoday",
+      "msg_id": 100106,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3297
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912239.0,
+      "hash": "2c0ade537b2f090bb5c35b59",
+      "norm_text": "فوری ترامپ به فاکس نیوز گفت برنامه ریزی برای حمله به ایران ماه ها طول کشید و این امکان را فراهم کرد که کارکنان سفارت آمریکا قبل از حملات ایران تخلیه شوند 21 19 تهران 1405 10 12 مشاهده خبر اصلی",
+      "channel": "bbtoday",
+      "msg_id": 100107,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3298
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912319.0,
+      "hash": "1a4cd40cca6bd6f2be9d4e3f",
+      "norm_text": "وزیر خارجه اسراییل، یایر لاپید ما نمی دانیم که آیا مجتبی خامنه ای زنده است یا خیر",
+      "channel": "bbtoday",
+      "msg_id": 100108,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3299
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912375.0,
+      "hash": "4c8b66da3e5cef3129d87c29",
+      "norm_text": "به به",
+      "channel": "footfun2020",
+      "msg_id": 202678,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7128
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912594.0,
+      "hash": "ede415d36db81a327ffb5e6c",
+      "norm_text": "ترامپ درباره ایران مقامات ایرانی با ما تماس گرفته اند و از ما خواسته اند که عملیات بمباران را متوقف کنیم آنها می خواهند این عملیات به پایان برسد",
+      "channel": "mazene",
+      "msg_id": 125536,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3303
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798912427.0,
+      "hash": "3008891a818f3a817dcc956c",
+      "norm_text": "president trump doubles down to fox news and repeats that supreme leader ayatollah mojtaba khamenei was killed in a u s strike",
+      "channel": "bbtoday",
+      "msg_id": 100109,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3301
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912456.0,
+      "hash": "fdec62a37ea763215a58d274",
+      "norm_text": "ادعای ترامپ هیچ یک از کارکنان آمریکایی در حملات ایران به سفارت های آمریکا در خلیج فارس آسیب ندیدند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543257,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7129
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912500.0,
+      "hash": "a890cd516478622410d8f606",
+      "norm_text": "آیزنکوت مرگ مجتبی خامنه ای را تایید کرد",
+      "channel": "mazene",
+      "msg_id": 125535,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3302
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798912505.0,
+      "hash": "21ff8e34e51b95ad4bb9492c",
+      "norm_text": "تو اپ های فیلترشکنم 1 5 گیگ کانفیگ پیدا کردم برای جنگ قبلی بود و وصل بود؛ حس پول پیدا کردن تو جیب پالتو رو داشت برام میاستنی",
+      "channel": "sut_tw",
+      "msg_id": 158237,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7130
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798912554.0,
+      "hash": "c30dfa8497da59d8a7fe599a",
+      "norm_text": "فوری و رسمی ترامپ مجتبی خامنه ای با موفقیت ترور شد",
+      "channel": "dirty_kids",
+      "msg_id": 411145,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7131
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "persiannbloomberg/74790",
-    "persiannbloomberg/74791",
-    "officialpersiatwiter/542841",
-    "mohem_mat/148816",
-    "officialpersiatwiter/542842",
-    "persiannbloomberg/74792",
-    "persiannbloomberg/74793",
-    "dailyofethnicjokes/8788",
-    "officialpersiatwiter/542843",
-    "persiannbloomberg/74794",
-    "bbtoday/99992",
-    "dirty_kids/410929",
-    "dirty_kids/410930",
-    "dirty_kids/410931",
-    "mohem_mat/148817",
-    "dirty_kids/410932",
-    "dirty_kids/410933",
-    "officialpersiatwiter/542844",
-    "bbtoday/99993",
-    "mohem_mat/148818",
-    "bbtoday/99994",
-    "officialpersiatwiter/542845",
-    "rapkiingnews/106085",
-    "shaantaazhgar/12352",
-    "bbtoday/99995",
-    "chehreye_shahrestan/44614",
-    "bbtoday/99996",
-    "rapkiingnews/106086",
-    "koz_lism/31909",
-    "dirty_kids/410934",
-    "dirty_kids/410935",
-    "chehreye_shahrestan/44615",
-    "footfun2020/202655",
-    "chehreye_shahrestan/44616",
-    "chehreye_shahrestan/44617",
-    "officialpersiatwiter/542846",
-    "chehreye_shahrestan/44618",
-    "bbtoday/99997",
-    "chehreye_shahrestan/44619",
-    "officialpersiatwiter/542847",
-    "persiannbloomberg/74795",
-    "persiannbloomberg/74796",
-    "persiannbloomberg/74797",
-    "rapkiingnews/106087",
-    "shaantaazhgar/12353",
-    "persiannbloomberg/74799",
-    "rapkiingnews/106088",
-    "shaantaazhgar/12354",
-    "officialpersiatwiter/542848",
     "officialpersiatwiter/542850",
     "persiannbloomberg/74800",
     "mazene/125366",
@@ -8082,6 +8033,55 @@
     "disclosetv/22575",
     "disclosetv/22576",
     "vahidonline/79765",
-    "vahidonline/79766"
+    "vahidonline/79766",
+    "sut_tw/158232",
+    "chehreye_shahrestan/44953",
+    "officialpersiatwiter/543251",
+    "chehreye_shahrestan/44954",
+    "rapkiingnews/106239",
+    "mazene/125533",
+    "disclosetv/22577",
+    "startup360/10699",
+    "rapkiingnews/106241",
+    "vahidonline/79767",
+    "sut_tw/158233",
+    "twitter_neviss/62833",
+    "iliaen/4821",
+    "rapkiingnews/106243",
+    "chehreye_shahrestan/44955",
+    "mamlekate/105997",
+    "chehreye_shahrestan/44956",
+    "chehreye_shahrestan/44957",
+    "dirty_kids/411143",
+    "dirty_kids/411144",
+    "officialpersiatwiter/543252",
+    "insiderpaper/46840",
+    "chehreye_shahrestan/44958",
+    "sut_tw/158234",
+    "shaantaazhgar/12392",
+    "chehreye_shahrestan/44959",
+    "rapkiingnews/106244",
+    "chehreye_shahrestan/44960",
+    "officialpersiatwiter/543253",
+    "sut_tw/158235",
+    "chehreye_shahrestan/44961",
+    "bbtoday/100103",
+    "officialpersiatwiter/543255",
+    "sut_tw/158236",
+    "bbtoday/100104",
+    "bbtoday/100105",
+    "bbtoday/100106",
+    "bbtoday/100107",
+    "bbtoday/100108",
+    "footfun2020/202678",
+    "mazene/125534",
+    "officialpersiatwiter/543256",
+    "rapkiingnews/106245",
+    "bbtoday/100109",
+    "officialpersiatwiter/543257",
+    "mazene/125535",
+    "sut_tw/158237",
+    "dirty_kids/411145",
+    "mazene/125536"
   ]
 }
