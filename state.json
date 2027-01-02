@@ -3,18 +3,18 @@
     "durov": 584,
     "telegram": 460,
     "channel1": 57,
-    "iliaen": 4819,
+    "iliaen": 4820,
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
     "bbtoday": 100100,
-    "vahidonline": 79740,
+    "vahidonline": 79742,
     "mamlekate": 105988,
-    "twitter_neviss": 62810,
-    "insiderpaper": 46832,
+    "twitter_neviss": 62811,
+    "insiderpaper": 46834,
     "disclosetv": 22556,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125510,
+    "mazene": 125516,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -37,368 +37,29 @@
     "narimangharib": 1943,
     "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
-    "startup360": 10691,
+    "startup360": 10694,
     "wbnet": 108311,
     "nooshdaroo_web": 1873,
-    "sut_tw": 158196,
+    "sut_tw": 158199,
     "dirty_kids": 411119,
     "jebhe_parsi": 44297,
     "futballbadtv": 275798,
-    "rapkiingnews": 106212,
+    "rapkiingnews": 106217,
     "koz_lism": 31910,
     "comentive": 45327,
     "dailyofethnicjokes": 8801,
-    "chehreye_shahrestan": 44938,
+    "chehreye_shahrestan": 44945,
     "shaantaazhgar": 12388,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134273,
-    "officialpersiatwiter": 543160,
-    "footfun2020": 202662
+    "uttweet": 134274,
+    "officialpersiatwiter": 543177,
+    "footfun2020": 202664
   },
   "recent_posts": [
-    {
-      "ts": 1798852414.0,
-      "hash": "8a5f9d20d159c272959fa602",
-      "norm_text": "تو مشهد دنبال پولای بیگ شگین",
-      "channel": "rapkiingnews",
-      "msg_id": 106179,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6635
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852426.0,
-      "hash": "3a5ccf0b49d06460fc9e1e5c",
-      "norm_text": "مجری خبرهایی از پنتاگون به دستمون رسیده؛ بریم سراغ جنیفر گریفین تا جزییات بیشتری رو بشنویم جنیفر خبرنگار فاکس نیوز، چه اطلاعات جدیدی داری؟ خب، می تونم بهت بگم که با تایید منابع خودمون، این جنگنده های اسراییلی بودن که در مشهد، مجتبی خامنه ای، رهبر جمهوری",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44896,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6636
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852476.0,
-      "hash": "32ab24a4d8d538eb42b982c7",
-      "norm_text": "یکی از حامیان حکومت امشب ساعت 8، این پست رو زده بود",
-      "channel": "dirty_kids",
-      "msg_id": 411040,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6637
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852476.0,
-      "hash": "2f2f786dbac8c02e5ddc4b50",
-      "norm_text": "لیست افراد ترو ر شده اومدددد هنوز رسمی نشده",
-      "channel": "dirty_kids",
-      "msg_id": 411041,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6638
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852519.0,
-      "hash": "f4056fe9acb8e4b58756950d",
-      "norm_text": "آغاز موج جدیدی از پاسخ موشکی ایران به سوی اسراییل رسانه های اسراییلی تاکنون، در حدود 3 ساعت جنگ، بیش از 60 موشک بالستیک به سمت اسراییل شلیک شده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542963,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6639
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852578.0,
-      "hash": "d46f5fc2802e3f08e8f816b4",
-      "norm_text": "آبشده پشت خط 105100",
-      "channel": "mazene",
-      "msg_id": 125455,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3023
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852586.0,
-      "hash": "1f58788d209ececb24fed5de",
-      "norm_text": "تصاویری از حمله آمریکا و اسراییل به یکی از مناطق مسکونی تهران و امدادرسانی تیم های عملیاتی هلال احمر و سگ های زنده یاب footage shows a us israeli airstrike on a residential area in tehran and iranian red crescent operational teams alongside search and rescue dogs working to locate and assist those affected",
-      "channel": "bbtoday",
-      "msg_id": 100079,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3024
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852591.0,
-      "hash": "69cfe872a61a94afe6a61990",
-      "norm_text": "صابرین نیوز از شهادت حجت الاسلام اژه ای خبر داد",
-      "channel": "twitter_neviss",
-      "msg_id": 62796,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3025
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852629.0,
-      "hash": "3b5267aca7ceb80c89cad385",
-      "norm_text": "آکسیوس به نقل از یک مقام آمریکایی مادر بمب ها توسط یک فروند هواپیمای c 130 بر روی پایگاهی متعلق به سپاه پاسداران پرتاب شد",
-      "channel": "mazene",
-      "msg_id": 125456,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3026
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852647.0,
-      "hash": "243837ff85b61eeafea8a5a7",
-      "norm_text": "منابع عراقی به الحدث گزارش هایی از کشته شدن شمار زیادی از لبنانی ها و ایرانی ها در حملات به کربلا",
-      "channel": "twitter_neviss",
-      "msg_id": 62797,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3027
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852650.0,
-      "hash": "ab878ff1c3f88cb8a84d67c3",
-      "norm_text": "پل بزرگ دریاچه ارومیه رو زدن، این پل ارومیه رو به تبریز وصل میکرد پل آجی چای رو هم زدن",
-      "channel": "mamlekate",
-      "msg_id": 105938,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3028
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852652.0,
-      "hash": "37a0e4b6403ee93638086750",
-      "norm_text": "حبیب الله سیاری هم ترور شده ظاهرا",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44897,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6640
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853682.0,
-      "hash": "018fd04d98f2a473c09d156f",
-      "norm_text": "کارمندان ادارات تهران دورکار شدند مدارس تعطیل شد استاندار تهران از دورکاری ادارات، وزارتخانه ها، سازمان ها و دستگاه های اجرایی مستقر در استان و غیرحضوری شدن فعالیت آموزشی مدارس و دانشگاه ها از شنبه 12 دی ماه 1405 تا اطلاع ثانوی خبر داد و جزییات تداوم",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542973,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6663
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852763.0,
-      "hash": "62db772373f1402cb3134005",
-      "norm_text": "اولین تصویر از دونالد ترامپ درحال رصد اولین موج حملات به ایران در دفتر عملیات",
-      "channel": "twitter_neviss",
-      "msg_id": 62798,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3030
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852778.0,
-      "hash": "8049ba3cffccb0da884d3b97",
-      "norm_text": "رسمی صدا و سیما شهادت محسنی اژه ای رو اعلام کرد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44901,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6641
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852808.0,
-      "hash": "3b7adea3471bc77edf2fdc72",
-      "norm_text": "رسانه چهره شهرستان خیلی قبل تر اعلام کرد با این حال مبارکه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44902,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6642
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852847.0,
-      "hash": "1973e783c54121ce3a3ddbd8",
-      "norm_text": "دکتر علی باقری کنی، معاون امور بین الملل شورای عالی امنیت ملی ایران طی حملات اسراییل ترور شد",
-      "channel": "twitter_neviss",
-      "msg_id": 62799,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3031
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852850.0,
-      "hash": "c4b00e342c29d8ef2bf129a6",
-      "norm_text": "امدادرسانی تیم های عملیاتی جمعیت هلال احمر در مناطق مسکونی مورد حمله رژیم صهیونیستی و آمریکایی در آذربایجان شرقی iranian red crescent teams are providing emergency assistance in residential areas targeted by us and israeli strikes in azarbaijan sharghi",
-      "channel": "bbtoday",
-      "msg_id": 100080,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3032,
-        3033,
-        3034,
-        3035
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852870.0,
-      "hash": "9a5eb1726a0ac06c0d1a7935",
-      "norm_text": "سعید آگنجی خبرنگار سابق المانیتور ترور مجتبی خامنه ای با شکست روبرو شده است",
-      "channel": "mazene",
-      "msg_id": 125458,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3036
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853703.0,
-      "hash": "9121e2f761bf7ded0141d27e",
-      "norm_text": "فوری اولین ترور تایید شد علی باقری کنی، معاون امور بین الملل شورای عالی امنیت ترور شد باقری کنی چند روز پیش گفته بود ساختار جدید منطقه رو بدون آمریکا و اسراییل می سازیم",
-      "channel": "dirty_kids",
-      "msg_id": 411045,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6664
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852908.0,
-      "hash": "ea6e5455284a43f976d8e388",
-      "norm_text": "رادیو ارتش اسراییل داریم نتایج ترورها رو بررسی میکنیم و بزودی اعلام میکنیم کدوم مقامات ترور شدن",
-      "channel": "twitter_neviss",
-      "msg_id": 62800,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3037
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852953.0,
-      "hash": "37ca01fd02ada36da3b0c055",
-      "norm_text": "منابع اسراییلی اسراییل تلاش کرد محسن رضایی، دبیر شورای عالی امنیت ملی، را ترور کند",
-      "channel": "mazene",
-      "msg_id": 125459,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3038
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798852980.0,
-      "hash": "fa34e8ad6cb4a982df9955b1",
-      "norm_text": "پل شهید کلانتری محل اتصال ارومیه به تبریز در اثر اصابت موشک تخریب شد",
-      "channel": "iliaen",
-      "msg_id": 4804,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3039
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798852992.0,
-      "hash": "0ab087e712da636066a77a20",
-      "norm_text": "طبق گفته یک منبع دیپلماتیک، ایالات متحده به کوه پیک اکس در ایران حمله کرده است این خبر توسط شبکه 12 اسراییل منتشر شده است",
-      "channel": "mazene",
-      "msg_id": 125460,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3040
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853010.0,
-      "hash": "1543ff52d2f2c20b5a3a32ce",
-      "norm_text": "خسته نباشید عرض میکنم به صالح بعد از صالح مهندس ایزنکوت و تیم زحمتکشش که تا این وقت شب بیدار بودن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44906,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6644
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853015.0,
-      "hash": "7df3badee0a64502598217f5",
-      "norm_text": "اطلاعیه سازمان اداری و استخدامی درباره فعالیت ادارات با توجه به شرایط جاری کشور، به اطلاع می رساند بر اساس بخشنامه شماره 107357 مورخ 1404 12 14 سازمان اداری و استخدامی کشور، تصمیم گیری درباره نحوه فعالیت دستگاه های اجرایی در استان ها، متناسب با شرایط موجود",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542967,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6645
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853018.0,
-      "hash": "213efbf7a18689369b847a72",
-      "norm_text": "فاکس نیوز به نقل از مقامات اسراییلی ما 12 مقام ارشد ایرانی مرتبط با برنامه هسته ای را هدف قرار دادیم",
-      "channel": "rapkiingnews",
-      "msg_id": 106184,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6646
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853070.0,
-      "hash": "8ebdfda077340ac3d1893522",
-      "norm_text": "4 50 باز هم جم رو زدن از جم قبلش موشک زده بودن قبل از موشک هم زده بودن",
-      "channel": "mamlekate",
-      "msg_id": 105939,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3041
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798853089.0,
       "hash": "c009cd43c44e66817d0f2a67",
@@ -856,16 +517,16 @@
       "has_media": true
     },
     {
-      "ts": 1798854155.0,
+      "ts": 1798892391.0,
       "hash": "4fc25146ce61e637107db3d4",
       "norm_text": "سعید جلیلی کشته شد",
       "channel": "iliaen",
-      "msg_id": 4809,
+      "msg_id": 4820,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        3057
+        3212
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798854220.0,
@@ -5397,14 +5058,14 @@
       "has_media": true
     },
     {
-      "ts": 1798887947.0,
-      "hash": "664afb0f92cadd5c5b88129e",
-      "norm_text": "فوری کانال 12 عبری ارتش اسراییل اطمینان دارد که مجتبی خامنه ای، رهبر جمهوری اسلامی، در حمله هوایی به مشهد با موفقیت ترور شده است پتروشیمی و پالایشگاه آبادان هدف قرار گرفت",
-      "channel": "dirty_kids",
-      "msg_id": 411112,
+      "ts": 1798892573.0,
+      "hash": "b2d6594ee030ee5691991cdb",
+      "norm_text": "حمله به پالایشگاه آبادان صحت ندارد ولی الله حیاتی معاون امنیتی و انتظامی استانداری خوزستان ظهر امروز شنبه در گفتگویی رسانه ای با اشاره به انتشار خبر بمباران پالایشگاه آبادان اظهار کرد حمله دشمن اسراییلی آمریکایی به پالایشگاه آبادان تکذیب می شود ولی پتروشیمی",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543162,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        6943
+        6980
       ],
       "has_media": false
     },
@@ -5517,16 +5178,17 @@
       "has_media": false
     },
     {
-      "ts": 1798888757.0,
+      "ts": 1798892989.0,
       "hash": "5d14c460b5cf57234a047a77",
       "norm_text": "استانداری 2 مکان غیرنظامی در استان همدان مورد هجوم دشمن قرار گرفت مجید درویشی معاون سیاسی امنیتی استاندار همدان گفت این اهداف شامل یک واحد تولیدی صنایع غذایی در شهرک صنعتی بهاران و یک انبار در حوالی شهر پالیز اسدآباد بوده است opt",
       "channel": "officialpersiatwiter",
-      "msg_id": 543144,
+      "msg_id": 543165,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        6948
+        6983,
+        6984
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798888879.0,
@@ -5986,16 +5648,16 @@
       "has_media": true
     },
     {
-      "ts": 1798891801.0,
+      "ts": 1798894602.0,
       "hash": "a0cec8be4efb115510e147ab",
       "norm_text": "سفارت امریکا در بغداد هدف قرار گرفت الجزیره از شنیده شدن صدای چند انفجار در منطقه الخضراء بغداد خبر داد الحدث نیز گزارش داد که سفارت امریکا در بغداد هدف قرار گرفته است opt",
       "channel": "officialpersiatwiter",
-      "msg_id": 543158,
+      "msg_id": 543174,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        6971
+        6996
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798891803.0,
@@ -6010,16 +5672,16 @@
       "has_media": false
     },
     {
-      "ts": 1798891836.0,
-      "hash": "bff3adced8fa0f4b9a58e575",
-      "norm_text": "breaking witnesses say us embassy in bahrain hit by strike afp",
-      "channel": "insiderpaper",
-      "msg_id": 46832,
+      "ts": 1798892554.0,
+      "hash": "b6019d73b8f9cd2f40e30589",
+      "norm_text": "گزارش هایی مبنی بر وقوع انفجارهایی در پایگاه دریایی پنجم ایالات متحده آمریکا در بحرین منتشر شده است",
+      "channel": "mazene",
+      "msg_id": 125512,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        3209
+        3213
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798891881.0,
@@ -6080,57 +5742,345 @@
         6976
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798892289.0,
+      "hash": "ebd38869fbb3538c0a5c7b92",
+      "norm_text": "سردار وحیدی، فرمانده کل سپاه، در پاسخی به سوالی درباره شایعه ترور ایشان همراه با مقام معظم رهبری، در رسانه های آمریکایی و اسراییلی همین مصاحبه من با شما نشان می دهد که دشمن تا چه میزان دروغ می گوید دشمن از این اظهارات بی ربط زیاد می کند و نباید به آن توجهی کرد",
+      "channel": "mazene",
+      "msg_id": 125511,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3211
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798892364.0,
+      "hash": "e0ddf899abea73f049b785d9",
+      "norm_text": "گاردین سید عباس عراقچی در گفت وگو با رهبران منطقه اعلام کرده رهبر انقلاب اسلامی ایران زنده است انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543161,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6977
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798892405.0,
+      "hash": "3c784188e7c9f0b85be7d8ab",
+      "norm_text": "بچه ها فکر کنم تو خوردن انگور زیاده روی کردین این حجم بگایی تو شروع سال جدید طبیعی نیست 𝙢𝙢𝙙",
+      "channel": "sut_tw",
+      "msg_id": 158197,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6978
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798892569.0,
+      "hash": "526f7e98edab34fd774da39c",
+      "norm_text": "تعداد حضورم در جنگ از تعداد حضورم در رابطه پیشی گرفت",
+      "channel": "rapkiingnews",
+      "msg_id": 106213,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6979
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798892705.0,
+      "hash": "0714e6a64472b6baf513b546",
+      "norm_text": "من تازه تیکه های روانم رو به هم چسبونده بودم صدر رام",
+      "channel": "sut_tw",
+      "msg_id": 158198,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6981
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798892721.0,
+      "hash": "d4db0239a6f492ca9f3eab75",
+      "norm_text": "آموزش مدارس یزد در روزهای 13 و 14 دی ماه 1405 غیرحضوری خواهد بود معاون استاندار یزد آموزش مدارس استان یزد در تمام مقاطع روزهای یکشنبه و دوشنبه، 13 و 14 دی ماه 1405، به صورت غیرحضوری برگزار می شود به منظور حفظ آرامش دانش آموزان، امتحانات دوره متوسطه به زمان دیگری موکول شده و دانش آموزان در کلاس های غیرحضوری شرکت خواهند کرد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543163,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6982
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798893048.0,
+      "hash": "1599a09ed1d688e45388b0f5",
+      "norm_text": "کانال 14، به نقل از منابع اسراییلی و آمریکایی ما تایید قطعی داریم که مجتبی در ساختمانی بوده که مورد هدف قرار گرفت و ما منتظر هستیم تا جسد او پیدا شود",
+      "channel": "mazene",
+      "msg_id": 125514,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3214
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798893190.0,
+      "hash": "51ad9bb93093b2d9e00edeb9",
+      "norm_text": "وای اینو با کلی خنده هیستریک نشون بابام دادم هیچ عضله ای توی صورتش تکون نخورد فقط خیلی جدی گفت حیوونا زودتر میفهمن آنه",
+      "channel": "uttweet",
+      "msg_id": 134274,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6985
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798893200.0,
+      "hash": "9c2cc96fd31c38040da23ddd",
+      "norm_text": "روبیکا، ایتا و شاد هم زمان با قطع اینترنت بین الملل دچار اختلال شدند هم زمان با محدودیت گسترده دسترسی به اینترنت بین الملل در شرایط جنگی کشور، گزارش هایی از اختلال در عملکرد روبیکا، ایتا و شاد منتشر شده است کاربران طی ساعات اخیر برای دسترسی به این پیام رسان ها و شبکه آموزشی شاد با مشکل مواجه شده اند این اختلالات در شرایطی رخ داده اند که با محدود شدن اینترنت بین الملل، کاربران برای برقراری ارتباط، اطلاع رسانی و استفاده از خدمات آموزشی به سکوهای داخلی وابسته تر شده اند تاکنون توضیح رسمی و جامعی درباره علت اختلالات و زمان رفع کامل آنها منتشر نشده است بیشتربخوانید استارتاپ360 را همه جا دنبال کنید",
+      "channel": "startup360",
+      "msg_id": 10692,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1080
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798893437.0,
+      "hash": "b1c80ccca15b8335c903f0ee",
+      "norm_text": "شهادت 6 تن از پاسداران سپاه ایلام در حمله دشمن آمریکایی، اسراییلی روابط عمومی سپاه امیرالمومنین ایلام از شهادت 6 تن از نیروهای سپاه استان در حمله رژیم اسراییلی، آمریکایی خبر داد همچنین در این حمله 2 تن دیگر از پاسداران نیز زخمی شدند که به مراکز درمانی اعزام شدند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543168,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6986
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798893644.0,
+      "hash": "d85a0ca4218d6cb4f20f30e4",
+      "norm_text": "مدارس گلستان تا پایان هفته غیرحضوری شد به گزارش روابط عمومی استانداری گلستان در جهت حفظ آرامش اجتماعی و رفع نگرانی خانواده ها از فردا 13 دی ماه تا پایان هفته مدارس ابتدایی استان به صورت غیر حضوری و در بستر شاد برگزار خواهد شد همچنین کلیه آزمون های داخلی مدارس متوسطه اول و دوم در روزهای دوشنبه و سه شنبه لغو و به زمان دیگری موکول می شود opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543169,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6987
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798893672.0,
+      "hash": "d41ae68a430c658f4e08223a",
+      "norm_text": "حسین کرمانپور، رییس مرکز روابط عمومی و اطلاع رسانی وزارت بهداشت ایران، ظهر شنبه 12 دی در پیامی در شبکه اجتماعی ایکس اعلام کرد، از بامداد شنبه 12 دی ماه 97 نفر در حملات هوایی آمریکا و اسراییل کشته و 389 تن هم زخمی شده اند بر اساس آماری که کرمانپور منتشر کرده است، در میان مجروحان، 91 نفر زن و 25 نفر زیر 18 سال هستند کرمانپور کم سن ترین ایرانی کشته شده در این حملات را کودکی یک سال و نیمه در استان هرمزگان اعلام کرد",
+      "channel": "vahidonline",
+      "msg_id": 79741,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3215
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798893763.0,
+      "hash": "69f0d3518a620451f9ad72c7",
+      "norm_text": "قم رو گاییدن چند انفجار سنگین",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44939,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6988
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798893825.0,
+      "hash": "0306d7cb8392639d92206554",
+      "norm_text": "آژیر هشدار در پایگاه انگلیس در قبرس به صدا درآمد خبرنگار شبکه i24 گزارش های اولیه حاکی از به صدا درآمدن آژیرهای خطر در پایگاه نیروی هوایی انگلیس در آکروتیری قبرس است تسنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543171,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6989
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798893832.0,
+      "hash": "0046e13d1a430580a8aeef40",
+      "norm_text": "بهبهان حتی نمیدونم چه قبرستونیه اونجا ام صدای انفجار میاد",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44940,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6990
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798893941.0,
+      "hash": "538d2d8161db0d331ee3a97f",
+      "norm_text": "دونالد ترامپ مدعی شد که شکست دادن ایران آسان تر از دستیابی به یک توافق با این کشور است این در حالی است که دیپلماسی ماه هاست به بن بست رسیده و هیچ چشم اندازی برای توافق صلح دیده نمی شود",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44941,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6991
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798893961.0,
+      "hash": "86681510fc3db3e91bcf992d",
+      "norm_text": "چالش های کسب وکارهای دیجیتال در شرایط جنگی بررسی شد وزارت ارتباطات و مرکز ملی فضای مجازی در نشستی مشترک با مدیران تشکل های تخصصی اقتصاد دیجیتال، وضعیت فعالیت شرکت ها در شرایط جنگی کشور را بررسی کردند احسان چیت ساز، معاون وزارت ارتباطات و محسن پاشا، معاون مرکز ملی فضای مجازی در این نشست حضور داشتند مدیران تشکل های بخش خصوصی ضمن تشریح وضعیت شرکت های عضو خود، مشکلات عملیاتی و نیازهای حمایتی آنها را مطرح کردند حفظ پایداری و کیفیت خدمات، جلوگیری از اختلال در فعالیت کسب وکارهای دیجیتال و تامین نیازهای روزمره مردم از محورهای اصلی این نشست بود حاضران همچنین بر ضرورت رصد مستمر وضعیت اقتصاد دیجیتال، دری",
+      "channel": "startup360",
+      "msg_id": 10693,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1081
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798893968.0,
+      "hash": "f0c9a9396c8b970e187fd707",
+      "norm_text": "دقایقی پیش دشمن آمریکایی اسراییلی گمرک تجاری گذرگاه زمینی شلمچه میان استان های خوزستان ایران و بصره عراق هدف قرار دادند مهر opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543172,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6992
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798894128.0,
+      "hash": "3fb33c6cf6e9d10e523c4614",
+      "norm_text": "چرا قیمت طلا در پلتفرم های آنلاین نیمه شب تغییر کرد؟ به گزارش ایسنا، بامداد شنبه و هم زمان با حملات نظامی آمریکا و اسراییل به ایران، نرخ طلا در یکی از پلتفرم های آنلاین تنها در یک ساعت از 25 میلیون و 200 هزار تومان به 23 میلیون و 600 هزار تومان رسید در پلتفرم دیگری نیز نرخ طلا از 25 1 به 24 میلیون تومان کاهش یافت این نوسانات در فاصله ساعت 2 تا 3 بامداد رخ داد؛ درحالی که بازار جهانی طلا به دلیل تعطیلات سال نو میلادی غیرفعال بود و بازار ارز داخلی نیز فعالیت نداشت نرخ طلا در این پلتفرم ها از ابتدای صبح دوباره به سمت قیمت های قبلی بازگشت و مبنای این تغییرات مشخص نیست ایسنا احتمال بازارسازی و ایجاد",
+      "channel": "startup360",
+      "msg_id": 10694,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1082
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798894189.0,
+      "hash": "3060a8d3030a448dfadb6ffe",
+      "norm_text": "ملت پرچم به دست از ترس کونشون ریختن تو خیابونا",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44942,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6993
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798894201.0,
+      "hash": "ab31d780ea45a4b15f3ae681",
+      "norm_text": "گزارش خبرنگار صداوسیما از ماموت، خط تولید کامیون های تجاری که مجدد مورد هجوم آمریکایی ها قرار گرفت کارگران سه ساعت پس از شروع کار مورد حمله قرار گرفتند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543173,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6994
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798894408.0,
+      "hash": "923a2212e524fc654d3acb92",
+      "norm_text": "ترامپ از دیشب 159 هدف توی 27 استان ایران رو زدیم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44943,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6995
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798894652.0,
+      "hash": "bab984ed93944616cfee105a",
+      "norm_text": "تسنیم لحظه اصابت مستقیم به سفارت آمریکا در بغداد",
+      "channel": "mazene",
+      "msg_id": 125516,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3216
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798894879.0,
+      "hash": "6faa735c5962c10ddecda2cf",
+      "norm_text": "ماهشهر و کرمان زیر فشار بمباران",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44944,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6997
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798895095.0,
+      "hash": "2510032d8f5a36c178d8e486",
+      "norm_text": "حمله به سایت موشکی خورموج تو استان بوشهر",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44945,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6998
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798895107.0,
+      "hash": "38f64fad490572bb9f2ff2d9",
+      "norm_text": "breaking zelensky warns russia preparing new massive strikes on ukraine follow",
+      "channel": "insiderpaper",
+      "msg_id": 46834,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3217
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798895124.0,
+      "hash": "dcef9f38f41f29d04b344b0e",
+      "norm_text": "دیش دیری دی ، با اولین updating تلگرام جیش میرینی",
+      "channel": "rapkiingnews",
+      "msg_id": 106217,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6999
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798895337.0,
+      "hash": "14687e2a97b1a0e34a888c61",
+      "norm_text": "سردار ابن الرضا، سرپرست سابق وزارت دفاع در حمله دشمن آمریکایی اسراییلی به شهادت رسید همسر ایشان نیز به همراه ایشان به شهادت رسیدند باشگاه خبرنگاران opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543177,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7000
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "footfun2020/202642",
-    "sut_tw/158086",
-    "uttweet/134182",
-    "koz_lism/31903",
-    "sut_tw/158088",
-    "persiannbloomberg/74762",
-    "wbnet/108303",
-    "wbnet/108304",
-    "officialpersiatwiter/542762",
-    "wbnet/108305",
-    "wbnet/108306",
-    "sut_tw/158089",
-    "sut_tw/158090",
-    "factnameh/6690",
-    "wbnet/108307",
-    "sut_tw/158091",
-    "officialpersiatwiter/542763",
-    "sut_tw/158092",
-    "sut_tw/158093",
-    "officialpersiatwiter/542764",
-    "officialpersiatwiter/542765",
-    "footfun2020/202643",
-    "jebhe_parsi/44286",
-    "rapkiingnews/106046",
-    "uttweet/134184",
-    "dirty_kids/410896",
-    "dirty_kids/410897",
-    "rapkiingnews/106047",
-    "officialpersiatwiter/542766",
-    "uttweet/134185",
-    "rapkiingnews/106048",
-    "mohem_mat/148798",
-    "officialpersiatwiter/542767",
-    "rapkiingnews/106050",
-    "rapkiingnews/106051",
-    "officialpersiatwiter/542768",
-    "koz_lism/31904",
-    "uttweet/134187",
-    "footfun2020/202644",
-    "wbnet/108308",
-    "footfun2020/202645",
-    "officialpersiatwiter/542769",
-    "rapkiingnews/106053",
-    "officialpersiatwiter/542770",
-    "nooshdaroo_web/1871",
-    "mohem_mat/148799",
-    "officialpersiatwiter/542771",
-    "uttweet/134188",
     "jebhe_parsi/44287",
     "rapkiingnews/106054",
     "dirty_kids/410898",
@@ -8082,6 +8032,54 @@
     "dirty_kids/411118",
     "dirty_kids/411119",
     "rapkiingnews/106212",
-    "officialpersiatwiter/543160"
+    "officialpersiatwiter/543160",
+    "mazene/125511",
+    "officialpersiatwiter/543161",
+    "iliaen/4820",
+    "sut_tw/158197",
+    "mazene/125512",
+    "rapkiingnews/106213",
+    "officialpersiatwiter/543162",
+    "mazene/125513",
+    "twitter_neviss/62811",
+    "sut_tw/158198",
+    "officialpersiatwiter/543163",
+    "officialpersiatwiter/543164",
+    "rapkiingnews/106214",
+    "sut_tw/158199",
+    "officialpersiatwiter/543165",
+    "mazene/125514",
+    "officialpersiatwiter/543167",
+    "uttweet/134274",
+    "startup360/10692",
+    "footfun2020/202664",
+    "officialpersiatwiter/543168",
+    "officialpersiatwiter/543169",
+    "vahidonline/79741",
+    "officialpersiatwiter/543170",
+    "vahidonline/79742",
+    "chehreye_shahrestan/44939",
+    "mazene/125515",
+    "officialpersiatwiter/543171",
+    "chehreye_shahrestan/44940",
+    "rapkiingnews/106215",
+    "chehreye_shahrestan/44941",
+    "insiderpaper/46833",
+    "startup360/10693",
+    "officialpersiatwiter/543172",
+    "startup360/10694",
+    "chehreye_shahrestan/44942",
+    "officialpersiatwiter/543173",
+    "chehreye_shahrestan/44943",
+    "officialpersiatwiter/543174",
+    "mazene/125516",
+    "chehreye_shahrestan/44944",
+    "rapkiingnews/106216",
+    "officialpersiatwiter/543175",
+    "chehreye_shahrestan/44945",
+    "insiderpaper/46834",
+    "rapkiingnews/106217",
+    "officialpersiatwiter/543176",
+    "officialpersiatwiter/543177"
   ]
 }
