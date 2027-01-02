@@ -3,18 +3,18 @@
     "durov": 584,
     "telegram": 460,
     "channel1": 57,
-    "iliaen": 4788,
+    "iliaen": 4798,
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
-    "bbtoday": 100060,
-    "vahidonline": 79677,
-    "mamlekate": 105906,
-    "twitter_neviss": 62783,
+    "bbtoday": 100071,
+    "vahidonline": 79682,
+    "mamlekate": 105935,
+    "twitter_neviss": 62791,
     "insiderpaper": 46813,
-    "disclosetv": 22540,
+    "disclosetv": 22545,
     "mohem_mat": 148835,
-    "persiannbloomberg": 74926,
-    "mazene": 125423,
+    "persiannbloomberg": 74935,
+    "mazene": 125441,
     "negaaraan_ac": 13207,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -35,1787 +35,31 @@
     "makshufat": 74000,
     "sugarffrree": 1406,
     "narimangharib": 1943,
-    "mohammadaleph": 3658,
+    "mohammadaleph": 3659,
     "socialmediaanalysis": 1224,
     "startup360": 10684,
-    "wbnet": 108309,
+    "wbnet": 108311,
     "nooshdaroo_web": 1872,
     "sut_tw": 158116,
-    "dirty_kids": 411001,
+    "dirty_kids": 411030,
     "jebhe_parsi": 44290,
     "futballbadtv": 275798,
-    "rapkiingnews": 106159,
+    "rapkiingnews": 106167,
     "koz_lism": 31909,
     "comentive": 45323,
     "dailyofethnicjokes": 8800,
-    "chehreye_shahrestan": 44791,
-    "shaantaazhgar": 12373,
+    "chehreye_shahrestan": 44866,
+    "shaantaazhgar": 12376,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134233,
-    "officialpersiatwiter": 542931,
+    "uttweet": 134248,
+    "officialpersiatwiter": 542949,
     "footfun2020": 202657
   },
   "recent_posts": [
-    {
-      "ts": 1798841592.0,
-      "hash": "762e420304f5315e0a3f9c2b",
-      "norm_text": "فارس دقایقی پیش صدای 3 انفجار در مشهد شنیده شد هنوز ماهیت و محل دقیق این انفجارها مشخص نیست اخبار تکمیلی متعاقبا اعلام می شود",
-      "channel": "mazene",
-      "msg_id": 125379,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2596
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841593.0,
-      "hash": "b44648109edbcf0aac129823",
-      "norm_text": "بازه زمانی 01 20 الی 01 35 بامداد شنبه؛ تعداد سه انفجار در مشهد شنیده شد",
-      "channel": "iliaen",
-      "msg_id": 4764,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2597
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841602.0,
-      "hash": "619315c9376137de33487aec",
-      "norm_text": "بخدا من کاری نکردم خودش اینطوری شد",
-      "channel": "dailyofethnicjokes",
-      "msg_id": 8791,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6321
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841658.0,
-      "hash": "6af835f72ecde33517a7bdbd",
-      "norm_text": "تصاویر دیگ از مشهد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74821,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2598
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841660.0,
-      "hash": "fcefb976f7e0693d15776423",
-      "norm_text": "طبق گفته منابع محلی جنگنده بوده است که یک ساختمان در خیابان طبرسی نزدیک حرم را هدف قرار داده است",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44637,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6322
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841706.0,
-      "hash": "4be174793921658f98621c8b",
-      "norm_text": "صابرین نیوز نیز با انتشار تصاویر انفجار را تایید کرد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74822,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2599
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841716.0,
-      "hash": "c09dcfd01e818b6cf472d031",
-      "norm_text": "فارس 3 انفجار در مشهد",
-      "channel": "twitter_neviss",
-      "msg_id": 62749,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2600
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841718.0,
-      "hash": "ed7a2490536f63d76c7e6af5",
-      "norm_text": "گزارش ها از انفجار در مشهد میگن فرودگاه مشهد رو زدن صدای انفجار خیلی مهیب گزارش شده که مردم ترسیدن",
-      "channel": "dirty_kids",
-      "msg_id": 410945,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6323
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841718.0,
-      "hash": "3c1ff6d7810b2dd9d84f55b8",
-      "norm_text": "ستون دود در مشهد در پی شنیده شدن 3 انفجار پی در پی",
-      "channel": "dirty_kids",
-      "msg_id": 410946,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6324
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841719.0,
-      "hash": "49386a5d609c53a1937d63cb",
-      "norm_text": "ستون دود مشهد ایا به نظرتون ترور هدف مند نیست؟",
-      "channel": "dirty_kids",
-      "msg_id": 410947,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6325
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841912.0,
-      "hash": "79c004233d51fc7a4a169933",
-      "norm_text": "اصفهانم زدن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44641,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6330
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841833.0,
-      "hash": "379c32428ccce9a5914ae992",
-      "norm_text": "اگر ادعای جنگنده در مشهد برای انفجار دقایقی قبل تایید شود، یک تحویل نظامی قابل توجه هم هست، فارغ از اینکه ترور بوده یا آغاز مرحله جدیدی از جنگ باشد",
-      "channel": "bbtoday",
-      "msg_id": 100012,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2604
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841753.0,
-      "hash": "b3403f2a66adc29adf00fac3",
-      "norm_text": "جدی جنگ شد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44639,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6327
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841754.0,
-      "hash": "298e4d8cfebefdd680790740",
-      "norm_text": "فوری شنیده شدن صدای انفجارهای مهیب و لرزش ساختمان ها در مشهد؛ گزارش هایی از صداهای غیرعادی در آسمان نیشابور بر اساس پیام های متعدد شهروندان منتشرشده بامداد شنبه 12 دی ماه 1405، چندین صدای مهیب شبیه انفجار در مناطق مختلف مشهد شنیده شده است شماری از شهروندان از شدت انفجارها و لرزش ساختمان های مسکونی خبر داده اند گزارش های دریافتی از محدوده راه آهن، میدان سعدی، مرکز و شرق مشهد حاکی از شنیده شدن چندین صدای متوالی شبیه انفجار است برخی شهروندان همچنین از شنیده شدن صداهایی شبیه عبور جنگنده یا موشک در آسمان مشهد خبر داده اند هم زمان، گزارشی از نیشابور نیز حاکی از شنیده شدن صدایی بسیار بلند، شبیه عبور ",
-      "channel": "twitter_neviss",
-      "msg_id": 62750,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2602
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841773.0,
-      "hash": "e58be4505e0b5f764eab9247",
-      "norm_text": "شکستن شیشه ها پس از 3 موج انفجار پشت هم بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74823,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2603
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841801.0,
-      "hash": "46f57553e7ff0fd13c5b8868",
-      "norm_text": "فکر کنم خامنه ای جوان مشهد بود",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44640,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6328
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841888.0,
-      "hash": "8088036a4e7b899520302047",
-      "norm_text": "وضعیت مشهد جوری زدن بعضی جاها شیشه ها ترکیده",
-      "channel": "dirty_kids",
-      "msg_id": 410948,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6329
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841910.0,
-      "hash": "62d5ab2d5adda5b12931a8af",
-      "norm_text": "فوری گزارش کاربر الونیوز سلام ادمین ما مشهدیم کل شیشه ها ریخته بدجور لرزید، 3تا انفجار پشت هم بود کانفیگ اینترنت ملی",
-      "channel": "bbtoday",
-      "msg_id": 100013,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2605
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798841924.0,
-      "hash": "c71d9ac3dc414396f6d49a52",
-      "norm_text": "ترور هدفمند در مشهد، نزدیک حرم عکس",
-      "channel": "shaantaazhgar",
-      "msg_id": 12362,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6331
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798841953.0,
-      "hash": "e3e40c2218d8a80805fda52d",
-      "norm_text": "منابع عبری ترور هدفمند در مشهد انجام شد قالیباف رو فکرکنم زدن",
-      "channel": "dirty_kids",
-      "msg_id": 410949,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6332
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842007.0,
-      "hash": "02de550496c272a990ca1234",
-      "norm_text": "مشهد از زاویه ای دیگر بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74824,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2606
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842017.0,
-      "hash": "dbd7d9d6f12c190dc0a6d131",
-      "norm_text": "صنایع نظامی تو شاپور جدید و گاییدن اینطور که پیداس",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44642,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6333
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842046.0,
-      "hash": "9debe2a5a13b92aafe0e5005",
-      "norm_text": "عصرایران دود غلیظ در مشهد نزدیک حرم مطهر امام رضا ع opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542864,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6334,
-        6335
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842076.0,
-      "hash": "b4be7cfabf3c931ce572dc50",
-      "norm_text": "تصاویر انفجار در مشهد",
-      "channel": "mazene",
-      "msg_id": 125380,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2607,
-        2608
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842086.0,
-      "hash": "6f2d212a58c57899967db676",
-      "norm_text": "باراک راوید بنظرم این حمله آمریکاست opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542866,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6336
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842102.0,
-      "hash": "50d1cf05dbaa28dc72050c8e",
-      "norm_text": "باراک راوید خبرنگار آکسیوس در مورد مشهد به نظر من، این حملات توسط ایالات متحده انجام شد و از سلاح های دوربرد استفاده شد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74825,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2609
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842125.0,
-      "hash": "1e39f48be1a1b2bba369bfa2",
-      "norm_text": "مشهد، همین الان",
-      "channel": "rapkiingnews",
-      "msg_id": 106102,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6337
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842155.0,
-      "hash": "3d31fd273322d3dad024f5e6",
-      "norm_text": "اولین تصاویر از خیابان طبرسی در مشهد مقدس join us",
-      "channel": "bbtoday",
-      "msg_id": 100014,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2610
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842243.0,
-      "hash": "f0d23b3206b59a2ade343371",
-      "norm_text": "صابرین انفجار مشهد تلاش برای ترور شخصیت بلند پایه بوده است",
-      "channel": "mazene",
-      "msg_id": 125382,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2612
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842290.0,
-      "hash": "b606a9ecac28529778c6278a",
-      "norm_text": "تایید شده و رسمی ترور هدفمند بیگ شگی در مشهد توسط آمریکا و اسراییل",
-      "channel": "shaantaazhgar",
-      "msg_id": 12363,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6338
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842296.0,
-      "hash": "894919fbe02003c91981a841",
-      "norm_text": "احتمالا هدف انفجار مشهد، مجتبی خامنه ای بود",
-      "channel": "iliaen",
-      "msg_id": 4765,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2613
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842372.0,
-      "hash": "b20f42fd7ea401020d241cb6",
-      "norm_text": "سه انفجار در مشهد الان",
-      "channel": "mohem_mat",
-      "msg_id": 148819,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2614
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842373.0,
-      "hash": "949abb226c7c28213e0dc544",
-      "norm_text": "حرم رضوی",
-      "channel": "mohem_mat",
-      "msg_id": 148820,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2615
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842376.0,
-      "hash": "2516f955a70f844ad05fa882",
-      "norm_text": "لحظاتی از حملات موشکی به شهر مشهد",
-      "channel": "mazene",
-      "msg_id": 125383,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2616
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842543.0,
-      "hash": "76d5f6adeab55b05eafb4d57",
-      "norm_text": "حرم رضوی مشهد",
-      "channel": "twitter_neviss",
-      "msg_id": 62751,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2617
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842545.0,
-      "hash": "1efca8093b2230c5e5f609b0",
-      "norm_text": "تصاویر پخش شده در منابع دیگر با شرح انفجار در مشهد",
-      "channel": "vahidonline",
-      "msg_id": 79652,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2618,
-        2619,
-        2620
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842604.0,
-      "hash": "cad4516144343e831b1f20f8",
-      "norm_text": "مشهد خیابان طبرسی همین الان",
-      "channel": "twitter_neviss",
-      "msg_id": 62752,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2621
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842648.0,
-      "hash": "bbb75c0eb13d960f1d5a2b00",
-      "norm_text": "برخی رسانه های عبری از ترور هدفمند در حمله به مشهد خبر می دهند",
-      "channel": "mohem_mat",
-      "msg_id": 148821,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2622
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842757.0,
-      "hash": "aa04c4acf9762e9c7d95028f",
-      "norm_text": "منابع العربیه انفجاری در مشهد، در یک تلاش برای ترور یک مقام ارشد رخ داد",
-      "channel": "mazene",
-      "msg_id": 125384,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2623
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842763.0,
-      "hash": "c233eda55f2ceac1440fd3f7",
-      "norm_text": "پوریا زراعتی مجتبی خامنه ای در مشهد ترور شد",
-      "channel": "twitter_neviss",
-      "msg_id": 62755,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2624
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842788.0,
-      "hash": "4c2dbb32491536d6dd0b04da",
-      "norm_text": "دیوید کیس گفته کاش میتونستم بگم کی داخل هواپیماس و داره فرار میکنه",
-      "channel": "dirty_kids",
-      "msg_id": 410953,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6339
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842859.0,
-      "hash": "b2e2905b0fadd01149b1cec6",
-      "norm_text": "گزارش های تایید نشده حاکی از آن است که دو فروند بمب افکن بی 2 b 2 هم اکنون در حال سوخت گیری هوایی بر فراز دریای مدیترانه هستند",
-      "channel": "twitter_neviss",
-      "msg_id": 62756,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2625
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842900.0,
-      "hash": "5d01024db43f9c5fbedbd97f",
-      "norm_text": "ترامب به شبکه nbc به نظر می رسد در مقطعی علیه حملاتی انجام خواهیم داد زیرا آن ها فاقد رهبری مناسب هستند",
-      "channel": "mazene",
-      "msg_id": 125385,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2626
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842927.0,
-      "hash": "eadc45aea0a4798c1f73deef",
-      "norm_text": "اینا همش نقشه و کار خودشونه میخوان ما مرگ مرسلی رو فراموش کنیم",
-      "channel": "shaantaazhgar",
-      "msg_id": 12364,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6340
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842930.0,
-      "hash": "91fa88af6222d7f7064e43de",
-      "norm_text": "خروج مردم از خانه ها پس از شنیده شدن صدای چندین انفجار در مشهد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542872,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6341
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842932.0,
-      "hash": "bd0b39c1a3ffc4a68367ed1f",
-      "norm_text": "این بنده خدا که فکر می کنه حرم رو زدند",
-      "channel": "twitter_neviss",
-      "msg_id": 62757,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2627
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798842975.0,
-      "hash": "fe14c51f28e1f2385d8f541d",
-      "norm_text": "سلام شب بخیر سمت ابهر صدای انفجار شنیدیم درود همین الان نزدیکیای ابهر زنجان صدای انفجار قزوین همین الان صدای یه انفجار اومد",
-      "channel": "vahidonline",
-      "msg_id": 79661,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2628
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842993.0,
-      "hash": "40fcfb39affd86963355696b",
-      "norm_text": "تهران هم زدن",
-      "channel": "dirty_kids",
-      "msg_id": 410954,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6342
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842994.0,
-      "hash": "7a6f86a6767386d5c9e965b2",
-      "norm_text": "انفجاز ها در تهران",
-      "channel": "bbtoday",
-      "msg_id": 100018,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2629
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798842997.0,
-      "hash": "5c25fc3f244565ca9fa50913",
-      "norm_text": "جنگ شد",
-      "channel": "bbtoday",
-      "msg_id": 100020,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2630
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843009.0,
-      "hash": "9e44337e0c0dd5dfa89ab38c",
-      "norm_text": "ساعت 2 06 بامداد شنبه",
-      "channel": "bbtoday",
-      "msg_id": 100021,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2631
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843015.0,
-      "hash": "06007da1088fd18becef7db7",
-      "norm_text": "تهران میلزرد",
-      "channel": "bbtoday",
-      "msg_id": 100022,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2632
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843023.0,
-      "hash": "e549e277a08247ac979dccad",
-      "norm_text": "صدای انفجار در تهران",
-      "channel": "mohem_mat",
-      "msg_id": 148823,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2633
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843039.0,
-      "hash": "87c763d7e489eafdba048327",
-      "norm_text": "فوری صدای ده ها انفجار ممتد در غرب تهران opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542873,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6343
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843058.0,
-      "hash": "d191eef8b40f67a3c71c3e86",
-      "norm_text": "فورییییییییییییی حملات به تهرانننن فورییییی کرج قزوین تهران بمبارون شددددد کل ایران بمبارون شدددد",
-      "channel": "dirty_kids",
-      "msg_id": 410955,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6344
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843065.0,
-      "hash": "56bb13eac109b94d3cdcb608",
-      "norm_text": "ساعت 02 07 صبح شنبه؛ چندین انفجار در تهران شنیده شد",
-      "channel": "iliaen",
-      "msg_id": 4766,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2634
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843071.0,
-      "hash": "1c0bea65e0707138ddaaf7de",
-      "norm_text": "حملات ارتش ایالات متحده و اسراییل علیه مناطقی از تهران آغاز شده است صدای انفجار در چندین نقطه کشور گزارش می شود 1405 10 12 0207",
-      "channel": "geopoliticintel",
-      "msg_id": 13614,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2635
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843076.0,
-      "hash": "369b3ee6799c272c5e1009be",
-      "norm_text": "پیام های بسیار زیادی از مناطق مختلف تهران و کرج دریافت می کنم طو ری که نمی تونم بخونمشون",
-      "channel": "vahidonline",
-      "msg_id": 79662,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2636
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843099.0,
-      "hash": "f3f956ec94dde9930ac90e07",
-      "norm_text": "نقاط مختلف تهران اصابت",
-      "channel": "bbtoday",
-      "msg_id": 100023,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2637
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843099.0,
-      "hash": "dd8eb8d8eef95495898c4588",
-      "norm_text": "فوری شنیده شدن صدای انفجارهای شدید در شرق تهران opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542875,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6345
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843120.0,
-      "hash": "d2ad83b93193804fb4ade6e2",
-      "norm_text": "تهرانننننن",
-      "channel": "rapkiingnews",
-      "msg_id": 106113,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6346
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843137.0,
-      "hash": "7a10f7ec13641b59aa230477",
-      "norm_text": "با موشک دارن میزنن تهرانو",
-      "channel": "rapkiingnews",
-      "msg_id": 106114,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6347
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843149.0,
-      "hash": "d339da616303ad3c6087e1f5",
-      "norm_text": "باراک بتش خبرنگار اسراییلی با احتیاط می توان گفت که اگر این واقعا یک حمله بوده باشد، احتمالا هدف، یک مقام ارشد ایرانی بوده است طبق گزارش ها، مجتبی خامنه ای در آن ساختمان حضور داشته است",
-      "channel": "mazene",
-      "msg_id": 125386,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2638
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843150.0,
-      "hash": "df57cd81c83fc7caa2acf982",
-      "norm_text": "تا الان صدای 11 تا انفجار تو تهران شنیده شده",
-      "channel": "rapkiingnews",
-      "msg_id": 106115,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6348
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843160.0,
-      "hash": "f0ecb8ea8311f47628a9b434",
-      "norm_text": "",
-      "channel": "comentive",
-      "msg_id": 45322,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6349
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843160.0,
-      "hash": "4432c8ada5c365d095c81b0a",
-      "norm_text": "پدافند تهران فعال شده",
-      "channel": "rapkiingnews",
-      "msg_id": 106116,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6350
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843172.0,
-      "hash": "a29ee5f655a07410ec2920eb",
-      "norm_text": "نگرانی بزرگ زیر ساخت ها حیاتی ایران است در این هوای فوق العاده سرد، و بعد قطعی ارتباط اینترنت",
-      "channel": "bbtoday",
-      "msg_id": 100024,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2639
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843175.0,
-      "hash": "e9666245a6338e9e1d9d1efe",
-      "norm_text": "فوری صداوسیما پدافند مناطق مختلف تهران فعال شد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542876,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6351
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843183.0,
-      "hash": "26b47107d087e0d72ab24afc",
-      "norm_text": "صدای انفجار جدید 2 09",
-      "channel": "bbtoday",
-      "msg_id": 100025,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2640
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843186.0,
-      "hash": "b8756d9488b9543f5674f955",
-      "norm_text": "انفجار شدید و متعدد در تهران",
-      "channel": "mazene",
-      "msg_id": 125387,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2641
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843193.0,
-      "hash": "1ca89c9464cdd313ca313304",
-      "norm_text": "همدان انفجار",
-      "channel": "rapkiingnews",
-      "msg_id": 106117,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6352
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843195.0,
-      "hash": "28b997e266d272f955c065b5",
-      "norm_text": "حداقل 20 صدای انفجار در تهران",
-      "channel": "twitter_neviss",
-      "msg_id": 62758,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2642
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843210.0,
-      "hash": "16b1d37f6bdfc03f1e93a35c",
-      "norm_text": "تا این لحظه صدای بیست و یک انفجار در تهران به گوش رسیده است جماران",
-      "channel": "mohem_mat",
-      "msg_id": 148824,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2643
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843231.0,
-      "hash": "51226c932278b1e30cb87e92",
-      "norm_text": "موشک ها از بغداد عراق داره شلیک میشه",
-      "channel": "rapkiingnews",
-      "msg_id": 106118,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6353
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843240.0,
-      "hash": "fbe1e24eea01c99701de89a8",
-      "norm_text": "صدای خفه پژواک انفجارها از کوه های شمال تهران ابری و برفی",
-      "channel": "bbtoday",
-      "msg_id": 100026,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2644
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843249.0,
-      "hash": "5a150918c227cfe56d7d45f3",
-      "norm_text": "کرج صدای انفجار پی در پی 2بامداد",
-      "channel": "twitter_neviss",
-      "msg_id": 62759,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2645
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843267.0,
-      "hash": "c5bb37be5af3d15e735f75c3",
-      "norm_text": "به 11 نقطه تهران حمله کردن جنگ رسما شروع شد خرم آباد سنندج صدای انفجار گزارش شد قم رو زدن رسما جنگ شروع شد صداسیما دیگه نمیتونه بگه صدای رعد و برقه بدجور زدند",
-      "channel": "dirty_kids",
-      "msg_id": 410956,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6354
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843269.0,
-      "hash": "157643f58d11bf4bcf80d2e4",
-      "norm_text": "پشمای مانوک خدابخشیان هم ریخته",
-      "channel": "shaantaazhgar",
-      "msg_id": 12365,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6355
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843270.0,
-      "hash": "6bcb8cc528c934f69166f400",
-      "norm_text": "مجدد صدای انفجار تهران",
-      "channel": "bbtoday",
-      "msg_id": 100027,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2646
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843278.0,
-      "hash": "e9d63452c1d1a3f71561e5b7",
-      "norm_text": "پدافند مناطق مختلف تهران فعال شد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74847,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2647
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843284.0,
-      "hash": "d903e1384202a2585001a78c",
-      "norm_text": "کرجو بد دارن میزنن",
-      "channel": "rapkiingnews",
-      "msg_id": 106119,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6356
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843307.0,
-      "hash": "934c32dc2a08d221efa2ad70",
-      "norm_text": "گزارشاتی از انفجار در کرج",
-      "channel": "twitter_neviss",
-      "msg_id": 62761,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2648
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843314.0,
-      "hash": "98ee2ca6a9e2e62a5ab9eeb4",
-      "norm_text": "ایلام رو زدن همدان رو زدن سمت پردیس و ملارد رو زدن",
-      "channel": "dirty_kids",
-      "msg_id": 410957,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6357
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843317.0,
-      "hash": "4b564876b7b7b7330293397c",
-      "norm_text": "انفجار در قم و لرستان بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74848,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2649
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843324.0,
-      "hash": "bcdda139eb5e0aa433d83cd0",
-      "norm_text": "انفجار بابل",
-      "channel": "rapkiingnews",
-      "msg_id": 106120,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6358
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843327.0,
-      "hash": "55515f26e7009cd4bf632f15",
-      "norm_text": "تهران همچنان می لرزد بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74849,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2650
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843336.0,
-      "hash": "40f4e650918a1f000e684482",
-      "norm_text": "اصفهان انفجار",
-      "channel": "rapkiingnews",
-      "msg_id": 106121,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6359
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843340.0,
-      "hash": "831d327b4348bee22d3cd813",
-      "norm_text": "انفجار در قم و لرستان",
-      "channel": "twitter_neviss",
-      "msg_id": 62762,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2651
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843362.0,
-      "hash": "da58342f45f02612631a77b1",
-      "norm_text": "قزوین انفجار",
-      "channel": "rapkiingnews",
-      "msg_id": 106122,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6360
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843375.0,
-      "hash": "1a55453343614d45f379704d",
-      "norm_text": "مشاور محسن رضایی جنگ سوم آغاز شد",
-      "channel": "mazene",
-      "msg_id": 125388,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2652
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843377.0,
-      "hash": "04e9f00cd2f0450f476628db",
-      "norm_text": "ساعت 02 10 صبح شنبه؛ انفجارها در تهران، کرج، فردیس، اسلامشهر، ملارد، بیدگنه و شهریار شنیده می شود",
-      "channel": "iliaen",
-      "msg_id": 4767,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2653
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843380.0,
-      "hash": "cabd2ddbd9d3060c158ad4ac",
-      "norm_text": "ترامپ به ان بی سی به نظر می رسد که ما در مقطعی به ایران حمله خواهیم کرد، زیرا آنها فاقد رهبری مناسب هستند",
-      "channel": "mohem_mat",
-      "msg_id": 148825,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2654
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843386.0,
-      "hash": "1406a9bd86968334a7e8ea62",
-      "norm_text": "ترامپ دستور حمله هوایی جدید به ایران را صادر کرده است، به گزارش نیویورک پست یک منبع آگاه از جزییات عملیات گفت که به قانون گذاران اطلاع داده شده و حملات در حال انجام هستند این حملات دو روز پیش از آن انجام می شود که دموکرات ها کنترل کنگره را به دست می گیرند و قصد دارند قدرت های جنگی ترامپ را محدود کنند",
-      "channel": "uttweet",
-      "msg_id": 134215,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6361
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843394.0,
-      "hash": "530d1757bd129c313edbfbb1",
-      "norm_text": "فوری انفجارها در تهران همچنان ادامه دارد از رفتن به بالای پشت بام ها و نزدیک شدن به محل های انفجار خودداری کنید opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542879,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6362
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843404.0,
-      "hash": "3b1af876c15cadeebf42f9f8",
-      "norm_text": "نارمکم زدن 7،8 تا صدای انفجار اومد mamlekate_pm",
-      "channel": "twitter_neviss",
-      "msg_id": 62763,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2655
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843405.0,
-      "hash": "5ee167fad8c083c75a6c99dd",
-      "norm_text": "اصفهان زیر بمبارون شدید",
-      "channel": "dirty_kids",
-      "msg_id": 410958,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6363
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843406.0,
-      "hash": "02a31c868564e889f0afa050",
-      "norm_text": "گفته میشه حداقل 100 تا از سران نظام به طور همزمان ترور شدن",
-      "channel": "dirty_kids",
-      "msg_id": 410959,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6364
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843449.0,
-      "hash": "182bbab6e7f9c60ba475c909",
-      "norm_text": "خرم اباد کوهدشت 5 صدای انفجار شدید معلوم نیست کجارو زدن دقیق ما بین کوهدشت و خرم ابادیم روستاست اینجا",
-      "channel": "mamlekate",
-      "msg_id": 105844,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2656
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843451.0,
-      "hash": "f2628d3724cacd280908c4b7",
-      "norm_text": "فرودگاه مهرآباد رو زدن",
-      "channel": "rapkiingnews",
-      "msg_id": 106123,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6365
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843460.0,
-      "hash": "bbfa95c9a68bd23baa63fe25",
-      "norm_text": "همین الان سنندج رو زدن صدای انفجار در قروه کردستان ساعت 2 09 امشب 11 دی",
-      "channel": "mamlekate",
-      "msg_id": 105845,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2657
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843476.0,
-      "hash": "cbc61f0f2339cdad3463e417",
-      "norm_text": "نیویورک پست ترامپ دستور آغاز دور جدید حملات هوایی به ایران را صادر کرده است قانون گذاران آمریکا در جریان این حملات قرار گرفته اند این حملات در حالی انجام می شود که دو روز دیگر دموکرات ها کنترل کنگره را در دست می گیرند و قصد دارند اختیارات جنگی ترامپ را محدود کنند opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542880,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6366
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843476.0,
-      "hash": "bbc8491caf25474c94e23b86",
-      "norm_text": "تایید نشده انفجارها در بابلسر بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74851,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2658
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843485.0,
-      "hash": "fd5efd1475484b1d6dd89642",
-      "norm_text": "وای نت این حمله بسیار بزرگتر از عملیات خشم حماسی در فوریه سال 2026 است",
-      "channel": "rapkiingnews",
-      "msg_id": 106124,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6367
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843486.0,
-      "hash": "d1ff9763bf684b74bf970cd6",
-      "norm_text": "صدای انفجار در قم اصفهان زنجان کرج بابلسر، کرمانشاه، ایلام، خرم آباد",
-      "channel": "mohem_mat",
-      "msg_id": 148826,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2659
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843520.0,
-      "hash": "a669dbd9b32fa3c2da3d5e0d",
-      "norm_text": "باراک راوید با استناد به دو منبع گزارش می دهد که حمله در مشهد ایران، یک تلاش اسراییلی برای ترور یک رهبر ارشد ایرانی بود بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74852,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2660
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843522.0,
-      "hash": "029018dd5250f37678163813",
-      "norm_text": "دو منبع می گویند حمله در مشهد تلاشی از سوی اسراییل برای ترور یک رهبر ارشد ایرانی بوده است آکسیوس",
-      "channel": "mazene",
-      "msg_id": 125389,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2661
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843524.0,
-      "hash": "21b4739eb79bf11fcc22a9cd",
-      "norm_text": "12 انفجار غرب تهران",
-      "channel": "dirty_kids",
-      "msg_id": 410960,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6368
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843525.0,
-      "hash": "84987d4c9eaf52ea23c7bb69",
-      "norm_text": "شمال شرق تهران حوالی فرمانیه صدای 5 تا انفجار شدید ساعت 2 05",
-      "channel": "mamlekate",
-      "msg_id": 105846,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2662
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843549.0,
-      "hash": "a65ecf1a3621a7b1e9772daa",
-      "norm_text": "صدای انفجار بیشتر از 10 بار ساعت 2 07 دقیقه اطراف ملارد دقیقا نمیدونم کجا بود شاید هلیکوپتر سازی شهرک ناز رو زده باشن",
-      "channel": "mamlekate",
-      "msg_id": 105847,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2663
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843558.0,
-      "hash": "f6a72499277f3b1865b10c09",
-      "norm_text": "فوری انفجار در قزوین، سنندج، همدان، بابلسر opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542881,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6369
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843560.0,
-      "hash": "8a06091c494eb81672b5c239",
-      "norm_text": "شروع حملات به اصفهان",
-      "channel": "bbtoday",
-      "msg_id": 100028,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2664
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843560.0,
-      "hash": "d88e67a15515313361c93684",
-      "norm_text": "چند انفجار شدید در ابهر زنجان",
-      "channel": "bbtoday",
-      "msg_id": 100029,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2665
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843560.0,
-      "hash": "40587337d3d56b7744ca23c4",
-      "norm_text": "بیش از ده موشک فرودگاه پیام کرج را مورد هدف قرار داد",
-      "channel": "bbtoday",
-      "msg_id": 100030,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2666
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843560.0,
-      "hash": "e76c803bbd533fb94a467e24",
-      "norm_text": "صدای دو انفجار بسیار شدید در دزفول در شمال خوزستان",
-      "channel": "bbtoday",
-      "msg_id": 100031,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2667
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843564.0,
-      "hash": "f13363634b2b0eaf7e02fe21",
-      "norm_text": "خبرنگار صداوسیما دو ساختمان مسکونی در مشهد مورد هدف قرار داده شده است opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542882,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6370
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843566.0,
-      "hash": "a9bf12194d9954fde314e640",
-      "norm_text": "دقیقا نمیدونم کجا بود شاید هلیکوپتر سازی شهرک ناز رو زده باشن نجف آباد رو هم زد نجف اباد سمت پادگان عاشوارا انبیا اون حدود ها شیشه ها کامل لرزید",
-      "channel": "mamlekate",
-      "msg_id": 105848,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2668
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843568.0,
-      "hash": "096c0c7e1c0b320274df2457",
-      "norm_text": "اظهار عجیب صدا و سیما منشا صداها مشخص نیست بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74853,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2669
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843570.0,
-      "hash": "cc015bcb5532085ffe891c18",
-      "norm_text": "کانال 12 اسراییل ایالات متحده و اسراییل در حال انجام حملات مشترک به ایران هستند",
-      "channel": "mazene",
-      "msg_id": 125390,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2670
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843571.0,
-      "hash": "8325708e7b5cb23239a8b08f",
-      "norm_text": "در پی گزارش های مربوط به انفجارها در ایران، شهرداری دیمونا در اسراییل پناهگاه های عمومی خود را باز کرده است",
-      "channel": "twitter_neviss",
-      "msg_id": 62764,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2671
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843573.0,
-      "hash": "7fe1db825aaaf64acc196a5e",
-      "norm_text": "اهواز رو زدن ساعت 2 15 دقیقه، 12 دی 1405 الو اهوازو زدن خیلی شدید",
-      "channel": "mamlekate",
-      "msg_id": 105849,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2672
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843573.0,
-      "hash": "6fdd2651c96940702e2c462a",
-      "norm_text": "اهواز انفجار",
-      "channel": "rapkiingnews",
-      "msg_id": 106125,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6371
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843589.0,
-      "hash": "319775a60c0c4e98d81f5c40",
-      "norm_text": "ازنا لرستان 5 تا صدای انفجار ب فاصله چند دقیقه سلام دهگلان کردستان قروه کردستان خرم اباد لرستان رو زدن صدای پنج تا انفجار اومد",
-      "channel": "mamlekate",
-      "msg_id": 105850,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2673
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843593.0,
-      "hash": "032a65e4b00f9198b33bc412",
-      "norm_text": "هر دقیقه صدها پیام از مناطق مختلف شهر تهران و استان تهران و البرز دریافت می کنم درباره شنیدن صدای انفجار بین اون ها پیام هایی از سنندج و کرمانشاه و خرم آباد هم می بینم",
-      "channel": "vahidonline",
-      "msg_id": 79663,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2674
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843595.0,
-      "hash": "0491efde397d9f0e363bd357",
-      "norm_text": "خبرنگار صدا و سیما در مشهد سه انفجار در منطقه جوادیه مشهد به وقوع پیوسته است بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74854,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2675
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843596.0,
-      "hash": "ecc2cbe1e3f7eeb78b4d21c8",
-      "norm_text": "آکسیوس به نقل از مقامات آمریکایی و اسراییلی ایالات متحده و اسراییل حملاتی را علیه چندین پایگاه در انجام دادند",
-      "channel": "mazene",
-      "msg_id": 125391,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2676
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843606.0,
-      "hash": "da8d70f43633537c7b9af342",
-      "norm_text": "سلام بابلسر هم صدا انفجار شنیدیم بابل حول و حوش ساعت 2 05 چندتا صدای انفجار اومد جوری که خونه لرزید",
-      "channel": "mamlekate",
-      "msg_id": 105851,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2677
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843628.0,
-      "hash": "3ac33d88228c0e8b465c6a4b",
-      "norm_text": "جاوید شاه",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44664,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6372
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843628.0,
-      "hash": "6d3a39fbfaa426aa845af5d2",
-      "norm_text": "just in explosions in tehran mashhad and other iranian cities",
-      "channel": "disclosetv",
-      "msg_id": 22532,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2678
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843633.0,
-      "hash": "80d6112bfad688d729350449",
-      "norm_text": "شروع دور سوم جنگ بامداد شنبه 12 دی بصورت گسترده در نقاط مختلف ایران، هوا بسیار سرد و زمستانی است و به رغم بارندگی برف و وضعیت ابری جوی جنگ شروع",
-      "channel": "bbtoday",
-      "msg_id": 100032,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2679
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843637.0,
-      "hash": "bbe2c6b53d84aa169135f922",
-      "norm_text": "نتا داره بگا میره",
-      "channel": "rapkiingnews",
-      "msg_id": 106126,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6373
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843645.0,
-      "hash": "005365d22aecfe40e69e6c81",
-      "norm_text": "نیویورک تایمز آغاز حملات ارتش آمریکا به جمهوری اسلامی بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74855,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2680
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843653.0,
-      "hash": "8e33d47dd2d89e424eb851c1",
-      "norm_text": "صدای انفجار شدید از یزد چندین انفجار همین الان",
-      "channel": "mamlekate",
-      "msg_id": 105852,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2681
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843655.0,
-      "hash": "a1b462d6b6ee81f6bbe609bc",
-      "norm_text": "آماده برخط شدن هستین؟",
-      "channel": "rapkiingnews",
-      "msg_id": 106127,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6374
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843659.0,
-      "hash": "a2eae3b237f0872b74ea2eec",
-      "norm_text": "انفجار جدید 2 17 تهران",
-      "channel": "bbtoday",
-      "msg_id": 100033,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2682
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843662.0,
-      "hash": "9d0d67f78bd5e322bb4edf4a",
-      "norm_text": "میدونید چرا اول مشهد رو زدن؟؟ چون مشهد از سمت شرق کشوره و از همجا دورتره اول مشهد رو زدن که تا اون موقع بقیه جنگنده ها هم برسن رو سر شهرای دیگه بعد اینکه مشهدو زدن دیگه فهمیدن همه جنگ شده باز دوباره بقیه شهرا رو هم زدن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44666,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6375
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843664.0,
-      "hash": "07e8e65a726dfabdb7369a9b",
-      "norm_text": "تایید نشده برخی ایست بازرسی های تهران مورد حمله قرار گرفتند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74856,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2683
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843666.0,
-      "hash": "4d30abbf3297855316b411d2",
-      "norm_text": "آکسیوس ترامپ دستور از سرگیری حملات علیه ایران را صادر کرد، این در حالی است که چندین تن از مشاوران او با این تصمیم مخالفت کردند",
-      "channel": "mazene",
-      "msg_id": 125392,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2684
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798843669.0,
-      "hash": "2f28b4ad1a00b4e02ef641cf",
-      "norm_text": "همین الان صدای انفجار از کمالشهر شنیدیم",
-      "channel": "mamlekate",
-      "msg_id": 105853,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2685
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843675.0,
-      "hash": "c7bbb16a0b6ef844fbd96f59",
-      "norm_text": "من سربازی تو پدافندهوایی بودم اینارو بلدم",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44667,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6376
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843676.0,
-      "hash": "e392257bd0fcf172fcd2db97",
-      "norm_text": "انفجار در اهواز",
-      "channel": "dirty_kids",
-      "msg_id": 410961,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6377
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843676.0,
-      "hash": "91c4fe13df3dee547994311d",
-      "norm_text": "رسانه های اسراییلی آغاز حملات مشترک آمریکا و اسراییل علیه جمهوری اسلامی را تایید کردند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74857,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2686
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843678.0,
-      "hash": "a4604c15f83655e2784eee33",
-      "norm_text": "تو دوران جنگهای قبلی اینقدر پشت سر هم نمی زدند کرج بالای 20 تا صدای انفجار پشت سر هم اومد همین الانم یکی دیگه",
-      "channel": "mamlekate",
-      "msg_id": 105854,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2687
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843683.0,
-      "hash": "6d3a64c72803cc71c2c8a2b9",
-      "norm_text": "ساعت 02 15 صبح شنبه؛ چند انفجار در اصفهان، سنندج، اهواز، دزفول و رودهن شنیده شد",
-      "channel": "iliaen",
-      "msg_id": 4768,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2688
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843684.0,
-      "hash": "c34daabb68edde061bc1f6d4",
-      "norm_text": "ربات سرورای رپ کینگ رو داشته باشید",
-      "channel": "rapkiingnews",
-      "msg_id": 106128,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6378
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843694.0,
-      "hash": "3db5844203b2dedc1b3eadf4",
-      "norm_text": "بوشهر یه صدا اومد",
-      "channel": "mamlekate",
-      "msg_id": 105855,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2689
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798843708.0,
-      "hash": "48fa58b037874962a499b402",
-      "norm_text": "نارمک تک انفجار ساعت 2 17 نارمک همین اللن دوباره ترکید ساعت 2 18 سلام از ساعت 2 05 دقیقه کرج رو شروع کردن زدن تقریبا حدود ده تا بمب زد تا الان که 2 18 دقیقه است",
-      "channel": "mamlekate",
-      "msg_id": 105856,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2690
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798843724.0,
       "hash": "18333101f5ea222e9d7729f0",
@@ -6068,178 +4312,1766 @@
         6543
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798847838.0,
+      "hash": "684c0c8a997080a85961eb85",
+      "norm_text": "گزارش ها از عبور جنگنده از قزوین",
+      "channel": "bbtoday",
+      "msg_id": 100061,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2891
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798847872.0,
+      "hash": "085de130c90c5c5aecb6191b",
+      "norm_text": "سخنگوی قرارگاه مرکزی حضرت خاتم الانبیا ص دشمنان آمریکایی و اسراییلی در ادامه تجاوزات گذشته نقاطی را در کشور عزیزمان ایران مورد هجوم قرار دادند و با خطای محاسباتی، از گذشته درس عبرت نگرفته اند نیروهای مسلح جمهوری اسلامی ایران، پاسخ کوبنده و تعیین کننده ای را به این تجاوز شروع کرده اند و به فضل الهی پیامدهای سنگین آن متوجه متجاوزان خواهد شد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542932,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6544
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798847887.0,
+      "hash": "cb60e6d466b842313accee87",
+      "norm_text": "بچه ها اگه نت به مدت طولانی قطع شد و فیلتر شکنا کار نکرد اخبار و توییت ها رو از طریق کانال بله که جنگ قبلی اجبارا ساختیم دنبال کنید به امید سربلندی و سلامتی مردم ایران",
+      "channel": "uttweet",
+      "msg_id": 134234,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6545
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798847889.0,
+      "hash": "737ddd83534471b45cdf2478",
+      "norm_text": "just in u s b 1 bombers flew from american soil to iran to strike targets with heavy payloads fox",
+      "channel": "disclosetv",
+      "msg_id": 22541,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2892
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798847895.0,
+      "hash": "87244219394b42fe14a173c0",
+      "norm_text": "فوری حسین رونقی بر فراز آسمان کرج به پرواز درآمد",
+      "channel": "shaantaazhgar",
+      "msg_id": 12374,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6546
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798847897.0,
+      "hash": "3f4a77cd54e286a41600d2b5",
+      "norm_text": "فوری تایید تصویری وقوع اصابت در سفارت ایالات متحده در بغداد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74927,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2893
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798847904.0,
+      "hash": "18b8885a76e61743db0cc1ad",
+      "norm_text": "گزارش ها حاکی از آن است که گروه های شبه نظامی مورد حمایت ایران، در ساعات اولیه روز شنبه، سفارت آمریکا در بغداد را مورد حمله قرار دادند و دود از منطقه سبز گرین زون به چشم می خورد",
+      "channel": "mazene",
+      "msg_id": 125424,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2894
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798847909.0,
+      "hash": "550d47fd99f44f8bdf1c6585",
+      "norm_text": "نت بلاکس netblocks گزارش می دهد که میزان اتصال در ایران تنها 8 درصد است بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74928,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2895
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798847947.0,
+      "hash": "a1b2f87f11bb7fdc649f3b6a",
+      "norm_text": "با صدای موشک هممون از خواب پریدیم بعد من من رفتم توالت و هواکش رو روشن کردم، بابام میگه هواکش رو خاموش کن نصف شبه سر و صدا میشه اسپایدرمن",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542933,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6547
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848018.0,
+      "hash": "88db8407d92e6b8436064ad9",
+      "norm_text": "مسیول اسراییلی در جریان ملاقات ترامپ و آیزنکووت در مارالاگو، توافقی برای انجام یک حمله علیه ایران صورت گرفت",
+      "channel": "mazene",
+      "msg_id": 125425,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2896
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848027.0,
+      "hash": "bdd9f7e2c0806ed2d307ebc8",
+      "norm_text": "مقام ارشد بریتانیایی ساعات آینده اتفاقات بسیار بزرگی رخ خواهد",
+      "channel": "twitter_neviss",
+      "msg_id": 62784,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2897
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848053.0,
+      "hash": "cbc44e452f0752c7686bb9d9",
+      "norm_text": "فیلترچی هول شده جا قطع کردن سرعت رو بیشتر کرده؟ _میاستنی_",
+      "channel": "uttweet",
+      "msg_id": 134235,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6548
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848100.0,
+      "hash": "fb5efc3538b7a58ada7cb25d",
+      "norm_text": "یک ساختمان در تل آویو مورد اصابت قرار گرفت بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74930,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2898
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848120.0,
+      "hash": "6af2bdef8ba15f8b9db456aa",
+      "norm_text": "ساعت 03 30 صبح شنبه؛ صدای مداوم پرواز جنگنده در آسمان اصفهان و قزوین شنیده می شود",
+      "channel": "iliaen",
+      "msg_id": 4789,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2899
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848141.0,
+      "hash": "2b3eb78e4ba5254026b4c5a4",
+      "norm_text": "یک مقام آمریکایی به شبکه فاکس نیوز ادعا کرد که این عملیات انتظار می رود چند روز، نه چند ساعت به طول بینجامد _انتخاب_",
+      "channel": "uttweet",
+      "msg_id": 134236,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6549
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848211.0,
+      "hash": "0f5be93a7cc16b61fff86aec",
+      "norm_text": "کوله اضطراری زمستان",
+      "channel": "bbtoday",
+      "msg_id": 100062,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2900
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848233.0,
+      "hash": "09bb5b7cfa56c5a8ffc87857",
+      "norm_text": "رها سازی چف فلر جنگنده های امریکایی اسراییلی در ناکجاآباد",
+      "channel": "bbtoday",
+      "msg_id": 100063,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2901
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848268.0,
+      "hash": "ccb281eba069f5f9396e6332",
+      "norm_text": "رهبر اقلیت سنای ایالات متحده، چاک شومر، گفته است که به مارکو روبیو، وزیر امور خارجه آمریکا، اعلام کرده است که جنگ با ایران باید فورا پایان یابد رویترز",
+      "channel": "mazene",
+      "msg_id": 125426,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2902
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848288.0,
+      "hash": "37343e4ebdccc4026ab4a95f",
+      "norm_text": "نت بلاکس قطع گسترده اینترنت در ایران را تایید کرد",
+      "channel": "wbnet",
+      "msg_id": 108311,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1069
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848315.0,
+      "hash": "a7500280c2e744fcc2f62594",
+      "norm_text": "آتشسوزی در سفارت آمریکا در بغداد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542934,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6550
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848329.0,
+      "hash": "fe01030f9fd6d84e22970e5c",
+      "norm_text": "تلگرام که میره رو updating آدم khaye میکنه _arian_",
+      "channel": "uttweet",
+      "msg_id": 134238,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6551
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848369.0,
+      "hash": "708c65433c30206559a4cbed",
+      "norm_text": "هشدار دادستانی کل کشور به دلیل ایجاد شرایط جنگی اصحاب رسانه و فضای مجازی رسانه ها، فعالان فضای مجازی، صاحبان تریبون، اندیشه ورزان، مقامات سیاسی فعلی و سابق کشور و تولیدکنندگان محتوا، لازم است نهایت دقت را در مطالب، نوشته های مکتوب و مجازی، سخنرانی ها و مصاحبه های خود مبذول دارند و با نوع محتوای خویش، خواسته یا ناخواسته، فرصت را به سربازان دشمن برای سوءاستفاده از مطالب در اختیار نگذارند بدیهی است با متخلفان برخورد قضایی مقتضی صورت خواهد گرفت ممنوعیت تصویربرداری از محل اصابت هرگونه عکس برداری، فیلم برداری و یا تهیه تصویر از محل های مورد اصابت قرار گرفته، مطابق نص صریح قانون جرم انگاری شده است و ",
+      "channel": "bbtoday",
+      "msg_id": 100064,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2903
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848371.0,
+      "hash": "e82775df4c40f8f2b4231f6e",
+      "norm_text": "نت داره قطع می شه نت بلاکس _garaj_",
+      "channel": "uttweet",
+      "msg_id": 134239,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6552
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848407.0,
+      "hash": "7a69951f73199b418b71a7d3",
+      "norm_text": "now explosions and sirens sound in tel aviv as fox confirms that a large scale resumption of operation epic fury is underway with hundreds of israeli and u s warplanes involved in an operation that will last not hours but days",
+      "channel": "disclosetv",
+      "msg_id": 22542,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2904
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848420.0,
+      "hash": "0e0d75aeaa7f9ddeb760e5b2",
+      "norm_text": "اینترنت در چندین استان قطع شد",
+      "channel": "iliaen",
+      "msg_id": 4790,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2905
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848439.0,
+      "hash": "248b655de98e32f5b0efdb60",
+      "norm_text": "آبشده پشت خط 108 600",
+      "channel": "mazene",
+      "msg_id": 125427,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2906
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848479.0,
+      "hash": "4e89d2a09207174dbf873120",
+      "norm_text": "کرج بوی گوگرد گرفته اصفهان موشک و جنگنده با هم ماهدشتم من فرودگاه پیام رو زدن 3 38",
+      "channel": "mamlekate",
+      "msg_id": 105915,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2907
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848505.0,
+      "hash": "75902c50b92c2e41a538124a",
+      "norm_text": "گزارش از صدای جنگنده در",
+      "channel": "bbtoday",
+      "msg_id": 100065,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2908
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848521.0,
+      "hash": "2131b5ded489b33120fac5b0",
+      "norm_text": "فوری سازمان هواپیمایی کشوری ایران تمام پروازهای فرودگاه بین المللی امام خمینی ره در تا اطلاع ثانوی به حالت تعلیق درآمده است 03 37 تهران 1405 10 12 مشاهده خبر اصلی",
+      "channel": "bbtoday",
+      "msg_id": 100066,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2909
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848524.0,
+      "hash": "5b2ac46cf6e50848b1f2892a",
+      "norm_text": "صدای هواپیما نارمک 3 38 کرج صدا جنگنده ارتفاع پایین",
+      "channel": "mamlekate",
+      "msg_id": 105916,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2910
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848599.0,
+      "hash": "0586cd719067558a224403fe",
+      "norm_text": "میهن پرست کسی است که امیدوار است حتی بعد از او هم وطن همچنان وجود داشته باشد اگر قرار است روزی نباشم، دوست دارم آخرین کلماتم آرزوی سلامتی برای ایران باشد",
+      "channel": "mohammadaleph",
+      "msg_id": 3659,
+      "target": "-1005662011798",
+      "sent_msg_ids": [
+        1070
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848608.0,
+      "hash": "23085a985c1a7e774d2cbee7",
+      "norm_text": "تصاویری از حمله به استان کربلا در عراق opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542936,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6553
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848621.0,
+      "hash": "d8172dc1b1b3e703e16f2b04",
+      "norm_text": "استفان میلر، رییس دفتر ریاست جمهوری آمریکا رییس جمهور دونالد ترامپ به تازگی اطلاعات طبقه بندی شده ای را فاش کرده است که نشان می دهد ایران یک تلاش گسترده را برای ترور مقامات دولتی آمریکا آغاز کرده است رویترز",
+      "channel": "mazene",
+      "msg_id": 125428,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2911
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848640.0,
+      "hash": "f8b93096a226dcb26c01ffbe",
+      "norm_text": "صدای انفجارهای مهیبی در شهر دبی، امارات متحده عربی، شنیده شده است",
+      "channel": "mazene",
+      "msg_id": 125429,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2912
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848654.0,
+      "hash": "968152e48a28372e17a165cc",
+      "norm_text": "تهران اسلامشهر 3 40 سه تا انفجار مهیب پشت هم مسکن مهر شهرک پیام نزدیک فرودگاه پیام رو زدن یا خیلی نزدیک بود زمین و زمان لرزید صدای انفجار گرمدره کرج شیشه ها لرزید مجددا تهرانسر چهارتا انفجار مهیب صدای انفجار کرج یکی 3 36 شد دو تا و الانم چهارمین صدا دوباره الان پیشوای ورامین صدای انفجار اومد درود ساعت3 40انفجار شدید در دماوند داداش گرمسار ما رو هم مثل دو تا جنگ سابق زدن الان سمت کوه کلرز صداش پشم ریزون بود",
+      "channel": "mamlekate",
+      "msg_id": 105917,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2913
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848671.0,
+      "hash": "d97d3907753d6a853bc6cca0",
+      "norm_text": "ساعت 03 40 صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد",
+      "channel": "iliaen",
+      "msg_id": 4792,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2914
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848734.0,
+      "hash": "0705b2ac924a71b52fa6b445",
+      "norm_text": "مجددا صدای چندین انفجار مهیب در تهران شنیده شد صدای حرکت جنگنده ها در تهران نیز به گوش میرسد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542937,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6554
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848735.0,
+      "hash": "4de056bd7e584a5113c2ef39",
+      "norm_text": "همین الان دبی پدافندها دارن شلیک میکنند سلام الان دارن امارات رو میرنن",
+      "channel": "mamlekate",
+      "msg_id": 105918,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2915
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848777.0,
+      "hash": "f8a1703106e542262daf3c14",
+      "norm_text": "این ایرپاد جدیده عجب بیسی داره یه آهنگ گذاشتم کل خونه داره میلرزه _سیاوش قمیشی2_",
+      "channel": "uttweet",
+      "msg_id": 134240,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6555
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848778.0,
+      "hash": "9f27bea68ed6fb244bc47b14",
+      "norm_text": "چندین انفجار در دبی",
+      "channel": "rapkiingnews",
+      "msg_id": 106162,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6556
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848784.0,
+      "hash": "a46d61157d4305f197f5954b",
+      "norm_text": "رییس کمیسیون امنیت ملی آتشی به جان و مال آمریکا خواهیم انداخت که همیشه به یاد داشته باشند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74932,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2916
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848795.0,
+      "hash": "1f72e8b49c8bc2b4f33fdfdd",
+      "norm_text": "پایگاه شکاری اصفهان بمباران",
+      "channel": "dirty_kids",
+      "msg_id": 411010,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6557
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848811.0,
+      "hash": "27c23df042e092621e25c63d",
+      "norm_text": "فعال شدن مجدد پدافند هوایی در چند منطقه تهران لحظاتی قبل پدافند مناطقی از شمال و شرق تهران مجددا فعال شد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542938,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6558
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848819.0,
+      "hash": "57594832ab8d8a708be88de3",
+      "norm_text": "هنوز وارد 2027 نشده، 2027 واردمون شد _اسپایدرمن_",
+      "channel": "uttweet",
+      "msg_id": 134241,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6559
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848837.0,
+      "hash": "d31fb68e2682f57be2e34b0f",
+      "norm_text": "صدا و سیما در شب شروع جنگ",
+      "channel": "mamlekate",
+      "msg_id": 105919,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2917
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848847.0,
+      "hash": "b4b7b2d2ca51f9b962e21f79",
+      "norm_text": "ساعت 03 41 صبح شنبه؛ جمهوری اسلامی درحال شلیک موشک و پهپاد به سمت دوبی است",
+      "channel": "iliaen",
+      "msg_id": 4793,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2918
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848889.0,
+      "hash": "7c6d5b134c59606112026166",
+      "norm_text": "just in u s targets iran s nuclear sites and military facilities nyt",
+      "channel": "disclosetv",
+      "msg_id": 22543,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2919
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848895.0,
+      "hash": "053a332f4ed3ee7824fc224f",
+      "norm_text": "لحظه شنیده شدن صدای حملات هوایی به کربلا در بین الحرمین opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542939,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6560
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848895.0,
+      "hash": "7d18e184b4436865be0b03f0",
+      "norm_text": "انتظار می رود حملات آمریکا و اسراییل عملیاتی مستمر و چندروزه باشد پنج منبع آگاه از موضوع به سی ان ان گفتند انتظار می رود حملات نظامی مشترک آمریکا و اسراییل به ایران، عملیاتی مستمر باشد که چندین روز ادامه خواهد داشت یکی از این منابع، این عملیات را ازسرگیری گسترده مقیاس عملیات نظامی توصیف کرد یک منبع اسراییلی آگاه از برنامه ریزی این عملیات نیز گفت انتظار می رود این حملات بین سه تا هفت روز ادامه داشته باشد",
+      "channel": "vahidonline",
+      "msg_id": 79678,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2920
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848914.0,
+      "hash": "376b1e5beffc1e182829eae5",
+      "norm_text": "پیشگویی و تحلیل جنگ توسط نخبگان بامداد 12 دی 1405",
+      "channel": "shaantaazhgar",
+      "msg_id": 12375,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6561
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848946.0,
+      "hash": "307cde30be5c8a19333fbca2",
+      "norm_text": "ساعات انفجار های شیراز 2 42 3 24 3 26 3 29 دوبار 3 37",
+      "channel": "mamlekate",
+      "msg_id": 105920,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2921
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848967.0,
+      "hash": "0fe843804e9dd3b0423669aa",
+      "norm_text": "وال استریت ژورنال به نقل از یک منبع آگاه حملات تازه به تا زمانی که ترامپ تشخیص دهد اهدافش محقق شده اند، ادامه خواهد داشت",
+      "channel": "mazene",
+      "msg_id": 125430,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2922
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798848970.0,
+      "hash": "b8e5c63e9ef4b17ca98dfbb1",
+      "norm_text": "3 44 قایمشهر دوباره زدن",
+      "channel": "mamlekate",
+      "msg_id": 105921,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2923
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798848996.0,
+      "hash": "7a34c648e6c406451b811cee",
+      "norm_text": "02 33 سه بار کرمانشاه زدن ساعت 03 44 موشک شلیک شد از سمت بیدگنه موشک های زیادی دارند پرت میکنند",
+      "channel": "mamlekate",
+      "msg_id": 105922,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2924
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849040.0,
+      "hash": "ae610a27ee29aeceee49f882",
+      "norm_text": "واشنگتن پست بر اساس ارزیابی های اطلاعاتی ایالات متحده، ایران در واکنش به حملات مجدد آمریکا و اسراییل، تاسیسات نفتی خلیج فارس را هدف قرار خواهد داد",
+      "channel": "mazene",
+      "msg_id": 125431,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2925
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849073.0,
+      "hash": "b55612d015aceb2601bc08fc",
+      "norm_text": "وزارت امور خارجه عربستان سعودی از فراهم شدن شرایط برای ازسرگیری میانجی گری قطر و پاکستان حمایت می کنیم تا از پیامدهای خطرناک وضعیت کنونی برای منطقه جلوگیری شود انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542940,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6562
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849100.0,
+      "hash": "2f0a16a0e23015de6bd16378",
+      "norm_text": "قیمت بیت کوین به زیر 47 000 دلار سقوط کرد، زیرا آمریکا، اسراییل و ایران مجددا وارد درگیری نظامی شده اند",
+      "channel": "mazene",
+      "msg_id": 125432,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2926
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849138.0,
+      "hash": "dd970d7332dd6efb15e9e4f9",
+      "norm_text": "چاک شومر درباره ایران اکثریت جدید دموکرات ها در سنا، از تمامی ابزارهای قانونی و اختیاراتی که قانون اساسی در اختیار ما قرار داده است، برای مهار ترامپ استفاده خواهد کرد این جنگی فاجعه بار است و باید فورا به آن پایان داده شود؛ همان طور که امشب به مارکو روبیو، وزیر خارجه آمریکا، گفتم _garaj_",
+      "channel": "uttweet",
+      "msg_id": 134242,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6563
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849141.0,
+      "hash": "e7eb78874ccf59121401f3bd",
+      "norm_text": "اولین تصویر از جنازه مجتبی خامنه ای منتشر شد",
+      "channel": "dirty_kids",
+      "msg_id": 411015,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6564
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849150.0,
+      "hash": "849ed2277375d81b15cd4261",
+      "norm_text": "توروخدا اینترنت رو قطع نکنید پول ندارم گیگی 1 میلیون وی پی ان بخرم ben",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542941,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6565
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849153.0,
+      "hash": "e86a1fb6a0e3f34043601585",
+      "norm_text": "گادی آیزنکو، نخست وزیر اسراییل، اعلام کرد که اسراییل و ایالات متحده یک عملیات مشترک، گسترده و متمرکز را آغاز کرده اند تا به توانمندی های هسته ای و نظامی ایران آسیب های بلندمدت وارد کنند او هشدار داد که این ممکن است یک تلاش طولانی مدت باشد دفتر نخست وزیری اسراییل",
+      "channel": "mazene",
+      "msg_id": 125433,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2927
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849194.0,
+      "hash": "6933f4a1ebfd1922ace6fa51",
+      "norm_text": "کانال 12 اسراییل هدف مشهد محسن رضایی بوده فاکس نیوز و اکسیوس هدف مشهد مجتبی خامنه ای بوده",
+      "channel": "dirty_kids",
+      "msg_id": 411016,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6566
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849225.0,
+      "hash": "d538825bdff0e76e8fa60d6a",
+      "norm_text": "آخرین معامله آبشده پشت خط 108 200",
+      "channel": "mazene",
+      "msg_id": 125434,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2928
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849233.0,
+      "hash": "8ac36ad39271cf03cb91ffcc",
+      "norm_text": "هوای همدیگرو داشته باشید",
+      "channel": "rapkiingnews",
+      "msg_id": 106163,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6567
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849239.0,
+      "hash": "0b31bf85268bc127668310a2",
+      "norm_text": "برخی کانال های تلگرامی در ایران از کشته شدن احمد علم الهدی امام جمعه مشهد در مشهد و غلامحسین محسنی اژه ای رییس قوه قضاییه در تهران خبر دادند",
+      "channel": "twitter_neviss",
+      "msg_id": 62785,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2929
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849264.0,
+      "hash": "9a8551c00841093fb5d8d928",
+      "norm_text": "شیراز مرتب داره صنایع رو میزنه 03 32 شیراز 30 50 صدا",
+      "channel": "mamlekate",
+      "msg_id": 105923,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2930
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849289.0,
+      "hash": "7d1e8c51a7f184555ec6c58d",
+      "norm_text": "انفجار شدید غرب تهران",
+      "channel": "bbtoday",
+      "msg_id": 100067,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2931
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849291.0,
+      "hash": "e39a1fdd75d2f6ed72c1e075",
+      "norm_text": "سلام دبی شنبه 12 دی حدود ساعت 04 10 بامداد به وقت محلی که میشه 03 40 به وقت ایران با پدافند حداقل دو تا موشک یا پهپاد رو منهدم کردن که توی آسمون قابل مشاهده بود و صدای چند انفجار هم جداگانه اومد",
+      "channel": "mamlekate",
+      "msg_id": 105924,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2932
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849306.0,
+      "hash": "88fbe0a30c73ad1a2738e2ee",
+      "norm_text": "فووووووری ویدیو ای که صفحه رسمی مجتبی خامنه ای پست کرد",
+      "channel": "dirty_kids",
+      "msg_id": 411017,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6568
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849307.0,
+      "hash": "1af7150cf6ab781feb7dcbc9",
+      "norm_text": "ایران به اسراییل، کویت، امارات، اردن، عراق و بحرین حمله کرد",
+      "channel": "dirty_kids",
+      "msg_id": 411018,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6569
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849320.0,
+      "hash": "46ef01fdf7452db4d9a770f3",
+      "norm_text": "تهران 3 50 صدای انفجار شدید که سمت غرب هم شنیده شد",
+      "channel": "mamlekate",
+      "msg_id": 105925,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2933
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849336.0,
+      "hash": "526e3e3e449e7c311e0e5a07",
+      "norm_text": "نخست وزیر اسراییل، ایزنکوت اکنون زمان آن است که واقعیت تازه ای بسازیم؛ واقعیتی که در آن تهدید جنگ نامتعارف از سوی رژیمی افراطی و بی محابا دیگر بر سایه ما سنگینی نکند",
+      "channel": "twitter_neviss",
+      "msg_id": 62786,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2934
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849355.0,
+      "hash": "b461ada24170a4ba2135f19f",
+      "norm_text": "ساعت 3 39 بهبهان صدای انفجار اومد مهیب بود ولی دور از شهر ساعت 3 45 بهبهان دوباره صدای انفجار ساعت 3 47 بهبهان صدای انفجار سوم بهبهان 4 04 انفجار ششم",
+      "channel": "mamlekate",
+      "msg_id": 105926,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2935
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849360.0,
+      "hash": "43bc6dfe736e57ffa798cca0",
+      "norm_text": "معاون سیاسی، امنیتی و اجتماعی استاندار لرستان 2 نقطه در خرم آباد و بروجرد طی حملات بامداد شنبه محور آمریکایی صهیونی مورد اصابت قرار گرفت بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74933,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2936
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849374.0,
+      "hash": "82211faa862afe33e59b53e8",
+      "norm_text": "نخست وزیر اسراییل، ایزنکوت، درباره ایران پس از ماه ها مذاکره، شرکای آمریکایی ما به این نتیجه رسیدند که مسیر دیپلماتیک با رژیم ایران در این مرحله به پایان رسیده است",
+      "channel": "twitter_neviss",
+      "msg_id": 62787,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2937
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849392.0,
+      "hash": "bfb8222ad37ccb081a0829f0",
+      "norm_text": "صدای انفجار بسیار شدید در تهران شنیده شد ساعت 3 50 جماران opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542943,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6570
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849401.0,
+      "hash": "e53f08b5dc481c9efad81806",
+      "norm_text": "گادی آیزنکوت، نخست وزیر اسراییل، شنبه 12 دی اعلام کرد اسراییل و آمریکا عملیات مشترک، دقیق و متمرکزی را با هدف تضعیف چشمگیر و بلندمدت توانمندی های هسته ای و نظامی جمهوری اسلامی آغاز کرده اند آیزنکوت گفت پس از ماه ها مذاکره، آمریکا به این نتیجه رسید که مسیر دیپلماتیک با جمهوری اسلامی در مقطع کنونی به بن بست رسیده است او افزود جمهوری اسلامی هم زمان تلاش های خود را برای دستیابی به توان هسته ای و تسلیحات کشتارجمعی شتاب بخشیده بود نخست وزیر اسراییل تاکید کرد نیروهای نظامی آمریکا و اسراییل بار دیگر شانه به شانه یکدیگر خواهند جنگید و برای تبدیل دستاوردهای نظامی به دستاوردهای راهبردی و دیپلماتیک بلندمد",
+      "channel": "vahidonline",
+      "msg_id": 79679,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2938,
+        2939
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849418.0,
+      "hash": "58ac941023a239184a237301",
+      "norm_text": "پیگیری های خبرنگار فارس در مشهد حاکی است در حمله دشمن آمریکایی صهیونی به این شهر تا این لحظه 20 نفر مجروح شده اند و 2 نفر نیز به شهادت رسیده اند",
+      "channel": "mazene",
+      "msg_id": 125435,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2940
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849425.0,
+      "hash": "e2cef083bc1545a99d75bc8f",
+      "norm_text": "نخست وزیر اسراییل، ایزنکوت، درباره ایران ممکن است این کار طولانی باشد، اما ما مصمم هستیم هدف ما برچیدن یک تهدید جدی و گشودن دریچه ای به سوی تغییر راهبردی مثبت است",
+      "channel": "twitter_neviss",
+      "msg_id": 62788,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2941
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849446.0,
+      "hash": "c8d9397853465bca81010941",
+      "norm_text": "ساعت 03 52 صبح شنبه؛ ورودی تونل سایت موشکی داراب فارس هدف اصابت موشک قرار گرفت این ورودی در سمت روستای زین آباد داراب بود",
+      "channel": "iliaen",
+      "msg_id": 4795,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2942
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849456.0,
+      "hash": "bce7e2abf7c5b14630f82733",
+      "norm_text": "طبق گزارش نیویورک تایمز، خانه های چهار مقام ارشد ایرانی، از جمله معاون اول رییس جمهور، محمد رضا عارف، رییس مجلس، محمد باقر قالیباف، رییس قوه قضاییه، غلام حسین محسنی اژه ای، و وزیر کشور، اسکندر مومنی، در این حملات مورد هدف قرار گرفتند",
+      "channel": "mazene",
+      "msg_id": 125436,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2943
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849460.0,
+      "hash": "d297574bf5af912c5c3b8a87",
+      "norm_text": "نخست وزیر اسراییل، ایزنکوت، درباره ایران همچنین می خواهم پیامی به دشمنان اسراییل در شمال، جنوب و شرق بدهم اشتباهات گذشته را تکرار نکنید و ما را دست کم نگیرید",
+      "channel": "twitter_neviss",
+      "msg_id": 62789,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2944
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849479.0,
+      "hash": "81b91e3fd1d566b8e56682da",
+      "norm_text": "فرودگاه پیام دوباره 3 53 3 53 صدای جنگنده و انفجار نسبتا نزدیک غرب تهران",
+      "channel": "mamlekate",
+      "msg_id": 105927,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2945
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849491.0,
+      "hash": "fd618a808847fb9797bb56f0",
+      "norm_text": "آیزنکوت هر هدفی که باعث ماندگاری ستون های جمهوری اسلامی باشد را هدف قرار خواهیم داد وزیر دفاع دولت آیزنکوت تمام اهداف حملات ما محقق خواهد شد و حملات چند مرحله ای خواهد بود",
+      "channel": "dirty_kids",
+      "msg_id": 411019,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6571
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849506.0,
+      "hash": "a1d20df9fb1d955a9423f622",
+      "norm_text": "واشینگتن پست شنبه 12 دی به نقل از یک مقام آمریکایی گزارش داد ده ها هواپیمای نظامی آمریکا، از جمله بمب افکن های دوربرد بی 1 و انواع جنگنده های نیروی هوایی و دریایی این کشور، در حملات جدید علیه جمهوری اسلامی مشارکت داشته اند این مقام آمریکایی به دلیل نداشتن مجوز گفت وگو با رسانه ها، به شرط فاش نشدن نامش با واشینگتن پست گفت وگو کرده است",
+      "channel": "vahidonline",
+      "msg_id": 79680,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2946
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849513.0,
+      "hash": "340fbe24f1af37b8937b0df9",
+      "norm_text": "برخی اخبار تایید نشده از انفجار در دبی خبر می دهند انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542945,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6572
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849531.0,
+      "hash": "7e0c9e97e2b7ed56525a57f8",
+      "norm_text": "نخست وزیر اسراییل، آیزنکوت، درباره ایران روزهای پیش رو چالش برانگیز خواهند بود",
+      "channel": "twitter_neviss",
+      "msg_id": 62790,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2947
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849567.0,
+      "hash": "ae01b00c50c75899dfe84939",
+      "norm_text": "سلام بعضی از مردم میگن اصفهان صدای موشکه ولی اینطور نیست صدای پرواز در سطح پایین هواپیما هستش کرمان هم از ساعت 3وربع تا 3 40همش صدای جنگنده تو سطح پایین بود",
+      "channel": "mamlekate",
+      "msg_id": 105929,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2948
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849584.0,
+      "hash": "63e5d00e2584d065fc8c33d9",
+      "norm_text": "گردان امام حسین در رودسر گیلان بمباران شد",
+      "channel": "dirty_kids",
+      "msg_id": 411020,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6573
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849596.0,
+      "hash": "a5d2e1f8216cebadf6bab170",
+      "norm_text": "پشت فارسکو مهرآباد ساعت 3 52 تقریبا نمیدونم چی بود این پشت فارسکو رو 4 بار زد مجدد",
+      "channel": "mamlekate",
+      "msg_id": 105930,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2949
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849618.0,
+      "hash": "976341e83ec5222b73f83aa1",
+      "norm_text": "بیشتر سرورا بگا رفت",
+      "channel": "rapkiingnews",
+      "msg_id": 106164,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6574
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849621.0,
+      "hash": "c904c6f40b9a2aec36e1f69f",
+      "norm_text": "شبکه کان اسراییل مقام ارشد اسراییلی گفت حمله به ایران در جریان دیدار آیزنکوت و ترامپ در مارالاگو مورد توافق قرار گرفت پنجشنبه گذشته، کابینه به نخست وزیر آیزنکوت و وزیر جنگ لیبرمن اختیار داد تا زمان آغاز عملیات را تعیین کنند جزییات و شروط نهایی عملیات نیز در جریان تماس تلفنی ترامپ و آیزنکوت در همان روز نهایی شد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542946,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6575
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849626.0,
+      "hash": "a361efaf720eda60b485efdd",
+      "norm_text": "منابع عبری محسن رضایی ترور شد",
+      "channel": "shaantaazhgar",
+      "msg_id": 12376,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6576
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849635.0,
+      "hash": "385543e3f58ee9e78b1168bc",
+      "norm_text": "آیزنکوت بیانیه ای صادر کرد در این بیانیه از جمله گفت ممکنه این عملیات طولانی باشه _garaj_",
+      "channel": "uttweet",
+      "msg_id": 134243,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6577
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849661.0,
+      "hash": "94a7b358eb1ade8d267611af",
+      "norm_text": "باراک بتیش خبرنگار اسراییلی یک منبع آگاه به من گفت که فرمانده سپاه پاسداران انقلاب اسلامی، احمد وحیدی، نیز یکی از اهداف عملیات های تروریستی بوده است",
+      "channel": "mazene",
+      "msg_id": 125437,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2950
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849675.0,
+      "hash": "e87685ffc2df3a3eae16bf02",
+      "norm_text": "بیانیه دبیرخانه شورای عالی امنیت ملی بسم الله الرحمن الرحیم مردم سلحشور، قهرمان و صبور ایران سرافراز بار دیگر دشمن جنایتکار، تجاوز به خاک کشورمان را آغاز کرده است جمهوری اسلامی ایران اگرچه طالب جنگ نبود و در تمامی این مدت تلاش کرد تا از مسیرهای مسالمت آمیز حقوق ملت ایران را محقق کند، اما همزمان خود را برای چنین لحظه ای آماده ساخته بود و ان شاالله رزمندگان جانفدا و شجاع وطن، آمریکای جنگ طلب و رژیم کودک کش صهیونی و حامیان شان را همانگونه که رهبر شهید رضوان الله تعالی علیه فرمودند، بیچاره کرده و درسی تاریخی و فراموش نشدنی به آن ها خواهد داد ترتیبات اداره کشور پیش از این در شورای عالی امنیت ملی به",
+      "channel": "vahidonline",
+      "msg_id": 79681,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2951
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849697.0,
+      "hash": "4659c8fab1db41bc3f967391",
+      "norm_text": "انفجار بسیار شدید تهران",
+      "channel": "bbtoday",
+      "msg_id": 100068,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2952
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849709.0,
+      "hash": "1826e14abb0d122535c796f2",
+      "norm_text": "دبیرخانه شورای عالی امنیت ملی ترتیبات اداره کشور پیش از این در شورای عالی امنیت ملی به تصویب رسیده و مورد تایید مقام معظم رهبری قرار گرفته است و با پیش بینی های صورت گرفته توسط دولت خدمتگزار و سایر دستگاه های مربوطه مشابه آنچه در جنگ های اخیر شاهد بودیم ، به اذن الهی خللی در مدیریت کلان کشور و جریان خدمت رسانی به مردم ایجاد نخواهد شد",
+      "channel": "mazene",
+      "msg_id": 125438,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2953
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849741.0,
+      "hash": "ec85e0dc24f955d44c371ae3",
+      "norm_text": "من وقتی با صدای جنگنده بیدار شدم رها",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542947,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6578
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849742.0,
+      "hash": "b694845619f1efafee24fd2d",
+      "norm_text": "ساعت 03 58 صبح شنبه؛ جنگنده ها در حال پرواز در آسمان تهران هستند",
+      "channel": "iliaen",
+      "msg_id": 4796,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2954
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849748.0,
+      "hash": "fdbf50a0b39ced19dd108693",
+      "norm_text": "موشک جمهوری اسلامی که وسط راه نتونست ادامه بده روی شهر کرمانشاه شروع کرد چرخ زدن بعد برگشت خورد پشت شهرک صادقیه صدای گریه و دادوبیداد میاد از اون قسمت",
+      "channel": "mamlekate",
+      "msg_id": 105931,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2955
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849765.0,
+      "hash": "2f04f5fc14c370cfbb382f00",
+      "norm_text": "روبرو دانشگاه امام حسینیم دارن میرنن همچنان جنگنده میاد میره 3 54 کرج سه انفجار لامرد استان فارس ساعت 3 50 صدای دو انفجار سنگین اومد خونه لرزید",
+      "channel": "mamlekate",
+      "msg_id": 105932,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2956
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849776.0,
+      "hash": "42be045c6793d2cb2ffe2bf6",
+      "norm_text": "رسانه خبری چهره شهرستان این خبر رو تایید میکنه",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44847,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6579
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849806.0,
+      "hash": "ad86f8d4738377ca0b90835d",
+      "norm_text": "تصاویر منتشر شده با شرح محل انفجار بامداد شنبه 12 دی ماه 1405 در مشهد",
+      "channel": "vahidonline",
+      "msg_id": 79682,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2957,
+        2958,
+        2959,
+        2960,
+        2961
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849808.0,
+      "hash": "7f2af8153146397aab4370dc",
+      "norm_text": "نیویورک تایمز گزارش هایی منتشر شده مبنی بر اینکه یک پناهگاه متعلق به مجتبی خامنه ای، رهبر عالی ایران، مورد حمله قرار گرفته است سه منبع ایرانی اعلام کردند که احمد وحیدی، فرمانده کل سپاه پاسداران انقلاب اسلامی، در زمان وقوع حادثه، همراه با آیت الله خامنه ای حضور داشته است",
+      "channel": "mazene",
+      "msg_id": 125439,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2962
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849831.0,
+      "hash": "de6537c11e69dace6d46682d",
+      "norm_text": "نیویورک تایمز احمید وحیدی همراه مجتبی خامنه ای در هنگام حملات تو مشهد بوده",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44848,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6580
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849841.0,
+      "hash": "a620db83315485660a73e373",
+      "norm_text": "یک تورک هیچ وقت دروغ نمیگه",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44849,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6581
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849866.0,
+      "hash": "5b3f81485b9d6ce6ed1185d0",
+      "norm_text": "just in israel s eisenkot says joint massive and targeted operation with u s aims to degrade iran s nuclear and military capabilities",
+      "channel": "disclosetv",
+      "msg_id": 22544,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2963
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849873.0,
+      "hash": "9262170ff3b0b0e3837f4d8d",
+      "norm_text": "شبکه 14 اسراییل ترور محسنی اژه ای رو تایید کرد",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44850,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6582
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849894.0,
+      "hash": "3f5ebc3716ccdd43a3e2d44a",
+      "norm_text": "آیزنکوت بعد از ماه ها مذاکره، شرکای آمریکایی ما به این نتیجه رسیدن که مسیر دیپلماتیک جوابگو نبوده",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44851,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6583
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849900.0,
+      "hash": "b6963552e59afce24483ac78",
+      "norm_text": "حملات هوایی به ایران، خانه های چند مقام عالی رتبه ایرانی را هدف قرار داد مقاصد شامل معاون اول رییس جمهور، رییس مجلس، وزیر دادگستری و وزیر کشور ایران است پناهگاهی متعلق به رهبر معظم انقلاب، سید مجتبی خامنه ای، هدف قرار گرفته است سه منبع ایرانی گفتند فرمانده کل سپاه، سپهبد احمد وحیدی، در آن لحظه همراه خامنه ای بوده است",
+      "channel": "twitter_neviss",
+      "msg_id": 62791,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2964
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849910.0,
+      "hash": "563d26b491767579abd0f13c",
+      "norm_text": "طبق اعلام نماینده کنگره، رو خانا، دموکرات ها قصد دارند در تاریخ سوم ژانویه، طرح استیضای دونالد ترامپ را به دلیل حملات مجدد ایالات متحده به ایران و کوبا، ارایه کنند",
+      "channel": "mazene",
+      "msg_id": 125440,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2965
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798849927.0,
+      "hash": "b7e57c868846174ab7732035",
+      "norm_text": "تا حالا تو شرایط حساس و جنگی اینترنت نداشتم نمیدونم الان چطوری ازش استفاده کنم _𝜗𝜚 _",
+      "channel": "uttweet",
+      "msg_id": 134244,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6584
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849935.0,
+      "hash": "843db9d1a841b6455d8b47c7",
+      "norm_text": "فوووووری شبکه 14 اسراییل محسنی اژه ای ترور شد",
+      "channel": "dirty_kids",
+      "msg_id": 411026,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6585
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849949.0,
+      "hash": "ac7aa2ec0e4807ac8d67ac89",
+      "norm_text": "تهران رو ول نمیکنن چرا",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44852,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6586
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849951.0,
+      "hash": "586dea9276bb788d91a0ed6b",
+      "norm_text": "انقجارهای تهران ادامه دارد",
+      "channel": "bbtoday",
+      "msg_id": 100069,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2966
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849961.0,
+      "hash": "e16b67f5a80bcc6bbcebd88d",
+      "norm_text": "کوبا جان، هل نده، مدارکت کامل نیست _barwim_",
+      "channel": "uttweet",
+      "msg_id": 134245,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6587
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849966.0,
+      "hash": "6faf28dd3a35dcb9a0c2969c",
+      "norm_text": "خالو تهرونی؟",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44853,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6588
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849981.0,
+      "hash": "556f581d9950f9caab68904d",
+      "norm_text": "من از هر شنبه ای می خوام شروع کنم ترامپ هم از همون شنبه شروع می کنه جولانا",
+      "channel": "officialpersiatwiter",
+      "msg_id": 542948,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6589
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849985.0,
+      "hash": "896ab02ca7208e45b512efd4",
+      "norm_text": "صدای جنگنده روی تهران",
+      "channel": "bbtoday",
+      "msg_id": 100070,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2967
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849988.0,
+      "hash": "9b1fab47aeb97482562a75af",
+      "norm_text": "تعداد حضورم در جنگ از تعداد حضورم در رابطه پیشی گرفت _unknown_",
+      "channel": "uttweet",
+      "msg_id": 134246,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6590
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798849989.0,
+      "hash": "f69735ed70052f18c0cd3185",
+      "norm_text": "ساعت 04 02 صبح شنبه؛ صدای پهپاد در آسمان شیراز",
+      "channel": "iliaen",
+      "msg_id": 4797,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2968
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850020.0,
+      "hash": "4bbcb2612caf4f98e51e0258",
+      "norm_text": "برج میلاد رو کلا خاموش کردن برج میلاد چون سرورای نت ملی زیرش هست خاموش کردن احتمالا",
+      "channel": "mamlekate",
+      "msg_id": 105933,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2969
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798850023.0,
+      "hash": "db58dbf499436c4d76cb606d",
+      "norm_text": "تنها سردار باقی مونده، سردار آزمونه",
+      "channel": "dirty_kids",
+      "msg_id": 411027,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6591
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850030.0,
+      "hash": "f6ffdcffbd548f6bbf5e1a3b",
+      "norm_text": "تا دقایقی دیگر بیانیه سپاه پاسداران انقلاب اسلامی",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44855,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6592
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850032.0,
+      "hash": "6741cd3ea047d25edc26bbc2",
+      "norm_text": "از نیویورک تایمز طی حملات هوایی به ایران، محل سکونت چندین مقام ارشد جمهوری اسلامی هدف قرار گرفته ا معاون اول رییس جمهور عارف رییس مجلس قالیباف وزیر دادگستری وزیر کشور",
+      "channel": "rapkiingnews",
+      "msg_id": 106165,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6593
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850055.0,
+      "hash": "c318ca4a097966f73f9b33e9",
+      "norm_text": "شورای عالی امنیت ملی جنگی فرامنطقه ای را بر دشمن تحمیل می کنیم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44856,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6594
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850080.0,
+      "hash": "4a35a103814b225b852e4cac",
+      "norm_text": "تو جای نامناسب سیکل خوابم زدن، اگه یه ربع اینور اونور بود الان سرحال تر بودم _potanciel_",
+      "channel": "uttweet",
+      "msg_id": 134247,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6595
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850087.0,
+      "hash": "c20803271e1aad30bb0e958f",
+      "norm_text": "واقعا جنگ با اینترنت وصل خیلی خوش می گذره _bardia_",
+      "channel": "uttweet",
+      "msg_id": 134248,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6596
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850102.0,
+      "hash": "2a07a45493888ba8010518ae",
+      "norm_text": "جنگنده ها تو اسمون تهران دارن میچرخن",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44858,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6597
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850111.0,
+      "hash": "5500213fe80212e103239a36",
+      "norm_text": "فاکس نیوز ادعا کرده، این عملیات از لحاظ حجم و گستردگی حتی از جنگ های 40روزه و 12روزه هم بزرگ تره",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44859,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6598
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850138.0,
+      "hash": "c3ae7e3180ab2c9869239d50",
+      "norm_text": "just in explosions heard in dubai reports",
+      "channel": "disclosetv",
+      "msg_id": 22545,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2970
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798850171.0,
+      "hash": "d40539809748668740a0088b",
+      "norm_text": "واشنگتن پست بن سلمان تلاش کرده بود ترامپ را از ازسرگیری حملات به ایران منصرف کند بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74934,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2971
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850176.0,
+      "hash": "04663f3f1a7e8c3fb656ddbb",
+      "norm_text": "رسانه های خارجی همه دارن ترور مجتبی رو پوشش میدن",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44861,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6599
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850181.0,
+      "hash": "701078ef781402f824d134e7",
+      "norm_text": "ساعت 04 00 صبح شنبه؛ تعداد 3 انفجار در محدوده فرودگاه مشهد شنیده شد",
+      "channel": "iliaen",
+      "msg_id": 4798,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2972
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850186.0,
+      "hash": "95a3ba931de4c74967954bb2",
+      "norm_text": "ساعت 3 58 فرمانیه صدای انفجار شدید اومد بالای شهرک محلاتی یه چیزی ترکید شهر قدس صدای انفجار زیاد شنیده میشه ولی نمی دونم کجاها رو میزنه",
+      "channel": "mamlekate",
+      "msg_id": 105934,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2973
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850189.0,
+      "hash": "d6ec89efd7f2223bd1472f92",
+      "norm_text": "عبدل السید، سناتور دموکرات میشیگان هنوز یک روز هم از سال 2027 نگذشته که ترامپ، روبیو و هگزث، دور دیگری از جنگی غیرقانونی و غیراخلاقی را در ایران به راه انداخته اند این جنگ باید پایان یابد اگر دولت ترامپ به آن پایان نمی دهد، ما خودمان این کار را برایشان انجام خواهیم داد بلومبرگ فارسی",
+      "channel": "persiannbloomberg",
+      "msg_id": 74935,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2974
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850191.0,
+      "hash": "91bf8a10893c46f87d995873",
+      "norm_text": "از نیویورک تایمز طبق گزارش ها، یکی از پناهگاه های مجتبی خامنه ای هدف حمله قرار گرفته گفته میشه سردار احمد وحیدی فرمانده کل سپاه پاسداران، هم موقع حمله، کنار مجتبی خامنه ای بوده",
+      "channel": "rapkiingnews",
+      "msg_id": 106166,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6600
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850275.0,
+      "hash": "662fc17df4cccc16738e1bf4",
+      "norm_text": "فرودگاه مهرآباد",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44863,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6601
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798850279.0,
+      "hash": "6e24b44598ccf64170f3358a",
+      "norm_text": "لنگرود ساعت 4 1 صدای انفجار تهران غرب جنت اباد ساعت 4 02 صدا جنگده و بعد هم صدای انفجار شدید در تبریز کوه عینالی را زدند و تجهیزات و دکل های صدا و سیما هم مورد هدف قرار گرفته و از نیم ساعت قبل در تبریز صدا و سیما قطع شده است",
+      "channel": "mamlekate",
+      "msg_id": 105935,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2975
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850293.0,
+      "hash": "8e76b4d6bb0b14383b09e6c4",
+      "norm_text": "مشهد رو دوباره زدن",
+      "channel": "rapkiingnews",
+      "msg_id": 106167,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6602
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850326.0,
+      "hash": "bc22dc4c085ea8c00ab2238c",
+      "norm_text": "کانال 12 اسراییلی لیستی گسترده از ترورها در حمله اولیه، شامل آیت الله مجتبی و 40 فرمانده ارشد",
+      "channel": "dirty_kids",
+      "msg_id": 411030,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6603
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850351.0,
+      "hash": "b208c292c4f616a17b99a8fe",
+      "norm_text": "منظورشون کویت فلک زدست احتمالا",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44864,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6604
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850361.0,
+      "hash": "f34be1d24dd19587618e1b65",
+      "norm_text": "تصویری از انفجار مشهد",
+      "channel": "mazene",
+      "msg_id": 125441,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2976
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798850413.0,
+      "hash": "3aa283671e12ca2e2fea0707",
+      "norm_text": "زهران ممدانی شهردار مسلمان نیویورک و سناتور دموکرات ؛ حملات به جمهوری اسلامی رو محکوم میکنیم",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44865,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6605
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798850419.0,
+      "hash": "8c546736db0a30df827c9d52",
+      "norm_text": "israeli prime minister eisenkot on iran the regime accelerated its efforts to acquire nuclear capabilities and weapons of mass destruction that would pose a threat to israel the united states and the free world this is a situation we cannot accept the time has come read more",
+      "channel": "bbtoday",
+      "msg_id": 100071,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        2977
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "shaantaazhgar/12330",
-    "vahidonline/79633",
-    "ir_breakingnews/40737",
-    "rapkiingnews/105995",
-    "officialpersiatwiter/542555",
-    "footfun2020/202610",
-    "dirty_kids/410776",
-    "dirty_kids/410777",
-    "officialpersiatwiter/542556",
-    "persiannbloomberg/74685",
-    "shaantaazhgar/12331",
-    "officialpersiatwiter/542557",
-    "shaantaazhgar/12332",
-    "rapkiingnews/105996",
-    "officialpersiatwiter/542558",
-    "shaantaazhgar/12333",
-    "shaantaazhgar/12334",
-    "ir_breakingnews/40738",
-    "ir_breakingnews/40739",
-    "negaaraan_ac/13195",
-    "insiderpaper/46803",
-    "footfun2020/202611",
-    "rapkiingnews/105997",
-    "officialpersiatwiter/542559",
-    "sut_tw/157968",
-    "sut_tw/157969",
-    "officialpersiatwiter/542560",
-    "sut_tw/157970",
-    "dirty_kids/410778",
-    "dirty_kids/410779",
-    "officialpersiatwiter/542561",
-    "footfun2020/202612",
-    "sut_tw/157971",
-    "officialpersiatwiter/542562",
-    "officialpersiatwiter/542563",
-    "sut_tw/157972",
-    "rapkiingnews/105998",
-    "sut_tw/157973",
-    "officialpersiatwiter/542564",
-    "sut_tw/157974",
-    "sut_tw/157975",
-    "sut_tw/157976",
-    "officialpersiatwiter/542565",
-    "officialpersiatwiter/542566",
-    "insiderpaper/46804",
-    "mazene/125324",
-    "sut_tw/157977",
-    "rapkiingnews/105999",
-    "vahidonline/79634",
-    "uttweet/134128",
-    "footfun2020/202613",
-    "mohem_mat/148725",
-    "ir_breakingnews/40740",
-    "mohem_mat/148726",
-    "wbnet/108279",
-    "uttweet/134129",
-    "officialpersiatwiter/542568",
-    "koz_lism/31888",
-    "uttweet/134130",
-    "jebhe_parsi/44269",
-    "officialpersiatwiter/542569",
-    "twitter_neviss/62697",
-    "footfun2020/202614",
-    "uttweet/134131",
-    "twitter_neviss/62699",
-    "ir_breakingnews/40741",
-    "twitter_neviss/62700",
-    "nooshdaroo_web/1866",
-    "uttweet/134132",
-    "officialpersiatwiter/542575",
-    "mohem_mat/148727",
-    "insiderpaper/46805",
-    "dirty_kids/410780",
-    "dirty_kids/410781",
-    "dirty_kids/410782",
-    "dirty_kids/410783",
-    "mohem_mat/148728",
-    "ir_breakingnews/40742",
-    "ir_breakingnews/40743",
-    "uttweet/134133",
-    "officialpersiatwiter/542577",
-    "officialpersiatwiter/542578",
-    "ir_breakingnews/40744",
-    "chehreye_shahrestan/44588",
-    "footfun2020/202615",
-    "uttweet/134134",
-    "officialpersiatwiter/542579",
-    "mamlekate/105812",
-    "uttweet/134135",
-    "dirty_kids/410784",
-    "dirty_kids/410785",
-    "rapkiingnews/106000",
-    "uttweet/134136",
-    "chehreye_shahrestan/44589",
-    "officialpersiatwiter/542580",
-    "chehreye_shahrestan/44590",
-    "uttweet/134137",
-    "officialpersiatwiter/542581",
-    "officialpersiatwiter/542582",
-    "uttweet/134138",
-    "sut_tw/157978",
-    "sut_tw/157979",
-    "dirty_kids/410786",
-    "dirty_kids/410787",
-    "rapkiingnews/106002",
-    "wbnet/108283",
-    "officialpersiatwiter/542583",
-    "sut_tw/157980",
-    "footfun2020/202616",
-    "officialpersiatwiter/542584",
-    "footfun2020/202617",
-    "sut_tw/157981",
-    "officialpersiatwiter/542585",
-    "jebhe_parsi/44270",
-    "rapkiingnews/106003",
-    "mohem_mat/148729",
-    "factnameh/6686",
-    "mamlekate/105813",
-    "sut_tw/157982",
-    "persiannbloomberg/74687",
-    "officialpersiatwiter/542587",
-    "koz_lism/31889",
-    "rapkiingnews/106004",
-    "sut_tw/157983",
-    "officialpersiatwiter/542588",
-    "mohem_mat/148730",
-    "dirty_kids/410788",
-    "sut_tw/157985",
-    "dirty_kids/410789",
-    "officialpersiatwiter/542589",
-    "wbnet/108284",
-    "footfun2020/202618",
-    "rapkiingnews/106005",
-    "sut_tw/157986",
-    "officialpersiatwiter/542590",
-    "sut_tw/157987",
-    "footfun2020/202619",
-    "sut_tw/157988",
-    "jebhe_parsi/44271",
-    "mohem_mat/148731",
-    "officialpersiatwiter/542591",
-    "persiannbloomberg/74688",
-    "persiannbloomberg/74689",
-    "persiannbloomberg/74690",
-    "persiannbloomberg/74691",
-    "persiannbloomberg/74692",
-    "persiannbloomberg/74693",
-    "sut_tw/157989",
-    "dirty_kids/410790",
-    "dirty_kids/410791",
-    "officialpersiatwiter/542592",
-    "persiannbloomberg/74694",
-    "sut_tw/157990",
-    "uttweet/134139",
-    "officialpersiatwiter/542593",
-    "nooshdaroo_web/1867",
-    "uttweet/134140",
-    "dirty_kids/410792",
-    "officialpersiatwiter/542594",
-    "mohem_mat/148732",
-    "mazene/125325",
-    "dirty_kids/410793",
-    "dirty_kids/410794",
-    "uttweet/134141",
-    "officialpersiatwiter/542595",
-    "rapkiingnews/106006",
-    "startup360/10674",
-    "uttweet/134142",
-    "dailyofethnicjokes/8765",
     "officialpersiatwiter/542605",
     "codecloude/2755",
     "vahidonline/79635",
@@ -8070,6 +7902,175 @@
     "chehreye_shahrestan/44790",
     "vahidonline/79677",
     "mazene/125423",
-    "chehreye_shahrestan/44791"
+    "chehreye_shahrestan/44791",
+    "bbtoday/100061",
+    "officialpersiatwiter/542932",
+    "rapkiingnews/106160",
+    "uttweet/134234",
+    "disclosetv/22541",
+    "shaantaazhgar/12374",
+    "persiannbloomberg/74927",
+    "mazene/125424",
+    "persiannbloomberg/74928",
+    "officialpersiatwiter/542933",
+    "rapkiingnews/106161",
+    "mazene/125425",
+    "twitter_neviss/62784",
+    "uttweet/134235",
+    "persiannbloomberg/74930",
+    "iliaen/4789",
+    "uttweet/134236",
+    "uttweet/134237",
+    "bbtoday/100062",
+    "bbtoday/100063",
+    "mazene/125426",
+    "wbnet/108311",
+    "officialpersiatwiter/542934",
+    "uttweet/134238",
+    "bbtoday/100064",
+    "uttweet/134239",
+    "disclosetv/22542",
+    "iliaen/4790",
+    "officialpersiatwiter/542935",
+    "mazene/125427",
+    "mamlekate/105915",
+    "iliaen/4791",
+    "bbtoday/100065",
+    "bbtoday/100066",
+    "mamlekate/105916",
+    "mohammadaleph/3659",
+    "officialpersiatwiter/542936",
+    "mazene/125428",
+    "mazene/125429",
+    "mamlekate/105917",
+    "iliaen/4792",
+    "officialpersiatwiter/542937",
+    "mamlekate/105918",
+    "uttweet/134240",
+    "rapkiingnews/106162",
+    "persiannbloomberg/74932",
+    "dirty_kids/411010",
+    "officialpersiatwiter/542938",
+    "uttweet/134241",
+    "mamlekate/105919",
+    "iliaen/4793",
+    "dirty_kids/411011",
+    "disclosetv/22543",
+    "officialpersiatwiter/542939",
+    "vahidonline/79678",
+    "dirty_kids/411012",
+    "shaantaazhgar/12375",
+    "dirty_kids/411013",
+    "mamlekate/105920",
+    "mazene/125430",
+    "mamlekate/105921",
+    "mamlekate/105922",
+    "mazene/125431",
+    "officialpersiatwiter/542940",
+    "mazene/125432",
+    "uttweet/134242",
+    "dirty_kids/411015",
+    "officialpersiatwiter/542941",
+    "mazene/125433",
+    "officialpersiatwiter/542942",
+    "dirty_kids/411016",
+    "mazene/125434",
+    "rapkiingnews/106163",
+    "twitter_neviss/62785",
+    "mamlekate/105923",
+    "bbtoday/100067",
+    "mamlekate/105924",
+    "iliaen/4794",
+    "dirty_kids/411017",
+    "dirty_kids/411018",
+    "mamlekate/105925",
+    "twitter_neviss/62786",
+    "mamlekate/105926",
+    "persiannbloomberg/74933",
+    "twitter_neviss/62787",
+    "officialpersiatwiter/542943",
+    "vahidonline/79679",
+    "mazene/125435",
+    "twitter_neviss/62788",
+    "iliaen/4795",
+    "mazene/125436",
+    "twitter_neviss/62789",
+    "mamlekate/105927",
+    "dirty_kids/411019",
+    "vahidonline/79680",
+    "officialpersiatwiter/542945",
+    "twitter_neviss/62790",
+    "mamlekate/105929",
+    "dirty_kids/411020",
+    "dirty_kids/411021",
+    "mamlekate/105930",
+    "rapkiingnews/106164",
+    "officialpersiatwiter/542946",
+    "shaantaazhgar/12376",
+    "uttweet/134243",
+    "dirty_kids/411022",
+    "mazene/125437",
+    "vahidonline/79681",
+    "bbtoday/100068",
+    "mazene/125438",
+    "officialpersiatwiter/542947",
+    "iliaen/4796",
+    "mamlekate/105931",
+    "mamlekate/105932",
+    "chehreye_shahrestan/44847",
+    "vahidonline/79682",
+    "mazene/125439",
+    "dirty_kids/411023",
+    "chehreye_shahrestan/44848",
+    "chehreye_shahrestan/44849",
+    "dirty_kids/411024",
+    "disclosetv/22544",
+    "chehreye_shahrestan/44850",
+    "chehreye_shahrestan/44851",
+    "twitter_neviss/62791",
+    "mazene/125440",
+    "uttweet/134244",
+    "dirty_kids/411025",
+    "dirty_kids/411026",
+    "chehreye_shahrestan/44852",
+    "bbtoday/100069",
+    "uttweet/134245",
+    "chehreye_shahrestan/44853",
+    "officialpersiatwiter/542948",
+    "bbtoday/100070",
+    "uttweet/134246",
+    "iliaen/4797",
+    "chehreye_shahrestan/44854",
+    "mamlekate/105933",
+    "dirty_kids/411027",
+    "chehreye_shahrestan/44855",
+    "rapkiingnews/106165",
+    "chehreye_shahrestan/44856",
+    "chehreye_shahrestan/44857",
+    "uttweet/134247",
+    "uttweet/134248",
+    "chehreye_shahrestan/44858",
+    "chehreye_shahrestan/44859",
+    "disclosetv/22545",
+    "dirty_kids/411028",
+    "dirty_kids/411029",
+    "chehreye_shahrestan/44860",
+    "persiannbloomberg/74934",
+    "chehreye_shahrestan/44861",
+    "iliaen/4798",
+    "mamlekate/105934",
+    "persiannbloomberg/74935",
+    "rapkiingnews/106166",
+    "chehreye_shahrestan/44862",
+    "chehreye_shahrestan/44863",
+    "mamlekate/105935",
+    "rapkiingnews/106167",
+    "dirty_kids/411030",
+    "chehreye_shahrestan/44864",
+    "officialpersiatwiter/542949",
+    "mazene/125441",
+    "chehreye_shahrestan/44865",
+    "bbtoday/100071",
+    "chehreye_shahrestan/44866"
   ]
 }
