@@ -8,13 +8,13 @@
     "geopoliticintel": 13615,
     "bbtoday": 100091,
     "vahidonline": 79733,
-    "mamlekate": 105967,
+    "mamlekate": 105971,
     "twitter_neviss": 62808,
-    "insiderpaper": 46823,
+    "insiderpaper": 46824,
     "disclosetv": 22554,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125483,
+    "mazene": 125488,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -40,15 +40,15 @@
     "startup360": 10685,
     "wbnet": 108311,
     "nooshdaroo_web": 1872,
-    "sut_tw": 158143,
-    "dirty_kids": 411085,
+    "sut_tw": 158145,
+    "dirty_kids": 411088,
     "jebhe_parsi": 44294,
     "futballbadtv": 275798,
     "rapkiingnews": 106197,
     "koz_lism": 31909,
     "comentive": 45325,
     "dailyofethnicjokes": 8801,
-    "chehreye_shahrestan": 44932,
+    "chehreye_shahrestan": 44933,
     "shaantaazhgar": 12379,
     "gamenei": 459,
     "ir_caption_gif": 5493,
@@ -56,214 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134272,
-    "officialpersiatwiter": 543094,
+    "officialpersiatwiter": 543103,
     "footfun2020": 202657
   },
   "recent_posts": [
-    {
-      "ts": 1798849100.0,
-      "hash": "2f0a16a0e23015de6bd16378",
-      "norm_text": "قیمت بیت کوین به زیر 47 000 دلار سقوط کرد، زیرا آمریکا، اسراییل و ایران مجددا وارد درگیری نظامی شده اند",
-      "channel": "mazene",
-      "msg_id": 125432,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2926
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849138.0,
-      "hash": "dd970d7332dd6efb15e9e4f9",
-      "norm_text": "چاک شومر درباره ایران اکثریت جدید دموکرات ها در سنا، از تمامی ابزارهای قانونی و اختیاراتی که قانون اساسی در اختیار ما قرار داده است، برای مهار ترامپ استفاده خواهد کرد این جنگی فاجعه بار است و باید فورا به آن پایان داده شود؛ همان طور که امشب به مارکو روبیو، وزیر خارجه آمریکا، گفتم _garaj_",
-      "channel": "uttweet",
-      "msg_id": 134242,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6563
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849141.0,
-      "hash": "e7eb78874ccf59121401f3bd",
-      "norm_text": "اولین تصویر از جنازه مجتبی خامنه ای منتشر شد",
-      "channel": "dirty_kids",
-      "msg_id": 411015,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6564
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849150.0,
-      "hash": "849ed2277375d81b15cd4261",
-      "norm_text": "توروخدا اینترنت رو قطع نکنید پول ندارم گیگی 1 میلیون وی پی ان بخرم ben",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542941,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6565
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849153.0,
-      "hash": "e86a1fb6a0e3f34043601585",
-      "norm_text": "گادی آیزنکو، نخست وزیر اسراییل، اعلام کرد که اسراییل و ایالات متحده یک عملیات مشترک، گسترده و متمرکز را آغاز کرده اند تا به توانمندی های هسته ای و نظامی ایران آسیب های بلندمدت وارد کنند او هشدار داد که این ممکن است یک تلاش طولانی مدت باشد دفتر نخست وزیری اسراییل",
-      "channel": "mazene",
-      "msg_id": 125433,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2927
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849194.0,
-      "hash": "6933f4a1ebfd1922ace6fa51",
-      "norm_text": "کانال 12 اسراییل هدف مشهد محسن رضایی بوده فاکس نیوز و اکسیوس هدف مشهد مجتبی خامنه ای بوده",
-      "channel": "dirty_kids",
-      "msg_id": 411016,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6566
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849225.0,
-      "hash": "d538825bdff0e76e8fa60d6a",
-      "norm_text": "آخرین معامله آبشده پشت خط 108 200",
-      "channel": "mazene",
-      "msg_id": 125434,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2928
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849233.0,
-      "hash": "8ac36ad39271cf03cb91ffcc",
-      "norm_text": "هوای همدیگرو داشته باشید",
-      "channel": "rapkiingnews",
-      "msg_id": 106163,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6567
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849239.0,
-      "hash": "0b31bf85268bc127668310a2",
-      "norm_text": "برخی کانال های تلگرامی در ایران از کشته شدن احمد علم الهدی امام جمعه مشهد در مشهد و غلامحسین محسنی اژه ای رییس قوه قضاییه در تهران خبر دادند",
-      "channel": "twitter_neviss",
-      "msg_id": 62785,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2929
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849264.0,
-      "hash": "9a8551c00841093fb5d8d928",
-      "norm_text": "شیراز مرتب داره صنایع رو میزنه 03 32 شیراز 30 50 صدا",
-      "channel": "mamlekate",
-      "msg_id": 105923,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2930
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849289.0,
-      "hash": "7d1e8c51a7f184555ec6c58d",
-      "norm_text": "انفجار شدید غرب تهران",
-      "channel": "bbtoday",
-      "msg_id": 100067,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2931
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849291.0,
-      "hash": "e39a1fdd75d2f6ed72c1e075",
-      "norm_text": "سلام دبی شنبه 12 دی حدود ساعت 04 10 بامداد به وقت محلی که میشه 03 40 به وقت ایران با پدافند حداقل دو تا موشک یا پهپاد رو منهدم کردن که توی آسمون قابل مشاهده بود و صدای چند انفجار هم جداگانه اومد",
-      "channel": "mamlekate",
-      "msg_id": 105924,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2932
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849306.0,
-      "hash": "88fbe0a30c73ad1a2738e2ee",
-      "norm_text": "فووووووری ویدیو ای که صفحه رسمی مجتبی خامنه ای پست کرد",
-      "channel": "dirty_kids",
-      "msg_id": 411017,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6568
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849307.0,
-      "hash": "1af7150cf6ab781feb7dcbc9",
-      "norm_text": "ایران به اسراییل، کویت، امارات، اردن، عراق و بحرین حمله کرد",
-      "channel": "dirty_kids",
-      "msg_id": 411018,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6569
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849320.0,
-      "hash": "46ef01fdf7452db4d9a770f3",
-      "norm_text": "تهران 3 50 صدای انفجار شدید که سمت غرب هم شنیده شد",
-      "channel": "mamlekate",
-      "msg_id": 105925,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2933
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849336.0,
-      "hash": "526e3e3e449e7c311e0e5a07",
-      "norm_text": "نخست وزیر اسراییل، ایزنکوت اکنون زمان آن است که واقعیت تازه ای بسازیم؛ واقعیتی که در آن تهدید جنگ نامتعارف از سوی رژیمی افراطی و بی محابا دیگر بر سایه ما سنگینی نکند",
-      "channel": "twitter_neviss",
-      "msg_id": 62786,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2934
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849355.0,
-      "hash": "b461ada24170a4ba2135f19f",
-      "norm_text": "ساعت 3 39 بهبهان صدای انفجار اومد مهیب بود ولی دور از شهر ساعت 3 45 بهبهان دوباره صدای انفجار ساعت 3 47 بهبهان صدای انفجار سوم بهبهان 4 04 انفجار ششم",
-      "channel": "mamlekate",
-      "msg_id": 105926,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2935
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798849360.0,
       "hash": "43bc6dfe736e57ffa798cca0",
@@ -3226,16 +3022,16 @@
       "has_media": false
     },
     {
-      "ts": 1798855248.0,
+      "ts": 1798878708.0,
       "hash": "020ae5315e70a21c4ad667a4",
       "norm_text": "ادعای ترامپ به فاکس نیوز این عملیات مدت زیادی ادامه خواهد داشت، هر چه لازم باشد بسیار محتمل است که پیش از پایان کار، به کوه کلنگ حمله کنیم opt",
       "channel": "officialpersiatwiter",
-      "msg_id": 542981,
+      "msg_id": 543097,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        6694
+        6862
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798855249.0,
@@ -6082,33 +5878,213 @@
         3156
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798878181.0,
+      "hash": "bc17b1f1b965313a660a8d64",
+      "norm_text": "استانداری یک نفر در حملات دشمن به لرستان شهید شد معاون سیاسی، امنیتی و اجتماعی استاندار لرستان یک نفر در حملات بامداد امروز شنبه محور آمریکایی صهیونی به استان شهید شد و 9 نفر نیز مجروح شده اند انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543095,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6860
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798878288.0,
+      "hash": "86d9e56920cbded0fbe43129",
+      "norm_text": "پست جدید ترامپ",
+      "channel": "mazene",
+      "msg_id": 125484,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3157
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798878481.0,
+      "hash": "0ac60fbc9d9e85e5c4fac7c9",
+      "norm_text": "دیشب همه جا داشتن میگفتن تهران زیر حمله شدیده زنگ زدم بهبابام با خنده و شوخی میگه، الکی میگن، هیچ خبری نیست الهی بمیرم که توی این وضعیت برای آروم کردن ما هم باید قوی باشن asma karoobi",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543096,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6861
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798878973.0,
+      "hash": "770046711d5b9887d86fab9f",
+      "norm_text": "کیا هستن",
+      "channel": "chehreye_shahrestan",
+      "msg_id": 44933,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6863
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798879000.0,
+      "hash": "4f8e77e66e16a1cc2a366f59",
+      "norm_text": "حمله هوایی به کربلا",
+      "channel": "mamlekate",
+      "msg_id": 105968,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3158
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798879323.0,
+      "hash": "7b12fffb0ffc33f5ee1cce8f",
+      "norm_text": "آی دلم میخواهد حال این بدبختهایی که با دقت و آرزو انتخابات اسراییل را دنبال میکردند حالا که آیزنکوت هم ننه هاشون را صیغه کرد را این ساعات بدونم",
+      "channel": "dirty_kids",
+      "msg_id": 411087,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6864
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798879323.0,
+      "hash": "7f9fe4da70f5184ebcf47be0",
+      "norm_text": "این جاکش رو نیگاه",
+      "channel": "dirty_kids",
+      "msg_id": 411088,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6865
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798879381.0,
+      "hash": "e317f595ab3d9377253359df",
+      "norm_text": "یک شهید و 7 مجروح در حمله متجاوزان به نقطه ای در اطراف خرمشهر در حمله متجاوزان آمریکایی اسراییلب به نقطه ای در اطراف شهر خرمشهر یک نفر به شهادت رسید فارس opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543099,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6866
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798879561.0,
+      "hash": "42fe04c91520665f9d1ac4a3",
+      "norm_text": "هشدار آمریکا به اتباع خود در عراق هم زمان با بسته شدن حریم هوایی عراق و گسترش پیامدهای درگیری های نظامی در منطقه، هیات دیپلماتیک آمریکا در بغداد با صدور هشدار امنیتی از شهروندان این کشور خواست سطح آمادگی خود را افزایش دهند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543100,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6867
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798879723.0,
+      "hash": "53a52321a195ff6e1dbf9aa7",
+      "norm_text": "بندرعباس ساعت 12 الی 12 15 3 انفجار شدید ، سمت رسالت ، مرکز فرماندهی سپاه و استانداری 12 28 یک صدای انفجار دیگه اومد انفجار چهارم محدوده انفجار ها همین محدوده گلشهر سمت رسالت جنوبی",
+      "channel": "mamlekate",
+      "msg_id": 105970,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3159
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798879795.0,
+      "hash": "0b96fd5a7b3e974c447c57bc",
+      "norm_text": "ترامپ 159 نقطه را در 27 استان ایران هدف قرار دادیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543101,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6868
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798879805.0,
+      "hash": "84b9d61ba65bdf4b20d35402",
+      "norm_text": "breaking israel s military says it targeted iran s supreme leader mojtaba khamenei and determing whether he s dead follow",
+      "channel": "insiderpaper",
+      "msg_id": 46824,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3160
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798879921.0,
+      "hash": "45625401a9a404b311fd2add",
+      "norm_text": "شبکه تلویزیون العربی صدای انفجار جدیدی در پایتخت عراق، بغداد، شنیده شد انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543102,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6869
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798880087.0,
+      "hash": "bdd4c7468a8fa4e80da82748",
+      "norm_text": "صندوق های طلا منفی 4 درصد",
+      "channel": "mazene",
+      "msg_id": 125487,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3161
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798880189.0,
+      "hash": "5bfbb7f5cfc6a28155c6b906",
+      "norm_text": "آبشده در بورس کالا 105 500",
+      "channel": "mazene",
+      "msg_id": 125488,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3162
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798880389.0,
+      "hash": "95c97f20fb30f0f5c9ef1479",
+      "norm_text": "رزمایش اقتدار قرار بود 16 تا 19 دی با هدف قدرت نمایی برای آمریکا اسراییل در میادین تهران برگزار بشه که الان با قدرت همه رفتن تو تونل البته همه میدونن هدف این رزمایش ها، قدرت نمایی برای مردم بی سلاح ایرانه نه آمریکا اسراییل",
+      "channel": "mamlekate",
+      "msg_id": 105971,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3163
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798880582.0,
+      "hash": "5c6b995dfcb9cebee7389df7",
+      "norm_text": "اینترنت را قطع نکنید؛ مهندس بدون chatgpt claude gemini مشروط میشود mahdis",
+      "channel": "sut_tw",
+      "msg_id": 158145,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6870
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/542699",
-    "rapkiingnews/106032",
-    "sut_tw/158041",
-    "uttweet/134168",
-    "startup360/10679",
-    "officialpersiatwiter/542700",
-    "sut_tw/158042",
-    "ir_breakingnews/40757",
-    "dirty_kids/410866",
-    "dirty_kids/410867",
-    "dirty_kids/410868",
-    "dirty_kids/410869",
-    "dirty_kids/410870",
-    "sut_tw/158045",
-    "uttweet/134169",
-    "mohem_mat/148765",
-    "mohem_mat/148766",
-    "mohem_mat/148767",
-    "nooshdaroo_web/1869",
-    "dirty_kids/410871",
-    "officialpersiatwiter/542701",
-    "sut_tw/158046",
-    "sut_tw/158047",
-    "officialpersiatwiter/542702",
     "mohem_mat/148768",
     "officialpersiatwiter/542703",
     "sut_tw/158048",
@@ -8084,6 +8060,30 @@
     "mazene/125483",
     "officialpersiatwiter/543094",
     "insiderpaper/46823",
-    "shaantaazhgar/12379"
+    "shaantaazhgar/12379",
+    "officialpersiatwiter/543095",
+    "mazene/125484",
+    "mazene/125485",
+    "officialpersiatwiter/543096",
+    "officialpersiatwiter/543097",
+    "mazene/125486",
+    "chehreye_shahrestan/44933",
+    "mamlekate/105968",
+    "officialpersiatwiter/543098",
+    "dirty_kids/411086",
+    "dirty_kids/411087",
+    "dirty_kids/411088",
+    "officialpersiatwiter/543099",
+    "officialpersiatwiter/543100",
+    "mamlekate/105969",
+    "mamlekate/105970",
+    "officialpersiatwiter/543101",
+    "insiderpaper/46824",
+    "officialpersiatwiter/543102",
+    "mazene/125487",
+    "mazene/125488",
+    "officialpersiatwiter/543103",
+    "mamlekate/105971",
+    "sut_tw/158145"
   ]
 }
