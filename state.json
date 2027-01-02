@@ -7,14 +7,14 @@
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
     "bbtoday": 100091,
-    "vahidonline": 79729,
-    "mamlekate": 105961,
+    "vahidonline": 79733,
+    "mamlekate": 105967,
     "twitter_neviss": 62808,
-    "insiderpaper": 46822,
+    "insiderpaper": 46823,
     "disclosetv": 22554,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125476,
+    "mazene": 125483,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -41,313 +41,25 @@
     "wbnet": 108311,
     "nooshdaroo_web": 1872,
     "sut_tw": 158143,
-    "dirty_kids": 411083,
+    "dirty_kids": 411085,
     "jebhe_parsi": 44294,
     "futballbadtv": 275798,
     "rapkiingnews": 106197,
     "koz_lism": 31909,
     "comentive": 45325,
-    "dailyofethnicjokes": 8800,
+    "dailyofethnicjokes": 8801,
     "chehreye_shahrestan": 44932,
-    "shaantaazhgar": 12378,
+    "shaantaazhgar": 12379,
     "gamenei": 459,
     "ir_caption_gif": 5493,
     "jokbemaze": 925,
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
-    "uttweet": 134268,
-    "officialpersiatwiter": 543086,
+    "uttweet": 134272,
+    "officialpersiatwiter": 543094,
     "footfun2020": 202657
   },
   "recent_posts": [
-    {
-      "ts": 1798848621.0,
-      "hash": "d8172dc1b1b3e703e16f2b04",
-      "norm_text": "استفان میلر، رییس دفتر ریاست جمهوری آمریکا رییس جمهور دونالد ترامپ به تازگی اطلاعات طبقه بندی شده ای را فاش کرده است که نشان می دهد ایران یک تلاش گسترده را برای ترور مقامات دولتی آمریکا آغاز کرده است رویترز",
-      "channel": "mazene",
-      "msg_id": 125428,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2911
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848640.0,
-      "hash": "f8b93096a226dcb26c01ffbe",
-      "norm_text": "صدای انفجارهای مهیبی در شهر دبی، امارات متحده عربی، شنیده شده است",
-      "channel": "mazene",
-      "msg_id": 125429,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2912
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848654.0,
-      "hash": "968152e48a28372e17a165cc",
-      "norm_text": "تهران اسلامشهر 3 40 سه تا انفجار مهیب پشت هم مسکن مهر شهرک پیام نزدیک فرودگاه پیام رو زدن یا خیلی نزدیک بود زمین و زمان لرزید صدای انفجار گرمدره کرج شیشه ها لرزید مجددا تهرانسر چهارتا انفجار مهیب صدای انفجار کرج یکی 3 36 شد دو تا و الانم چهارمین صدا دوباره الان پیشوای ورامین صدای انفجار اومد درود ساعت3 40انفجار شدید در دماوند داداش گرمسار ما رو هم مثل دو تا جنگ سابق زدن الان سمت کوه کلرز صداش پشم ریزون بود",
-      "channel": "mamlekate",
-      "msg_id": 105917,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2913
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848671.0,
-      "hash": "d97d3907753d6a853bc6cca0",
-      "norm_text": "ساعت 03 40 صبح شنبه؛ انفجارهایی دیگر در شیراز، بیدگنه، ملارد، آبیک قزوین و کرج شنیده شد",
-      "channel": "iliaen",
-      "msg_id": 4792,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2914
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848734.0,
-      "hash": "0705b2ac924a71b52fa6b445",
-      "norm_text": "مجددا صدای چندین انفجار مهیب در تهران شنیده شد صدای حرکت جنگنده ها در تهران نیز به گوش میرسد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542937,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6554
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848735.0,
-      "hash": "4de056bd7e584a5113c2ef39",
-      "norm_text": "همین الان دبی پدافندها دارن شلیک میکنند سلام الان دارن امارات رو میرنن",
-      "channel": "mamlekate",
-      "msg_id": 105918,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2915
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848777.0,
-      "hash": "f8a1703106e542262daf3c14",
-      "norm_text": "این ایرپاد جدیده عجب بیسی داره یه آهنگ گذاشتم کل خونه داره میلرزه _سیاوش قمیشی2_",
-      "channel": "uttweet",
-      "msg_id": 134240,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6555
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848778.0,
-      "hash": "9f27bea68ed6fb244bc47b14",
-      "norm_text": "چندین انفجار در دبی",
-      "channel": "rapkiingnews",
-      "msg_id": 106162,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6556
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848784.0,
-      "hash": "a46d61157d4305f197f5954b",
-      "norm_text": "رییس کمیسیون امنیت ملی آتشی به جان و مال آمریکا خواهیم انداخت که همیشه به یاد داشته باشند بلومبرگ فارسی",
-      "channel": "persiannbloomberg",
-      "msg_id": 74932,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2916
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848795.0,
-      "hash": "1f72e8b49c8bc2b4f33fdfdd",
-      "norm_text": "پایگاه شکاری اصفهان بمباران",
-      "channel": "dirty_kids",
-      "msg_id": 411010,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6557
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848811.0,
-      "hash": "27c23df042e092621e25c63d",
-      "norm_text": "فعال شدن مجدد پدافند هوایی در چند منطقه تهران لحظاتی قبل پدافند مناطقی از شمال و شرق تهران مجددا فعال شد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542938,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6558
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848819.0,
-      "hash": "57594832ab8d8a708be88de3",
-      "norm_text": "هنوز وارد 2027 نشده، 2027 واردمون شد _اسپایدرمن_",
-      "channel": "uttweet",
-      "msg_id": 134241,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6559
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848837.0,
-      "hash": "d31fb68e2682f57be2e34b0f",
-      "norm_text": "صدا و سیما در شب شروع جنگ",
-      "channel": "mamlekate",
-      "msg_id": 105919,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2917
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848847.0,
-      "hash": "b4b7b2d2ca51f9b962e21f79",
-      "norm_text": "ساعت 03 41 صبح شنبه؛ جمهوری اسلامی درحال شلیک موشک و پهپاد به سمت دوبی است",
-      "channel": "iliaen",
-      "msg_id": 4793,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2918
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848889.0,
-      "hash": "7c6d5b134c59606112026166",
-      "norm_text": "just in u s targets iran s nuclear sites and military facilities nyt",
-      "channel": "disclosetv",
-      "msg_id": 22543,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2919
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848895.0,
-      "hash": "053a332f4ed3ee7824fc224f",
-      "norm_text": "لحظه شنیده شدن صدای حملات هوایی به کربلا در بین الحرمین opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542939,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6560
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848895.0,
-      "hash": "7d18e184b4436865be0b03f0",
-      "norm_text": "انتظار می رود حملات آمریکا و اسراییل عملیاتی مستمر و چندروزه باشد پنج منبع آگاه از موضوع به سی ان ان گفتند انتظار می رود حملات نظامی مشترک آمریکا و اسراییل به ایران، عملیاتی مستمر باشد که چندین روز ادامه خواهد داشت یکی از این منابع، این عملیات را ازسرگیری گسترده مقیاس عملیات نظامی توصیف کرد یک منبع اسراییلی آگاه از برنامه ریزی این عملیات نیز گفت انتظار می رود این حملات بین سه تا هفت روز ادامه داشته باشد",
-      "channel": "vahidonline",
-      "msg_id": 79678,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2920
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848914.0,
-      "hash": "376b1e5beffc1e182829eae5",
-      "norm_text": "پیشگویی و تحلیل جنگ توسط نخبگان بامداد 12 دی 1405",
-      "channel": "shaantaazhgar",
-      "msg_id": 12375,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6561
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848946.0,
-      "hash": "307cde30be5c8a19333fbca2",
-      "norm_text": "ساعات انفجار های شیراز 2 42 3 24 3 26 3 29 دوبار 3 37",
-      "channel": "mamlekate",
-      "msg_id": 105920,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2921
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848967.0,
-      "hash": "0fe843804e9dd3b0423669aa",
-      "norm_text": "وال استریت ژورنال به نقل از یک منبع آگاه حملات تازه به تا زمانی که ترامپ تشخیص دهد اهدافش محقق شده اند، ادامه خواهد داشت",
-      "channel": "mazene",
-      "msg_id": 125430,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2922
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798848970.0,
-      "hash": "b8e5c63e9ef4b17ca98dfbb1",
-      "norm_text": "3 44 قایمشهر دوباره زدن",
-      "channel": "mamlekate",
-      "msg_id": 105921,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2923
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798848996.0,
-      "hash": "7a34c648e6c406451b811cee",
-      "norm_text": "02 33 سه بار کرمانشاه زدن ساعت 03 44 موشک شلیک شد از سمت بیدگنه موشک های زیادی دارند پرت میکنند",
-      "channel": "mamlekate",
-      "msg_id": 105922,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2924
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798849040.0,
-      "hash": "ae610a27ee29aeceee49f882",
-      "norm_text": "واشنگتن پست بر اساس ارزیابی های اطلاعاتی ایالات متحده، ایران در واکنش به حملات مجدد آمریکا و اسراییل، تاسیسات نفتی خلیج فارس را هدف قرار خواهد داد",
-      "channel": "mazene",
-      "msg_id": 125431,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        2925
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798849073.0,
-      "hash": "b55612d015aceb2601bc08fc",
-      "norm_text": "وزارت امور خارجه عربستان سعودی از فراهم شدن شرایط برای ازسرگیری میانجی گری قطر و پاکستان حمایت می کنیم تا از پیامدهای خطرناک وضعیت کنونی برای منطقه جلوگیری شود انتخاب opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542940,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6562
-      ],
-      "has_media": false
-    },
     {
       "ts": 1798849100.0,
       "hash": "2f0a16a0e23015de6bd16378",
@@ -6080,42 +5792,299 @@
         6848
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798875552.0,
+      "hash": "72c372dca703b1dae629d4ff",
+      "norm_text": "محدودیت سالیانه داشتن؟ توکن جنگ 2026شون تموم شده بود به لیمیت خورده بودن، تا 2027 شروع شد دوباره شروع کردن؟ just another guy",
+      "channel": "uttweet",
+      "msg_id": 134269,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6849
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798875662.0,
+      "hash": "846f4c47710cfb2ac6bbddf8",
+      "norm_text": "سال ها چپ جهانی از چگوارا قهرمان سازی کرد، ولی کافیه لحظه ی دستگیری چگوارا رو با مجیدرضا رهنورد مقایسه کنید چگوارا با دست های لرزان و چهره ای وحشت زده، در مقابل مجیدرضا چند دقیقه قبل از اعدام، در میان قاتلانش، با شجاعت بدون ذره ای ترس گفت بعد از مرگم قرآن نخونید ، شادی کنید",
+      "channel": "dirty_kids",
+      "msg_id": 411084,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6850
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798875680.0,
+      "hash": "4ed2bade2c5c400dfcad5b94",
+      "norm_text": "تلگرام که میره رو updating آدم khaye میکنه arian",
+      "channel": "uttweet",
+      "msg_id": 134270,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6851
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798875714.0,
+      "hash": "dbcc6d077c8529482771d39c",
+      "norm_text": "هم زمان با ازسرگیری حملات به ایران، حمله به مقرهای حشد شعبی عراق حداقل 10 کشته بر جا گذاشت سازمان حشد شعبی عراق اعلام کرد هم زمان با ازسرگیری حملات گسترده آمریکا و اسراییل به جمهوری اسلامی، حملات به شماری از مقرهای این سازمان، از جمله ستاد فرماندهی آن در منطقه سبز بغداد، دست کم 10 کشته و 10 زخمی بر جا گذاشت",
+      "channel": "mamlekate",
+      "msg_id": 105963,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3142
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798875757.0,
+      "hash": "5e7d244ac691b99d78c39991",
+      "norm_text": "جوون ایرانی در حال تماشای بگا رفتن زندگیش با هر بار جنگ nazanin",
+      "channel": "uttweet",
+      "msg_id": 134271,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6852
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798875822.0,
+      "hash": "3dda70f78c2c55c3a77fc470",
+      "norm_text": "منابع عربی ارتش آمریکا شبکه ماهواره ای الفرات در کربلای معلی را بمباران کرد تابناک opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543087,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6853
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798875998.0,
+      "hash": "da55ef939c9a10429fe25daf",
+      "norm_text": "بابام در هر موقعیتی می گه ساکت همسایه ها خوابن جنگه دیگه مشتی مهراد",
+      "channel": "uttweet",
+      "msg_id": 134272,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6854
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798876018.0,
+      "hash": "848851b343cc564a3f776261",
+      "norm_text": "آکسیوس دونالد ترامپ، حداقل در ابتدا، تصمیم گرفت از حمله به تاسیسات انرژی و زیرساخت های غیرنظامی ایران خودداری کند، به این امید که از واکنش ایران علیه زیرساخت های نفت و انرژی کشورهای خلیج فارس جلوگیری شود",
+      "channel": "mazene",
+      "msg_id": 125477,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3143
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798876104.0,
+      "hash": "c1b2c52880bc49f21c9578bd",
+      "norm_text": "عربستان سعودی هشدار زودهنگام وضعیت اضطراری در ریاض و الخرج صادر شد انتخاب opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543088,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6855
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798876163.0,
+      "hash": "65ae6123f94cbb93e56f3870",
+      "norm_text": "",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8801,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6856
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798876229.0,
+      "hash": "393cdc3dcf5de812cc6c148d",
+      "norm_text": "پالایشگاه نزدیک شازند زدن؟",
+      "channel": "mamlekate",
+      "msg_id": 105965,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3144
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798876241.0,
+      "hash": "90fc9f6f4b29b8aae7bbb8c6",
+      "norm_text": "امیدیه ساعت 11 13 دقیقه از همینجا سه تا موشک بلند شد 11 20",
+      "channel": "mamlekate",
+      "msg_id": 105966,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3145
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798876301.0,
+      "hash": "c7efa218ac5740e7971c7caa",
+      "norm_text": "سپاه پاسداران روز شنبه دوازدهم دی اعلام کرد در موج جدید عملیات فتح المبین ، زیرساخت های ارتباطی و پشتیبانی ناوگان پنجم نیروی دریایی آمریکا در بحرین و همچنین تاسیسات راداری و ارتباطات ماهواره ای در عمان را هدف قرار داده و منهدم کرده است به گفته سپاه، در عمان تاسیسات راداری و ارتباطات ماهواره ای در جبل المرج و رادارهای دوربرد مارتلو در جزیره غنم منهدم شده اند در بیانیه سپاه از شماری از تاسیسات نظامی آمریکا در منطقه نیز نام برده شده، اما جای دیگری مشخص نشده است در این بیانیه آمده است رزمندگان نیروی دریایی سپاه این عملیات را در تکمیل عملیات قبلی خود انجام دادند سپاه بامداد شنبه نیز از حملاتی از جم",
+      "channel": "vahidonline",
+      "msg_id": 79731,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3146
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798876306.0,
+      "hash": "b6d961d6f85539e97b323a2a",
+      "norm_text": "آکسیوس مسیر بازگشت به جنگ؛ پشت پرده تصمیم ترامپ برای حمله دوباره به ایران ترجمه ماشین به گفته مقام های آمریکایی و اسراییلی، ترامپ، رییس جمهور آمریکا، و گادی آیزنکوت، نخست وزیر اسراییل، هفته گذشته در دیدارشان در مارالاگو محرمانه توافق کردند که کارزار نظامی مشترک جدیدی را علیه ایران آغاز کنند و به این ترتیب روند اجرای عملیاتی را به جریان انداختند که ماه ها در دست بررسی بود چرا مهم است؟ ترامپ نیروی محرک اصلی این اقدام بود او با تصمیم به ازسرگیری حملات در پی وارد کردن ضربه ای نهایی است که به او امکان دهد اعلام پیروزی کند، میراثی از خود به جا بگذارد، در حالی که دست بالا را دارد به این جنگ نامحبوب پ",
+      "channel": "vahidonline",
+      "msg_id": 79732,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3147,
+        3148,
+        3149
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798876321.0,
+      "hash": "411cce4d37e3305f8bc7ed2e",
+      "norm_text": "اگر دیدید کسی روی جوب دراز کشیده فیلم نگیرید من هستم که دارم تلاش می کنم تا با پل اشتباه بگیرن من رو هم بزنن mazyar",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543089,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6857
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798876721.0,
+      "hash": "acf45c92744df46819595571",
+      "norm_text": "از طرف اژه ای هم بیانیه ای منتشر شده در منابع رسمی",
+      "channel": "vahidonline",
+      "msg_id": 79733,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3150
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798876764.0,
+      "hash": "822677266604e39a42e2b93f",
+      "norm_text": "به صدا درآمدن آژیرهای هشدار در کویت و بحرین منابع خبری از به صدا درآمدن آژیرهای هشدار در کویت و بحرین خبر می دهند بر اساس این گزارش، پایگاه نظامیان تروریست آمریکایی در کویت و همچنین ناوگان پنچم دریایی ارتش تروریستی آمریکا در بحرین هدف حملات موشکی قرار گرفته است تسنیم opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543091,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6858
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798876921.0,
+      "hash": "37db2de62c02624eb0aae1cb",
+      "norm_text": "فرمانده نیروی زمینی سپاه، سردار کرمی وقتی صدای پای رزمندگان ما را بشنوید، برای بازگشت و توبه دیر است opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543092,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        6859
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798877130.0,
+      "hash": "59b4538fb59b8187529af8fd",
+      "norm_text": "دلار هرات 290 000",
+      "channel": "mazene",
+      "msg_id": 125480,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3151
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798877153.0,
+      "hash": "1944fed53130af0497e982db",
+      "norm_text": "سفارت آمریکا در ریاض، پایتخت عربستان سعودی، روز شنبه مورد حمله قرار گرفت روزنامه نیویورک تایمز به نقل از دو مقام آگاه از این حادثه گزارش داد",
+      "channel": "mazene",
+      "msg_id": 125481,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3152
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798877279.0,
+      "hash": "9ca03850061fcc4e715b01cf",
+      "norm_text": "نتیجه اعتماد به توله آخوند نت پرو همراه اول رو هم کلی پول گرفتن هم قطع کردن",
+      "channel": "mamlekate",
+      "msg_id": 105967,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3153
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798877334.0,
+      "hash": "d7f02b1989add584a0dccf06",
+      "norm_text": "مجتمع پتروشیمی واقع در شهر شازند، اراک مورد حمله قرار گرفت",
+      "channel": "mazene",
+      "msg_id": 125482,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3154
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798877370.0,
+      "hash": "cf57399269e31f836e3429c2",
+      "norm_text": "سفارت آمریکا در بغداد امروز صبح مورد حمله با استفاده از 5 پهپاد قرار گرفت بیانیه رسمی یک مقام عراقی",
+      "channel": "mazene",
+      "msg_id": 125483,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3155
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798878094.0,
+      "hash": "e79033ba9eab108521bb214e",
+      "norm_text": "breaking us embassy in baghdad hit by drones iraqi authorities",
+      "channel": "insiderpaper",
+      "msg_id": 46823,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3156
+      ],
+      "has_media": false
     }
   ],
   "sent_post_keys": [
-    "bbtoday/99981",
-    "sut_tw/158031",
-    "officialpersiatwiter/542693",
-    "persiannbloomberg/74743",
-    "sut_tw/158032",
-    "mamlekate/105817",
-    "persiannbloomberg/74744",
-    "persiannbloomberg/74745",
-    "persiannbloomberg/74746",
-    "persiannbloomberg/74747",
-    "persiannbloomberg/74748",
-    "footfun2020/202632",
-    "sut_tw/158033",
-    "officialpersiatwiter/542694",
-    "mohammadaleph/3658",
-    "sut_tw/158034",
-    "comentive/45308",
-    "officialpersiatwiter/542695",
-    "sut_tw/158035",
-    "comentive/45309",
-    "sut_tw/158036",
-    "officialpersiatwiter/542696",
-    "sut_tw/158037",
-    "persiannbloomberg/74749",
-    "officialpersiatwiter/542697",
-    "sut_tw/158038",
-    "hooshvand/869",
-    "bbtoday/99982",
-    "officialpersiatwiter/542698",
-    "sut_tw/158039",
-    "rapkiingnews/106030",
-    "uttweet/134167",
-    "sut_tw/158040",
     "officialpersiatwiter/542699",
     "rapkiingnews/106032",
     "sut_tw/158041",
@@ -8082,6 +8051,39 @@
     "jebhe_parsi/44294",
     "officialpersiatwiter/543085",
     "officialpersiatwiter/543086",
-    "uttweet/134268"
+    "uttweet/134268",
+    "uttweet/134269",
+    "mamlekate/105962",
+    "dirty_kids/411084",
+    "dirty_kids/411085",
+    "uttweet/134270",
+    "mamlekate/105963",
+    "uttweet/134271",
+    "mamlekate/105964",
+    "officialpersiatwiter/543087",
+    "uttweet/134272",
+    "mazene/125477",
+    "officialpersiatwiter/543088",
+    "dailyofethnicjokes/8801",
+    "mazene/125478",
+    "mamlekate/105965",
+    "mamlekate/105966",
+    "vahidonline/79731",
+    "vahidonline/79732",
+    "officialpersiatwiter/543089",
+    "mazene/125479",
+    "officialpersiatwiter/543090",
+    "vahidonline/79733",
+    "officialpersiatwiter/543091",
+    "officialpersiatwiter/543092",
+    "mazene/125480",
+    "mazene/125481",
+    "mamlekate/105967",
+    "officialpersiatwiter/543093",
+    "mazene/125482",
+    "mazene/125483",
+    "officialpersiatwiter/543094",
+    "insiderpaper/46823",
+    "shaantaazhgar/12379"
   ]
 }
