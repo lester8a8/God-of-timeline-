@@ -7,14 +7,14 @@
     "ir_breakingnews": 40777,
     "geopoliticintel": 13615,
     "bbtoday": 100100,
-    "vahidonline": 79742,
+    "vahidonline": 79747,
     "mamlekate": 105988,
     "twitter_neviss": 62816,
     "insiderpaper": 46834,
-    "disclosetv": 22557,
+    "disclosetv": 22558,
     "mohem_mat": 148835,
     "persiannbloomberg": 74939,
-    "mazene": 125517,
+    "mazene": 125520,
     "negaaraan_ac": 13211,
     "aqvalanam": 35625,
     "factnameh": 6690,
@@ -40,14 +40,14 @@
     "startup360": 10694,
     "wbnet": 108311,
     "nooshdaroo_web": 1873,
-    "sut_tw": 158201,
-    "dirty_kids": 411119,
+    "sut_tw": 158207,
+    "dirty_kids": 411124,
     "jebhe_parsi": 44298,
     "futballbadtv": 275798,
-    "rapkiingnews": 106218,
+    "rapkiingnews": 106221,
     "koz_lism": 31910,
     "comentive": 45327,
-    "dailyofethnicjokes": 8803,
+    "dailyofethnicjokes": 8808,
     "chehreye_shahrestan": 44946,
     "shaantaazhgar": 12388,
     "gamenei": 459,
@@ -56,310 +56,10 @@
     "uhpesar": 4643,
     "watchyoutubefa": 8372,
     "uttweet": 134274,
-    "officialpersiatwiter": 543186,
-    "footfun2020": 202666
+    "officialpersiatwiter": 543195,
+    "footfun2020": 202667
   },
   "recent_posts": [
-    {
-      "ts": 1798853460.0,
-      "hash": "6950cb0364b3c11e9f4bfcca",
-      "norm_text": "خرمشهر رو زدن الان دوبار",
-      "channel": "mamlekate",
-      "msg_id": 105943,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3050
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853488.0,
-      "hash": "2c4f0abef92e4cb47b95769c",
-      "norm_text": "زیاد شدن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44911,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6655
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853557.0,
-      "hash": "e4927ec730f9c77a6f489801",
-      "norm_text": "کانال 12 اسراییل آمریکا به کوه کلنگ حمله کرد رادیو ارتش اسراییل داریم نتایج ترورها رو بررسی میکنیم وبزودی اعلام میکنیم کدوم مقامات ترور شدن سنتکام مردم ایران تا اطلاع ثانوی در خانه بمانید و از تمام مواضع سپاه دوری کنید برج مراقبت و ساختمان وزارت اطلاعات تبریز بمباران شد آمریکا پل کلانتری را هدف قرار داد و مسیر تبریز ارومیه از این طریق قطع شد آمریکا برای اولین بار امشب از moab مادر همه بمب ها در حملات علیه جمهوری اسلامی استفاده کرد cnn ادارات و دستگاه های اجرایی تهران تا اطلاع ثانوی تعطیل و دورکاری شدند",
-      "channel": "dirty_kids",
-      "msg_id": 411042,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6656
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853563.0,
-      "hash": "2ae6f8eafcac2c6be67b7a92",
-      "norm_text": "اولین تصویر منتشر شده از ترامپ هنگام آغاز حملات",
-      "channel": "dirty_kids",
-      "msg_id": 411043,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6657
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853567.0,
-      "hash": "84bd58e7956c4fd583716799",
-      "norm_text": "just in trump announces a news conference tomorrow morning at 9 a m to discuss and document the attack on iran source",
-      "channel": "disclosetv",
-      "msg_id": 22550,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3051
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853594.0,
-      "hash": "c922ce28b1b7835e6b4b9df7",
-      "norm_text": "شیراز رو دارن میزنن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44912,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6658
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853598.0,
-      "hash": "98eafdbef4d88fd1ea64f9df",
-      "norm_text": "ادعای شبکه 12 اسراییل به نقل از یک منبع دیپلماتیک ایالات متحده کوه کلنگ در ایران را هدف قرار داد opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542972,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6659
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853603.0,
-      "hash": "faf29392bfed390d9447daa8",
-      "norm_text": "این پست بروزرسانی خواهد شد افراد ترور شده تا این لحظه تایید شده علی باقری کنی، معاون سیاست خارجی و امنیت بین المللی شورای عالی امنیت ملی تایید نشده مجتبی خامنه ای، اولین رهبر هوش مصنوعی دنیا قالیباف، رییس مجلس عارف، معاون اول رییس جمهور محسنی اژه ای، رییس قوه قضاییه سرتیپ حبیب الله سیاری رییس ستاد مشترک ارتش جمهوری اسلامی امین حسین رحیمی، وزیر کل دادگستری",
-      "channel": "dirty_kids",
-      "msg_id": 411044,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6660
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853632.0,
-      "hash": "14bda011fcff7442779f4ad2",
-      "norm_text": "شیشه های پنجره خیلی میلرزن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44914,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6661
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853633.0,
-      "hash": "07a8aa0c3793f915d4078418",
-      "norm_text": "ایست بازرسی های گسترده در تهران برپا شد",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44915,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6662
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853713.0,
-      "hash": "afe9afcada3e7cb0d55882eb",
-      "norm_text": "فوری و رسمی اژه ای، رییس قوه قضاییه که دستور اعدام معترضین رو میداد، ترور شد",
-      "channel": "dirty_kids",
-      "msg_id": 411046,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6665
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853760.0,
-      "hash": "6e35a05c63f85959940ed637",
-      "norm_text": "آقا مجتبی حداقل یه ویس بده بگو چی تنته که اگه کشته شدی بتونیم پیدات کنیم",
-      "channel": "dirty_kids",
-      "msg_id": 411047,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6666
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853761.0,
-      "hash": "5429888addda56a8b2a5e59e",
-      "norm_text": "مجتبی خامنه ای رو زده باشن میشه اولین رهبر ندیده و نشنیده تاریخ",
-      "channel": "dirty_kids",
-      "msg_id": 411048,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6667
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853761.0,
-      "hash": "c54aee40b13dc292635110ea",
-      "norm_text": "قطع برق در شهرستان های نطنز و اردستان به دلیل حمله به پست برق اردستان برق بخش هایی از شهرستان های نطنز و اردستان از ساعت 2 46 دقیقه بامداد امروز به دلیل حمله امریکایی اسراییلی به پست برق شهرستان اردستان قطع شده است ایرنا opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542974,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6668
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853920.0,
-      "hash": "f7ce307eae7e8ff2ee46e50a",
-      "norm_text": "استوری پیج دکتر سعید جلیلی",
-      "channel": "mazene",
-      "msg_id": 125462,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3052
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853928.0,
-      "hash": "032de11490922309f9b47576",
-      "norm_text": "زمان بندی حضور دانش آموزان در شاد ساعات حضور دانش آموزان در شاد تا اطلاع ثانوی اعلام شد؛ متوسطه دوم 7 تا 10، متوسطه اول 10 تا 13، ابتدایی دوم 13 تا 15 و ابتدایی اول 15 تا 17 opt",
-      "channel": "officialpersiatwiter",
-      "msg_id": 542975,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6669
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853951.0,
-      "hash": "bbf348dff2c28d2afbbc42d7",
-      "norm_text": "سعید جلیلی به همراه خانواده کشته شد بنا بر گزارش کانال راه دیالمه که گفته میشه وابسته به امیرحسین ثابتی از نزدیکان سعید جلیلی است",
-      "channel": "vahidonline",
-      "msg_id": 79698,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3053
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798853972.0,
-      "hash": "0967df287278aa32a249d379",
-      "norm_text": "طباطبایی فرد نزدیک به جلیلی دکتر سعید جلیلی همراه با خانواده به شهادت رسیدند",
-      "channel": "rapkiingnews",
-      "msg_id": 106190,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6670
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798853983.0,
-      "hash": "70705e60593b7065b18d6078",
-      "norm_text": "کانال راه دیالمه وابسته به امیرحسین ثابتی سعید جلیلی همراه با کل خانواده ش کشته شده",
-      "channel": "twitter_neviss",
-      "msg_id": 62801,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3054
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798854083.0,
-      "hash": "559b02d9b2157145694e1969",
-      "norm_text": "رسانه های حکومتی دستپاچه شدن خبر ترورارو اعلام می کنن بعدش سریع پاکش می کنن",
-      "channel": "chehreye_shahrestan",
-      "msg_id": 44916,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6671
-      ],
-      "has_media": false
-    },
-    {
-      "ts": 1798854146.0,
-      "hash": "6d2171816fe29aadad02cabb",
-      "norm_text": "خبر ترور جلیلی رو این اکانت اینستا زده رجانیوز هم زده دخترش امیرحسین ثابتی هم تایید کرده اژه ای و باقری هم توی رسانه های غیررسمی شایعه شده این صابرین نیوز هم که رفرنس خبرهای ترور باقری و اژه ای امشبه، پست های تهران کانال رو برداشته زده دود در تل آویو اصلا مستند و جدی نیستن",
-      "channel": "mamlekate",
-      "msg_id": 105944,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3055
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798854146.0,
-      "hash": "caf28811502dc50787484716",
-      "norm_text": "رسانه امیرحسین ثابتی نماینده مجلس در پی حملات بامداد امروز ایالات متحده و رژیم صهیونیستی، دکتر سعید جلیلی نماینده رهبر معظم انقلاب در شورای عالی امنیت ملی به همراه همسر گرامی اش دکتر فاطمه سجادی و فرزند نخبه انقلابی اش دکتر سجاد جلیلی به شهادت رسید",
-      "channel": "mazene",
-      "msg_id": 125463,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3056
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798892391.0,
-      "hash": "4fc25146ce61e637107db3d4",
-      "norm_text": "سعید جلیلی کشته شد",
-      "channel": "iliaen",
-      "msg_id": 4820,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3212
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798854220.0,
-      "hash": "66c17c3ed0cb0b69dea438f7",
-      "norm_text": "واشنگتن پست مقامات دولت ترامپ به کنگره اطلاع دادند که آخرین حملات به ایران ممکن است چند روز به طول انجامد و احتمالا تا روز یکشنبه ادامه داشته باشد، زمانی که دموکرات ها کنترل هر دو مجلس را به دست خواهند گرفت",
-      "channel": "mazene",
-      "msg_id": 125464,
-      "target": "-1005935478040",
-      "sent_msg_ids": [
-        3058
-      ],
-      "has_media": true
-    },
-    {
-      "ts": 1798854231.0,
-      "hash": "aa3af164b3d1d06fe71fcb87",
-      "norm_text": "فوری ترور سعید جلیلی به همراه خانوادش تایید شد",
-      "channel": "dirty_kids",
-      "msg_id": 411049,
-      "target": "-1005939504325",
-      "sent_msg_ids": [
-        6672
-      ],
-      "has_media": true
-    },
     {
       "ts": 1798854243.0,
       "hash": "4429065fa2c410e8f478b06f",
@@ -5708,16 +5408,16 @@
       "has_media": false
     },
     {
-      "ts": 1798893825.0,
-      "hash": "0306d7cb8392639d92206554",
-      "norm_text": "آژیر هشدار در پایگاه انگلیس در قبرس به صدا درآمد خبرنگار شبکه i24 گزارش های اولیه حاکی از به صدا درآمدن آژیرهای خطر در پایگاه نیروی هوایی انگلیس در آکروتیری قبرس است تسنیم opt",
+      "ts": 1798898881.0,
+      "hash": "ec6859e2cbd381762555d583",
+      "norm_text": "هشدار وزارت خارجه آمریکا به کارکنان سفارت خود در قبرس وزارت خارجه آمریکا در پی گزارش هایی مبنی بر اینکه پایگاه هوایی بزرگ در جزیره قبرس در شرق مدیترانه در یک ساعت گذشته هدف چندین موشک بالستیک شلیک شده از سوی ایران قرار گرفته است، برای این جزیره هشدار سفر",
       "channel": "officialpersiatwiter",
-      "msg_id": 543171,
+      "msg_id": 543192,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        6989
+        7027
       ],
-      "has_media": true
+      "has_media": false
     },
     {
       "ts": 1798893832.0,
@@ -5816,14 +5516,14 @@
       "has_media": false
     },
     {
-      "ts": 1798894652.0,
-      "hash": "bab984ed93944616cfee105a",
-      "norm_text": "تسنیم لحظه اصابت مستقیم به سفارت آمریکا در بغداد",
-      "channel": "mazene",
-      "msg_id": 125516,
+      "ts": 1798898799.0,
+      "hash": "a9a1a30a814afadca37db491",
+      "norm_text": "ویدیوی اول لحظه حمله پهپادی به سفارت آمریکا در بغداد تاکنون کسی به صورت رسمی مسیولیت حمله را نپذیرفته است ویدیوی دوم رهگیری یک پهپاد شاهد 136",
+      "channel": "vahidonline",
+      "msg_id": 79743,
       "target": "-1005935478040",
       "sent_msg_ids": [
-        3216
+        3226
       ],
       "has_media": true
     },
@@ -6032,16 +5732,16 @@
       "has_media": true
     },
     {
-      "ts": 1798897285.0,
+      "ts": 1798898042.0,
       "hash": "883904c90b1fabf1015a8e99",
       "norm_text": "موج جدید حملات موشکی ایران به فلسطین اشغالی جبهه داخلی اسراییل از مردم خواست هر چی سریعتر وارد پناهگاهها شوند آژیرهای خطر در تل آویو و شمال فلسطین اشغالی فعال شده است opt",
       "channel": "officialpersiatwiter",
-      "msg_id": 543184,
+      "msg_id": 543188,
       "target": "-1005939504325",
       "sent_msg_ids": [
-        7009
+        7015
       ],
-      "has_media": false
+      "has_media": true
     },
     {
       "ts": 1798897441.0,
@@ -6078,45 +5778,309 @@
         7012
       ],
       "has_media": false
+    },
+    {
+      "ts": 1798897803.0,
+      "hash": "e3b841454b743c7f95ab3ffb",
+      "norm_text": "تا میایم این زندگیو بندازیم رو غلتک غلتک میره تو کونمون sea",
+      "channel": "sut_tw",
+      "msg_id": 158202,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7013
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798897839.0,
+      "hash": "34b01ad3b963993bae7f7153",
+      "norm_text": "عراقچی به سی ان ان اطمینان دارم که رهبر عالی در سلامت هستند؛ از زمان از سرگیری حملات آمریکا و اسراییل، تماسی با ایشان نداشته ام خبرآنلاین opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543187,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7014
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798897947.0,
+      "hash": "bb5fa6fcf82c9fac6c1a450b",
+      "norm_text": "just in uk pm says that the uk was not involved in these strikes and we do not support them",
+      "channel": "disclosetv",
+      "msg_id": 22558,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3224
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798898104.0,
+      "hash": "4875af8bc3809b5bb02bc121",
+      "norm_text": "قرص ضد افسردگیو وقتی میخوری ممکنه تاثیرشو نفهمی ولی وقتی نمیخوری تاثیرشو میفهمی سم وایز گمجی",
+      "channel": "sut_tw",
+      "msg_id": 158203,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7016
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898267.0,
+      "hash": "875125d7b3beda94b87e793f",
+      "norm_text": "آیزنکوت عملیات مشترک علیه ایران از مدت ها قبل برنامه ریزی شده بود گادی آیزنکوت، نخست وزیر اسراییل، اعلام کرد عملیات مشترک آمریکا و اسراییل علیه ایران از مدت ها پیش برنامه ریزی شده بود و پنج شنبه شب به تصویب کابینه رسید ارتش اسراییل و فرماندهی مرکزی آمریکا سنتکام مدت هاست روی طراحی این عملیات مشترک کار می کنند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543189,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7017
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898274.0,
+      "hash": "8cb90f730364a564677fc662",
+      "norm_text": "عکس، چندین مسیر رهگیر را بر فراز اسراییل نشان می دهد",
+      "channel": "mazene",
+      "msg_id": 125518,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3225
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798898278.0,
+      "hash": "f527c4e6312cbf826e3bf662",
+      "norm_text": "عزیزان فعالیت ارسال جوک ها تا زمانی که نت وصل بشه تعطیله، نمیخوام برای سمنانیا جوک بذارم",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8804,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7018
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898388.0,
+      "hash": "3f08be3ae20947458754a010",
+      "norm_text": "اصلیه اونه که تو رو هم وصل نگه میداره",
+      "channel": "dirty_kids",
+      "msg_id": 411120,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7019
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898403.0,
+      "hash": "d9b6a75a13b511b0a8e1092c",
+      "norm_text": "این شما و این سومین جنگی که پایان نامه من به خودش دیده عط",
+      "channel": "sut_tw",
+      "msg_id": 158204,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7020
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898531.0,
+      "hash": "c846e5b457eede151c6b681a",
+      "norm_text": "امروز روز کیر تو زندگی هست، امروز رو به همه ایران تبریک میگم پروکسی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8806,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7021
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898637.0,
+      "hash": "c007753947b403d1e6f5afcc",
+      "norm_text": "شین 3 هواپیمای مسافربری از فرودگاه مهرآباد بلند شدن و در ارتفاع پایین به مقصدی نامعلوم در حال حرکتن مجموعا 5الی6 هواپیمای مسافربری از ظهر به پرواز در اومدن؛ گویا مسیولین جمهوری اسلامی در حال خروج فرار از کشور و رفتن به مکان امن هستن؛ الان فقط مردم عادی توی این کشور بیچاره ی جنگ زده باقی موندن",
+      "channel": "dirty_kids",
+      "msg_id": 411121,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7022
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798898671.0,
+      "hash": "57bfc92cc026359bf404da3f",
+      "norm_text": "خدایا کیرم تو این زندگی ولی شکرت پروکسی",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8807,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7023
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898686.0,
+      "hash": "a11145ecd14d98dcc3208766",
+      "norm_text": "هشدار فوری وزارت کشور بحرین به نزدیک ترین مکان امن بروید وزارت کشور بحرین با صدور هشدار امنیتی درباره وجود خطر، از تمامی شهروندان و ساکنان این کشور خواست آرامش خود را حفظ کرده و به نزدیک ترین مکان امن پناه ببرند opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543191,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7024
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898694.0,
+      "hash": "9e35295c0b877853d633906c",
+      "norm_text": "هی کانال 12 اسراییل میگه کشته شدن مجتبی تایید شد، هی تلویزیون آخوند میگه زنده ست خدا هیچ کس رو بی بی بی نکنه شین رادان در بابلسر دیده شده احتمالا شهر بابلسر در مازندران برای همین جز اولین حملات شب گذشته بوده",
+      "channel": "dirty_kids",
+      "msg_id": 411122,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7025
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898704.0,
+      "hash": "463b2ab3346a732af9c66f47",
+      "norm_text": "بابا کیرم تو کریسمس هر سایت پورنی که میری یا بابانویل داره یکیو میکنه یا یکی داره بابانویل رو میکنه 𝗔𝗕𝗢𝗟𝗙𝗔𝗭𝗟 𝗭𝗢𝗟𝗙𝗜",
+      "channel": "sut_tw",
+      "msg_id": 158205,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7026
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898896.0,
+      "hash": "45232567fa1fb049da402675",
+      "norm_text": "انفجار در عربستان",
+      "channel": "rapkiingnews",
+      "msg_id": 106219,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7028
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798898915.0,
+      "hash": "c177b61155571963d89ff6cf",
+      "norm_text": "گفته میشه سپاه به پتروشیمی و صنعت نفت عربستان حمله کرده",
+      "channel": "rapkiingnews",
+      "msg_id": 106220,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7029
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798899005.0,
+      "hash": "a62222584a838f4d7a61076d",
+      "norm_text": "استفاده از مادر همه بمب ها جنگ رو وارد فاز ناموسی کرده میاستنی",
+      "channel": "sut_tw",
+      "msg_id": 158206,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7030
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798899011.0,
+      "hash": "a7e8c401c3417b3d3fae696e",
+      "norm_text": "بعدی میشه جانشین جانشین وزیر دفاع یعنی؟",
+      "channel": "dirty_kids",
+      "msg_id": 411123,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7031
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798899061.0,
+      "hash": "ee5197419d73430a9c23ca15",
+      "norm_text": "فارس هوافضای سپاه با پرتابگرهای 2 فروندی موشک شلیک کرد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543193,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7032
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798899113.0,
+      "hash": "b306fe8f27e7f45de8b44fac",
+      "norm_text": "منچستریونایتد فعلا زیر دست و پاهای برایتونه و 4 2 عقبه rgh",
+      "channel": "footfun2020",
+      "msg_id": 202667,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7033
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798899259.0,
+      "hash": "26764070718790526a4de559",
+      "norm_text": "پست سنتکام، ترجمه ماشین نیروهای آمریکایی در جریان ازسرگیری عملیات خشم حماسی ، تهدیدهای ناشی از سپاه پاسداران انقلاب اسلامی ایران را خنثی می کنند centcom",
+      "channel": "vahidonline",
+      "msg_id": 79746,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3227
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798899365.0,
+      "hash": "b4bd0b341706683a19c7736f",
+      "norm_text": "واقعا که دروغ چرا nigga it s over",
+      "channel": "dailyofethnicjokes",
+      "msg_id": 8808,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7034
+      ],
+      "has_media": false
+    },
+    {
+      "ts": 1798899509.0,
+      "hash": "c72014caa075847d43bb93e7",
+      "norm_text": "عباس عراقچی، وزیر خارجۀ ایران، روز شنبه در گفت وگو با شبکۀ تلویزیونی سی ان ان گفت که شخصا با مجتبی خامنه ای تماس نداشته، اما مطمین است که رهبر جمهوری اسلامی زنده است و حالش خوب است او در همین گفت وگو کشته شدن سعید جلیلی، عضو شورای عالی امنیت ملی، و علی باقری کنی، معاون دبیر این شورا، در حملات آمریکا و اسراییل را تایید کرد وزیر خارجۀ ایران همچنین پیروزی نظامی آمریکا بر جمهوری اسلامی را غیرممکن دانست و گفت که جنگ باید از طریق مذاکره حل وفصل شود",
+      "channel": "vahidonline",
+      "msg_id": 79747,
+      "target": "-1005935478040",
+      "sent_msg_ids": [
+        3228
+      ],
+      "has_media": true
+    },
+    {
+      "ts": 1798899541.0,
+      "hash": "3a917765399a64decffa737c",
+      "norm_text": "تصاویر حیرت انگیزی که توسط یکی از مسافران پرواز ek302 شرکت هواپیمایی امارات، از نوع ایرباس a380 800، بین فرودگاه بین المللی دبی و فرودگاه بین المللی پودونگ شانگهای، منتشر شده است این تصاویر، لحظاتی را نشان می دهد که بلافاصله پس از آغاز مجدد حملات گسترده اسراییل و ایالات متحده علیه ایران، در طول شب، ضبط شده اند در این تصاویر، می توان موشک های بالستیک ایرانی و همچنین دفاع هوایی ایران را در آسمان، در حین برخاستن از دبی، مشاهده کرد پرواز ek302 بعدا به فرودگاه بین المللی سووارنابومی در بانکوک، تایلند، تغییر مسیر داد opt",
+      "channel": "officialpersiatwiter",
+      "msg_id": 543195,
+      "target": "-1005939504325",
+      "sent_msg_ids": [
+        7035
+      ],
+      "has_media": true
     }
   ],
   "sent_post_keys": [
-    "officialpersiatwiter/542775",
-    "sut_tw/158095",
-    "persiannbloomberg/74763",
-    "mazene/125348",
-    "sut_tw/158096",
-    "rapkiingnews/106061",
-    "persiannbloomberg/74764",
-    "rapkiingnews/106062",
-    "officialpersiatwiter/542776",
-    "persiannbloomberg/74765",
-    "sut_tw/158097",
-    "officialpersiatwiter/542777",
-    "mazene/125349",
-    "footfun2020/202646",
-    "sut_tw/158098",
-    "rapkiingnews/106064",
-    "officialpersiatwiter/542778",
-    "mazene/125350",
-    "mohem_mat/148804",
-    "mohem_mat/148805",
-    "officialpersiatwiter/542780",
-    "sut_tw/158099",
-    "chehreye_shahrestan/44607",
-    "rapkiingnews/106065",
-    "vahidonline/79643",
-    "uttweet/134193",
-    "dirty_kids/410906",
-    "dirty_kids/410907",
-    "persiannbloomberg/74766",
-    "vahidonline/79644",
-    "officialpersiatwiter/542781",
-    "uttweet/134194",
-    "vahidonline/79645",
-    "ir_breakingnews/40762",
-    "persiannbloomberg/74767",
-    "officialpersiatwiter/542782",
     "persiannbloomberg/74768",
     "uttweet/134195",
     "sut_tw/158101",
@@ -8080,6 +8044,42 @@
     "sut_tw/158201",
     "dailyofethnicjokes/8802",
     "officialpersiatwiter/543186",
-    "dailyofethnicjokes/8803"
+    "dailyofethnicjokes/8803",
+    "sut_tw/158202",
+    "officialpersiatwiter/543187",
+    "disclosetv/22558",
+    "officialpersiatwiter/543188",
+    "sut_tw/158203",
+    "officialpersiatwiter/543189",
+    "mazene/125518",
+    "dailyofethnicjokes/8804",
+    "mazene/125519",
+    "dirty_kids/411120",
+    "sut_tw/158204",
+    "officialpersiatwiter/543190",
+    "dailyofethnicjokes/8806",
+    "mazene/125520",
+    "dirty_kids/411121",
+    "dailyofethnicjokes/8807",
+    "officialpersiatwiter/543191",
+    "dirty_kids/411122",
+    "sut_tw/158205",
+    "vahidonline/79743",
+    "vahidonline/79745",
+    "officialpersiatwiter/543192",
+    "rapkiingnews/106219",
+    "rapkiingnews/106220",
+    "sut_tw/158206",
+    "dirty_kids/411123",
+    "officialpersiatwiter/543193",
+    "dirty_kids/411124",
+    "footfun2020/202667",
+    "vahidonline/79746",
+    "officialpersiatwiter/543194",
+    "dailyofethnicjokes/8808",
+    "rapkiingnews/106221",
+    "vahidonline/79747",
+    "officialpersiatwiter/543195",
+    "sut_tw/158207"
   ]
 }
